@@ -253,10 +253,11 @@
   const textoPagDe = (x, fonte, p) => (x && x.mesa ? MESA : textoPag(fonte, p));
   const tagDe = (x) => (x && x.mesa ? '<span class="fonte-tag sky" title="Material da mesa para o Skyfall (não está no livro)">Mesa</span>' : fonteTag(x && x.fonte));
   // resumo para listas: alguns itens calculam o resumo pela escolha; sem escolha, vale o texto genérico (não o código da função)
-  const resumoDe = (x) => {
+  // com E (as escolhas), mostra o resumo da escolha já feita (ex.: a linhagem do Herdeiro Ancestral)
+  const resumoDe = (x, E) => {
     const r = x && x.resumo;
     if (typeof r !== 'function') return r || '';
-    try { const t = r((ficha && ficha.nivel) || 1, {}, {}); return typeof t === 'string' ? t : ''; } catch (e) { return ''; }
+    try { const t = r((ficha && ficha.nivel) || 1, E || {}, { ativo: (fonte) => R.livroAtivo(estado, fonte) }); return typeof t === 'string' ? t : ''; } catch (e) { return ''; }
   };
 
   function descreverEfeito(e) {
@@ -643,24 +644,14 @@
   function blocoMaldicao() {
     const m = D.maldicoesPorId[estado.maldicao];
     return `<section class="detalhe sem-anim" style="margin-top:20px"><h2 style="font-size:22px">Maldição <small class="pag">opcional</small></h2><div class="sub">${pag('skyfall', 22, 'maldicoes')}</div>
-      <p class="dica">Uma maldição dá as duas habilidades dela e, pela regra da mesa, dois poderes dela na criação. Outros poderes de maldição entram nas vagas de nível, no passo Poderes, e alguns pioram a maldição.</p>
+      <p class="dica">Uma maldição dá as duas habilidades dela. Os poderes de maldição entram nas vagas de nível, no passo Poderes, e alguns pioram a maldição.</p>
       <div class="radio-cartas"><button class="radio-carta" data-acao="maldicao" data-id="" aria-pressed="${!m}" data-foco="mald-"><b>Nenhuma</b><span>sem maldição</span></button>${D.maldicoes.map((x) => `<button class="radio-carta" data-acao="maldicao" data-id="${x.id}" aria-pressed="${m && m.id === x.id}" data-foco="mald-${x.id}"><b>${esc(x.nome)}${x.mesa ? ' ' + tagDe(x) : ''}</b><span>${esc((x.atributosTexto || x.descricao || '').replace(/\s+/g, ' ').slice(0, 110))}…</span></button>`).join('')}</div>
-      ${m ? `${m.mesa ? `<div class="nota info" style="margin-top:12px">${ic('info')}<div><strong>${esc(m.nome)}</strong> é material da mesa, não está no livro do Skyfall${m.nomeOriginal ? ` (no documento de apoio ela se chama ${esc(m.nomeOriginal)})` : ''}. Segue as regras de maldição do livro (${pag('skyfall', 22, 'maldicoes')}): as duas habilidades vêm junto, e os poderes entram nas vagas de nível, além dos dois da criação.</div></div>` : ''}<div class="desc regra" style="margin-top:12px">${md(m.descricao)}</div>
+      ${m ? `${m.mesa ? `<div class="nota info" style="margin-top:12px">${ic('info')}<div><strong>${esc(m.nome)}</strong> é material da mesa, não está no livro do Skyfall${m.nomeOriginal ? ` (no documento de apoio ela se chama ${esc(m.nomeOriginal)})` : ''}. Segue as regras de maldição do livro (${pag('skyfall', 22, 'maldicoes')}): as duas habilidades vêm junto, e os poderes entram nas vagas de nível.</div></div>` : ''}<div class="desc regra" style="margin-top:12px">${md(m.descricao)}</div>
         ${m.habilidades.map((h) => { const f = ficha.fontes.find((x) => x.chave === 'maldicao.' + h.id); return `<section class="hab"><div class="hab-cab"><h3>${esc(h.nome)}</h3>${pagDe(m, 'skyfall', h.pagina || m.pagina, m.id)}</div>${f && f.resumo ? `<p class="hab-agora">${esc(f.resumo)}</p>` : ''}<div class="regra">${md(h.texto)}</div></section>`; }).join('')}
         ${lista(m.prejuizos).length ? `<h3 class="secao" style="margin-top:16px">Prejuízos e contrapesos</h3>${lista(m.prejuizos).map((p) => `<section class="hab"><div class="hab-cab"><h3>${esc(p.nome)}</h3>${pagDe(m, 'skyfall', m.pagina, m.id)}</div><div class="regra">${md(p.texto)}</div></section>`).join('')}` : ''}
-        ${escolhasDe((f) => f.chave.startsWith('maldicao.')) ? `<div class="escolhas-bloco"><h3>Suas escolhas</h3>${escolhasDe((f) => f.chave.startsWith('maldicao.'))}</div>` : ''}
-        ${blocoPoderesMaldicao(m)}` : ''}
+        ${escolhasDe((f) => f.chave.startsWith('maldicao.')) ? `<div class="escolhas-bloco"><h3>Suas escolhas</h3>${escolhasDe((f) => f.chave.startsWith('maldicao.'))}</div>` : ''}` : ''}
     </section>`;
   }
-  /** Regra da mesa: dois poderes da maldição na criação, nas mesmas vagas dos poderes de legado. */
-  function blocoPoderesMaldicao(m) {
-    const q = R.PODERES_MALDICAO_NA_CRIACAO;
-    const vagas = Array.from({ length: q }, (_, i) => ({ id: 'maldicao.' + i, chave: 'maldicao:poderes', idx: i, k: 1, rotulo: `${i + 1}º poder de maldição`, de: 'na criação · regra da mesa', valor: lista(estado.escolhas['maldicao:poderes'])[i] || null, fontes: ['maldicao'] }));
-    const ocupados = todasVagas().filter((vg) => vg.valor && vg.valor.id).map((vg) => ({ id: vg.id, poder: vg.valor.id }));
-    const abertoId = ui.aberto === null ? ((vagas.find((vg) => !(vg.valor && vg.valor.id)) || {}).id || '') : ui.aberto;
-    return `<h2 class="secao">Poderes de ${esc(m.nome)} <small>${q} na criação · regra da mesa</small></h2>${vagas.map((vg) => slotPoder(vg, abertoId === vg.id, ocupados)).join('')}`;
-  }
-
   // ---------- passo: classe ----------
   /** Classes em ordem: as do LB com suas variantes logo abaixo; depois as que não variam de outra (treinador, frade). */
   function classesEmOrdem() {
@@ -1158,7 +1149,6 @@
     lista(E['origem:beneficios']).forEach((x, i) => { if (x && x.id) v.push({ id: 'origem.' + i, valor: x }); });
     lista(E['devocao:poderes']).forEach((x, i) => { if (x && x.id) v.push({ id: 'devocao.' + i, valor: x }); });
     lista(E['raca:poderesLegado']).forEach((x, i) => { if (x && x.id) v.push({ id: 'legado.' + i, valor: x }); });
-    if (maldicaoAtual()) lista(E['maldicao:poderes']).forEach((x, i) => { if (x && x.id) v.push({ id: 'maldicao.' + i, valor: x }); });
     return v;
   }
   /** Fonte de origem do valor guardado numa vaga ('classe:<id>', 'geral', 'distincao'...). */
@@ -1249,10 +1239,16 @@
     const t2 = D.trilhasPorId[E['trilha:2']];
     const t5id = ficha.nivel >= 5 ? E['trilha:5'] : null;
     // detalhe antes do 2º nível: direto dos dados da trilha (o motor ainda não aplica nada)
+    const escolhasPrevia = (h) => {
+      let es = [];
+      try { es = [].concat((typeof h.escolhas === 'function' ? h.escolhas(2, {}, { ativo: (fonte) => R.livroAtivo(estado, fonte) }) : h.escolhas) || []); } catch (e) { es = []; }
+      const ops = es.filter((e) => e && e.tipo === 'opcao' && (e.opcoes || []).length);
+      return ops.length ? `<p class="dica">No 2º nível você escolhe aqui. ${ops.map((e) => `<b>${esc(e.rotulo || 'Escolha')}:</b> ${esc(e.opcoes.map(primeiraMaiuscula).join(', '))}.`).join(' ')}</p>` : '';
+    };
     const previa = (t) => `<div class="detalhe sem-anim" style="margin-top:12px"><h3>${esc(t.nome)} ${pag('skyfall', t.pagina, t.id)}</h3><div class="desc regra">${md(t.descricao)}</div>
         <dl class="fatos">${t.proficienciasTexto ? `<div><dt>Proficiências</dt><dd>${esc(t.proficienciasTexto)}</dd></div>` : ''}${t.periciaTexto ? `<div><dt>Perícia</dt><dd>${esc(t.periciaTexto)}</dd></div>` : ''}</dl>
-        ${t.habilidade ? `<section class="hab"><div class="hab-cab"><h3>${esc(t.habilidade.nome)}</h3>${pag('skyfall', t.habilidade.pagina, t.id)}</div>${t.habilidade.resumo ? `<p class="hab-agora">${esc(t.habilidade.resumo)}</p>` : ''}<details data-id="thp-${t.id}"><summary>Texto do livro</summary><div class="regra">${md(t.habilidade.texto)}</div></details></section>` : ''}
-        ${t.avancado ? `<section class="hab"><div class="hab-cab"><h3>${esc(t.avancado.nome)}</h3>${pag('skyfall', t.avancado.pagina, t.id)}</div><p class="hab-agora">No 5º nível, se continuar na trilha. ${esc(t.avancado.resumo || '')}</p></section>` : ''}
+        ${t.habilidade ? `<section class="hab"><div class="hab-cab"><h3>${esc(t.habilidade.nome)}</h3>${pag('skyfall', t.habilidade.pagina, t.id)}</div>${resumoDe(t.habilidade) ? `<p class="hab-agora">${esc(resumoDe(t.habilidade))}</p>` : ''}${escolhasPrevia(t.habilidade)}<details data-id="thp-${t.id}"><summary>Texto do livro</summary><div class="regra">${md(t.habilidade.texto)}</div></details></section>` : ''}
+        ${t.avancado ? `<section class="hab"><div class="hab-cab"><h3>${esc(t.avancado.nome)}</h3>${pag('skyfall', t.avancado.pagina, t.id)}</div><p class="hab-agora">No 5º nível, se continuar na trilha. ${esc(resumoDe(t.avancado))}</p></section>` : ''}
         <details data-id="tpp-${t.id}"><summary>Poderes da trilha (${t.poderes.length})</summary><div class="regra"><ul>${t.poderes.map((p) => `<li><b>${esc(p.nome)}</b>${p.preRequisito ? ` <span class="pag">(${esc(p.preRequisito)})</span>` : ''}: ${esc(resumoDe(p))}</li>`).join('')}</ul><p class="dica">A partir do 2º nível, eles cabem nas vagas de nível do passo Poderes, na aba Trilha.</p></div></details></div>`;
     const carta = (t, k, on) => `<button class="radio-carta" data-acao="trilha" data-k="${k}" data-id="${t.id}" aria-pressed="${on}" data-foco="tr${k}-${t.id}"><b>${esc(t.nome)}</b><span>${esc([t.proficienciasTexto, t.periciaTexto].filter(Boolean).join(' · ') || (t.descricao || '').slice(0, 90))}</span></button>`;
     const detalhe = (t, chave) => {
@@ -1261,7 +1257,7 @@
       return `<div class="detalhe sem-anim" style="margin-top:12px"><h3>${esc(t.nome)} ${pag('skyfall', t.pagina, t.id)}</h3><div class="desc regra">${md(t.descricao)}</div>
         ${fs.filter((f) => f.tipo === 'habilidade-trilha').map((f) => `<section class="hab"><div class="hab-cab"><h3>${esc(f.nome)}</h3>${pag('skyfall', f.pagina, t.id)}</div>${f.resumo ? `<p class="hab-agora">${esc(f.resumo)}</p>` : ''}<details data-id="th-${esc(f.chave)}"><summary>Texto do livro</summary><div class="regra">${md(f.texto)}</div></details></section>`).join('')}
         ${esc_ ? `<div class="escolhas-bloco">${esc_}</div>` : ''}
-        ${t.avancado && ficha.nivel < 5 ? `<p class="dica">No 5º nível, continuando nela: <b>${esc(t.avancado.nome)}</b>. ${esc(t.avancado.resumo || '')}</p>` : ''}
+        ${t.avancado && ficha.nivel < 5 ? `<p class="dica">No 5º nível, continuando nela: <b>${esc(t.avancado.nome)}</b>. ${esc(resumoDe(t.avancado, E))}</p>` : ''}
         <details data-id="tp-${chave}-${t.id}"><summary>Poderes da trilha (${t.poderes.length})</summary><div class="regra"><ul>${t.poderes.map((p) => `<li><b>${esc(p.nome)}</b>${p.preRequisito ? ` <span class="pag">(${esc(p.preRequisito)})</span>` : ''}: ${esc(resumoDe(p))}</li>`).join('')}</ul><p class="dica">Escolha-os nas vagas de nível do passo Poderes, na aba Trilha.</p></div></details></div>`;
     };
     const trilhas = D.trilhas.filter(ativo);
@@ -1271,7 +1267,7 @@
       `${notaN1}<h2 class="secao">${n1 ? 'Trilha do 2º nível' : '2º nível'} <small>${pag('skyfall', 24, 'trilhas')}</small></h2><div class="radio-cartas">${trilhas.map((t) => carta(t, 2, t2 && t2.id === t.id)).join('')}</div>
       ${t2 ? (n1 ? previa(t2) : detalhe(t2, 2)) : ''}
       ${ficha.nivel >= 5 && t2 ? `<h2 class="secao">5º nível</h2><div class="chips"><button class="chip" data-acao="trilha" data-k="5" data-id="${t2.id}" aria-pressed="${t5id === t2.id}" data-foco="tr5-av">${t5id === t2.id ? ic('check') : ''}Continuar em ${esc(t2.nome)} (membro avançado)</button></div>
-        ${t2.avancado ? `<p class="dica"><b>${esc(t2.avancado.nome)}</b> ${pag('skyfall', t2.avancado.pagina, t2.id)}: ${esc(t2.avancado.resumo || '')}</p>` : ''}
+        ${t2.avancado ? `<p class="dica"><b>${esc(t2.avancado.nome)}</b> ${pag('skyfall', t2.avancado.pagina, t2.id)}: ${esc(resumoDe(t2.avancado, E))}</p>` : ''}
         <label class="campo" style="max-width:420px"><span>ou entrar em outra trilha</span><select data-mudar="trilha5" data-foco="tr5-sel"><option value="">—</option>${trilhas.filter((t) => t.id !== t2.id).map((t) => `<option value="${t.id}" ${t5id === t.id ? 'selected' : ''}>${esc(t.nome)}</option>`).join('')}</select></label>
         ${t5id && t5id !== t2.id && D.trilhasPorId[t5id] ? detalhe(D.trilhasPorId[t5id], 5) : ''}` : ''}
       ${!n1 && ficha.nivel < 5 && t2 ? '<p class="dica" style="margin-top:14px">No 5º nível você escolhe aqui: continuar nela como membro avançado ou entrar numa segunda trilha, mantendo tudo da primeira (Skyfall p. 24).</p>' : ''}

@@ -22,8 +22,8 @@
  *       porPoderDeMaldicao  efeitos somados uma vez por poder da maldição (Sangue Contaminado)
  *       cdEstabilizar ..... CD dos testes de estabilizar (Sombrio: 7; regra geral 10)
  *       trilhas: concedePoderes (ids de poderesAvancado/poderes que o Avançado dá direto), poderesAvancado,
- *                concedidos (n.º de poderes concedidos da Deusa), linhagem ('basica'|'aprimorada' de
- *                M.linhagensFeiticeiro ou da linhagem de T20), talentos, maestrias, poderesExtras, semEscudo
+ *                concedidos (n.º de poderes concedidos da Deusa), talentos, maestrias, poderesExtras, semEscudo;
+ *                habilidade/avancado recebem (n, E, ctx), ctx = { ativo(fonte) } (livros ligados)
  *       itens ............. item que o poder dá ({nome, espacos}, como nas origens)
  *       limitadoNivel ..... em somaAtrPericia: o atributo somado é limitado pelo nível
  */
@@ -463,7 +463,81 @@
   const DEUSAS = ['A Arquiteta', 'A Caridade', 'A Fúria', 'A Maré', 'A Morte', 'A Ordem', 'A Sorte', 'A Terra', 'A Vida', 'O Monitor'];
   const ARMA_DEUSA = { 'A Fúria': 'machado-de-batalha', 'A Maré': 'tridente', 'A Morte': 'foice-e-corrente', 'A Ordem': 'yedo', 'A Terra': 'martelo-de-guerra', 'A Vida': 'bordao', 'O Monitor': 'espada-longa' };
   const deusaDe = (E) => pega(E, 'trilha.devoto-verdadeiro:deusa', 'deusa');
-  const LINHAGENS = ['dracônica', 'feérica', 'rubra', 'demoníaca', 'celeste', 'titânica'];
+  // Herdeiro Ancestral (p. 32): "escolha uma linhagem de feiticeiro e receba seu benefício básico". Valem as de T20 (LB p. 39
+  // e, com Deuses de Arton ligado, a Abençoada, Deuses p. 33) e as do Skyfall (p. 32). Escolhas em trilha.herdeiro-ancestral:<id>;
+  // as magias da linhagem usam Carisma, como as do feiticeiro. ctx.ativo(fonte) vem do motor (livros ligados).
+  const HA = 'herdeiro-ancestral';
+  const lst = (x) => [].concat(x == null ? [] : x);
+  const TIPOS_DRACO = { ácido: 'acido', eletricidade: 'eletricidade', fogo: 'fogo', frio: 'frio' };
+  const ESC_ENC_ILU = ['encantamento', 'ilusao'];
+  // deuses maiores: os 20 de T20 e, como o herdeiro é do Skyfall, as deusas de Opath (com os poderes dos deuses do mapa da mesa)
+  const deusesMaiores = () => { const d = T.dados || { divindades: [] }; return d.divindades.filter((x) => !x.menor && x.fonte !== 'guia'); };
+  const concedidosDoDeus = (g) => {
+    const d = T.dados || { divindadesPorId: {} };
+    const ids = lst(g && g.poderes).slice();
+    if (g && g.opath) lst(g.opath.deuses).forEach((id) => lst((d.divindadesPorId[id] || {}).poderes).forEach((p) => { if (!ids.includes(p)) ids.push(p); }));
+    return ids;
+  };
+  const LIN_T20 = {
+    'dracônica': {
+      basica: {
+        resumo: (E) => `Dracônica (básica): soma Car nos PV iniciais e redução 5 contra ${escTri(E, HA, 'tipo') || 'o tipo escolhido'}`,
+        escolhas: () => [{ id: 'tipo', tipo: 'opcao', opcoes: Object.keys(TIPOS_DRACO), rotulo: 'Linhagem Dracônica: tipo de dano' }],
+        efeitos: (E) => { const t = TIPOS_DRACO[escTri(E, HA, 'tipo')]; return [{ t: 'pvAtr', a: 'car' }, ...(t ? [{ t: 'rd', v: 5, tipo: t }] : [])]; },
+      },
+      aprimorada: { resumo: (E) => `Dracônica (aprimorada): magias de ${escTri(E, HA, 'tipo') || 'dano do tipo escolhido'} custam –1 PM e causam +1 ponto de dano por dado` },
+    },
+    'feérica': {
+      basica: {
+        resumo: () => 'Feérica (básica): treinado em Enganação e uma magia de 1º círculo de encantamento ou ilusão (arcana ou divina)',
+        escolhas: () => [{ id: 'magia', tipo: 'magia', circulo: 1, tipoMagia: 'qualquer', escolas: ESC_ENC_ILU, atributos: ['car'], rotulo: 'Linhagem Feérica: magia de 1º círculo de encantamento ou ilusão' }],
+        efeitos: () => [{ t: 'treino', p: 'enganacao' }],
+      },
+      aprimorada: {
+        resumo: () => 'Feérica (aprimorada): magias de encantamento e ilusão com +2 na CD e –1 PM',
+        efeitos: () => [{ t: 'custoMagias', v: 1, escolas: ESC_ENC_ILU }, ...ESC_ENC_ILU.map((escola) => ({ t: 'cdMagiaEscola', escola, v: 2 }))],
+      },
+    },
+    'rubra': {
+      basica: {
+        resumo: () => 'Rubra (básica): um poder da Tormenta; pode perder outro atributo em vez de Car por poderes da Tormenta',
+        escolhas: () => [{ id: 'poder', tipo: 'poder', grupo: 'tormenta', rotulo: 'Linhagem Rubra: poder da Tormenta' }],
+      },
+      aprimorada: { resumo: () => 'Rubra (aprimorada): uma magia por poder da Tormenta, que custa –1 PM (e mais uma a cada poder novo); conta como poder da Tormenta (exceto para perda de Carisma)' },
+    },
+    // Deuses p. 33. O poder concedido vem "no 2º nível"; o herdeiro entra na trilha no 2º, então já recebe
+    'abençoada': {
+      livro: 'deuses',
+      basica: {
+        resumo: (E) => `Abençoada (básica): ${escTri(E, HA, 'deus') || 'um deus maior (escolha permanente)'}; uma magia divina de 1º círculo e um poder concedido dele, sem precisar ser devoto`,
+        escolhas: (E) => {
+          const deuses = deusesMaiores();
+          const g = deuses.find((x) => x.nome === escTri(E, HA, 'deus'));
+          return [{ id: 'deus', tipo: 'opcao', opcoes: deuses.map((x) => x.nome), rotulo: 'Linhagem Abençoada: deus maior (permanente)' },
+            { id: 'magia', tipo: 'magia', circulo: 1, tipoMagia: 'divina', atributos: ['car'], rotulo: 'Linhagem Abençoada: magia divina de 1º círculo' }]
+            .concat(g ? [{ id: 'poder', tipo: 'poder', lista: concedidosDoDeus(g), semDevocao: true, rotulo: `Linhagem Abençoada: poder concedido de ${g.nome}` }] : []);
+        },
+      },
+      aprimorada: { resumo: () => 'Abençoada (aprimorada): magias divinas de círculo igual ou menor que sua Sabedoria custam –1 PM' },
+    },
+  };
+  const ORDEM_T20 = ['dracônica', 'feérica', 'rubra', 'abençoada'];
+  const opcoesLinhagem = (ctx) => ORDEM_T20.filter((op) => !LIN_T20[op].livro || !ctx || !ctx.ativo || ctx.ativo(LIN_T20[op].livro))
+    .concat(Object.values(M.linhagensFeiticeiro).map((l) => l.opcao));
+  const maiuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+  /** A linhagem do herdeiro no formato { basica: {resumo, escolhas, efeitos}, aprimorada: {resumo, efeitos} }, ou null. */
+  const linhagemHerdeiro = (n, E, ctx) => {
+    const op = escTri(E, HA, 'linhagem');
+    if (!op || !opcoesLinhagem(ctx).includes(op)) return null;
+    if (LIN_T20[op]) return LIN_T20[op];
+    const sky = Object.values(M.linhagensFeiticeiro).find((l) => l.opcao === op);
+    const b = sky.basica || {};
+    const cd = b.cdEscolas ? lst(b.cdEscolas.escolas).map((escola) => ({ t: 'cdMagiaEscola', escola, v: b.cdEscolas.v })) : [];
+    return {
+      basica: { resumo: () => `${maiuscula(op)} (básica): ${b.resumo}`, escolhas: (E2) => lst(typeof b.escolhas === 'function' ? b.escolhas(n, E2) : b.escolhas), efeitos: (E2) => lst(typeof b.efeitos === 'function' ? b.efeitos(n, E2) : b.efeitos).concat(cd) },
+      aprimorada: { resumo: () => `${maiuscula(op)} (aprimorada): ${(sky.aprimorada || {}).resumo || ''}` },
+    };
+  };
   const ELEMENTOS = ['fogo (fogo)', 'água (frio)', 'terra (ácido)', 'ar (eletricidade)'];
   const TALENTOS = { 'Armeiro Prestigiado': 'oficio:armeiro', 'Artesão Prestigiado': 'oficio:artesao', 'Alfaiate Prestigiado': 'oficio:alfaiate' };
   const talentoDe = (E) => escTri(E, 'artesao-de-guilda', 'talento');
@@ -618,11 +692,15 @@
     'herdeiro-ancestral': {
       proficiencias: [], pericia: { p: 'fortitude' },
       habilidade: {
-        resumo: (n, E) => `Linhagem ${escTri(E, 'herdeiro-ancestral', 'linhagem') || 'de feiticeiro'} (benefício básico); movimento + 1 PM: +2 em testes de perícia no turno`,
-        escolhas: [{ id: 'linhagem', tipo: 'opcao', opcoes: LINHAGENS, rotulo: 'Herdeiro Ancestral: linhagem de feiticeiro (T20 ou Skyfall)' }],
-        linhagem: 'basica',
+        resumo: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return `${l ? l.basica.resumo(E) : 'Uma linhagem de feiticeiro à escolha (benefício básico)'}; movimento + 1 PM: +2 em testes de perícia no turno`; },
+        escolhas: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return [{ id: 'linhagem', tipo: 'opcao', opcoes: opcoesLinhagem(ctx), rotulo: 'Herdeiro Ancestral: linhagem de feiticeiro (T20 ou Skyfall)' }].concat(l && l.basica.escolhas ? l.basica.escolhas(E) : []); },
+        efeitos: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return l && l.basica.efeitos ? l.basica.efeitos(E) : []; },
       },
-      avancado: { resumo: 'Benefício aprimorado da linhagem; o bônus da habilidade sobe para +4; poder Sangue Poderoso (+2 em Fortitude e +1 PV por nível)', linhagem: 'aprimorada', concedePoderes: ['sangue-poderoso'] },
+      avancado: {
+        resumo: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return `${l ? l.aprimorada.resumo(E) : 'Benefício aprimorado da linhagem'}; o bônus da habilidade sobe para +4; poder Sangue Poderoso (+2 em Fortitude e +1 PV por nível)`; },
+        efeitos: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return l && l.aprimorada.efeitos ? l.aprimorada.efeitos(E) : []; },
+        concedePoderes: ['sangue-poderoso'],
+      },
       poderes: {
         'ataque-do-sangue-ancestral': { resumo: '1/turno, em ataque corpo a corpo, 2 PM: lança uma magia de ação padrão como parte do ataque' },
         'conhecimento-herdado': { resumo: 'Teste oposto contra criatura ligada à sua linhagem: rola dois dados e escolhe' },

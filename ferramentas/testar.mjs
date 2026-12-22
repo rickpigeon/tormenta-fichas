@@ -301,31 +301,47 @@ caso('Skyfall: maldição Retornado (material da mesa, 2ª versão)', () => {
   igual('ficha antiga: a vaga do 3º nível volta a pedir poder', f.pendencias.some((p) => p.texto === 'Poder do 3º nível'), true);
 });
 
-caso('Regra da mesa: dois poderes da maldição na criação', () => {
-  const e = R.estadoNovo();
-  e.fontes = { ...e.fontes, skyfall: true };
-  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'soldado'; e.maldicao = 'retornado'; e.nivel = 2;
-  let f = R.calcular(e);
-  igual('dois poderes da maldição na criação', R.PODERES_MALDICAO_NA_CRIACAO, 2);
-  igual('sem os poderes: pendência no passo Raça', f.pendencias.some((p) => p.passo === 'raca' && /2 poder\(es\) da maldição/.test(p.texto)), true);
-  e.escolhas['maldicao:poderes'] = [{ id: 'armadura-ossea-retornado', fonte: 'maldicao', colecao: 'skyfall' }, { id: 'memoria-postuma-retornado', fonte: 'maldicao', colecao: 'skyfall' }];
-  f = R.calcular(e);
-  igual('poder que sumiu não conta para a criação', f.pendencias.some((p) => /Escolha 1 poder\(es\) da maldição/.test(p.texto)), true);
-  e.escolhas['maldicao:poderes'] = [{ id: 'armadura-ossea-retornado', fonte: 'maldicao', colecao: 'skyfall' }, { id: 'ossos-afiados-retornado', fonte: 'maldicao', colecao: 'skyfall' }];
-  f = R.calcular(e);
-  igual('pendência some', f.pendencias.some((p) => /poder\(es\) da maldição/.test(p.texto)), false);
-  igual('Armadura Óssea da criação entra', /corte 5/.test(f.rdTexto || ''), true);
-  igual('Ossos Afiados da criação entra', f.fontes.some((x) => x.poder && x.poder.id === 'ossos-afiados-retornado'), true);
-  // Aetherídeo: poder da criação também conta para Sangue Contaminado
-  const a = R.estadoNovo();
-  a.fontes = { ...a.fontes, skyfall: true };
-  a.raca = 'humano'; a.classe = 'guerreiro'; a.origem = 'soldado'; a.maldicao = 'aetherideo';
-  const resist = (g) => g.fontes.find((x) => x.chave === 'maldicao.sangue-contaminado').efeitos.filter((x) => x.t === 'resistContra').reduce((s, x) => s + x.v, 0);
-  const antes = resist(R.calcular(a));
-  a.escolhas['maldicao:poderes'] = [{ id: 'protuberancias-cristalizadas', fonte: 'maldicao', colecao: 'skyfall' }];
-  igual('poder de aetherídeo da criação piora Sangue Contaminado em –1', resist(R.calcular(a)) - antes, -1);
-  a.fontes = { ...a.fontes, skyfall: false };
-  igual('sem Skyfall, sem pendência de poder de maldição', R.calcular(a).pendencias.some((p) => /da maldição/.test(p.texto)), false);
+caso('Skyfall: Herdeiro Ancestral com linhagens de T20 e do Skyfall (Skyfall p. 32; LB p. 39; Deuses p. 33)', () => {
+  const HA = 'trilha.herdeiro-ancestral';
+  const novo = (lin, extra = {}) => {
+    const e = R.estadoNovo();
+    e.fontes = { ...e.fontes, skyfall: true };
+    e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'soldado'; e.nivel = 2;
+    e.atributos.base = { for: 2, des: 0, con: 2, int: 0, sab: 1, car: 3 };
+    e.escolhas['trilha:2'] = 'herdeiro-ancestral';
+    if (lin) e.escolhas[HA + ':linhagem'] = lin;
+    Object.assign(e.escolhas, extra);
+    return e;
+  };
+  const hab = (f) => f.fontes.find((x) => x.chave === HA + '.habilidade');
+  let f = R.calcular(novo());
+  igual('as sete linhagens: três do LB, a Abençoada e três do Skyfall', hab(f).escolhas[0].opcoes, ['dracônica', 'feérica', 'rubra', 'abençoada', 'demoníaca', 'celeste', 'titânica']);
+  const pv = f.pv;
+  f = R.calcular(novo('dracônica', { [HA + ':tipo']: 'fogo' }));
+  igual('Dracônica: soma Car (3) nos PV', f.pv - pv, 3);
+  igual('Dracônica: redução 5 contra fogo', /fogo 5/.test(f.rdTexto || ''), true);
+  f = R.calcular(novo('feérica'));
+  igual('Feérica: treinado em Enganação', f.pericia('enganacao').treinada, true);
+  igual('Feérica: pede a magia no passo Trilha', f.pendencias.some((p) => p.passo === 'trilha' && /Linhagem Feérica: magia/.test(p.texto)), true);
+  f = R.calcular(novo('rubra'));
+  igual('Rubra: pede um poder da Tormenta', f.pendencias.some((p) => p.passo === 'poderes' && /Linhagem Rubra: poder da Tormenta/.test(p.texto)), true);
+  f = R.calcular(novo('abençoada', { [HA + ':deus']: 'Khalmyr', [HA + ':poder']: { id: 'coragem-total', fonte: 'lista' } }));
+  igual('Abençoada: poder concedido do deus escolhido entra', f.fontes.some((x) => x.poder && x.poder.id === 'coragem-total'), true);
+  igual('Abençoada: sem aviso de devoção', f.avisos.filter((a) => /devoto|concedido/.test(a)), []);
+  igual('Abençoada: lista só com os concedidos de Khalmyr', hab(f).escolhas.find((x) => x.id === 'poder').lista, D.divindadesPorId.khalmyr.poderes);
+  const semDeuses = novo('abençoada');
+  semDeuses.fontes = { ...semDeuses.fontes, deuses: false };
+  f = R.calcular(semDeuses);
+  igual('sem Deuses de Arton, a Abençoada sai da lista', hab(f).escolhas[0].opcoes.includes('abençoada'), false);
+  igual('sem Deuses de Arton, a Abençoada salva vira pendência', f.pendencias.some((p) => /Herdeiro Ancestral: linhagem/.test(p.texto)), true);
+  f = R.calcular(novo('demoníaca'));
+  igual('Demoníaca (Skyfall): +1 na CD de três escolas', hab(f).efeitos.filter((x) => x.t === 'cdMagiaEscola').length, 3);
+  const av = novo('feérica');
+  av.nivel = 5; av.escolhas['trilha:5'] = 'herdeiro-ancestral';
+  f = R.calcular(av);
+  const a = f.fontes.find((x) => x.chave === HA + '.avancado');
+  igual('avançado: herança aprimorada da Feérica', /Feérica \(aprimorada\)/.test(a.resumo) && a.efeitos.some((x) => x.t === 'custoMagias'), true);
+  igual('avançado: Sangue Poderoso', f.fontes.some((x) => x.poder && x.poder.id === 'sangue-poderoso'), true);
 });
 
 caso('Origem Duplo Feérico (Atlas p. 474)', () => {
