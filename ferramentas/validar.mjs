@@ -8,7 +8,7 @@ const require = createRequire(import.meta.url);
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const so = process.argv[2];
 const erros = [], avisos = [];
-// 'guia': Guia de Deuses Menores, lido do documento do usuário (só vale com o Skyfall ligado)
+// 'guia': Guia de Deuses Menores, lido do documento do usuário (livro que se liga no Início)
 const FONTES = new Set(['lb', 'herois', 'deuses', 'ameacas', 'atlas', 'cdr', 'skyfall', 'guia']);
 const PERICIAS = new Set('acrobacia adestramento atletismo atuacao cavalgar conhecimento cura diplomacia enganacao fortitude furtividade guerra iniciativa intimidacao intuicao investigacao jogatina ladinagem luta misticismo nobreza oficio percepcao pilotagem pontaria reflexos religiao sobrevivencia vontade'.split(' '));
 const ATRS = new Set(['for', 'des', 'con', 'int', 'sab', 'car', 'chave']);

@@ -381,7 +381,7 @@
   }
 
   // ---------- passo: início ----------
-  const LIVROS_LIGAVEIS = ['herois', 'deuses', 'ameacas', 'atlas', 'cdr'];
+  const LIVROS_LIGAVEIS = ['herois', 'deuses', 'guia', 'ameacas', 'atlas', 'cdr'];
   /** O que cada livro acrescenta, contado nos próprios dados. */
   function conteudoDoLivro(f) {
     const c = (xs) => xs.filter((x) => x.fonte === f).length;
@@ -389,7 +389,7 @@
       [c(D.racas.filter((r) => !r.legado)), 'raça', 'raças'], [c(D.racas.filter((r) => r.legado)), 'legado', 'legados'], [c(D.maldicoes), 'maldição', 'maldições'],
       [c(D.classes), 'classe', 'classes'], [c(D.origens), 'origem', 'origens'], [c(D.poderes) + c(D.poderesSkyfall), 'poder', 'poderes'],
       [D.classes.flatMap((x) => x.poderesClasse).filter((p) => p.fonte === f).length, 'poder de classe', 'poderes de classe'],
-      [c(D.distincoes), 'distinção', 'distinções'], [c(D.trilhas), 'trilha', 'trilhas'], [c(D.divindades), f === 'skyfall' ? 'deusa' : 'divindade', f === 'skyfall' ? 'deusas' : 'divindades'],
+      [c(D.distincoes), 'distinção', 'distinções'], [c(D.trilhas), 'trilha', 'trilhas'], [c(D.divindades), f === 'skyfall' ? 'deusa' : f === 'guia' ? 'deus menor' : 'divindade', f === 'skyfall' ? 'deusas' : f === 'guia' ? 'deuses menores' : 'divindades'],
       [c(Object.values(D.magias)), 'magia', 'magias'], [c(Object.values(D.catalogo)), 'item', 'itens'], [c(D.itensMagicos), 'item mágico', 'itens mágicos'], [c(D.melhorias.filter((m) => m.material)), 'material especial', 'materiais especiais'],
     ];
     return partes.filter(([n]) => n).map(([n, s, p]) => `${n} ${n === 1 ? s : p}`).join(', ');
@@ -408,7 +408,7 @@
     const ad = conteudoDoLivro('skyfall');
     return `<section class="cartao-skyfall ${on ? 'ligado' : ''}" aria-labelledby="tit-skyfall">
       <label class="check grande"><input type="checkbox" data-mudar="skyfall" ${on ? 'checked' : ''} data-foco="skyfall"> <span id="tit-skyfall"><b>Estou usando o Skyfall RPG</b> <small>suplemento de Tormenta20 (Capycat Games)</small></span></label>
-      <p class="dica">${on ? 'Ligado: o Skyfall entra junto com Tormenta20.' : 'Marque para jogar com o Skyfall junto com Tormenta20.'} Ele acrescenta ${esc(ad)}, além dos Pontos de Sombra e de Catarse, dos idiomas de Opath e das linhagens novas do feiticeiro (Skyfall pp. 5–49). Legados ficam no passo Raça, a maldição também; trilhas a partir do 2º nível, no passo Poderes; deusas no passo Devoção. Junto com ele entram os ${D.divindades.filter((x) => x.fonte === 'guia').length} deuses menores do Guia de Deuses Menores, e cada deusa oferece também os poderes concedidos dos deuses de Arton que o mapa da mesa põe sob ela.</p>
+      <p class="dica">${on ? 'Ligado: o Skyfall entra junto com Tormenta20.' : 'Marque para jogar com o Skyfall junto com Tormenta20.'} Ele acrescenta ${esc(ad)}, além dos Pontos de Sombra e de Catarse, dos idiomas de Opath e das linhagens novas do feiticeiro (Skyfall pp. 5–49). Legados ficam no passo Raça, a maldição também; trilhas a partir do 2º nível, no passo Poderes; deusas no passo Devoção. Cada deusa oferece também os poderes concedidos dos deuses de Arton que o mapa da mesa põe sob ela: os do Panteão e os deuses menores dos livros ligados (Deuses de Arton e Guia de Deuses Menores).</p>
       <div class="exportar"><a class="btn" href="${esc(D.SKYFALL_URL)}" target="_blank" rel="noopener" data-skyfall="1">${ic('livro')}Abrir o livro do Skyfall</a>${on ? '<span class="dica">Todo “Skyfall p. N” do app abre a página certa do livro, ao lado.</span>' : ''}</div>
     </section>`;
   }
@@ -919,14 +919,15 @@
       `${notas.join('')}<div class="mestre-detalhe"><div class="opcoes" data-rolagem="lista-deus" role="group" aria-label="Divindades">${listaHtml}</div><div>${det}</div></div>
       <details class="regra-det" data-id="regra-devocao" style="margin-top:16px"><summary>Regra de devoção · LB p. 96</summary><div class="regra">${md(regras.lb.texto)}</div></details>
       ${livroOn('deuses') ? `<details class="regra-det" data-id="regra-devocao2"><summary>Outros devotos · Deuses p. 34</summary><div class="regra">${md(regras.outrosDevotos.texto)}</div></details>` : ''}
-      ${skyOn ? quadrosDoMapa() : ''}`);
+      ${skyOn ? quadrosDoMapa() : ''}
+      ${livroOn('guia') && (D.textos.regrasMapaOpath || {}).deusesMenores ? `<details class="regra-det" data-id="regra-deuses-menores"><summary>Deuses menores · Guia p. ${esc(D.textos.regrasMapaOpath.deusesMenores.pagina)}</summary><div class="regra">${md(D.textos.regrasMapaOpath.deusesMenores.texto)}</div></details>` : ''}`);
   }
   /** Deusa de Opath sob a qual o mapa da mesa põe o deus de Arton (só com o Skyfall ligado). */
   const deusaDoMapa = (d) => (sky() && d && typeof d.opath === 'string' && D.divindadesPorId[d.opath] ? D.divindadesPorId[d.opath] : null);
   /** Deusa de Opath com o mapa da mesa (o deus de Arton também tem `opath`, mas é só o id da deusa). */
   const deusaComMapa = (d) => !!(sky() && d && d.skyfall && d.opath && typeof d.opath === 'object');
   const nomesDe = (ids) => lista(ids).map((id) => D.divindadesPorId[id]).filter((x) => x && ativo(x)).map((x) => x.nome);
-  /** Quadros do passo Devoção com o Skyfall: o mapa deusas × deuses de Arton (regra da mesa) e as regras de deuses menores (Guia p. 4). */
+  /** Quadro do passo Devoção com o Skyfall: o mapa deusas × deuses de Arton (regra da mesa). */
   function quadrosDoMapa() {
     const rm = D.textos.regrasMapaOpath || {};
     const deusas = D.divindades.filter((x) => x.skyfall && x.opath && ativo(x));
@@ -935,8 +936,7 @@
     return `<details class="regra-det" data-id="regra-mapa-opath"><summary>Deusas de Skyfall × deuses de Arton · regra da mesa</summary><div class="regra">${md(rm.mapa.texto)}
         <p>Quem serve a uma deusa escolhe os poderes concedidos entre os três dela e os de todos os deuses listados na linha dela. A quantidade de poderes que você recebe não muda (a da sua classe, Skyfall p. 39).</p>
         <div class="rolavel"><table class="tabela"><thead><tr><th>Deusa</th><th>Deuses do Panteão</th><th>Deuses menores</th><th class="n">Poderes</th></tr></thead><tbody>${linhas}</tbody></table></div>
-        <p class="dica">Fonte: o documento da mesa “Deusas de Skyfall × Deuses de Tormenta20 e Deuses Menores”. Não é regra de livro.</p></div></details>
-      ${rm.deusesMenores ? `<details class="regra-det" data-id="regra-deuses-menores"><summary>Deuses menores · Guia p. ${esc(rm.deusesMenores.pagina)}</summary><div class="regra">${md(rm.deusesMenores.texto)}</div></details>` : ''}`;
+        <p class="dica">Fonte: o documento da mesa “Deusas de Skyfall × Deuses de Tormenta20 e Deuses Menores”. Não é regra de livro. Deuses de livros desligados ficam fora da conta.</p></div></details>`;
   }
   function detalheDivindade(d, dev) {
     const fatos = [['Crenças', d.crencas], ['Símbolo', d.simbolo], ['Energia', d.energiaTexto || d.energia], ['Arma preferida', d.armaPreferida], ['Devotos', d.devotosTexto], ['Natureza', d.natureza ? d.natureza + (d.status ? ', status divino ' + d.status : '') : '']].filter(([, v]) => v && typeof v === 'string');

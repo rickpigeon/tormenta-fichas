@@ -173,9 +173,20 @@ caso('Skyfall: mapa de Opath, deusas × deuses de Arton (regra da mesa)', () => 
   e.divindade = 'a-ordem';
   igual('o mesmo poder vale para quem serve à Ordem', R.calcular(e).avisos.filter((x) => /não está entre os poderes concedidos/.test(x)), []);
   e.divindade = 'a-arquiteta';
-  e.fontes = { ...e.fontes, skyfall: false };
-  igual('sem o Skyfall, o Guia some', R.ativo(e, D.divindadesPorId.anilatir), false);
-  igual('sem o Skyfall, os deuses do Deuses de Arton continuam', R.ativo(e, D.divindadesPorId.gwendolynn), true);
+  // o Guia é um livro à parte: desligado, os deuses dele saem da lista da deusa
+  e.fontes = { ...e.fontes, guia: false };
+  const doGuia = new Set(D.divindades.filter((x) => x.fonte === 'guia').flatMap((x) => x.poderes));
+  const semGuia = R.concedidosDe(e, dz);
+  igual('Guia desligado: Inspiração Concedida sai da Arquiteta', semGuia.includes('inspiracao-concedida'), false);
+  igual('Guia desligado: nenhum poder do Guia na Arquiteta', semGuia.filter((p) => doGuia.has(p)), []);
+  igual('Guia desligado: Tanna-Toh continua', semGuia.includes('conhecimento-enciclopedico'), true);
+  e.fontes = { ...e.fontes, skyfall: false, guia: true };
+  igual('sem o Skyfall, o Guia continua (livro próprio)', R.ativo(e, D.divindadesPorId.anilatir), true);
+  igual('sem o Skyfall, a deusa some e a lista dela não cresce', R.ativo(e, dz), false);
+  e.fontes = { ...e.fontes, guia: false };
+  igual('Guia desligado no Início: Anilatir some', R.ativo(e, D.divindadesPorId.anilatir), false);
+  igual('Guia desligado: os deuses do Deuses de Arton continuam', R.ativo(e, D.divindadesPorId.gwendolynn), true);
+  igual('ficha nova começa com o Guia ligado', R.estadoNovo().fontes.guia, true);
 });
 
 caso('Deus menor: um único poder; clérigo ganha 1 + status PM (Deuses pp. 230–231; Guia p. 4)', () => {
@@ -214,6 +225,11 @@ caso('Deus menor: um único poder; clérigo ganha 1 + status PM (Deuses pp. 230�
   e.fontes = { ...e.fontes, skyfall: false };
   e.classe = 'clerigo'; e.divindade = 'gwendolynn';
   igual('sem Skyfall, clérigo de Gwendolynn: 1 concedido (Deuses p. 231)', R.devocaoDe(e).concedidos, 1);
+  e.divindade = 'granto'; e.nivel = 9;
+  igual('sem Skyfall, clérigo de Granto (Guia): 1 concedido + 5 PM', [R.devocaoDe(e).concedidos, R.devocaoDe(e).pmMenor], [1, 5]);
+  e.fontes = { ...e.fontes, deuses: false };
+  igual('só com o Guia (Deuses desligado), clérigo ainda serve a Granto (Guia p. 4)', R.deusesDaClasse(e, D.classesPorId.clerigo).includes('granto'), true);
+  igual('só com o Guia, Gwendolynn (Deuses) sai', R.deusesDaClasse(e, D.classesPorId.clerigo).includes('gwendolynn'), false);
 });
 
 caso('Tabela 3-1 inteira (LB p. 140)', () => {

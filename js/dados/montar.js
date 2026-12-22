@@ -21,7 +21,7 @@
     atlas: { sigla: 'Atlas', nome: 'Atlas de Arton' },
     cdr: { sigla: 'CdR', nome: 'Coração de Rubi' },
     skyfall: { sigla: 'Skyfall', nome: 'Skyfall RPG: O Mundo das Quedas' },
-    // os 60 deuses menores do Guia (texto lido do documento do usuário "Deusas de Skyfall × Deuses de Tormenta20"); só com o Skyfall ligado
+    // os 60 deuses menores do Guia (texto lido do documento do usuário "Deusas de Skyfall × Deuses de Tormenta20"); livro que se liga no Início
     guia: { sigla: 'Guia', nome: 'Guia de Deuses Menores' },
   };
   const sigla = (f) => (LIVROS[f] || { sigla: f || 'LB' }).sigla;

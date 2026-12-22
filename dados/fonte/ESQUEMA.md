@@ -18,7 +18,7 @@ App local (abre `index.html` por `file://`, scripts clássicos, sem build), irm�
 | `atlas` | Atlas de Arton | impressa (PDF − 2) |
 | `cdr` | Coração de Rubi | impressa (PDF − 1) |
 | `skyfall` | Skyfall RPG: O Mundo das Quedas (HTML) | o "p. N" que aparece no texto |
-| `guia` | Guia de Deuses Menores v1.1 (texto lido do documento da mesa, `deuses-menores.texto.json`); só vale com o Skyfall ligado | impressa (PDF − 2) |
+| `guia` | Guia de Deuses Menores v1.1 (texto lido do documento da mesa, `deuses-menores.texto.json`); livro que se liga no Início, como os outros | impressa (PDF − 2) |
 
 Ferramentas da skill (pasta `~/.claude/skills/tormenta`, rode de lá): `node scripts/buscar.mjs "termo" [--livro x]`, `node scripts/pagina.mjs <livro> <pág> [<pág-final>]`, `references/indice.tsv` (índice de nomes com tipo e página), `references/resumos/*.md` (resumos por capítulo, com as erratas em "Observações do leitor"). O **texto bruto é a fonte da verdade**; os resumos ajudam a achar e conferir.
 

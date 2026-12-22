@@ -54,8 +54,8 @@
   const chaveVaga = (k) => `nivel.${k}:poder`;
 
   // ---------- livros e regras opcionais ligados ----------
-  // 'guia' (Guia de Deuses Menores, lido do mapa de Opath da mesa) só vale com o Skyfall ligado
-const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'skyfall' || fonte === 'guia' ? !!(estado.fontes || {}).skyfall : (estado.fontes || {})[fonte] !== false);
+  // o Skyfall começa desligado; os outros livros (o Guia de Deuses Menores incluído) começam ligados
+const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'skyfall' ? !!(estado.fontes || {}).skyfall : (estado.fontes || {})[fonte] !== false);
   const ativo = (estado, x) => !!x && livroAtivo(estado, x.fonte);
   const opcional = (estado, id) => !!(estado.opcionais || {})[id];
   const skyfallLigado = (estado) => !!(estado.fontes || {}).skyfall;
@@ -129,7 +129,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       versao: 1,
       nivel: 1,
       // livros ligados; o LB é sempre usado. Skyfall começa desligado (marque no passo Início)
-      fontes: { herois: true, deuses: true, ameacas: true, atlas: true, cdr: true, skyfall: false },
+      fontes: { herois: true, deuses: true, guia: true, ameacas: true, atlas: true, cdr: true, skyfall: false },
       opcionais: {},
       atributos: { metodo: 'pontos', base: { for: 0, des: 0, con: 0, int: 0, sab: 0, car: 0 }, rolagens: [], atribuicao: {}, pontosTotal: null, dados: [], distribuicao: {} },
       raca: null, classe: null, origem: null, maldicao: null, divindade: null, fundamentalista: false,
