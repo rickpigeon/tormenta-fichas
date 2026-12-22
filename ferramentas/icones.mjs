@@ -29,12 +29,12 @@ const ICONES = {
   busca: 'search', pergunta: 'circle-help', pdf: 'file-down', livro: 'book-open',
   // passos
   castelo: 'castle', pessoas: 'users', escudo: 'shield-half', mapa: 'map', vela: 'candle', alvo: 'target', raio: 'zap',
-  mochila: 'backpack', varinha: 'wand', machado: 'axe', pena: 'feather', pergaminho: 'scroll',
+  mochila: 'backpack', varinha: 'wand', machado: 'axe', pena: 'feather', pergaminho: 'scroll', placa: 'signpost',
   // tema
   lua: 'moon', sol: 'sun',
 };
 // os que aparecem ao lado de negrito: os ícones dos passos
-const FORTES = ['castelo', 'dado', 'pessoas', 'escudo', 'mapa', 'vela', 'alvo', 'raio', 'mochila', 'varinha', 'machado', 'pena', 'pergaminho'];
+const FORTES = ['castelo', 'dado', 'pessoas', 'escudo', 'mapa', 'vela', 'placa', 'alvo', 'raio', 'mochila', 'varinha', 'machado', 'pena', 'pergaminho'];
 
 const CLARO = '@CLARO@';
 function marcacao(slug, s) {

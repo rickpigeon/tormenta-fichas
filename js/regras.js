@@ -1858,7 +1858,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     // pendências de escolhas
     fontes.forEach((f) => f.escolhas.forEach((e) => {
       const v = E[e.chave] != null ? E[e.chave] : e.fixo != null ? e.fixo : null;
-      const passo = f.tipo === 'origem' ? 'origem' : f.raca || f.tipo === 'maldicao' ? 'raca' : ['classe', 'habilidade-classe'].includes(f.tipo) ? 'classe' : f.tipo === 'devocao' ? 'devocao' : ['trilha', 'habilidade-trilha'].includes(f.tipo) ? 'poderes' : ['complicacao', 'idade', 'objetivo', 'papel'].includes(f.tipo) ? 'inicio' : 'poderes';
+      const passo = f.tipo === 'origem' ? 'origem' : f.raca || f.tipo === 'maldicao' ? 'raca' : ['classe', 'habilidade-classe'].includes(f.tipo) ? 'classe' : f.tipo === 'devocao' ? 'devocao' : ['trilha', 'habilidade-trilha'].includes(f.tipo) ? 'trilha' : ['complicacao', 'idade', 'objetivo', 'papel'].includes(f.tipo) ? 'inicio' : 'poderes';
       const faltando = () => pendencias.push({ passo: e.tipo === 'poder' ? 'poderes' : e.tipo === 'versatil' ? 'pericias' : e.tipo === 'itemLivre' ? 'equipamento' : e.tipo === 'escolas' ? 'magias' : passo, texto: e.rotulo || f.nome });
       if (e.opcional) return;
       if (e.tipo === 'atributos') { if (!v || lista(v).filter((a) => !(e.excluir || []).includes(a)).length < e.quantidade) faltando(); }
@@ -1916,8 +1916,8 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     if (!classe) pendencias.push({ passo: 'classe', texto: 'Escolha a classe' });
     if (!estado.origem && !(faixa && faixa.semOrigem) && !(raca && raca.semOrigem)) pendencias.push({ passo: 'origem', texto: 'Escolha a origem' });
     if (estado.origem && raca && raca.semOrigem) avisos.push(`${raca.nome} não tem origem (Propósito de Criação): a origem marcada não conta.`);
-    if (sky && nivel >= 2 && !E['trilha:2']) pendencias.push({ passo: 'poderes', texto: 'Skyfall: escolha a trilha (a partir do 2º nível)' });
-    if (sky && nivel >= 5 && E['trilha:2'] && !E['trilha:5']) pendencias.push({ passo: 'poderes', texto: 'Skyfall: no 5º nível, continue na trilha (membro avançado) ou troque' });
+    if (sky && nivel >= 2 && !E['trilha:2']) pendencias.push({ passo: 'trilha', texto: 'Skyfall: escolha a trilha (a partir do 2º nível)' });
+    if (sky && nivel >= 5 && E['trilha:2'] && !E['trilha:5']) pendencias.push({ passo: 'trilha', texto: 'Skyfall: no 5º nível, continue na trilha (membro avançado) ou troque' });
     if (opcional(estado, 'complicacoes') && estado.complicacao) {
       const c = d.opcionais.complicacoesPorId[estado.complicacao];
       // poder de complicação de classe: metade dos níveis na classe (Heróis p. 282)

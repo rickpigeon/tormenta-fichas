@@ -232,6 +232,26 @@ caso('Deus menor: um único poder; clérigo ganha 1 + status PM (Deuses pp. 230�
   igual('só com o Guia, Gwendolynn (Deuses) sai', R.deusesDaClasse(e, D.classesPorId.clerigo).includes('gwendolynn'), false);
 });
 
+caso('Skyfall: trilha no passo próprio (Skyfall p. 24)', () => {
+  const e = R.estadoNovo();
+  e.fontes = { ...e.fontes, skyfall: true };
+  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'soldado';
+  e.escolhas['trilha:2'] = 'comandante';
+  let f = R.calcular(e);
+  igual('1º nível: a trilha guardada não entra na ficha', f.fontes.some((x) => x.trilhaId === 'comandante'), false);
+  igual('1º nível: sem pendência de trilha', f.pendencias.filter((p) => p.passo === 'trilha'), []);
+  e.nivel = 2;
+  f = R.calcular(e);
+  igual('2º nível: a trilha entra', f.fontes.some((x) => x.trilhaId === 'comandante'), true);
+  igual('2º nível: Guerra treinada pela trilha', f.pericias.find((p) => p.id === 'guerra').treinada, true);
+  delete e.escolhas['trilha:2'];
+  f = R.calcular(e);
+  igual('2º nível sem trilha: pendência no passo Trilha', f.pendencias.some((p) => p.passo === 'trilha' && /escolha a trilha/.test(p.texto)), true);
+  e.nivel = 5; e.escolhas['trilha:2'] = 'comandante';
+  f = R.calcular(e);
+  igual('5º nível: pendência de continuar ou trocar no passo Trilha', f.pendencias.some((p) => p.passo === 'trilha' && /5º nível/.test(p.texto)), true);
+});
+
 caso('Tabela 3-1 inteira (LB p. 140)', () => {
   igual('dinheiro por nível', D.dinheiroPorNivel, { 2: 300, 3: 600, 4: 1000, 5: 2000, 6: 3000, 7: 5000, 8: 7000, 9: 10000, 10: 13000, 11: 19000, 12: 27000, 13: 36000, 14: 49000, 15: 66000, 16: 88000, 17: 110000, 18: 150000, 19: 200000, 20: 260000 });
 });

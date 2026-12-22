@@ -60,6 +60,7 @@
     machado: '<path d="M5.849 21.651L19.001 8.499" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14.306 13.138C14.726 13.558 14.992 13.825 15.324 13.825C15.655 13.825 15.922 13.558 16.342 13.138L17.134 12.346C17.554 11.926 17.821 11.659 17.821 11.328C17.821 10.996 17.554 10.73 17.134 10.309L15.324 8.499L14.669 6.628C14.122 5.065 13.824 4.215 13.07 4.043C12.316 3.871 11.679 4.508 10.508 5.678L9.674 6.512C8.504 7.683 7.867 8.32 8.039 9.074C8.211 9.828 9.061 10.126 10.624 10.673L12.495 11.328Z" fill="none" stroke="currentColor" stroke-width="2"/>', // axe
     pena: '<defs><mask id="__K__-c2-0" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><path d="M8.16 19C7.268 19 6.703 19 6.351 18.649C6 18.297 6 17.732 6 16.84L6 12.044C6 11.613 6 11.301 6.107 11.044C6.213 10.787 6.433 10.567 6.738 10.262L13.564 3.436C13.567 3.433 13.787 3.213 14.044 3.107C14.301 3 14.613 3 14.617 3L14.617 3C14.658 3 17.485 3 19.243 4.757C21 6.515 21 9.342 21 9.383L21 10.355C21 10.444 21 10.728 20.911 10.966C20.821 11.204 20.634 11.418 20.575 11.485L14.753 18.139C14.442 18.495 14.219 18.75 13.943 18.875C13.668 19 13.329 19 12.857 19Z" fill="none" stroke="#000" stroke-width="4.5"/><path d="M8.16 19C7.268 19 6.703 19 6.351 18.649C6 18.297 6 17.732 6 16.84L6 12.044C6 11.613 6 11.301 6.107 11.044C6.213 10.787 6.433 10.567 6.738 10.262L13.564 3.436C13.567 3.433 13.787 3.213 14.044 3.107C14.301 3 14.613 3 14.617 3L14.617 3C14.658 3 17.485 3 19.243 4.757C21 6.515 21 9.342 21 9.383L21 10.355C21 10.444 21 10.728 20.911 10.966C20.821 11.204 20.634 11.418 20.575 11.485L14.753 18.139C14.442 18.495 14.219 18.75 13.943 18.875C13.668 19 13.329 19 12.857 19Z" fill="#fff" fill-rule="evenodd"/></mask></defs><g mask="url(#__K__-c2-0)"><path d="M5.7 16.3L16 8" fill="none" class="cl-s" stroke-width="2"/></g><path d="M11.4 11.7L13.9 14.8" fill="none" class="cl-s" stroke-width="2"/><path d="M8.16 19C7.268 19 6.703 19 6.351 18.649C6 18.297 6 17.732 6 16.84L6 12.044C6 11.613 6 11.301 6.107 11.044C6.213 10.787 6.433 10.567 6.738 10.262L13.564 3.436C13.567 3.433 13.787 3.213 14.044 3.107C14.301 3 14.613 3 14.617 3L14.617 3C14.658 3 17.485 3 19.243 4.757C21 6.515 21 9.342 21 9.383L21 10.355C21 10.444 21 10.728 20.911 10.966C20.821 11.204 20.634 11.418 20.575 11.485L14.753 18.139C14.442 18.495 14.219 18.75 13.943 18.875C13.668 19 13.329 19 12.857 19Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.7 21.3L5.7 16.3" fill="none" stroke="currentColor" stroke-width="2"/>', // feather
     pergaminho: '<path d="M9.5 12L14.5 12" fill="none" class="cl-s" stroke-width="2"/><path d="M6 8L6 16M18 8L18 16" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 6C4 4.895 4.895 4 6 4L18 4C19.105 4 20 4.895 20 6L20 6C20 7.105 19.105 8 18 8L6 8C4.895 8 4 7.105 4 6Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 18C4 16.895 4.895 16 6 16L18 16C19.105 16 20 16.895 20 18L20 18C20 19.105 19.105 20 18 20L6 20C4.895 20 4 19.105 4 18Z" fill="none" stroke="currentColor" stroke-width="2"/>', // scroll
+    placa: '<defs><mask id="__K__-c0-0" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><path d="M4 8.7C4 7.585 4 6.879 4.439 6.439C4.879 6 5.585 6 6.7 6L15.888 6C16.14 6 16.325 6 16.482 6.053C16.638 6.107 16.785 6.219 16.985 6.373L18.545 7.573C19.311 8.162 19.76 8.508 19.76 9C19.76 9.492 19.311 9.838 18.545 10.427L16.985 11.627C16.785 11.781 16.638 11.893 16.482 11.947C16.325 12 16.14 12 15.888 12L6.7 12C5.585 12 4.879 12 4.439 11.561C4 11.121 4 10.415 4 9.3Z" fill="none" stroke="#000" stroke-width="4.5"/><path d="M-12 -12H36V36H-12ZM4 8.7C4 7.585 4 6.879 4.439 6.439C4.879 6 5.585 6 6.7 6L15.888 6C16.14 6 16.325 6 16.482 6.053C16.638 6.107 16.785 6.219 16.985 6.373L18.545 7.573C19.311 8.162 19.76 8.508 19.76 9C19.76 9.492 19.311 9.838 18.545 10.427L16.985 11.627C16.785 11.781 16.638 11.893 16.482 11.947C16.325 12 16.14 12 15.888 12L6.7 12C5.585 12 4.879 12 4.439 11.561C4 11.121 4 10.415 4 9.3Z" fill="#fff" fill-rule="evenodd"/></mask></defs><g mask="url(#__K__-c0-0)"><path d="M11 4L11 5M11 12L11 20" fill="none" class="cl-s" stroke-width="2"/></g><path d="M4 8.7C4 7.585 4 6.879 4.439 6.439C4.879 6 5.585 6 6.7 6L15.888 6C16.14 6 16.325 6 16.482 6.053C16.638 6.107 16.785 6.219 16.985 6.373L18.545 7.573C19.311 8.162 19.76 8.508 19.76 9C19.76 9.492 19.311 9.838 18.545 10.427L16.985 11.627C16.785 11.781 16.638 11.893 16.482 11.947C16.325 12 16.14 12 15.888 12L6.7 12C5.585 12 4.879 12 4.439 11.561C4 11.121 4 10.415 4 9.3Z" fill="none" stroke="currentColor" stroke-width="2"/>', // signpost
     lua: '<path d="M11.56 2.272A9.05 9.05 0 1 0 21.678 12.39A8 8 0 0 1 11.56 2.272Z" fill="none" stroke="currentColor" stroke-width="2"/>', // moon
     sol: '<path d="M20.3 12L21 12M17.869 17.869L18.364 18.364M12 20.3L12 21M6.131 17.869L5.636 18.364M3.7 12L3 12M6.131 6.131L5.636 5.636M12 3.7L12 3M17.869 6.131L18.364 5.636" fill="none" class="cl-s" stroke-width="2"/><path d="M8.25 12A3.75 3.75 0 1 1 15.75 12A3.75 3.75 0 1 1 8.25 12Z" fill="none" stroke="currentColor" stroke-width="2"/>', // sun
   };
@@ -70,6 +71,7 @@
     escudo: '<path d="M5.25 6A2.75 2.75 0 0 1 8 3.25H16A2.75 2.75 0 0 1 18.75 6V11.5A9.713 9.713 0 0 1 12 20.75A9.713 9.713 0 0 1 5.25 11.5Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3.25L12 20.75" fill="none" stroke="currentColor" stroke-width="2.5"/>', // shield-half
     mapa: '<defs><mask id="__K__-c1-0" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><path d="M3 9.27C3 8.333 3 7.696 3.33 7.238C3.661 6.78 4.265 6.578 5.154 6.282L8.772 5.076C8.866 5.045 8.935 5.022 9 5.022C9.065 5.022 9.134 5.045 9.228 5.076L14.772 6.924C14.866 6.955 14.935 6.978 15 6.978C15.065 6.978 15.134 6.955 15.228 6.924L16.854 6.382C18.565 5.812 19.546 5.485 20.273 6.008C21 6.532 21 7.566 21 9.37L21 14.73C21 15.667 21 16.304 20.67 16.762C20.339 17.22 19.735 17.422 18.846 17.718L15.228 18.924C15.134 18.955 15.065 18.978 15 18.978C14.935 18.978 14.866 18.955 14.772 18.924L9.228 17.076C9.134 17.045 9.065 17.022 9 17.022C8.935 17.022 8.866 17.045 8.772 17.076L7.146 17.618C5.435 18.188 4.454 18.515 3.727 17.992C3 17.468 3 16.434 3 14.63Z" fill="none" stroke="#000" stroke-width="5.5"/><path d="M3 9.27C3 8.333 3 7.696 3.33 7.238C3.661 6.78 4.265 6.578 5.154 6.282L8.772 5.076C8.866 5.045 8.935 5.022 9 5.022C9.065 5.022 9.134 5.045 9.228 5.076L14.772 6.924C14.866 6.955 14.935 6.978 15 6.978C15.065 6.978 15.134 6.955 15.228 6.924L16.854 6.382C18.565 5.812 19.546 5.485 20.273 6.008C21 6.532 21 7.566 21 9.37L21 14.73C21 15.667 21 16.304 20.67 16.762C20.339 17.22 19.735 17.422 18.846 17.718L15.228 18.924C15.134 18.955 15.065 18.978 15 18.978C14.935 18.978 14.866 18.955 14.772 18.924L9.228 17.076C9.134 17.045 9.065 17.022 9 17.022C8.935 17.022 8.866 17.045 8.772 17.076L7.146 17.618C5.435 18.188 4.454 18.515 3.727 17.992C3 17.468 3 16.434 3 14.63Z" fill="#fff" fill-rule="evenodd"/></mask><mask id="__K__-c2-0" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><path d="M3 9.27C3 8.333 3 7.696 3.33 7.238C3.661 6.78 4.265 6.578 5.154 6.282L8.772 5.076C8.866 5.045 8.935 5.022 9 5.022C9.065 5.022 9.134 5.045 9.228 5.076L14.772 6.924C14.866 6.955 14.935 6.978 15 6.978C15.065 6.978 15.134 6.955 15.228 6.924L16.854 6.382C18.565 5.812 19.546 5.485 20.273 6.008C21 6.532 21 7.566 21 9.37L21 14.73C21 15.667 21 16.304 20.67 16.762C20.339 17.22 19.735 17.422 18.846 17.718L15.228 18.924C15.134 18.955 15.065 18.978 15 18.978C14.935 18.978 14.866 18.955 14.772 18.924L9.228 17.076C9.134 17.045 9.065 17.022 9 17.022C8.935 17.022 8.866 17.045 8.772 17.076L7.146 17.618C5.435 18.188 4.454 18.515 3.727 17.992C3 17.468 3 16.434 3 14.63Z" fill="none" stroke="#000" stroke-width="5.5"/><path d="M3 9.27C3 8.333 3 7.696 3.33 7.238C3.661 6.78 4.265 6.578 5.154 6.282L8.772 5.076C8.866 5.045 8.935 5.022 9 5.022C9.065 5.022 9.134 5.045 9.228 5.076L14.772 6.924C14.866 6.955 14.935 6.978 15 6.978C15.065 6.978 15.134 6.955 15.228 6.924L16.854 6.382C18.565 5.812 19.546 5.485 20.273 6.008C21 6.532 21 7.566 21 9.37L21 14.73C21 15.667 21 16.304 20.67 16.762C20.339 17.22 19.735 17.422 18.846 17.718L15.228 18.924C15.134 18.955 15.065 18.978 15 18.978C14.935 18.978 14.866 18.955 14.772 18.924L9.228 17.076C9.134 17.045 9.065 17.022 9 17.022C8.935 17.022 8.866 17.045 8.772 17.076L7.146 17.618C5.435 18.188 4.454 18.515 3.727 17.992C3 17.468 3 16.434 3 14.63Z" fill="#fff" fill-rule="evenodd"/></mask></defs><g mask="url(#__K__-c1-0)"><path d="M9 5L9 17" fill="none" class="cl-s" stroke-width="2.5"/></g><g mask="url(#__K__-c2-0)"><path d="M15 7L15 19" fill="none" class="cl-s" stroke-width="2.5"/></g><path d="M3 9.27C3 8.333 3 7.696 3.33 7.238C3.661 6.78 4.265 6.578 5.154 6.282L8.772 5.076C8.866 5.045 8.935 5.022 9 5.022C9.065 5.022 9.134 5.045 9.228 5.076L14.772 6.924C14.866 6.955 14.935 6.978 15 6.978C15.065 6.978 15.134 6.955 15.228 6.924L16.854 6.382C18.565 5.812 19.546 5.485 20.273 6.008C21 6.532 21 7.566 21 9.37L21 14.73C21 15.667 21 16.304 20.67 16.762C20.339 17.22 19.735 17.422 18.846 17.718L15.228 18.924C15.134 18.955 15.065 18.978 15 18.978C14.935 18.978 14.866 18.955 14.772 18.924L9.228 17.076C9.134 17.045 9.065 17.022 9 17.022C8.935 17.022 8.866 17.045 8.772 17.076L7.146 17.618C5.435 18.188 4.454 18.515 3.727 17.992C3 17.468 3 16.434 3 14.63Z" fill="none" stroke="currentColor" stroke-width="2.5"/>', // map
     vela: '<path d="M12 3.625L10.439 6.71A1.75 1.75 0 1 0 13.561 6.71Z" fill="none" class="cl-s" stroke-width="2.5"/><path d="M12 9.25L12 14.25" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M9.25 15.6C9.25 15.043 9.25 14.689 9.47 14.47C9.689 14.25 10.043 14.25 10.6 14.25L13.4 14.25C13.957 14.25 14.311 14.25 14.53 14.47C14.75 14.689 14.75 15.043 14.75 15.6L14.75 19.4C14.75 19.957 14.75 20.311 14.53 20.53C14.311 20.75 13.957 20.75 13.4 20.75L10.6 20.75C10.043 20.75 9.689 20.75 9.47 20.53C9.25 20.311 9.25 19.957 9.25 19.4Z" fill="none" stroke="currentColor" stroke-width="2.5"/>', // candle
+    placa: '<defs><mask id="__K__-c0-0" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><path d="M4.25 8.95C4.25 7.835 4.25 7.129 4.689 6.689C5.129 6.25 5.835 6.25 6.95 6.25L15.911 6.25C16.154 6.25 16.332 6.25 16.484 6.3C16.635 6.349 16.779 6.455 16.975 6.598L18.271 7.548C19.088 8.148 19.559 8.493 19.559 9C19.559 9.507 19.088 9.852 18.271 10.452L16.975 11.402C16.779 11.545 16.635 11.651 16.484 11.7C16.332 11.75 16.154 11.75 15.911 11.75L6.95 11.75C5.835 11.75 5.129 11.75 4.689 11.311C4.25 10.871 4.25 10.165 4.25 9.05Z" fill="none" stroke="#000" stroke-width="5.5"/><path d="M-12 -12H36V36H-12ZM4.25 8.95C4.25 7.835 4.25 7.129 4.689 6.689C5.129 6.25 5.835 6.25 6.95 6.25L15.911 6.25C16.154 6.25 16.332 6.25 16.484 6.3C16.635 6.349 16.779 6.455 16.975 6.598L18.271 7.548C19.088 8.148 19.559 8.493 19.559 9C19.559 9.507 19.088 9.852 18.271 10.452L16.975 11.402C16.779 11.545 16.635 11.651 16.484 11.7C16.332 11.75 16.154 11.75 15.911 11.75L6.95 11.75C5.835 11.75 5.129 11.75 4.689 11.311C4.25 10.871 4.25 10.165 4.25 9.05Z" fill="#fff" fill-rule="evenodd"/></mask></defs><g mask="url(#__K__-c0-0)"><path d="M11 4.25L11 5M11 11.75L11 19.75" fill="none" class="cl-s" stroke-width="2.5"/></g><path d="M4.25 8.95C4.25 7.835 4.25 7.129 4.689 6.689C5.129 6.25 5.835 6.25 6.95 6.25L15.911 6.25C16.154 6.25 16.332 6.25 16.484 6.3C16.635 6.349 16.779 6.455 16.975 6.598L18.271 7.548C19.088 8.148 19.559 8.493 19.559 9C19.559 9.507 19.088 9.852 18.271 10.452L16.975 11.402C16.779 11.545 16.635 11.651 16.484 11.7C16.332 11.75 16.154 11.75 15.911 11.75L6.95 11.75C5.835 11.75 5.129 11.75 4.689 11.311C4.25 10.871 4.25 10.165 4.25 9.05Z" fill="none" stroke="currentColor" stroke-width="2.5"/>', // signpost
     alvo: '<path d="M7.25 12A4.75 4.75 0 1 1 16.75 12A4.75 4.75 0 1 1 7.25 12Z" fill="none" class="cl-s" stroke-width="2.5"/><path d="M10 12A2 2 0 1 1 14 12A2 2 0 1 1 10 12Z" class="cl-f"/><path d="M3.25 12A8.75 8.75 0 1 1 20.75 12A8.75 8.75 0 1 1 3.25 12Z" fill="none" stroke="currentColor" stroke-width="2.5"/>', // target
     raio: '<path d="M13.25 6.905C13.452 4.405 13.528 3.469 12.832 3.2C12.135 2.931 11.562 3.675 10.031 5.66L5.836 11.101C4.913 12.298 4.462 12.882 4.736 13.441C5.011 14 5.75 14 7.261 14L11 14L10.75 17.095C10.548 19.595 10.472 20.531 11.168 20.8C11.865 21.069 12.438 20.325 13.969 18.34L18.164 12.899C19.087 11.702 19.538 11.118 19.264 10.559C18.989 10 18.25 10 16.739 10L13 10Z" fill="none" stroke="currentColor" stroke-width="2.5"/>', // zap
     mochila: '<defs><mask id="__K__-c3-0" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><path d="M5.25 14C5.25 11.214 5.25 9.447 6.348 8.348C7.447 7.25 9.214 7.25 12 7.25L12 7.25C14.786 7.25 16.553 7.25 17.652 8.348C18.75 9.447 18.75 11.214 18.75 14L18.75 16.7C18.75 18.372 18.75 19.432 18.091 20.091C17.432 20.75 16.372 20.75 14.7 20.75L9.3 20.75C7.628 20.75 6.568 20.75 5.909 20.091C5.25 19.432 5.25 18.372 5.25 16.7Z" fill="none" stroke="#000" stroke-width="5.5"/><path d="M5.25 14C5.25 11.214 5.25 9.447 6.348 8.348C7.447 7.25 9.214 7.25 12 7.25L12 7.25C14.786 7.25 16.553 7.25 17.652 8.348C18.75 9.447 18.75 11.214 18.75 14L18.75 16.7C18.75 18.372 18.75 19.432 18.091 20.091C17.432 20.75 16.372 20.75 14.7 20.75L9.3 20.75C7.628 20.75 6.568 20.75 5.909 20.091C5.25 19.432 5.25 18.372 5.25 16.7Z" fill="#fff" fill-rule="evenodd"/></mask></defs><path d="M9 12L15 12" fill="none" class="cl-s" stroke-width="2.5"/><g mask="url(#__K__-c3-0)"><path d="M9 20.75V18A2 2 0 0 1 11 16H13A2 2 0 0 1 15 18V20.75" fill="none" class="cl-s" stroke-width="2.5"/></g><path d="M9 7.25V5.25A2 2 0 0 1 11 3.25H13A2 2 0 0 1 15 5.25V7.25" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M5.25 14C5.25 11.214 5.25 9.447 6.348 8.348C7.447 7.25 9.214 7.25 12 7.25L12 7.25C14.786 7.25 16.553 7.25 17.652 8.348C18.75 9.447 18.75 11.214 18.75 14L18.75 16.7C18.75 18.372 18.75 19.432 18.091 20.091C17.432 20.75 16.372 20.75 14.7 20.75L9.3 20.75C7.628 20.75 6.568 20.75 5.909 20.091C5.25 19.432 5.25 18.372 5.25 16.7Z" fill="none" stroke="currentColor" stroke-width="2.5"/>', // backpack
@@ -88,7 +90,7 @@
     return `<svg class="ic${f ? ' forte' : ''}" viewBox="0 0 24 24" aria-hidden="true">${m.indexOf('__K__') < 0 ? m : m.replace(/__K__/g, 'ki' + ++icSeq)}</svg>`;
   };
   // um ícone por passo, na navegação e no título do passo
-  const ICONE_PASSO = { inicio: 'castelo', atributos: 'dado', raca: 'pessoas', classe: 'escudo', origem: 'mapa', devocao: 'vela', pericias: 'alvo', poderes: 'raio', equipamento: 'mochila', magias: 'varinha', ataques: 'machado', toques: 'pena', resumo: 'pergaminho' };
+  const ICONE_PASSO = { inicio: 'castelo', atributos: 'dado', raca: 'pessoas', classe: 'escudo', origem: 'mapa', devocao: 'vela', trilha: 'placa', pericias: 'alvo', poderes: 'raio', equipamento: 'mochila', magias: 'varinha', ataques: 'machado', toques: 'pena', resumo: 'pergaminho' };
 
   // Texto das regras (Markdown simples dos livros) em HTML.
   const inline = (s) => esc(s)
@@ -155,13 +157,14 @@
   }
 
   // ---------- passos ----------
-  const PASSOS = [
+  const TODOS_PASSOS = [
     { id: 'inicio', nome: 'Início' },
     { id: 'atributos', nome: 'Atributos' },
     { id: 'raca', nome: 'Raça' },
     { id: 'classe', nome: 'Classe' },
     { id: 'origem', nome: 'Origem' },
     { id: 'devocao', nome: 'Devoção' },
+    { id: 'trilha', nome: 'Trilha', skyfall: true },
     { id: 'pericias', nome: 'Perícias' },
     { id: 'poderes', nome: 'Poderes' },
     { id: 'equipamento', nome: 'Equipamento' },
@@ -170,7 +173,9 @@
     { id: 'toques', nome: 'Toques finais' },
     { id: 'resumo', nome: 'Ficha e PDF' },
   ];
-  const nomePasso = (id) => (PASSOS.find((p) => p.id === id) || {}).nome || id;
+  // a lista de passos da barra: o passo Trilha só existe com o Skyfall ligado
+  const passos = () => TODOS_PASSOS.filter((p) => !p.skyfall || sky());
+  const nomePasso = (id) => (TODOS_PASSOS.find((p) => p.id === id) || {}).nome || id;
   const semOrigem = () => !!((ficha.idade.faixa && ficha.idade.faixa.semOrigem) || (ficha.raca && ficha.raca.semOrigem));
 
   function pendencias() {
@@ -185,6 +190,7 @@
     raca: /legado|não tem origem \(Propósito|Raças abertas/,
     origem: /[Oo]rigem/,
     devocao: /[Dd]evo[çt]|concedido|Inimigo dos Deuses|divindade|Crise de Fé/,
+    trilha: /[Tt]rilha/,
     pericias: /escolhida duas vezes|perícias de classe|por Inteligência|Você marcou/,
     poderes: /pré-requisito|O poder .* foi escolhido|Aumento de Atributo|distinç|[Tt]rilha|é poder d|poder único|maldição|Tormenta/,
     equipamento: /armadura|escudo|Sobrecarregado|Carga|compras|itens vestidos|começa sem armadura/,
@@ -203,6 +209,8 @@
       case 'origem': return !!ficha.origem || semOrigem();
       case 'pericias': case 'equipamento': case 'magias': case 'ataques': return !!ficha.classe;
       case 'poderes': return !!(ficha.raca && ficha.classe);
+      // no 1º nível não há trilha a escolher (Skyfall p. 24)
+      case 'trilha': return ficha.nivel < 2 || !!estado.escolhas['trilha:2'];
       case 'toques': return !!estado.descricao.personagem.trim();
       default: return false;
     }
@@ -210,9 +218,10 @@
 
   // ---------- pedaços de interface ----------
   function moldura(id, titulo, intro, conteudo) {
-    const i = PASSOS.findIndex((p) => p.id === id);
-    const ant = PASSOS[i - 1];
-    const prox = PASSOS[i + 1];
+    const ps = passos();
+    const i = ps.findIndex((p) => p.id === id);
+    const ant = i > 0 ? ps[i - 1] : null;
+    const prox = i >= 0 ? ps[i + 1] : null;
     const pend = pendencias().filter((p) => p.passo === id);
     const avs = avisosDo(id);
     return `<header class="passo-cab"><span class="selo-passo">${ic(ICONE_PASSO[id] || 'castelo', true)}</span><div><h1>${titulo}</h1>${intro ? `<p>${intro}</p>` : ''}</div></header>
@@ -408,7 +417,7 @@
     const ad = conteudoDoLivro('skyfall');
     return `<section class="cartao-skyfall ${on ? 'ligado' : ''}" aria-labelledby="tit-skyfall">
       <label class="check grande"><input type="checkbox" data-mudar="skyfall" ${on ? 'checked' : ''} data-foco="skyfall"> <span id="tit-skyfall"><b>Estou usando o Skyfall RPG</b> <small>suplemento de Tormenta20 (Capycat Games)</small></span></label>
-      <p class="dica">${on ? 'Ligado: o Skyfall entra junto com Tormenta20.' : 'Marque para jogar com o Skyfall junto com Tormenta20.'} Ele acrescenta ${esc(ad)}, além dos Pontos de Sombra e de Catarse, dos idiomas de Opath e das linhagens novas do feiticeiro (Skyfall pp. 5–49). Legados ficam no passo Raça, a maldição também; trilhas a partir do 2º nível, no passo Poderes; deusas no passo Devoção. Cada deusa oferece também os poderes concedidos dos deuses de Arton que o mapa da mesa põe sob ela: os do Panteão e os deuses menores dos livros ligados (Deuses de Arton e Guia de Deuses Menores).</p>
+      <p class="dica">${on ? 'Ligado: o Skyfall entra junto com Tormenta20.' : 'Marque para jogar com o Skyfall junto com Tormenta20.'} Ele acrescenta ${esc(ad)}, além dos Pontos de Sombra e de Catarse, dos idiomas de Opath e das linhagens novas do feiticeiro (Skyfall pp. 5–49). Legados ficam no passo Raça, a maldição também; trilhas no passo Trilha, que aparece na barra (valem a partir do 2º nível); deusas no passo Devoção. Cada deusa oferece também os poderes concedidos dos deuses de Arton que o mapa da mesa põe sob ela: os do Panteão e os deuses menores dos livros ligados (Deuses de Arton e Guia de Deuses Menores).</p>
       <div class="exportar"><a class="btn" href="${esc(D.SKYFALL_URL)}" target="_blank" rel="noopener" data-skyfall="1">${ic('livro')}Abrir o livro do Skyfall</a>${on ? '<span class="dica">Todo “Skyfall p. N” do app abre a página certa do livro, ao lado.</span>' : ''}</div>
     </section>`;
   }
@@ -1162,7 +1171,12 @@
   function passoPoderes() {
     if (!(estado.raca && estado.classe)) return moldura('poderes', 'Poderes', '', vazio('Escolha raça e classe antes', 'Os poderes vêm delas, da origem e dos níveis, e os pré-requisitos dependem da ficha montada.'));
     const html = [];
-    if (sky() && ficha.nivel >= 2) html.push(blocoTrilha());
+    if (sky() && ficha.nivel >= 2) {
+      const t2 = D.trilhasPorId[estado.escolhas['trilha:2']];
+      const t5 = ficha.nivel >= 5 ? D.trilhasPorId[estado.escolhas['trilha:5']] : null;
+      const nomes = [t2, t5 && t5 !== t2 ? t5 : null].filter(Boolean).map((t) => t.nome);
+      html.push(`<div class="nota info">${ic('info')}<div>${nomes.length ? `Trilha do Skyfall: <strong>${esc(nomes.join(' e '))}</strong>${t5 && t5 === t2 ? ' (membro avançado)' : ''}. Os poderes dela cabem nas vagas de nível, na aba Trilha.` : 'Você ainda não escolheu a trilha do Skyfall. Escolha no passo Trilha: os poderes dela passam a caber nas vagas de nível.'}<div style="margin-top:8px">${irBtn('trilha', nomes.length ? 'Ver a trilha' : 'Escolher a trilha')}</div></div></div>`);
+    }
     const v1 = vagasDePoder();
     const vn = vagasDeNivel();
     const todas = [...v1, ...vn];
@@ -1188,11 +1202,21 @@
     return moldura('poderes', 'Poderes', 'O app confere os pré-requisitos com a ficha: ✓ cumpre, ✗ não cumpre, ? o mestre confere. Só uma lista fica aberta por vez.', html.join(''));
   }
 
-  /** Trilha do Skyfall: entra no 2º nível; no 5º, continua como membro avançado ou entra em outra (Skyfall p. 24). */
-  function blocoTrilha() {
+  /** Passo Trilha (só com o Skyfall): entra no 2º nível; no 5º, continua como membro avançado ou entra em outra (Skyfall p. 24).
+   *  No 1º nível dá para escolher já: a trilha fica guardada e entra na ficha quando o personagem chega ao 2º nível. */
+  function passoTrilha() {
+    if (!sky()) return moldura('trilha', 'Trilha', '', vazio('Trilhas são do Skyfall', 'Marque “Estou usando o Skyfall RPG” no Início para escolher uma trilha.', irBtn('inicio')));
     const E = estado.escolhas;
+    const n1 = ficha.nivel < 2;
+    const rs = D.textos.regrasSkyfall || {};
     const t2 = D.trilhasPorId[E['trilha:2']];
     const t5id = ficha.nivel >= 5 ? E['trilha:5'] : null;
+    // detalhe antes do 2º nível: direto dos dados da trilha (o motor ainda não aplica nada)
+    const previa = (t) => `<div class="detalhe sem-anim" style="margin-top:12px"><h3>${esc(t.nome)} ${pag('skyfall', t.pagina, t.id)}</h3><div class="desc regra">${md(t.descricao)}</div>
+        <dl class="fatos">${t.proficienciasTexto ? `<div><dt>Proficiências</dt><dd>${esc(t.proficienciasTexto)}</dd></div>` : ''}${t.periciaTexto ? `<div><dt>Perícia</dt><dd>${esc(t.periciaTexto)}</dd></div>` : ''}</dl>
+        ${t.habilidade ? `<section class="hab"><div class="hab-cab"><h3>${esc(t.habilidade.nome)}</h3>${pag('skyfall', t.habilidade.pagina, t.id)}</div>${t.habilidade.resumo ? `<p class="hab-agora">${esc(t.habilidade.resumo)}</p>` : ''}<details data-id="thp-${t.id}"><summary>Texto do livro</summary><div class="regra">${md(t.habilidade.texto)}</div></details></section>` : ''}
+        ${t.avancado ? `<section class="hab"><div class="hab-cab"><h3>${esc(t.avancado.nome)}</h3>${pag('skyfall', t.avancado.pagina, t.id)}</div><p class="hab-agora">No 5º nível, se continuar na trilha. ${esc(t.avancado.resumo || '')}</p></section>` : ''}
+        <details data-id="tpp-${t.id}"><summary>Poderes da trilha (${t.poderes.length})</summary><div class="regra"><ul>${t.poderes.map((p) => `<li><b>${esc(p.nome)}</b>${p.preRequisito ? ` <span class="pag">(${esc(p.preRequisito)})</span>` : ''}: ${esc(p.resumo || '')}</li>`).join('')}</ul><p class="dica">A partir do 2º nível, eles cabem nas vagas de nível do passo Poderes, na aba Trilha.</p></div></details></div>`;
     const carta = (t, k, on) => `<button class="radio-carta" data-acao="trilha" data-k="${k}" data-id="${t.id}" aria-pressed="${on}" data-foco="tr${k}-${t.id}"><b>${esc(t.nome)}</b><span>${esc([t.proficienciasTexto, t.periciaTexto].filter(Boolean).join(' · ') || (t.descricao || '').slice(0, 90))}</span></button>`;
     const detalhe = (t, chave) => {
       const fs = ficha.fontes.filter((f) => f.trilhaId === t.id);
@@ -1200,16 +1224,21 @@
       return `<div class="detalhe sem-anim" style="margin-top:12px"><h3>${esc(t.nome)} ${pag('skyfall', t.pagina, t.id)}</h3><div class="desc regra">${md(t.descricao)}</div>
         ${fs.filter((f) => f.tipo === 'habilidade-trilha').map((f) => `<section class="hab"><div class="hab-cab"><h3>${esc(f.nome)}</h3>${pag('skyfall', f.pagina, t.id)}</div>${f.resumo ? `<p class="hab-agora">${esc(f.resumo)}</p>` : ''}<details data-id="th-${esc(f.chave)}"><summary>Texto do livro</summary><div class="regra">${md(f.texto)}</div></details></section>`).join('')}
         ${esc_ ? `<div class="escolhas-bloco">${esc_}</div>` : ''}
-        <details data-id="tp-${chave}-${t.id}"><summary>Poderes da trilha (${t.poderes.length})</summary><div class="regra"><ul>${t.poderes.map((p) => `<li><b>${esc(p.nome)}</b>${p.preRequisito ? ` <span class="pag">(${esc(p.preRequisito)})</span>` : ''}: ${esc(p.resumo || '')}</li>`).join('')}</ul><p class="dica">Escolha-os nas vagas de nível, na aba Trilha.</p></div></details></div>`;
+        ${t.avancado && ficha.nivel < 5 ? `<p class="dica">No 5º nível, continuando nela: <b>${esc(t.avancado.nome)}</b>. ${esc(t.avancado.resumo || '')}</p>` : ''}
+        <details data-id="tp-${chave}-${t.id}"><summary>Poderes da trilha (${t.poderes.length})</summary><div class="regra"><ul>${t.poderes.map((p) => `<li><b>${esc(p.nome)}</b>${p.preRequisito ? ` <span class="pag">(${esc(p.preRequisito)})</span>` : ''}: ${esc(p.resumo || '')}</li>`).join('')}</ul><p class="dica">Escolha-os nas vagas de nível do passo Poderes, na aba Trilha.</p></div></details></div>`;
     };
     const trilhas = D.trilhas.filter(ativo);
-    return `<h2 class="secao">Trilha <small>${pag('skyfall', 24, 'trilhas')}</small></h2>
-      <p class="dica">No 2º nível o personagem entra numa trilha: recebe a proficiência, a perícia (treinado, ou +2 se já era) e a habilidade dela; os poderes da trilha podem ocupar as vagas de nível. No 5º nível, continua nela como membro avançado ou entra numa segunda trilha.</p>
-      <h3>2º nível</h3><div class="radio-cartas">${trilhas.map((t) => carta(t, 2, t2 && t2.id === t.id)).join('')}</div>
-      ${t2 ? detalhe(t2, 2) : ''}
-      ${ficha.nivel >= 5 && t2 ? `<h3>5º nível</h3><div class="chips"><button class="chip" data-acao="trilha" data-k="5" data-id="${t2.id}" aria-pressed="${t5id === t2.id}" data-foco="tr5-av">${t5id === t2.id ? ic('check') : ''}Continuar em ${esc(t2.nome)} (membro avançado)</button></div>
+    const notaN1 = n1 ? `<div class="nota info">${ic('info')}<div>A trilha entra no <strong>2º nível</strong> (Skyfall p. 24). Seu personagem está no 1º: escolha já, se quiser; ela fica guardada e entra na ficha quando ele subir.<div style="margin-top:8px"><button class="btn peq" data-acao="nivel" data-v="2" data-foco="tr-subir">${ic('mais')}Subir para o 2º nível</button></div></div></div>` : '';
+    const regras = [rs.trilhas, rs.escolhendoNovasTrilhas].filter(Boolean).map((r, i) => `<details class="regra-det" data-id="regra-trilha-${i}"><summary>${esc(r.nome)} · ${esc(textoPag('skyfall', r.pagina))}</summary><div class="regra">${md(r.texto)}</div></details>`).join('');
+    return moldura('trilha', 'Trilha', 'No 2º nível o personagem entra numa trilha do Skyfall: recebe a proficiência, a perícia (treinado, ou +2 se já era) e a habilidade dela, e os poderes da trilha passam a caber nas vagas de nível. No 5º nível, continua nela como membro avançado ou entra numa segunda.',
+      `${notaN1}<h2 class="secao">${n1 ? 'Trilha do 2º nível' : '2º nível'} <small>${pag('skyfall', 24, 'trilhas')}</small></h2><div class="radio-cartas">${trilhas.map((t) => carta(t, 2, t2 && t2.id === t.id)).join('')}</div>
+      ${t2 ? (n1 ? previa(t2) : detalhe(t2, 2)) : ''}
+      ${ficha.nivel >= 5 && t2 ? `<h2 class="secao">5º nível</h2><div class="chips"><button class="chip" data-acao="trilha" data-k="5" data-id="${t2.id}" aria-pressed="${t5id === t2.id}" data-foco="tr5-av">${t5id === t2.id ? ic('check') : ''}Continuar em ${esc(t2.nome)} (membro avançado)</button></div>
+        ${t2.avancado ? `<p class="dica"><b>${esc(t2.avancado.nome)}</b> ${pag('skyfall', t2.avancado.pagina, t2.id)}: ${esc(t2.avancado.resumo || '')}</p>` : ''}
         <label class="campo" style="max-width:420px"><span>ou entrar em outra trilha</span><select data-mudar="trilha5" data-foco="tr5-sel"><option value="">—</option>${trilhas.filter((t) => t.id !== t2.id).map((t) => `<option value="${t.id}" ${t5id === t.id ? 'selected' : ''}>${esc(t.nome)}</option>`).join('')}</select></label>
-        ${t5id && t5id !== t2.id && D.trilhasPorId[t5id] ? detalhe(D.trilhasPorId[t5id], 5) : ''}` : ''}`;
+        ${t5id && t5id !== t2.id && D.trilhasPorId[t5id] ? detalhe(D.trilhasPorId[t5id], 5) : ''}` : ''}
+      ${!n1 && ficha.nivel < 5 && t2 ? '<p class="dica" style="margin-top:14px">No 5º nível você escolhe aqui: continuar nela como membro avançado ou entrar numa segunda trilha, mantendo tudo da primeira (Skyfall p. 24).</p>' : ''}
+      <div style="margin-top:16px">${regras}</div>`);
   }
 
   function slotPoder(vg, aberto, ocupados) {
@@ -1816,7 +1845,7 @@
   function pendPorPasso(pend) {
     const m = new Map();
     pend.forEach((p) => { if (!m.has(p.passo)) m.set(p.passo, []); m.get(p.passo).push(p.texto); });
-    return PASSOS.map((p) => p.id).filter((id) => m.has(id)).map((id) => [id, m.get(id)]);
+    return passos().map((p) => p.id).filter((id) => m.has(id)).map((id) => [id, m.get(id)]);
   }
   const nivelDaFonte = (h) => {
     if (h.nivelVaga > 1) return h.nivelVaga + 'º';
@@ -1825,7 +1854,7 @@
     return h.desde > 1 ? h.desde + 'º' : null;
   };
 
-  const RENDER = { inicio: passoInicio, atributos: passoAtributos, raca: passoRaca, classe: passoClasse, origem: passoOrigem, devocao: passoDevocao, pericias: passoPericias, poderes: passoPoderes, equipamento: passoEquipamento, magias: passoMagias, ataques: passoAtaques, toques: passoToques, resumo: passoResumo };
+  const RENDER = { inicio: passoInicio, atributos: passoAtributos, raca: passoRaca, classe: passoClasse, origem: passoOrigem, devocao: passoDevocao, trilha: passoTrilha, pericias: passoPericias, poderes: passoPoderes, equipamento: passoEquipamento, magias: passoMagias, ataques: passoAtaques, toques: passoToques, resumo: passoResumo };
 
   // ---------- render ----------
   const elNav = document.getElementById('nav');
@@ -1835,7 +1864,7 @@
   function renderNav() {
     const pend = {};
     pendencias().forEach((p) => { pend[p.passo] = (pend[p.passo] || 0) + 1; });
-    elNav.innerHTML = `<ol>${PASSOS.map((p) => {
+    elNav.innerHTML = `<ol>${passos().map((p) => {
       const n = pend[p.id] || 0;
       const feito = !n && passoCompleto(p.id) && p.id !== 'resumo';
       return `<li class="${feito ? 'feito' : ''} ${p.id === passoAtual ? 'atual' : ''}"><button data-acao="ir" data-passo="${p.id}" ${p.id === passoAtual ? 'aria-current="step"' : ''}><span class="ic-passo">${ic(ICONE_PASSO[p.id], p.id === passoAtual)}</span><span class="nome-passo">${p.nome}</span>${n ? `<span class="pend" title="${n} pendência(s)">${n}</span>` : feito ? `<span class="ok-passo" title="Passo completo">${ic('check')}</span>` : ''}</button></li>`;
@@ -1893,6 +1922,7 @@
     const rolagens = {};
     elCorpo.querySelectorAll('[data-rolagem]').forEach((el) => { rolagens[el.dataset.rolagem] = el.scrollTop; });
     const abertos = new Set([...elCorpo.querySelectorAll('details[data-id][open]')].map((x) => x.dataset.id));
+    if (passoAtual === 'trilha' && !sky()) passoAtual = 'poderes';
     let html;
     try { html = (RENDER[passoAtual] || passoInicio)(); } catch (err) {
       if (window.console) console.error(err);
