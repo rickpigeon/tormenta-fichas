@@ -1,0 +1,611 @@
+=== Características de Classe (p.37)
+Pontos de Vida. Um arcanista começa com 8 pontos de vida (+ Constituição) e ganha 2 PV (+ Constituição) por nível.
+
+Pontos de Mana. 6 PM por nível.
+
+Perícias. Misticismo (Int) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Diplomacia (Car), Enganação (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).
+
+Proficiências. Nenhuma.
+
+=== Bárbaro (p.40)
+Arton não é civilizado. Mesmo com reinos, grandes cidades e política intrincada, este mundo possui vastas extensões de terra não mapeadas, onde nenhum nobre, soldado ou autoridade jamais pisou. Em grandes florestas escuras, em vastas cordilheiras aterrorizantes, em pradarias indomadas e ilhas remotas, Arton é governado pela força, pela selvageria, pela coragem e pela honra. É o território dos bárbaros.
+
+O bárbaro é um herói primitivo que ignora ou descarta as frivolidades da civilização. Um combatente terrível, o bárbaro luta por instinto, confiando menos em técnica e mais em puro frenesi de batalha. Em momentos de grande perigo, ou apenas
+
+frente a algo que desperte seu ódio, o bárbaro é tomado por uma fúria guerreira, ficando cego para tudo que não seja o combate e sendo imbuído de força e resistência animalescas.
+
+Bárbaros não se sentem confortáveis com todas as restrições da civilização. As paredes altas de um castelo parecem prisões, as ruas lotadas das cidades parecem labirintos fedorentos. Seu conhecimento é adquirido em forma de histórias e lições passadas oralmente por seus ancestrais, ou aprendido com observação do mundo natural.
+
+Podem ser apenas brutamontes monossilábicos, sem talento para nada além da violência. Contudo, também podem ser expoentes de culturas tão ricas e sábias quanto a “civilização”, bravos que rejeitam fingimentos e mentiras em favor da honestidade e simplicidade dos ermos. E mesmo aqueles que mal sabem falar muitas vezes são dotados de uma ingenuidade e bondade tocantes, tendo crescido num mundo em que família e amigos valem mais que ouro.
+
+Klunc, o bárbaro. Lutará por presunto e por seus amigos, nesta ordem
+
+As Montanhas Uivantes produzem bárbaros do gelo, acostumados a condições adversas, que bebem leite de mamute e seguem um código de honra estrito. Os Ermos Púrpuras produzem bárbaros das florestas, um povo ancestral e independente que se viu cada vez mais acuado enquanto suas terras foram roubadas por forasteiros. As Montanhas Sanguinárias produzem bárbaros que enfrentam monstros desde a infância e muitas vezes criam vínculos com essas criaturas. Também há bárbaros em todas as regiões ermas e remotas, além de habitantes das cidades que rejeitam a civilização e se entregam à selvageria, tornando-se bárbaros por escolha própria.
+
+Bárbaros não costumam usar armaduras pesadas e empunham armas rústicas e brutais, como tacapes e machados. Contudo, o que os define não é seu equipamento, mas seu anseio pela liberdade. Sua sede de sangue é enorme, mas sua lealdade é maior ainda. Livre de amarras, feroz, digno, honesto e forte, o bárbaro simboliza o passado selvagem e inspirador de Arton.
+
+Bárbaros Famosos. Alenn Toren Greenfeld, Andilla Dente-de-Ferro, Klunc, Galo Louco.
+
+=== Características de Classe (p.41)
+Pontos de Vida. Um bárbaro começa com 24 pontos de vida + Constituição e ganha 6 PV + Constituição por nível.
+
+Pontos de Mana. 3 PM por nível.
+
+Perícias. Fortitude (Con) e Luta (For), mais 4 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pontaria (Des), Sobrevivência (Sab) e Vontade (Sab).
+
+Proficiências. Armas marciais e escudos.
+
+=== Tabela 1-6: O Bárbaro (p.41)
+Nível Habilidades de Classe 1º Fúria +2
+
+2º Poder de bárbaro
+
+3º Instinto selvagem +1, poder de bárbaro
+
+4º Poder de bárbaro
+
+5º Poder de bárbaro, redução de dano 2
+
+6º Fúria +3, poder de bárbaro
+
+7º Poder de bárbaro
+
+8º Poder de bárbaro, redução de dano 4
+
+9º Instinto selvagem +2, poder de bárbaro
+
+10º Poder de bárbaro
+
+11º Fúria +4, poder de bárbaro, redução de dano 6
+
+12º Poder de bárbaro
+
+13º Poder de bárbaro
+
+14º Poder de bárbaro, redução de dano 8
+
+15º Instinto selvagem +3, poder de bárbaro
+
+16º Fúria +5, poder de bárbaro
+
+17º Poder de bárbaro, redução de dano 10
+
+18º Poder de bárbaro
+
+19º Poder de bárbaro
+
+20º Fúria titânica, poder de bárbaro
+
+=== • Espírito Inquebrável (p.41)
+Enquanto está em fúria, você não fica inconsciente por estar com 0 PV ou
+
+=== Animais Totêmicos (p.42)
+A seguir está uma lista de animais venerados por tribos bárbaras de Arton.
+
+• Coruja. A sábia coruja guia seus discípulos. Você pode lançar Orientação.
+
+• Corvo. Um seguidor do corvo enxerga além do véu. Você pode lançar Visão Mística.
+
+• Falcão. Sempre atento, o falcão permite que você lance Detectar Ameaças.
+
+• Grifo. O mais veloz dos animais, o grifo permite que você lance Primor Atlético.
+
+• Lobo. O lobo é feroz e letal. Você pode lançar Concentração de Combate.
+
+• Raposa. A sagaz raposa nunca está onde se espera. Você pode lançar Imagem Espelhada.
+
+• Tartaruga. A tartaruga protege os seus. Você pode lançar Armadura Arcana.
+
+• Urso. O vigoroso urso permite que você lance Vitalidade Fantasma e possa usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um druida de seu nível.
+
+menos (você ainda morre se chegar em um valor negativo igual à metade de seus pontos de vida máximos). Pré-requisito: Alma de Bronze.
+
+=== Bardo (p.43)
+Num mundo de heróis, contar histórias épicas também é um ato de heroísmo. Os grandes menestréis não são apenas músicos ou poetas: são malandros que dominam as ruas e as cortes, sábios que possuem conhecimento obscuro sobre os mais variados assuntos, diplomatas que transformam inimigos jurados em companheiros leais após uma noite na taverna, arautos que inspiram seus aliados a grandes feitos no campo de batalha. Sua intimidade com a música é tão grande que através dela lançam magias. São versados em muitas habilidades, embora não sejam mestres em nenhuma. São os bardos.
+
+Bardos são contadores de histórias e músicos errantes que acompanham grupos de aventureiros em missões para depois narrar suas façanhas. Contudo, seu papel vai muito além disso. Enquanto muitos heróis se especializam em uma só área, os bardos são versáteis, pessoas do mundo, confortáveis ao lado de reis e de mendigos. Muitas vezes são a “face” do grupo, tomando a frente em negociações e sabendo usar palavras doces quando outros prefeririam apelar para as armas. Bardos têm amigos, inimigos, conhecidos, amantes e rivais em cada cidade e aldeia. Conhecem um fato importante sobre cada artefato misterioso. Tocam a música certa para inflamar as almas de seus companheiros a cada combate.
+
+Sendo em seu âmago artistas, os bardos costumam ser muito emotivos e entusiasmados, com personalidades fortes e maneiras únicas de encarar a vida. Alguns demonstram alegria incessante, vendo o lado positivo em tudo e sorrindo mesmo frente aos piores perigos. Outros são intensos, amargurados, românticos e apaixonados, sempre tomados por algum amor impossível ou uma memória melancólica. Outros ainda só querem se divertir, parecendo loucos em seu frenesi de acrobacias, imitações, piadas e absurdos. Outros são sedutores cínicos. Outros são tudo isso, mudando de personalidade como quem muda de camisa!
+
+Embora a maioria dos bardos utilize a música para canalizar sua magia e inspirar seus aliados, quase qualquer tipo de arte pode tomar este papel. Alguns bardos dançam, outros declamam poesia. Outros ainda apenas fazem discursos grandiosos ou mesmo se exibem em grandes demonstrações acrobáticas com armas. Alguns bardos mais parecem embaixadores sérios e pomposos, outros lembram cavaleiros aristocráticos saídos de alguma história. O importante é que a arte do bardo venha de suas emoções e toque os corações dos demais aventureiros.
+
+De fato, o estereótipo do “menestrel que acompanha o grupo” muitas vezes é só uma fachada ou nem mesmo se aplica. Alguns bardos fingem ser só contadores de histórias enquanto estão em alguma missão secreta. Outros querem ser os heróis de suas próprias histórias! Seja como for, o bardo é um herói que costuma atrair outras pessoas para si. Sua simpatia, magnetismo e capacidade de ajudar os outros fazem com que nunca esteja sozinho na masmorra ou na taverna. E quem acredita que ele é um mero bobo da corte logo pode se ver com um inimigo poderoso que tem contatos em todos os reinos. Bardos Famosos. Kir’zanaath “Kiki” Odello, Luigi Sortudo, Kadeen, Niele, Senomar.
+
+Senomar. Música para inspirar os heróis com rebeldia e estilo
+
+Nível 1º 2º 3º 4º 5º 6º 7º 8º 9º 10º 11º 12º 13º 14º 15º 16º 17º 18º 19º 20º
+
+=== Tabela 1-7: O Bardo (p.44)
+Habilidades de Classe Inspiração +1, magias (1º círculo) Poder de bardo, eclético Poder de bardo Poder de bardo Inspiração +2, poder de bardo Magias (2º círculo), poder de bardo Poder de bardo Poder de bardo Inspiração +3, poder de bardo Magias (3º círculo), poder de bardo Poder de bardo Poder de bardo Inspiração +4, poder de bardo Magias (4º círculo), poder de bardo Poder de bardo Poder de bardo Inspiração +5, poder de bardo Poder de bardo Poder de bardo Artista completo, poder de bardo
+
+=== Características de Classe (p.44)
+Pontos de Vida. Um bardo começa com 12 pontos de vida + Constituição e ganha 3 PV + Con por nível.
+
+Pontos de Mana. 4 PM por nível.
+
+Perícias. Atuação (Car) e Reflexos (Des) mais 6 a sua escolha entre Acrobacia (Des), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intuição (Sab), Investigação (Int), Jogatina (Car), Ladinagem (Des), Luta (For), Misticismo (Int), Nobreza (Int), Percepção (Sab), Pontaria (Des) e Vontade (Sab).
+
+Proficiências. Armas marciais.
+
+=== Músicas de Bardo (p.45)
+Alguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.
+
+• Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 158).
+
+• Ativar uma música gasta uma ação padrão e 1 PM.
+
+• Efeitos de músicas têm alcance curto.
+
+=== Bucaneiro (p.46)
+Os mares e rios são alguns dos terrenos mais selvagens e misteriosos de Arton. Sua vastidão esconde ilhas inexploradas, civilizações submersas, tempestades, dragões... E bucaneiros.
+
+Bucaneiros são aventureiros que singram as águas deste mundo, sempre metidos em missões, batalhas, buscas, patrulhas ou a simples luta pela sobrevivência. Muitos são verdadeiros piratas, fora da lei vivendo numa sociedade com suas próprias regras, em desafio aos reinos do continente. Essa irmandade é brutal, mas também pode parecer utópica: capitães piratas são eleitos por sua tripulação e podem ser removidos caso sejam tiranos. Piratas aceitam todo tipo de pessoas rejeitadas pelo “mundo seco” e podem ser a única família que resta a alguns párias. O preço dessa aceitação é uma vida de crime, perseguindo e roubando navios mercantes.
+
+Contudo, muitos bucaneiros seguem o caminho oposto: servindo na marinha de reinos poderosos, são marujos e capitães trabalhando para as grandes autoridades do mundo. Muitos combateram de qualquer um dos lados das Guerras Táuricas ou defenderam o Reinado contra a Supremacia Purista. Vários destes marinheiros militares também são caçadores de piratas, empreendendo sua própria guerra particular contra os saqueadores dos mares.
+
+Entre esses dois extremos estão os corsários: bucaneiros que recebem permissão especial de alguns reinos para atacar e roubar navios de reinos inimigos. São “piratas legalizados”, aproveitando a liberdade dos fora da lei e contando com o respaldo das autoridades. Contudo, muitas vezes são odiados por ambos.
+
+Vários bucaneiros, principalmente aqueles que operam nos grandes rios do continente, são meros contrabandistas e mercadores, interessados em levar suas mercadorias de um lado a outro enquanto se esquivam de
+
+monstros aquáticos. Muitos destes se especializam em levar refugiados, prisioneiros foragidos, espiões e aventureiros até locais seguros, fazendo o bem pelo preço certo.
+
+Numa tripulação, lealdade é tudo. Assim, mui-
+
+tos bucaneiros se sentem perfeitamente em casa
+
+num grupo de aventureiros, mesmo em terra firme.
+
+Bucaneiros sabem que dependem de seus aliados
+
+— não têm preguiça para fazer sua parte do traba-
+
+lho, não são egoístas com as riquezas conquistadas
+
+e protegem os companheiros com a própria vida se
+
+for necessário. Ser bucaneiro é mais do que viajar e
+
+lutar num navio: é
+
+um estilo de vida,
+
+Nargom. Capitão pirata falastrão e (muito) fugaz
+
+uma maneira de encarar os perigos de Arton com versatilidade, rebeldia
+
+e esperteza.
+
+Bucaneiros também não se apegam a regras e leis antiquadas. Nos mares, a única lei obrigatória é a da lealdade. Eles lutam sujo, usam armas proibidas no mundo seco e, durante um naufrágio inevitável, não ficam para afundar com o barco.
+
+Bucaneiros Famosos. Nargom, James K., Izzy Tarante, John-de-Sangue.
+
+=== Características de Classe (p.47)
+Pontos de Vida. Um bucaneiro começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.
+
+Pontos de Mana. 3 PM por nível.
+
+Perícias. Luta (For) ou Pontaria (Des), Reflexos (Des), mais 4 a sua escolha entre Acrobacia (Des), Atletismo (For), Atuação (Car), Enganação (Car), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Jogatina (Car), Luta (For), Ofício (Int), Percepção (Sab), Pilotagem (Des) e Pontaria (Des).
+
+Proficiências. Armas marciais.
+
+=== Tabela 1-8: O Bucaneiro (p.47)
+Nível Habilidades de Classe 1º Audácia, insolência
+
+2º Evasão, poder de bucaneiro
+
+3º Esquiva sagaz +1, poder de bucaneiro
+
+4º Poder de bucaneiro
+
+5º Panache, poder de bucaneiro
+
+6º Poder de bucaneiro
+
+7º Esquiva sagaz +2, poder de bucaneiro
+
+8º Poder de bucaneiro
+
+9º Poder de bucaneiro
+
+10º Evasão aprimorada, poder de bucaneiro
+
+11º Esquiva sagaz +3, poder de bucaneiro
+
+12º Poder de bucaneiro
+
+13º Poder de bucaneiro
+
+14º Poder de bucaneiro
+
+15º Esquiva sagaz +4, poder de bucaneiro
+
+16º Poder de bucaneiro
+
+17º Poder de bucaneiro
+
+18º Poder de bucaneiro
+
+19º Esquiva sagaz +5, poder de bucaneiro
+
+20º Poder de bucaneiro, sorte de Nimb
+
+=== Bravatas (p.48)
+Audazes e imprudentes, bucaneiros têm o costume da bravata — a promessa pública de realizar uma façanha, às vezes atrelada a uma restrição, como “Navegarei até Galrasia com um barco furado!”. Todas as Bravatas compartilham as seguintes regras.
+
+• Uma Bravata deve envolver um desafio real. Em termos de jogo, deve ser uma ação com ND igual ou maior que o nível do bucaneiro.
+
+• Você só pode ter uma Bravata de cada tipo ativa por vez. Caso falhe em uma Bravata ou desista dela, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia.
+
+• Quando você cumpre uma Bravata, recebe um benefício que dura até o fim da aventura. De acordo com o mestre, caso isso aconteça perto do fim da aventura, o benefício pode se estender até a próxima.
+
+=== • Pernas do Mar (p.48)
+Você recebe +2 em Acrobacia e
+
+Atletismo. Além disso, quando está se equilibrando ou escalando, você não fica desprevenido e seu deslocamento não é reduzido à metade.
+
+=== Caçador (p.49)
+Monstros estão em toda parte. As pessoas de Arton podem tentar fugir deles, o que raramente dá certo. Podem rezar para que os deuses as protejam ou pagar para que aventureiros cuidem do problema. Ou podem caçá-los.
+
+O caçador é mais que um mateiro ou rastreador. É um especialista em sobrevivência nos terrenos mais selvagens e inóspitos, capaz de obter alimento e achar abrigo em qualquer lugar. É alguém que estuda, persegue e mata sua presa com paciência e astúcia. Mesmo que não pareça um sábio tradicional, o caçador é uma verdadeira enciclopédia de conhecimentos sobre os ermos. Sabe diferenciar veneno de comida, sabe evitar o território de animais mortíferos ou emboscá-los, sabe manter um grupo inteiro vivo longe da civilização.
+
+O estereótipo do caçador traja armadura de couro e usa arco e flecha. Realmente, equipamento leve se presta para andar silenciosamente nos ermos e armas de ataque à distância são ótimas para emboscadas. Contudo, caçadores são tão variados quanto a natureza. Podem ser furtivos, furiosos ou até mesmo covardes, dependendo de armadilhas e fugas para sobreviver.
+
+Muitos caçadores são verdadeiros inimigos dos monstros e criaturas que perseguem. Empreendem uma cruzada pessoal contra feras que ameaçam pessoas inocentes ou tentam se vingar da espécie que matou sua família e amigos. Outros caçadores, contudo, respeitam e até admiram os monstros que matam. Sabem seu lugar no ciclo natural de morte e nascimento, tentam consumir todas as partes da presa abatida e chegam a prestar homenagens a ela.
+
+Nem todos os caçadores perseguem monstros ou animais selvagens. Muitos caçam as mais letais presas: humanos, elfos, anões e outros povos civilizados. São caça-recompensas, justiceiros ou de-
+
+tetives a serviço de grandes cidades e reinos. Muitos caçadores experientes servem aos grandes exércitos de Arton, atuando como batedores e infiltrando-se em território inimigo para eliminar alvos importantes. Outros caçadores escolhem um caminho menos sangrento: em vez de matar, preservam a vida, guiando grupos de heróis ou de aristocratas por territórios que seriam intransponíveis sem eles.
+
+A maioria dos caçadores se sente mais em casa nos ermos do que nas cidades. Acostumam-se com o som dos animais e do vento entre as folhas em vez do burburinho constante das multidões. Tendem a ser solitários e excêntricos, até mesmo sinistros ou ameaçadores. Às vezes rejeitam os povos inteligentes a ponto de formar grandes amizades com animais, acreditando que são muito mais honestos e dignos que qualquer bípede. Outros caçadores, contudo, aproveitam todo o conforto que a civilização tem a oferecer antes de embarcar numa nova jornada pelos ermos. Muitas vezes logo precisam de uma nova missão porque já gastaram todo seu dinheiro na taverna!
+
+Existem caçadores que passam a vida inteira numa única região que conhecem intimamente, mas o típico caçador aventureiro é um explorador nato. Curioso, inquieto e audaz, este caçador gostaria de ver cada canto de Arton, descobrir os segredos dentro de cada floresta, nadar em cada rio ou lago. E, para ele, as paisagens deslumbrantes e o cheiro da mata são grandes tesouros por si só.
+
+Caçadores Famosos. Crânio Negro, Ellisa Thorn, Enver, Fren,
+
+Matteo, Maryx Corta-Sangue.
+
+Enver. Alguém precisa acabar com esses goblinoides malditos!
+
+=== Tabela 1-9: O Caçador (p.50)
+Nível Habilidades de Classe 1º Marca da presa +1d4, rastreador 2º Poder de caçador 3º Explorador, poder de caçador 4º Poder de caçador 5º Caminho do explorador, marca da presa +1d8, poder de caçador 6º Poder de caçador 7º Explorador, poder de caçador 8º Poder de caçador 9º Marca da presa +1d12, poder de caçador 10º Poder de caçador 11º Explorador, poder de caçador 12º Poder de caçador 13º Marca da presa +2d8, poder de caçador 14º Poder de caçador 15º Explorador, poder de caçador 16º Poder de caçador 17º Marca da presa +2d10, poder de caçador 18º Poder de caçador 19º Explorador, poder de caçador 20º Mestre caçador, poder de caçador
+
+=== Características de Classe (p.50)
+Pontos de Vida. Um caçador começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.
+
+Pontos de Mana. 4 PM por nível. Perícias. Luta (For) ou Pontaria (Des), Sobrevivência (Sab), mais 6 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Cura (Sab), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Investigação (Int), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des). Proficiências. Armas marciais e escudos.
+
+=== • Companheiro Animal (p.51)
+Você recebe um companheiro animal. Veja o quadro na página 62. Pré-requisito: Car 1, treinado em Adestramento.
+
+=== Armadilhas (p.51)
+Alguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.
+
+• Preparar uma armadilha gasta uma ação completa e 3 PM.
+
+• Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.
+
+• Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).
+
+• É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.
+
+Você não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.
+
+=== Cavaleiro (p.52)
+Desde que a civilização se estabeleceu em Arton, sempre houve a necessidade de combater ameaças e defender os inocentes. Antes que grandes escolas de magia formassem arcanos poderosos, antes que exércitos permanentes guardassem as fronteiras, antes mesmo que grupos de aventureiros fossem comuns, havia um tipo de herói que tomou para si a missão de travar essa luta incessante. Eles usavam as mais avançadas ferramentas disponíveis: cavalos, espadas, armaduras. Para se manter leais, faziam juramentos e se organizavam em ordens. Assim se formou a nobre tradição da cavalaria.
+
+O cavaleiro é parte de uma longa história de heroísmo. Às vezes considerados antiquados ou até anacrônicos, estes combatentes têm os mesmos ideais e usam as mesmas
+
+táticas que seus predecessores desenvolveram séculos atrás. Muitas vezes são formais e grandiosos, até mesmo arrogantes, pois carregam a responsabilidade de honrar muitas gerações de cavalaria.
+
+Cavaleiros costumam estar ligados à nobreza. Em sua forma mais básica, são pequenos nobres que fazem juramentos para proteger a ordem social existente. Portam o título sir e têm um posto acima do povo comum. Isto não significa opressão ou tirania — nos lugares mais tradicionais de Arton, os nobres têm o dever de ir à guerra e defender os plebeus, fazendo por merecer seus privilégios. Existem cavaleiros ligados apenas a um reino ou feudo, mas outros fazem parte de ordens específicas. Seja como for, cavaleiros não escondem suas lealdades: ostentam o brasão de seu senhor ou o símbolo de sua ordem com orgulho em seu escudo ou estandarte.
+
+Ninguém pode simplesmente decidir ser um cavaleiro. O processo de treinamento em geral envolve ser escudeiro de um cavaleiro mais experiente. O candidato então é sagrado por um nobre ou um cavaleiro mais antigo, através de uma cerimônia rápida que envolve algum tipo de promessa de fazer o bem e permanecer honrado. Contudo, muitos cavaleiros não dão grande importância a estes juramentos e usam seu título e suas armas para roubar, matar e dominar com mais facilidade. Algumas ordens de cavalaria estão infestadas de nobres que só desejam o título, sem nunca merecê-lo. Mesmo assim, todo cavaleiro espera ser tratado como um igual por outro cavaleiro, ainda que sejam inimigos. Uma luta entre dois cavalei-
+
+Orion Drake. Nem dor, nem medo, nem mutilação podem deter o cavaleiro da Luz
+
+ros é um duelo com regras e certa pompa, não uma simples briga entre brutamontes de armadura.
+
+Cavaleiros podem se achar superiores, mas o verdadeiro ideal da cavalaria envolve humildade e serviço. O cavaleiro deve estar sempre disponível para cumprir as ordens de seu senhor ou aceitar pedidos de ajuda dos indefesos. Alguns dos melhores cavaleiros do mundo têm origem pobre ou são naturais de reinos sem grande tradição de cavalaria.
+
+A Ordem da Luz, em Bielefeld, é a mais notória ordem de cavalaria do mundo conhecido, mas qualquer reino possui pelo menos uma ordem obscura ou uma família de cavaleiros. O ímpeto de trajar armadura pesada, empunhar a espada e cavalgar em direção à aventura sempre existirá em toda parte.
+
+Cavaleiros Famosos. Alenn Toren Greenfeld, Bernard Branalon, Brigandine, Orion Drake, Pelvas.
+
+=== Características de Classe (p.53)
+Pontos de Vida. Um cavaleiro começa com 20 pontos de vida + Constituição e ganha 5 PV + Constituição por nível.
+
+Pontos de Mana. 3 PM por nível.
+
+Perícias. Fortitude (Con) e Luta (For), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Diplomacia (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Nobreza (Int), Percepção (Sab) e Vontade (Sab).
+
+Proficiências. Armas marciais, armaduras pesadas e escudos.
+
+=== Tabela 1-10: O Cavaleiro (p.53)
+Nível Habilidades de Classe 1º Baluarte +2, código de honra
+
+2º Duelo +2, poder de cavaleiro
+
+3º Poder de cavaleiro
+
+4º Poder de cavaleiro
+
+5º Caminho do cavaleiro, baluarte +4, poder de cavaleiro
+
+6º Poder de cavaleiro
+
+7º Baluarte (aliados adjacentes), duelo +3 poder de cavaleiro
+
+8º Poder de cavaleiro
+
+9º Baluarte +6, poder de cavaleiro
+
+10º Poder de cavaleiro
+
+11º Poder de cavaleiro, resoluto
+
+12º Duelo +4, poder de cavaleiro
+
+13º Baluarte +8, poder de cavaleiro
+
+14º Poder de cavaleiro
+
+15º Baluarte (aliados em alcance curto), poder de cavaleiro
+
+16º Poder de cavaleiro
+
+17º Baluarte +10, duelo +5, poder de cavaleiro
+
+18º Poder de cavaleiro
+
+19º Poder de cavaleiro
+
+20º Bravura final, poder de cavaleiro
+
+A partir do 7º nível, quando usa esta habilidade, você pode gastar 2 PM adicionais para fornecer o mesmo bônus a todos os aliados adjacentes. Por exemplo, pode gastar 4 PM ao todo para receber +4 na Defesa e nos testes de resistência e fornecer este mesmo bônus aos outros. A partir do 15º nível, você pode gastar 5 PM adicionais para fornecer o mesmo bônus a todos os aliados em alcance curto.
+
+=== Posturas de Combate (p.54)
+Alguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.
+
+• Assumir uma postura gasta uma ação de movimento e 2 PM.
+
+• Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.
+
+• Você só pode manter uma postura por vez.
+
+=== Caminho do Cavaleiro (p.55)
+No 5º nível, escolha entre Bastião ou Montaria.
+
+• Bastião. Se estiver usando armadura pesada, você recebe redução de dano 5 (cumulativa com a RD fornecida por Especialização em Armadura).
+
+• Montaria. Você recebe um cavalo de guerra com o qual possui +5 em testes de Adestramento e Cavalgar. Ele fornece os benefícios de um parceiro veterano de seu tipo. No 11º nível, passa a fornecer os benefícios de um parceiro mestre. De acordo com o mestre, você pode receber outro tipo de montaria. Veja a lista de montarias na página 261. Caso a montaria morra, você pode comprar outra pelo preço normal e treiná-la para receber os benefícios desta habilidade com uma semana de trabalho.
+
+=== Clérigo (p.56)
+Nada acontece em Arton sem o toque dos deuses. Quase todos os grandes momentos da história artoniana encontram reflexo em algum conflito ou estratagema divino: desde a Revolta dos Três até a queda de Lenórienn, a ascensão do Paladino e o surgimento da Flecha de Fogo, deuses transformam o destino do mundo. Os grandes representantes dos deuses na terra, seus arautos e servos em suas tramas celestiais, são os clérigos.
+
+Clérigos são sacerdotes cuja devoção é tão poderosa que os torna capazes de realizar milagres. De início são pequenas bênçãos, curas e pragas. Mas, à medida que um clérigo se torna mais experiente e digno, seus poderes se tornam assunto de lendas. Clérigos veteranos podem invocar anjos e demônios, comandar os elementos e até mesmo erguer os mortos.
+
+Apenas uma minoria de sacerdotes chega a desenvolver mesmo os mais singelos milagres. Em geral, o pároco ou madre de uma aldeia será apenas um
+
+Vanessa Drake. Clériga e controversa heroína da luta contra a Tormenta
+
+líder espiritual, sem nenhum poder transcendente. O verdadeiro clérigo aventureiro é um escolhido dos deuses, alguém especial mesmo num mundo cheio de criaturas fantásticas e acontecimentos inacreditáveis. Afinal, ter a capacidade de curar ou ferir com um toque é ter domínio sobre a vida e a morte.
+
+A aparência e os maneirismos dos clérigos são extremamente variados. O clérigo “padrão” é devotado a divindades como Valkaria, a Deusa da Ambição; Khalmyr, o Deus da Justiça, ou Lena, a Deusa da Vida. São sacerdotes confiáveis e benevolentes que têm entre suas atribuições celebrar batismos, casamentos, funerais e outros ritos do cotidiano. Contudo, clérigos de deuses mais exóticos como Tenebra, a Deusa das Trevas; Arsenal, o Deus da Guerra, ou Aharadak, o Deus da Tormenta, são estranhos, sinistros e ameaçadores. Seus ritos são misteriosos e poucos plebeus desejam sua bênção. Um clérigo de Marah pode passar a vida ajudando órfãos carentes, enquanto um clérigo de Sszzaas pode liderar um culto obscuro que realiza sacrifícios!
+
+Embora muitos clérigos tenham seu rebanho e comandem um templo, a maioria dos clérigos aventureiros não tem residência fixa. Eles viajam em missões sagradas, sendo os agentes terrenos da vontade divina e combatendo servos de deuses inimigos. Alguns nem mesmo estão inseridos numa hierarquia eclesiástica: são profetas que atingiram a iluminação sozinhos e não respondem a nenhuma autoridade além do próprio deus. A relação entre padroeiros e devotos não é sempre de subserviência total — muitas vezes os deuses são desafiados e até vencidos.
+
+Além de realizar milagres, clérigos são treinados no uso de armaduras e escudos. A vocação divina raramente é pacífica ou tranquila. Sempre há fiéis a proteger, inimigos da fé e hereges a serem combatidos. E mesmo as missões mais mundanas e banais podem esconder algum desígnio no infinito plano das divindades.
+
+Clérigos Famosos. Artorius, Aurora, Gwen, Khorr’benn An-ug’atz, Mestre Arsenal, Nichaela, Vanessa Drake.
+
+=== Características de Classe (p.57)
+Pontos de Vida. Um clérigo começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.
+
+Pontos de Mana. 5 PM por nível.
+
+Perícias. Religião (Sab) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).
+
+Proficiências. Armaduras pesadas e escudos.
+
+=== • Abençoar Arma (p.57)
+Você se torna proficiente na arma preferida de sua divindade. Se estiver empunhando essa arma, pode gastar uma ação de movimento e 3 PM para infundi-la com poder divino. Até o final da cena, a arma é considerada mágica e emite luz dourada ou púrpura (como uma tocha). Além disso, o dano da arma aumenta em um passo e você pode usar sua Sabedoria em testes de ataque e rolagens de dano com ela, em vez do
+
+=== Tabela 1-11: O Clérigo (p.57)
+Nível Habilidades de Classe 1º Devoto fiel, magias (1º círculo)
+
+2º Poder de clérigo
+
+3º Poder de clérigo
+
+4º Poder de clérigo
+
+5º Magias (2º círculo), poder de clérigo
+
+6º Poder de clérigo
+
+7º Poder de clérigo
+
+8º Poder de clérigo
+
+9º Magias (3º círculo), poder de clérigo
+
+10º Poder de clérigo
+
+11º Poder de clérigo
+
+12º Poder de clérigo
+
+13º Magias (4º círculo), poder de clérigo
+
+14º Poder de clérigo
+
+15º Poder de clérigo
+
+16º Poder de clérigo
+
+17º Magias (5º círculo), poder de clérigo
+
+18º Poder de clérigo
+
+19º Poder de clérigo
+
+20º Mão da divindade, poder de clérigo atributo padrão (não cumulativo com efeitos que somam este atributo). e
+
+=== • Canalizar Energia Positiva/Negativa (p.57)
+Você pode gastar uma ação padrão e PM para liberar uma onda de luz (se sua divindade canaliza energia positiva) ou trevas (se canaliza energia negativa) que afeta criaturas a sua escolha em alcance curto. Para cada PM que gastar, luz cura 1d6 PV em criaturas vivas e causa 1d6 pontos de dano de luz em mortos-vivos
+
+=== Missas (p.58)
+Alguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.
+
+• Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.
+
+• Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.
+
+• Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.
+
+(Vontade CD Sab reduz o dano à metade). Trevas tem o efeito inverso — causa dano de trevas a criaturas vivas e cura mortos-vivos. e
+
+=== Druida (p.60)
+No coração das florestas, nas partes mais remotas dos ermos inexplorados, existem mistérios. Clareiras sagradas onde os animais não caçam. Círculos de pedras erguidos por culturas ancestrais. Árvores gigantescas que emanam poder divino. Existe algo milagroso na vida selvagem, uma tradição secreta e antiga passada através dos séculos por mulheres e homens que cultuam, defendem e vivem a natureza. É o mundo místico dos druidas.
+
+O druida é um tipo específico de sacerdote. Devotado a Allihanna, a Deusa da Natureza; Megalokk, o Deus dos Monstros, ou Oceano, o Deus dos Mares, o druida é mais do que um líder religioso. É um guardião de tudo que é selvagem, vivo e puro, um devoto ligado a uma forma primordial de culto divino. Não tem uma congregação ou um templo: vive com os animais e as plantas, realiza suas cerimônias a céu aberto. Sua devoção tem menos a ver com palavras
+
+Oihana e Presa Ligeira. Povos civilizados devem ser lembrados sobre as verdades do mundo
+
+e ritos do que com sangue, seiva, terra, carne. O contato do druida com os deuses e o mundo natural é primitivo, bruto, incorrupto. Muitas vezes um druida nem mesmo reconhece seu deus padroeiro, conectando-se com as forças naturais cruas, sem rosto e sem nome.
+
+Embora haja tradições druídicas em Arton, transferindo conhecimento de mestre para aprendiz ao longo dos séculos, muitos druidas adquirem seus poderes sozinhos, pelo simples contato com a natureza. Isso acontece principalmente com pessoas criadas longe da civilização, mas o chamado selvagem pode surgir para qualquer um. De certa forma, alguém que se torna um druida sempre foi diferente ou especial: a conexão com as forças primitivas não pode ser aprendida numa escola.
+
+Druidas rejeitam boa parte da civilização e suas invenções. Não usam armaduras de metal, preferem dormir ao relento, não entendem autoridades arbitrárias do mundo artificial. Seus maiores companheiros costumam ser animais, não bípedes. Alguns nem usam roupas normais, preferindo se cobrir com folhas, couro cru ou trapos. Eles entendem o ciclo de vida e morte, mas não matam animais sem motivo. Preferem não interferir com a natureza, adaptando-se a ela e deixando que ela direcione sua existência.
+
+Até mesmo o corpo de um druida é modificado por sua ligação com o mundo natural. Druidas são capazes de se transformar em animais, plantas ou coisas mais exóticas. Druidas poderosos se tornam menos pessoas do que entidades ou espíritos dos ermos.
+
+Embora a maioria dos druidas adote uma postura pacífica, defendendo os ermos apenas quando a civilização os ameaça, outros são militantes quase fanáticos. Querem destruir a civilização, queimar cidades e derrubar castelos para devolver Arton a um estado mais puro. Não dão grande importância às mortes que isso causaria: para eles, todos os bípedes inteligentes são invasores numa terra que pertence aos animais e às plantas.
+
+Druidas sabem que a civilização é transitória. Antigamente não havia construções e um dia não haverá mais uma vez. O mundo é selvagem e criaturas inteligentes são meros hóspedes temporários.
+
+Druidas Famosos. Lisandra, Oihana, Shantall, Trebane.
+
+=== Características de Classe (p.61)
+Pontos de Vida. Um druida começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.
+
+Pontos de Mana. 4 PM por nível.
+
+Perícias. Sobrevivência (Sab) e Vontade (Sab), mais 4 a sua escolha entre Adestramento (Car) Atletismo (For), Cavalgar (Des), Conhecimento (Int), Cura (Sab), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Ofício (Int), Percepção (Sab) e Religião (Sab).
+
+Proficiências. Escudos.
+
+=== Tabela 1-12: O Druida (p.61)
+Nível 1º
+
+Habilidades de Classe
+
+Devoto fiel, empatia selvagem, magias (1º círculo)
+
+2º Caminho dos ermos, poder de druida
+
+3º Poder de druida
+
+4º Poder de druida
+
+5º Poder de druida
+
+6º Magias (2º círculo), poder de druida
+
+7º Poder de druida
+
+8º Poder de druida
+
+9º Poder de druida
+
+10º Magias (3º círculo), poder de druida
+
+11º Poder de druida
+
+12º Poder de druida
+
+13º Poder de druida
+
+14º Magias (4º círculo), poder de druida
+
+15º Poder de druida
+
+16º Poder de druida
+
+17º Poder de druida
+
+18º Poder de druida
+
+19º Poder de druida
+
+20º Força da natureza, poder de druida
+
+=== • Companheiro Animal (p.61)
+Você recebe um companheiro animal. Veja o quadro para detalhes. Você pode escolher este poder quantas vezes quiser, mas deve escolher companheiros diferentes e ainda está sujeito
+
+=== Companheiro Animal (p.62)
+Um companheiro animal é um amigo valoroso e fiel. Você decide de qual espécie é seu companheiro. Vocês têm um vínculo mental, sendo capazes de entender um ao outro. Seu companheiro animal obedece a você, mesmo que isso arrisque a vida dele.
+
+Em termos de jogo, seu companheiro animal é um parceiro ajudante, assassino, atirador, combatente, fortão, guardião, perseguidor, ou uma montaria, do nível iniciante. No 7º nível ele muda para veterano e, no 15º nível, para mestre (se tiver mais de um tipo, todos mudam de nível). Se o companheiro animal morrer, você fica atordoado por uma rodada. Você pode invocar um novo companheiro após um dia inteiro de prece e meditação.
+
+A seguir, alguns exemplos de animais (mas você é livre para escolher outros). Veja a página 260 para as regras de parceiros.
+
+• Ajudante. Corvo, macaco, raposa, serpente ou outro animal ágil ou esperto.
+
+• Assassino. Lince, onça ou outro animal treinado para abater presas.
+
+• Atirador. Águia, falcão ou outro animal capaz de mergulhar rapidamente nos alvos de seus ataques à distância.
+
+• Fortão. Crocodilo, javali, leão, lobo ou outro animal capaz de lutar ao seu lado.
+
+• Guardião. Alce, cão, coruja, tartaruga, urso ou outro animal pesado ou atento.
+
+• Perseguidor. Gambá, sabujo ou outro animal farejador.
+
+ao limite de parceiros que pode ter (veja a página 260). Pré-requisitos: Car 1, treinado em Adestramento.
+
+=== Forma Selvagem (p.63)
+Você pode gastar uma ação completa e 3 PM para adquirir a forma de uma criatura selvagem. Em termos de jogo, quando usa esta habilidade você adquire as características de uma das formas abaixo. Se ganhar uma arma natural, escolha seu tipo de dano entre corte, impacto e perfuração. Características não mencionadas não mudam.
+
+Na forma selvagem você não pode falar, empunhar itens ou lançar magias. Seu equipamento desaparece (mas você mantém os benefícios de quaisquer itens vestidos), ressurgindo quando você volta ao normal. Outras criaturas podem fazer um teste de Percepção oposto pelo seu teste de Enganação para perceber que você não é um animal comum (você recebe +10 neste teste). Cada transformação dura pelo tempo que você quiser, mas você reverte à forma normal se ficar inconsciente ou morrer.
+
+Forma Ágil
+
+Você recebe Destreza +2 e duas armas naturais (dano 1d6 cada, crítico 19). Quando usa a ação agredir, pode atacar com ambas, mas sofre –2 em todos os testes de ataque até o seu próximo turno.
+
+• Aprimorada. Você recebe Destreza +4, deslocamento +3m e duas armas naturais (como acima, mas com dano 1d8). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).
+
+• Superior. Você recebe Destreza +6, deslocamento +6m e duas armas naturais (como acima, mas com dano 1d10). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).
+
+Forma Feroz
+
+Você recebe Força +3, +2 na Defesa e uma arma natural que causa 1d8 pontos de dano.
+
+• Aprimorada. Você recebe Força +5, +4 na Defesa e uma arma natural (dano 2d6). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).
+
+• Superior. Você recebe Força +10, +6 na Defesa e uma arma natural (dano 4d6). Seu tamanho muda para Enorme (–5 em Furtividade, +5 em testes de manobra).
+
+Forma Resistente
+
+Você recebe +5 na Defesa, redução de dano 5 e uma arma natural que causa 1d6 pontos de dano.
+
+• Aprimorada. Você recebe Força +3, +8 na Defesa, redução de dano 8 e uma arma natural (dano 1d8). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).
+
+• Superior. Você recebe Força +5, +10 na Defesa, redução de dano 10 e uma arma natural (dano 2d6). Seu tamanho muda para Enorme (–5 em Furtividade, +5 em testes de manobra).
+
+Forma Sorrateira
+
+Você recebe Destreza +2 e uma arma natural (dano 1d4). Seu tamanho muda para Pequeno (+2 em Furtividade, –2 em testes de manobra).
+
+• Aprimorada. Você recebe Destreza +4. Seu tamanho muda para Minúsculo (+5 em Furtividade, –5 em testes de manobra).
+
+• Superior. Você recebe Destreza +6 e deslocamento de voo 18m. Seu tamanho muda para Minúsculo (+5 em Furtividade, –5 em testes de manobra).
+
+Forma Veloz
+
+Você recebe Destreza +2, uma arma natural que causa 1d6 pontos de dano e um dos benefícios a seguir: deslocamento 15m, deslocamento de escalada 9m ou deslocamento de natação 9m.
+
+• Aprimorada. Você recebe Destreza +4, uma arma natural (dano 1d6) e um dos seguintes: deslocamento 18m, deslocamento de escalada 12m ou deslocamento de natação 12m.
+
+• Superior. Você recebe Destreza +6, uma arma natural (dano 1d6) e um dos seguintes: deslocamento de natação 18m ou deslocamento de voo 24m.
+

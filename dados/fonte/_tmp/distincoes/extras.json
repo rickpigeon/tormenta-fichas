@@ -1,0 +1,12 @@
+{
+ "Tirano do Terceiro": {"quadros": ["Companheiro Dragão"]},
+ "Campeão de Dojo": {"semTitulo": true},
+ "Mestre Mahou-Jutsu": {"semTitulo": true},
+ "Improvisador de Lena": {"semTitulo": true},
+ "Bufão de Hyninn": {"renomear": {"Quem Ri por Último...": "Quem Ri Por Último…"}},
+ "Cavaleiro da Luz": {"quadros": ["A Cerimônia de Sagração"]},
+ "Cavaleiro de Khalmyr": {"quadros": ["A Cerimônia de Sagração", "Código da Norma"]},
+ "Guardião da Realidade": {"quadros": ["Efeitos da Tormenta"]},
+ "Pacificador": {"quadros": ["Código da Paz"]},
+ "Mutagenista": {"quadros": ["Tipos de Mutagênicos"]}
+}

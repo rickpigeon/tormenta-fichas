@@ -1,0 +1,207 @@
+
+===== LB p. 152 (PDF 158) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Armaduras & Escudos
+
+Armaduras são classificadas em leves e pesadas, de acordo com a sua facilidade de uso e mobilidade.
+Armaduras Leves. Feitas de tecido, couro ou peles, oferecem pouca proteção, mas muita liberdade de movimentos. Vestir ou remover uma armadura leve é uma ação completa.
+Armaduras Pesadas. Feitas de cota de malha (trama com anéis metálicos) ou placas de aço. Oferecem maior proteção, mas restringem seus movimentos. Se usar uma armadura pesada, você não aplica sua Destreza na Defesa e tem seu deslocamento reduzido em 3m. Vestir ou remover uma armadura pesada demora cinco minutos. Dormir de armadura pesada deixa você fatigado pelo dia.
+Escudos. Existem escudos leves e pesados. Um personagem proficiente em escudo sabe usar ambos. Colocar ou tirar um escudo de qualquer tipo é uma ação de movimento.
+Ataque com Escudo. Caso possua proficiência em armas marciais, você pode usar um escudo para atacar, mas perde seu bônus na Defesa até seu próximo turno se fizer isso. Escudos leves causam
+
+1d4 pontos de dano e pesados causam 1d6 pontos de dano (ambos impacto, crítico x2). Escudos podem ser reduzidos, aumentados ou gigantes (veja p. 106) mas não contam como armas.
+Penalidade por Não Proficiência. Um personagem vestindo uma armadura ou empunhando escudo que não saiba usar aplica a penalidade da armadura em todas as perícias baseadas em Força e Destreza.
+Características das Armaduras e Escudos
+Preço. Este é o preço por armaduras completas — “partes” de armaduras não costumam ser vendidas separadamente e não fornecem proteção quando usadas de forma avulsa.
+Bônus na Defesa. Cada armadura fornece um bônus na Defesa do usuário. Quanto mais pesada, maior o bônus. Não se pode vestir uma armadura sobre outra. Pode-se usar armadura e escudo ao mesmo tempo (os bônus se acumulam), mas não dois escudos.
+
+Armadura acolchoada
+152 Capítulo Três
+
+Armadura de couro
+
+Couro batido
+
+Gibão de peles
+
+===== LB p. 153 (PDF 159) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Tabela 3-5: Armaduras & Escudos
+
+Armaduras e Escudos
+
+Preço
+
+Bônus na Defesa
+
+Armaduras Leves
+
+Penalidade de Armadura
+
+Armadura acolchoada
+
+T$ 5
+
++1
+
+0
+
+Armadura de couro
+
+T$ 20
+
++2
+
+0
+
+Couro batido
+
+T$ 35
+
++3
+
+–1
+
+Gibão de peles
+
+T$ 25
+
++4
+
+–3
+
+Couraça
+
+T$ 500
+
++5
+
+–4
+
+Armaduras Pesadas
+
+Brunea
+
+T$ 50
+
++5
+
+–2
+
+Cota de malha
+
+T$ 150
+
++6
+
+–2
+
+Loriga segmentada
+
+T$ 250
+
++7
+
+–3
+
+Meia armadura
+
+T$ 600
+
++8
+
+–4
+
+Armadura completa
+
+T$ 3.000
+
++10
+
+–5
+
+Escudos
+
+Escudo leve
+
+T$ 5
+
++1
+
+–1
+
+Escudo pesado
+
+T$ 15
+
++2
+
+–2
+
+Espaços
+2 2 2 2 2
+5 5 5 5 5
+1 2
+
+Penalidade de Armadura. Por seu peso e rigidez, a maioria das armaduras dificulta o uso de perícias que demandam agilidade. Aplique a penalidade de armadura em testes de Acrobacia, Furtividade e Ladinagem (e em testes de Atletismo
+
+para natação). Penalidades de armaduras e escudos se acumulam.
+Espaço. Quantos espaços a armadura ou escudo ocupa, importante para a capacidade de carga do personagem.
+
+Brunea
+
+Cota de malha
+
+Loriga segmentada
+
+Meia armadura
+Equipamento 153
+
+===== LB p. 154 (PDF 160) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Descrição das Armaduras e Escudos
+Armadura Acolchoada. Uma túnica almofadada feita em linho ou lã. É a armadura mais leve, mas protege todo o corpo, fornecendo +2 em Fortitude.
+Armadura Completa. A mais forte e pesada das armaduras, formada por placas de metal forjadas e encaixadas de modo a cobrir o corpo inteiro. Inclui uma túnica acolchoada para ser usada sob as placas. Correias e fivelas distribuem o peso da armadura pelo corpo inteiro.
+Esta armadura precisa ser feita sob medida para cada usuário; um ferreiro cobra T$ 200 para adaptar uma armadura completa a um novo usuário.
+Armadura de Couro. O peitoral desta armadura é feito de couro curtido em óleo fervente, para ficar mais rígido, enquanto as demais partes são feitas de couro flexível.
+Brunea. Colete de couro coberto com plaquetas de metal sobrepostas, como escamas de um peixe. Por ser barata de produzir, é a armadura mais utilizada no Reinado por soldados de infantaria e guardas de castelo.
+
+Cota de Malha. Longa veste de anéis metálicos interligados, formando uma malha flexível e resistente, que vai até os joelhos.
+Couraça. A mais robusta das armaduras leves, formada por uma placa metálica que protege o peito e as costas, presa sobre um casaco de couro.
+Couro Batido. Versão mais pesada da armadura de couro, reforçada com rebites de metal.
+Escudo Leve. Tipicamente feito de madeira, este escudo é amarrado no antebraço, deixando a mão livre. Você pode carregar um objeto na mão que empunha o escudo, mas não manusear uma arma.
+Escudo Pesado. Normalmente feito de aço, este escudo é preso ao antebraço e também deve ser empunhado com firmeza, impedindo o usuário de usar aquela mão.
+Gibão de Peles. Usada principalmente por bárbaros e selvagens, esta armadura é formada por várias camadas de peles e couro de animais.
+Loriga Segmentada. Composta por tiras horizontais de metal, esta armadura pesada é muito utilizada por legionários do Império de Tauron.
+Meia Armadura. Uma cota de malha reforçada com placas de metal.
+
+Couraças
+
+Escudos pesados
+
+Armadura completa
+154 Capítulo Três
+
+Escudos leves
+
+===== LB p. 155 (PDF 161) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Itens gerais
+
+Além de armas e armaduras, outros itens são úteis para aventureiros. Itens gerais são divididos em nove categorias: equipamento de aventura, ferramentas, vestuário, esotéricos, alquímicos, alimentação, animais, veículos e serviços.
+Alguns itens precisam ser empunhados para serem usados; outros, precisam ser vestidos (veja “Limites de Uso”, na página 141, para as regras de uso de itens). Itens que permitem um teste de resistência seguem as mesmas regras de testes de resistência de habilidades (veja a página 227).
+Equipamento de aventura
+Utensílios úteis para exploradores de masmorras. A CD para fabricar qualquer desses itens é 15.
+Água Benta. Produzida com a magia Abençoar Alimentos, esta água sagrada é um poderoso recurso na luta contra o mal. Para usar a água benta, você gasta uma ação padrão e escolhe um morto-vivo ou abissal em alcance curto (a água benta é inofensiva contra outras criaturas). O alvo sofre 2d10 pontos de dano de luz (Reflexos CD Sab reduz à metade).
+Algemas. Um par de algemas para criaturas Médias. Prender uma criatura que não esteja indefesa exige empunhar a algema, agarrar o alvo (veja “Manobras de Combate”, no Capítulo 5) e vencer um novo teste de agarrar contra ela. Você pode prender os dois pulsos da pessoa (–5 em testes que exijam o uso das mãos, impede conjuração) ou um dos pulsos dela em um objeto imóvel adjacente, caso haja, para impedir que ela se mova. Escapar das algemas exige uma ação completa e um teste de Acrobacia contra CD 30 ou de Força contra CD 25 — ou ter as chaves...
+Arpéu. Um gancho de aço amarrado na ponta de uma corda para se fixar em muros, janelas, parapeitos de prédios... Prender um arpéu exige um teste de Pontaria (CD 15). Subir um muro com a ajuda de uma corda fornece +5 no teste de Atletismo.
+Bandoleira de Poções. Um cinto de couro com bolsos que comportam pequenos frascos. Se você estiver vestindo uma bandoleira, pode sacar itens alquímicos e poções como uma ação livre.
+
+Barraca. Esta barraca de lona conta como um saco de dormir para duas pessoas e fornece +2 em testes de Sobrevivência para acampar.
+Corda. Um rolo com 10 metros de corda de cânhamo, o mesmo tipo usado em navios. Possui diversas utilidades: pode ajudar a descer um buraco ou muro (+5 em testes de Atletismo nessas situações), amarrar pessoas etc. Dar um nó firme ou especial (por exemplo, capaz de deslizar, se desfazer com um puxão etc.) exige um teste de Destreza (CD 15). Arrebentar a corda exige 2 pontos de dano de corte ou uma ação padrão e um teste de Força (CD 20).
+Espelho. Este pequeno espelho possui diversas utilidades: observar cantos, fazer sinais de luz e, claro, garantir que você esteja apresentável.
+Lampião. Um cilindro com uma alça e duas portinholas. Uma chama alimentada por óleo é acesa dentro do cilindro e uma das portinholas aberta deixa a luz sair. Acender um lampião é uma ação padrão e sua luz ilumina um raio com 15m. Carregar um lampião com óleo é uma ação padrão e ele dura uma cena.
+Mochila. Uma bolsa de lona com tiras para ser carregada nas costas. Não conta como item vestido.
+Mochila de Aventureiro. Feita de couro resistente, esta mochila é repleta de bolsos para prender equipamento. Vestir uma mochila de aventureiro aumenta sua capacidade de carga em 2 espaços (ela própria não gasta um espaço).
+Óleo. Um frasco com óleo inflamável para lampião. Você pode atirar o frasco em uma criatura em alcance curto com uma ação padrão. Se ela sofrer dano de fogo até o fim do seu próximo turno, sofre 1d6 pontos de dano extra e fica em chamas.
+Organizador de Pergaminhos. Um estojo de madeira ou couro rígido. Se você estiver vestindo um organizador de pergaminhos, pode sacar pergaminhos como uma ação livre.
+Pé de Cabra. Esta barra de ferro fornece +5 em testes de Força para abrir portas, janelas e baús fechados. Um pé de cabra pode ser usado como arma, com as estatísticas de uma clava.
+Saco de Dormir. Um colchão com uma coberta fina o bastante para ser enrolada e amarrada, é especialmente útil para aventureiros, que nunca
+
+Equipamento 155

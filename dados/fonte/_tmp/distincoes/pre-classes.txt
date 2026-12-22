@@ -1,0 +1,48 @@
+Engenhoqueiro (poder de inventor, LB p. 68)
+Ataque Furtivo (ladino, LB p. 73)
+habilidade de classe Magias
+lançar magias arcanas de 3º círculo
+lançar magias arcanas de 2º círculo
+conhecer a magia Forma Etérea (arcana 4, LB p. 193)
+Caminho do Arcanista: mago ou bruxo (LB p. 37)
+Camuflagem (poder de caçador, LB p. 50)
+Espreitar (poder de caçador, LB p. 50)
+Briga (lutador, LB p. 76)
+Audácia (bucaneiro, LB p. 47)
+Pernas do Mar (poder de bucaneiro, LB p. 47)
+Duelo (cavaleiro, LB p. 53)
+Admissão: ser arcanista
+5º nível de arcanista
+lançar magias arcanas de 4º círculo
+Escapista (poder de ladino, LB p. 73)
+Fúria (bárbaro, LB p. 41)
+Admissão: arcanista experiente (capacidades de bardo não bastam)
+Admissão: guerreiro capaz
+Admissão: usar magia arcana
+lançar magias arcanas (de qualquer fonte)
+conhecer a magia Disfarce Ilusório (arcana 1, LB p. 191)
+Ataque Furtivo 3d6 (ladino, LB p. 73)
+Admissão: ser arcanista experiente
+Arcano de Batalha (poder de arcanista, LB p. 38)
+Briga (lutador) ou o poder geral Estilo Desarmado (LB p. 128)
+conhecer a magia Refúgio (arcana 2, LB p. 203)
+lançar magias de 2º círculo
+Rolamento Defensivo (poder de ladino, LB p. 73)
+Canção Assustadora (música de bardo, LB p. 45)
+Admissão: apenas druidas de Megalokk
+Forma Selvagem (druida, LB p. 61)
+Forma Selvagem Superior (druida, LB p. 62)
+Abençoar Arma (poder de clérigo, LB p. 57)
+Admissão: ser paladino
+Abençoado (paladino, LB p. 82)
+Golpe Divino (paladino, LB p. 82)
+Orar (poder de paladino, LB p. 82)
+Aura Sagrada (paladino, LB p. 84)
+Balística (poder de inventor, LB p. 68)
+Maestria em Perícia (poder de inventor, LB p. 68)
+Devoto Fiel (clérigo, druida ou frade)
+lançar magias divinas de 2º círculo
+lançar magias divinas de 3º círculo
+conhecer a magia Conjurar Monstro (arcana 1, LB p. 185)
+habilidade de classe Magias (arcanas)
+habilidade de classe Magias (divinas)

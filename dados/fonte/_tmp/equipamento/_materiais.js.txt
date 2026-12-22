@@ -1,0 +1,189 @@
+  // ---------- materiais especiais (Tabela 3-9, LB pp. 166–167; Ameaças pp. 399–401; couro de dragão LB p. 312) ----------
+  // Exigem a melhoria Material Especial e somam o preço do material. Um material por item, exceto prata
+  // (revestimento: combina com um segundo material, cada um contando como uma melhoria, Ameaças p. 400).
+  // Materiais de monstros não se vendem (preco null) e pedem peças: 1 para arma, armadura leve, escudo ou esotérico; 3 para pesada.
+  const PRECOS = (arma, armaduraLeve, armaduraPesada, escudo, esoterico) => ({ arma, armaduraLeve, armaduraPesada, escudo, esoterico });
+  const rdT = (v, tipo) => ({ t: 'rd', v, ...(tipo ? { tipo } : {}) });
+  const carismaMenos2 = ['adestramento', 'atuacao', 'diplomacia', 'enganacao', 'jogatina'].map((p) => per(p, -2));
+  M.materiais = {
+    'aco-rubi': {
+      resumo: 'ignora RD 10 (arma e esotérico); chance de ignorar o dano extra de críticos e furtivos (armadura e escudo)',
+      preco: PRECOS(6000, 3000, 6000, 3000, 6000),
+      porCategoria: {
+        arma: { arma: { notas: ['aço-rubi: ignora 10 de RD e a imunidade a crítico de lefeu'] } },
+        armadura: { resumo: '25% (leve) ou 50% (pesada) de chance de ignorar o dano extra de críticos e ataques furtivos, cumulativa com o escudo' },
+        armaduraLeve: { resumo: '25% de chance de ignorar o dano extra de críticos e ataques furtivos (cumulativa com o escudo)' },
+        armaduraPesada: { resumo: '50% de chance (qualquer valor par em qualquer dado) de ignorar o dano extra de críticos e ataques furtivos' },
+        escudo: { resumo: '25% de chance de ignorar o dano extra de críticos e ataques furtivos (cumulativa com a armadura)' },
+        esoterico: { resumo: 'magias que causam dano ignoram RD 10 e as imunidades a dano de lefeu' },
+      },
+    },
+    adamante: {
+      resumo: 'dano +1 passo (arma); RD 2 ou 5 (armadura e escudo)',
+      preco: PRECOS(3000, 6000, 18000, 6000, 3000),
+      porCategoria: {
+        arma: { arma: { notas: ['adamante: dano +1 passo'] } },
+        armadura: { resumo: 'RD 2 (leve) ou RD 5 (pesada)' },
+        armaduraLeve: { efeitos: [rdT(2)] },
+        armaduraPesada: { efeitos: [rdT(5)] },
+        escudo: { efeitos: [rdT(2)] },
+        esoterico: { resumo: 'magia que causa dano: +1 PM para rolar de novo os resultados 1' },
+      },
+    },
+    'gelo-eterno': {
+      resumo: '+2 de frio (arma); redução de fogo 5 ou 10 (armadura e escudo)',
+      preco: PRECOS(600, 1500, 3000, 1500, 3000),
+      porCategoria: {
+        arma: { arma: { extra: '2 de frio' } },
+        armadura: { resumo: 'redução de fogo 5 (leve) ou 10 (pesada)' },
+        armaduraLeve: { efeitos: [rdT(5, 'fogo')] },
+        armaduraPesada: { efeitos: [rdT(10, 'fogo')] },
+        escudo: { efeitos: [rdT(5, 'fogo')] },
+        esoterico: { resumo: 'magia de frio que causa dano: rola de novo os resultados 1' },
+      },
+    },
+    'madeira-tollon': {
+      resumo: 'mágica contra RD e habilidades de ataque –1 PM (arma); resistência a magia +2 (escudo e esotérico)',
+      restricao: 'só arcos, bordões, clavas, lanças, piques, tacapes, escudos leves e esotéricos (dado)',
+      preco: PRECOS(1500, null, null, 1500, 1500),
+      porCategoria: {
+        arma: { arma: { notas: ['madeira Tollon: conta como mágica contra RD; habilidades ativadas ao atacar ou agredir custam –1 PM'] } },
+        escudo: { efeitos: [{ t: 'resistContra', contra: 'magia', v: 2 }] },
+        esoterico: { efeitos: [{ t: 'resistContra', contra: 'magia', v: 2 }] },
+      },
+    },
+    'materia-vermelha': {
+      resumo: '–2 em perícias de Carisma (exceto Intimidação); +1d6 de dano (arma); chance de falha contra você (armadura)',
+      preco: PRECOS(1500, 6000, 18000, 6000, 3000),
+      efeitos: carismaMenos2,
+      porCategoria: {
+        arma: { arma: { extra: '1d6 (matéria vermelha)', notas: ['matéria vermelha: perde 1 PV a cada acerto (lefou e lefeu imunes)'] } },
+        armadura: { nota: 'matéria vermelha: chance de falha de 10% (leve) ou 25% (pesada) nos ataques contra você, cumulativa com o escudo; lefeu ignoram' },
+        armaduraLeve: { nota: 'matéria vermelha: chance de falha de 10% nos ataques contra você (cumulativa com o escudo); lefeu ignoram' },
+        armaduraPesada: { nota: 'matéria vermelha: chance de falha de 25% nos ataques contra você (cumulativa com o escudo); lefeu ignoram' },
+        escudo: { nota: 'matéria vermelha: chance de falha de 10% nos ataques contra você (cumulativa com a armadura); lefeu ignoram' },
+        esoterico: { efeitos: [...carismaMenos2, { t: 'resistContra', contra: 'efeitos mágicos', v: -2 }], nota: 'matéria vermelha: inimigos em alcance curto também sofrem –2 em resistência contra efeitos mágicos' },
+      },
+    },
+    mitral: {
+      resumo: 'margem +1 (arma); penalidade de armadura 2 menor (armadura e escudo); –1 espaço',
+      espacos: -1,
+      preco: PRECOS(1500, 1500, 12000, 1500, 3000),
+      porCategoria: {
+        arma: { arma: { margem: 1 }, nota: 'mitral: ocupa –1 espaço (mínimo 1)' },
+        armadura: { armadura: { pen: 2 }, nota: 'mitral: ocupa –1 espaço (mínimo 1); pesada aplica até 2 pontos de Des na Defesa' },
+        armaduraLeve: { armadura: { pen: 2 }, nota: 'mitral: ocupa –1 espaço (mínimo 1)' },
+        armaduraPesada: { armadura: { pen: 2 }, desNaDefesa: 2, nota: 'mitral: ocupa –1 espaço (mínimo 1); aplica até 2 pontos de Des na Defesa' },
+        escudo: { armadura: { pen: 2 }, nota: 'mitral: ocupa –1 espaço (mínimo 1)' },
+        esoterico: { resumo: 'pague +2 PM ao lançar uma magia para +2 na CD dela; ocupa –1 espaço (mínimo 1)' },
+      },
+    },
+    'couro-de-dragao': {
+      resumo: 'Defesa +1 ou +2, RD contra o sopro do dragão e resistência a magia (armadura e escudo)',
+      preco: PRECOS(null, null, null, null, null),
+      porCategoria: {
+        armadura: { resumo: 'leve (1 peça): Defesa +1, RD 10 contra o tipo do sopro e resistência a magia +2; pesada (3 peças): Defesa +2, RD 20 e +5' },
+        armaduraLeve: { armadura: { defesa: 1 }, efeitos: [{ t: 'resistContra', contra: 'magia', v: 2 }], nota: 'couro de dragão: RD 10 contra o tipo de dano do sopro do dragão' },
+        armaduraPesada: { armadura: { defesa: 2 }, efeitos: [{ t: 'resistContra', contra: 'magia', v: 5 }], nota: 'couro de dragão: RD 20 contra o tipo de dano do sopro do dragão' },
+        escudo: { armadura: { defesa: 1 }, efeitos: [{ t: 'resistContra', contra: 'magia', v: 2 }], nota: 'couro de dragão: RD 10 contra o tipo de dano do sopro do dragão' },
+        esoterico: { resumo: 'magia do tipo de dano do sopro: 1 PM para +1 de dano por dado (1 peça)' },
+      },
+    },
+    'casco-de-monstro': {
+      resumo: 'penalidade de armadura 1 menor (armadura e escudo); arma primitiva para Armamento da Natureza; sofre +1 por dado de impacto',
+      preco: PRECOS(750, 750, 6000, 750, 6000),
+      porCategoria: {
+        arma: { arma: { notas: ['casco: conta como arma primitiva para Armamento da Natureza'] } },
+        armadura: { armadura: { pen: 1 }, nota: 'casco: pesada aplica 1 ponto de Des na Defesa' },
+        armaduraLeve: { armadura: { pen: 1 } },
+        armaduraPesada: { armadura: { pen: 1, delicada: true }, desNaDefesa: 1, nota: 'casco: aplica 1 ponto de Des na Defesa' },
+        escudo: { armadura: { pen: 1 } },
+        esoterico: { resumo: 'ao lançar uma magia, RD 5 contra o próximo dano até a próxima rodada' },
+      },
+    },
+    'couraca-de-kaiju': {
+      resumo: 'dano +1 passo (arma); RD 10/mágico ou 20/mágico (armadura e escudo)',
+      preco: PRECOS(null, null, null, null, null),
+      porCategoria: {
+        arma: { arma: { notas: ['couraça de kaiju: dano +1 passo; 2 PM para ignorar efeitos do alvo que reduzem o dano (exceto RD)'] } },
+        armadura: { resumo: 'RD 10/mágico (leve, 1 peça) ou RD 20/mágico (pesada, 3 peças)' },
+        armaduraLeve: { efeitos: [rdT(10, 'mágico')] },
+        armaduraPesada: { efeitos: [rdT(20, 'mágico')] },
+        escudo: { efeitos: [rdT(10, 'mágico')] },
+        esoterico: { resumo: 'magia de dano: 2 PM para ignorar efeitos dos alvos que reduzem o dano (exceto RD e passar na resistência)' },
+      },
+    },
+    'couro-de-bulette': {
+      resumo: 'escavação e redução de ácido 5 ou 10 (armadura)',
+      preco: PRECOS(null, null, null, null, null),
+      porCategoria: {
+        armadura: { resumo: 'escavação igual à metade do deslocamento e redução de ácido 5 (leve, 1 peça) ou 10 (pesada, 3 peças)' },
+        armaduraLeve: { efeitos: [rdT(5, 'acido')], nota: 'couro de bulette: deslocamento de escavação igual à metade do deslocamento' },
+        armaduraPesada: { efeitos: [rdT(10, 'acido')], nota: 'couro de bulette: deslocamento de escavação igual à metade do deslocamento' },
+        esoterico: { resumo: 'magia de ácido que causa dano: rola de novo os resultados 1 (1 peça)' },
+      },
+    },
+    'cristal-de-sol': {
+      resumo: '+2 de fogo (arma de corte ou perfuração); vantagem contra frio (armadura e escudo)',
+      preco: PRECOS(null, null, null, null, null),
+      porCategoria: {
+        arma: { arma: { extra: '2 de fogo', notas: ['cristal de sol: só em armas de corte ou perfuração'] } },
+        armadura: { resumo: 'resistência contra efeito de frio: rola dois dados e usa o melhor (1 peça)' },
+        escudo: { resumo: 'resistência contra efeito de frio: rola dois dados e usa o melhor (1 peça)' },
+        esoterico: { resumo: 'magia de fogo: 1 PM para quem falha ficar em chamas (ou +1d6 nas chamas)' },
+      },
+    },
+    lanajuste: {
+      resumo: 'sem penalidade submerso (arma); redução de corte 5 ou 10 (armadura e escudo)',
+      preco: PRECOS(600, 1500, 3000, 1500, 3000),
+      porCategoria: {
+        arma: { arma: { notas: ['lanajuste: ignora penalidades de combate submerso; devotos do Oceano podem usá-la'] } },
+        armadura: { resumo: 'redução de corte 5 (leve) ou 10 (pesada)' },
+        armaduraLeve: { efeitos: [rdT(5, 'corte')] },
+        armaduraPesada: { efeitos: [rdT(10, 'corte')] },
+        escudo: { efeitos: [rdT(5, 'corte')] },
+        esoterico: { resumo: 'magia de dano de corte: rola de novo os resultados 1' },
+      },
+    },
+    'espada-de-coral': {
+      resumo: 'cimitarra de lanajuste com fio agudo: crítico deixa sangrando',
+      so: 'cimitarra',
+      preco: PRECOS(1800, null, null, null, null),
+      porCategoria: { arma: { arma: { notas: ['espada de coral: ignora penalidades de combate submerso; crítico deixa sangrando'] } } },
+    },
+    'pena-de-kraken': {
+      resumo: 'crítico +2 passos (arma); quem erra ataque corpo a corpo perde PV (armadura e escudo)',
+      preco: PRECOS(null, null, null, null, null),
+      porCategoria: {
+        arma: { arma: { notas: ['pena de kraken: no acerto crítico, dano +2 passos antes de multiplicar'] } },
+        armadura: { resumo: 'quem erra ataque corpo a corpo contra você perde 5 PV (leve, 1 peça) ou 10 PV (pesada, 3 peças)' },
+        armaduraLeve: { resumo: 'quem erra ataque corpo a corpo contra você perde 5 PV' },
+        armaduraPesada: { resumo: 'quem erra ataque corpo a corpo contra você perde 10 PV' },
+        escudo: { resumo: 'quem erra ataque corpo a corpo contra você perde 5 PV (1 peça)' },
+        esoterico: { resumo: 'se o item dá algum bônus numérico, ele aumenta em +1 (1 peça)' },
+      },
+    },
+    prata: {
+      resumo: '+2 de dano contra espíritos e mortos-vivos; RD contra eles (armadura e escudo)',
+      combinavel: true,
+      preco: PRECOS(600, 1500, 3000, 1500, 400),
+      porCategoria: {
+        arma: { arma: { notas: ['prata: +2 de dano e conta como mágica contra espíritos e mortos-vivos'] } },
+        armadura: { resumo: 'RD 5 (leve) ou 10 (pesada) contra dano de espíritos e mortos-vivos' },
+        escudo: { resumo: 'RD 5 contra dano de espíritos e mortos-vivos' },
+        esoterico: { resumo: 'magias causam +2 de dano em espíritos e mortos-vivos' },
+      },
+    },
+    'quitina-razza': {
+      resumo: 'dado de dano explosivo (arma e esotérico); Percepção e Defesa (armadura e escudo)',
+      preco: PRECOS(null, null, null, null, null),
+      porCategoria: {
+        arma: { arma: { notas: ["quitina de razza'kham: resultado máximo num dado do dano básico rola mais um dado (repete)"] } },
+        armadura: { resumo: '+2 em Percepção e Defesa +1 (leve, 1 peça); +5 em Percepção e Defesa +2 (pesada, 3 peças)' },
+        armaduraLeve: { armadura: { defesa: 1 }, efeitos: [per('percepcao', 2)] },
+        armaduraPesada: { armadura: { defesa: 2 }, efeitos: [per('percepcao', 5)] },
+        escudo: { armadura: { defesa: 1 }, efeitos: [per('percepcao', 2)] },
+        esoterico: { resumo: 'resultado máximo num dado do dano básico da magia rola mais um dado (repete)' },
+      },
+    },
+  };

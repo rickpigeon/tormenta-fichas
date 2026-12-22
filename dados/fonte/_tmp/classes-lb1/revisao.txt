@@ -1,0 +1,1160 @@
+########## arcanista p.36 | Inteligência ou Carisma | PV 8/2 PM 6
+
+PV: Um arcanista começa com 8 pontos de vida (+ Constituição) e ganha 2 PV (+ Constituição) por nível.
+PM: 6 PM por nível.
+PER: Misticismo (Int) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Diplomacia (Car), Enganação (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).
+PROF: Nenhuma.
+
+TAB: 1:Caminho do arcanista, magias (1º círculo) | 2:Poder de arcanista | 3:Poder de arcanista | 4:Poder de arcanista | 5:Magias (2º círculo), poder de arcanista | 6:Poder de arcanista | 7:Poder de arcanista | 8:Poder de arcanista | 9:Magias (3º círculo), poder de arcanista | 10:Poder de arcanista | 11:Poder de arcanista | 12:Poder de arcanista | 13:Magias (4º círculo), poder de arcanista | 14:Poder de arcanista | 15:Poder de arcanista | 16:Poder de arcanista | 17:Magias (5º círculo), poder de arcanista | 18:Poder de arcanista | 19:Poder de arcanista | 20:Alta arcana, poder de arcanista
+
+DESC (fim): ...mas muito sobre a natureza oculta do universo. Dedicando sua juventude ao estudo e aprimoramento, mais tarde se tornam poderosos, invencíveis ou até mesmo imortais.
+
+Arcanistas Famosos. Aylarianna Purpúrea, Gradda, Ichabod, Reynard, Ripp, Rufus Domat, Salini Alan, Talude, Vladislav Tpish, Vectorius.
+
+--- H caminho-do-arcanista p.37
+A magia é um poder incrível, capaz de alterar a realidade. Esse poder tem fontes distintas e cada uma opera conforme suas próprias regras. Escolha uma das opções a seguir. Uma vez feita, essa escolha não pode ser mudada.
+
+- **Bruxo.** Você lança magias através de um foco — uma varinha, cajado, chapéu... Para lançar uma magia, você precisa empunhar o foco com uma mão (e gesticular com a outra) ou fazer um teste de Misticismo (CD 20 + o custo em PM da magia; se falhar, a magia não funciona, mas você gasta os PM mesmo assim). O foco tem RD 10 e PV iguais à metade dos seus, independentemente de seu material ou forma. Se for danificado, é totalmente restaurado na próxima vez que você recuperar seus PM por descanso. Se for destruído (reduzido a 0 PV), você fica atordoado por uma rodada. Você pode recuperar um foco destruído ou perdido com uma semana de trabalho e T$ 100. Seu atributo-chave para magias é Inteligência.
+
+- **Feiticeiro.** Você lança magias através de um poder inato que corre em seu sangue. Escolha uma linhagem como origem de seus poderes (veja a página 39). Você recebe a herança básica da linhagem escolhida. Você não depende de nenhum item ou estudo, mas sua capacidade de aprender magias é limitada — você aprende uma magia nova a cada nível ímpar (3º, 5º, 7º etc.), em vez de a cada nível. Seu atributo-chave para magias é Carisma.
+
+- **Mago.** Você lança magias através de estudo e memorização de fórmulas arcanas. Você só pode lançar magias memorizadas; suas outras magias não podem ser lançadas, mesmo que você tenha pontos de mana para tal. Para memorizar magias, você precisa estudar seu grimório por uma hora. Quando faz isso, escolhe metade das magias que conhece (por exemplo, se conhece 7 magias, escolhe 3). Essas serão suas magias memorizadas. Você pode memorizar magias uma vez por dia. Caso não possa estudar (por não ter tempo, por ter perdido o grimório...), não poderá trocar suas magias memorizadas. Um grimório tem as mesmas estatísticas de um foco (veja acima) e pode ser recuperado da mesma forma. Você começa com uma magia adicional (para um total de 4) e, sempre que ganha acesso a um novo círculo de magias, aprende uma magia adicional daquele círculo. Seu atributo-chave para magias é Inteligência.
+
+--- H magias p.37
+Você pode lançar magias arcanas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).
+
+Você começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar.
+
+Seu atributo-chave para lançar magias é definido pelo seu Caminho (veja acima) e você soma seu atributo-chave no seu total de PM. Veja o Capítulo 4 para as regras de magia.
+
+--- H poder-de-arcanista p.37
+No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.
+
+--- H alta-arcana p.39
+No 20º nível, seu domínio das artes arcanas é total. O custo em PM de suas magias arcanas é reduzido à metade (após aplicar aprimoramentos e quaisquer outros efeitos que reduzam custo).
+
+--- H linhagens-sobrenaturais p.39
+O poder de um feiticeiro vem de seu sangue — mais precisamente, do sangue de um antepassado sobrenatural, como um dragão ou uma fada. Além da capacidade de lançar magias, o feiticeiro herda desse antepassado uma fração de seu poder natural, que ele pode desenvolver ao longo de sua vida. Ao escolher o caminho do feiticeiro, escolha uma linhagem da lista a seguir. Você recebe a herança básica de sua linhagem e pode desenvolver as demais através de poderes de arcanista.
+
+**Linhagem Dracônica**
+
+Um de seus antepassados foi um majestoso dragão. Escolha um tipo de dano entre ácido, eletricidade, fogo ou frio.
+
+- **Básica.** Você soma seu Carisma em seus pontos de vida iniciais e recebe redução de dano 5 ao tipo escolhido.
+
+- **Aprimorada.** Suas magias do tipo escolhido custam –1 PM e causam +1 ponto de dano por dado.
+
+- **Superior.** Você passa a somar o dobro do seu Carisma em seus pontos de vida iniciais e se torna imune a dano do tipo escolhido. Além disso, sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia do tipo escolhido, você recebe uma quantidade de PM temporários igual ao círculo da magia.
+
+**Linhagem Feérica**
+
+Seu sangue foi tocado pelas fadas.
+
+- **Básica.** Você se torna treinado em Enganação e aprende uma magia de 1º círculo de encantamento ou ilusão, arcana ou divina, a sua escolha.
+
+- **Aprimorada.** A CD para resistir a suas magias de encantamento e ilusão aumenta em +2 e suas magias dessas escolas custam –1 PM.
+
+- **Superior.** Você recebe +2 em Carisma. Se uma criatura passar no teste de resistência contra uma magia de encantamento ou ilusão lançada por você, você fica alquebrado até o final da cena.
+
+**Linhagem Rubra**
+
+Seu sangue foi corrompido pela Tormenta.
+
+- **Básica.** Você recebe um poder da Tormenta. Além disso, pode perder outro atributo em vez de Carisma por poderes da Tormenta.
+
+- **Aprimorada.** Escolha uma magia para cada poder da Tormenta que você possui. Essas magias custam –1 PM. Sempre que recebe um novo poder da Tormenta, você pode escolher uma nova magia. Esta herança conta como um poder da Tormenta (exceto para perda de Carisma).
+
+- **Superior.** Você recebe +4 PM para cada poder da Tormenta que tiver. Esta herança conta como um poder da Tormenta (exceto para perda de Carisma).
+
+--- P arcano-de-batalha p.38 PRE=null
+Quando lança uma magia, você soma seu atributo-chave na rolagem de dano.
+
+--- P aumento-de-atributo p.38 PRE=null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+
+--- P caldeirao-do-bruxo p.38 PRE="Bruxo, treinado em Ofício (alquimista)"
+Você pode criar poções, como se tivesse o poder geral Preparar Poção. Se tiver ambos, pode criar poções de até 5º círculo.
+
+--- P conhecimento-magico p.38 PRE=null
+Você aprende duas magias de qualquer círculo que possa lançar. Você pode escolher este poder quantas vezes quiser.
+
+--- P contramagica-aprimorada p.38 PRE="Dissipar Magia"
+Uma vez por rodada, você pode fazer uma contramágica como uma reação (veja a página 173).
+
+--- P envolto-em-misterio p.38 PRE=null
+Sua aparência e postura assombrosas o permitem manipular e assustar pessoas ignorantes ou supersticiosas. O mestre define o que exatamente você pode fazer e quem se encaixa nessa descrição. Como regra geral, você recebe +5 em Enganação e Intimidação contra pessoas não treinadas em Conhecimento ou Misticismo.
+
+--- P escriba-arcano p.38 PRE="Mago, treinado em Ofício (escriba)"
+Você pode aprender magias copiando os textos de pergaminhos e grimórios de outros magos. Aprender uma magia dessa forma exige um dia de trabalho e T$ 250 em matérias-primas por PM necessário para lançar a magia. Assim, aprender uma magia de 3º círculo (6 PM) exige 6 dias de trabalho e o gasto de T$ 1.500.
+
+--- P especialista-em-escola p.38 PRE="Bruxo ou Mago"
+Escolha uma escola de magia. A CD para resistir a suas magias dessa escola aumenta em +2.
+
+--- P familiar p.38 PRE=null
+Você possui um animal de estimação mágico. Veja o quadro para detalhes.
+
+**Familiares Arcanos** (quadro, p. 38)
+
+Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.
+
+- **Borboleta.** A CD dos testes de Vontade para resistir a suas magias aumenta em +1.
+
+- **Cobra.** A CD dos testes de Fortitude para resistir a suas magias aumenta em +1.
+
+- **Coruja.** Quando lança uma magia com alcance de toque, você pode pagar 1 PM para aumentar seu alcance para curto.
+
+- **Corvo.** Quando faz um teste de Misticismo ou Vontade, você pode pagar 1 PM para rolar dois dados e usar o melhor resultado.
+
+- **Falcão.** Você não pode ser surpreendido e nunca fica desprevenido.
+
+- **Gato.** Você recebe visão no escuro e +2 em Furtividade.
+
+- **Lagarto.** A CD dos testes de Reflexos para resistir a suas magias aumenta em +1.
+
+- **Morcego.** Você adquire percepção às cegas em alcance curto.
+
+- **Rato.** Você pode usar seu atributo-chave em Fortitude, no lugar de Constituição.
+
+- **Sapo.** Você soma seu atributo-chave ao seu total de pontos de vida (cumulativo).
+
+--- P fluxo-de-mana p.38 PRE="10º nível de arcanista"
+Você pode manter dois efeitos sustentados ativos simultaneamente com apenas uma ação livre, pagando o custo de cada efeito separadamente.
+
+--- P foco-vital p.38 [M] PRE="Bruxo"
+Se você estiver segurando seu foco e sofrer dano que o levaria a 0 PV ou menos, você fica com 1 PV e o foco perde PV igual ao valor excedente ou até ser destruído (se o foco for destruído, você sofre o dano excedente).
+
+--- P fortalecimento-arcano p.38 PRE="5º nível de arcanista"
+A CD para resistir a suas magias aumenta em +1. Se você puder lançar magias de 4º círculo, em vez disso ela aumenta em +2.
+
+--- P heranca-aprimorada p.38 PRE="Feiticeiro, 6º nível de arcanista"
+Você recebe a herança aprimorada de sua linhagem sobrenatural.
+
+--- P heranca-superior p.38 PRE="Herança Aprimorada, 11º nível de arcanista"
+Você recebe a herança superior de sua linhagem sobrenatural.
+
+--- P magia-pungente p.38 PRE=null
+Quando lança uma magia, você pode pagar 1 PM para aumentar em +2 a CD para resistir a ela.
+
+--- P mestre-em-escola p.38 PRE="Especialista em Escola com a escola escolhida, 8º nível de arcanista"
+Escolha uma escola de magia. O custo para lançar magias dessa escola diminui em –1 PM.
+
+--- P poder-magico p.38 PRE=null
+Você recebe +1 ponto de mana por nível de arcanista. Quando sobe de nível, os PM que recebe por este poder aumentam de acordo. Por exemplo, se escolher este poder no 4º nível, recebe 4 PM. Quando subir para o 5º nível, recebe +1 PM e assim por diante.
+
+--- P raio-arcano p.39 [M] PRE=null
+Você pode gastar uma ação padrão para causar 1d8 pontos de dano de essência num alvo em alcance curto. Esse dano aumenta em +1d8 para cada círculo de magia acima do 1º que você puder lançar. O alvo pode fazer um teste de Reflexos (CD atributo-chave) para reduzir o dano à metade. O raio arcano conta como uma magia para efeitos de habilidades e itens que beneficiem suas magias.
+
+--- P raio-elemental p.39 [M] PRE="Raio Arcano"
+Quando usa Raio Arcano, você pode pagar 1 PM para que ele cause dano de ácido, eletricidade, fogo, frio ou trevas, a sua escolha. Se o alvo falhar no teste de Reflexos, sofre uma condição, de acordo com o tipo de dano (veja a descrição das condições na página 394). Ácido: vulnerável por 1 rodada. Eletricidade: ofuscado por 1 rodada. Fogo: fica em chamas. Frio: lento por 1 rodada. Trevas: não pode curar PV por 1 rodada.
+
+--- P raio-poderoso p.39 [M] PRE="Raio Arcano"
+Os dados de dano do seu Raio Arcano aumentam para d12 e o alcance dele aumenta para médio.
+
+--- P tinta-do-mago p.39 PRE="Mago, treinado em Ofício (escriba)"
+Você pode criar pergaminhos, como se tivesse o poder Escrever Pergaminho. Se tiver ambos, seu custo para criar pergaminhos é reduzido à metade.
+
+--- Q familiares-arcanos -> familiar
+
+########## barbaro p.40 | Força | PV 24/6 PM 3
+
+PV: Um bárbaro começa com 24 pontos de vida + Constituição e ganha 6 PV + Constituição por nível.
+PM: 3 PM por nível.
+PER: Fortitude (Con) e Luta (For), mais 4 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pontaria (Des), Sobrevivência (Sab) e Vontade (Sab).
+PROF: Armas marciais e escudos.
+
+TAB: 1:Fúria +2 | 2:Poder de bárbaro | 3:Instinto selvagem +1, poder de bárbaro | 4:Poder de bárbaro | 5:Poder de bárbaro, redução de dano 2 | 6:Fúria +3, poder de bárbaro | 7:Poder de bárbaro | 8:Poder de bárbaro, redução de dano 4 | 9:Instinto selvagem +2, poder de bárbaro | 10:Poder de bárbaro | 11:Fúria +4, poder de bárbaro, redução de dano 6 | 12:Poder de bárbaro | 13:Poder de bárbaro | 14:Poder de bárbaro, redução de dano 8 | 15:Instinto selvagem +3, poder de bárbaro | 16:Fúria +5, poder de bárbaro | 17:Poder de bárbaro, redução de dano 10 | 18:Poder de bárbaro | 19:Poder de bárbaro | 20:Fúria titânica, poder de bárbaro
+
+DESC (fim): ...equipamento, mas seu anseio pela liberdade. Sua sede de sangue é enorme, mas sua lealdade é maior ainda. Livre de amarras, feroz, digno, honesto e forte, o bárbaro simboliza o passado selvagem e inspirador de Arton.
+
+Bárbaros Famosos. Alenn Toren Greenfeld, Andilla Dente-de-Ferro, Klunc, Galo Louco.
+
+--- H furia p.41
+Você pode gastar 2 PM para invocar uma fúria selvagem. Você recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou lançar magias). A cada cinco níveis, pode gastar +1 PM para aumentar os bônus em +1.
+
+A Fúria termina se, ao fim da rodada, você não tiver atacado nem sido alvo de um efeito (ataque, habilidade, magia...) hostil.
+
+--- H poder-de-barbaro p.41
+No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.
+
+--- H instinto-selvagem p.42
+No 3º nível, você recebe +1 em rolagens de dano, Percepção e Reflexos. A cada seis níveis, esse bônus aumenta em +1.
+
+--- H reducao-de-dano p.42
+A partir do 5º nível, graças a seu vigor e força de vontade, você ignora parte de seus ferimentos. Você recebe redução de dano 2 (todo dano que sofre é reduzido em 2). A cada três níveis, sua RD aumenta em 2, até um máximo de RD 10 no 17º nível.
+
+--- H furia-titanica p.42
+No 20º nível, o bônus que você recebe nos testes de ataque e rolagens de dano quando usa Fúria é dobrado. Por exemplo, se gastar 5 PM, em vez de um bônus de +5, recebe um bônus de +10.
+
+--- P alma-de-bronze p.41 PRE=null
+Quando entra em fúria, você recebe uma quantidade de pontos de vida temporários igual a seu nível + sua Força.
+
+--- P aumento-de-atributo p.41 PRE=null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+
+--- P brado-assustador p.41 PRE="treinado em Intimidação"
+Você pode gastar uma ação de movimento e 1 PM para soltar um berro feroz. Todos os inimigos em alcance curto ficam vulneráveis até o fim da cena. Medo.
+
+--- P critico-brutal p.41 PRE="6º nível de bárbaro"
+Seu multiplicador de crítico com armas corpo a corpo e de arremesso aumenta em +1. Por exemplo, seu multiplicador com um machado de batalha (normalmente x3) será x4.
+
+--- P destruidor p.41 PRE="For 1"
+Quando causa dano com uma arma corpo a corpo de duas mãos, você pode rolar novamente qualquer resultado 1 ou 2 das rolagens de dano da arma.
+
+--- P espirito-inquebravel p.41 PRE="Alma de Bronze"
+Enquanto está em fúria, você não fica inconsciente por estar com 0 PV ou menos (você ainda morre se chegar em um valor negativo igual à metade de seus pontos de vida máximos).
+
+--- P esquiva-sobrenatural p.42 PRE=null
+Seus instintos são tão apurados que você consegue reagir ao perigo antes que seus sentidos o percebam. Você nunca fica surpreendido.
+
+--- P forca-indomavel p.42 PRE=null
+Quando faz um teste de Força ou Atletismo, você pode gastar 1 PM para somar seu nível nele. Você pode usar esta habilidade depois de rolar o dado, mas deve usá-la antes de o mestre dizer se você passou ou não.
+
+--- P frenesi p.42 PRE=null
+Uma vez por rodada, se estiver em fúria e usar a ação agredir para fazer um ataque corpo a corpo ou com uma arma de arremesso, você pode gastar 2 PM para fazer um ataque adicional.
+
+--- P furia-da-savana p.42 PRE=null
+Seu deslocamento aumenta em +3m. Quando usa Fúria, você aplica o bônus em ataque e dano também a armas de arremesso.
+
+--- P furia-raivosa p.42 PRE=null
+Se sua Fúria for terminar por você não ter atacado nem sido alvo de um efeito hostil, você pode pagar 1 PM para continuar em fúria nesta rodada. Se você atacar ou for atacado na rodada seguinte, sua fúria continua normalmente.
+
+--- P golpe-poderoso p.42 PRE=null
+Ao acertar um ataque corpo a corpo ou com uma arma de arremesso, você pode gastar 1 PM para causar um dado extra de dano do mesmo tipo (por exemplo, com um montante, causa +1d6, para um dano total de 3d6; com um machado de guerra, causa +1d12, para um dano total de 2d12).
+
+--- P impeto p.42 PRE=null
+Você pode gastar 1 PM para aumentar seu deslocamento em +6m por uma rodada.
+
+--- P investida-imprudente p.42 PRE=null
+Quando faz uma investida, você pode aumentar sua penalidade na Defesa pela investida para –5 para receber um bônus de +1d12 na rolagem de dano deste ataque.
+
+--- P pele-de-aco p.42 PRE="Pele de Ferro, 8º nível de bárbaro"
+O bônus de Pele de Ferro aumenta para +8.
+
+--- P pele-de-ferro p.42 PRE=null
+Você recebe +4 na Defesa, mas apenas se não estiver usando armadura pesada.
+
+--- P sangue-dos-inimigos p.42 PRE=null
+Enquanto está em fúria, quando faz um acerto crítico ou reduz um inimigo a 0 PV, você recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano, limitado pelo seu nível, até o fim da cena.
+
+--- P supersticao p.42 PRE=null
+Você odeia magia, o que faz com que seja mais resistente a ela. Você recebe resistência a magia +5.
+
+--- P totem-espiritual p.42 [M] PRE="Sab 1, 4º nível de bárbaro"
+Você soma sua Sabedoria no seu total de pontos de mana. Escolha um animal totêmico (veja o quadro ao lado). Você aprende e pode lançar uma magia definida pelo animal escolhido (atributo-chave Sabedoria) e pode lançá-la mesmo em fúria.
+
+**Animais Totêmicos** (quadro, p. 42)
+
+A seguir está uma lista de animais venerados por tribos bárbaras de Arton.
+
+- **Coruja.** A sábia coruja guia seus discípulos. Você pode lançar Orientação.
+
+- **Corvo.** Um seguidor do corvo enxerga além do véu. Você pode lançar Visão Mística.
+
+- **Falcão.** Sempre atento, o falcão permite que você lance Detectar Ameaças.
+
+- **Grifo.** O mais veloz dos animais, o grifo permite que você lance Primor Atlético.
+
+- **Lobo.** O lobo é feroz e letal. Você pode lançar Concentração de Combate.
+
+- **Raposa.** A sagaz raposa nunca está onde se espera. Você pode lançar Imagem Espelhada.
+
+- **Tartaruga.** A tartaruga protege os seus. Você pode lançar Armadura Arcana.
+
+- **Urso.** O vigoroso urso permite que você lance Vitalidade Fantasma e possa usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um druida de seu nível.
+
+--- P vigor-primal p.42 PRE=null
+Você pode gastar uma ação de movimento e uma quantidade de PM limitada por sua Constituição. Para cada PM que gastar, você recupera 1d12 pontos de vida.
+
+--- Q animais-totemicos -> totem-espiritual
+
+########## bardo p.43 | Carisma | PV 12/3 PM 4
+
+PV: Um bardo começa com 12 pontos de vida + Constituição e ganha 3 PV + Con por nível.
+PM: 4 PM por nível.
+PER: Atuação (Car) e Reflexos (Des) mais 6 a sua escolha entre Acrobacia (Des), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intuição (Sab), Investigação (Int), Jogatina (Car), Ladinagem (Des), Luta (For), Misticismo (Int), Nobreza (Int), Percepção (Sab), Pontaria (Des) e Vontade (Sab).
+PROF: Armas marciais.
+
+TAB: 1:Inspiração +1, magias (1º círculo) | 2:Poder de bardo, eclético | 3:Poder de bardo | 4:Poder de bardo | 5:Inspiração +2, poder de bardo | 6:Magias (2º círculo), poder de bardo | 7:Poder de bardo | 8:Poder de bardo | 9:Inspiração +3, poder de bardo | 10:Magias (3º círculo), poder de bardo | 11:Poder de bardo | 12:Poder de bardo | 13:Inspiração +4, poder de bardo | 14:Magias (4º círculo), poder de bardo | 15:Poder de bardo | 16:Poder de bardo | 17:Inspiração +5, poder de bardo | 18:Poder de bardo | 19:Poder de bardo | 20:Artista completo, poder de bardo
+
+DESC (fim): ...apacidade de ajudar os outros fazem com que nunca esteja sozinho na masmorra ou na taverna. E quem acredita que ele é um mero bobo da corte logo pode se ver com um inimigo poderoso que tem contatos em todos os reinos.
+
+Bardos Famosos. Kir’zanaath “Kiki” Odello, Luigi Sortudo, Kadeen, Niele, Senomar.
+
+--- H inspiracao p.44
+Você pode gastar uma ação padrão e 2 PM para inspirar as pessoas com sua arte. Você e todos os seus aliados em alcance curto ganham +1 em testes de perícia até o fim da cena. A cada quatro níveis, pode gastar +2 PM para aumentar o bônus em +1.
+
+--- H magias p.44
+Escolha três escolas de magia. Uma vez feita, essa escolha não pode ser mudada. Você pode lançar magias arcanas de 1º círculo que pertençam a essas escolas. À medida que sobe de nível, pode lançar magias de círculos maiores (2º círculo no 6º nível, 3º círculo no 10º nível e 4º círculo no 14º nível).
+
+Você começa com duas magias de 1º círculo. A cada nível par (2º, 4º etc.), aprende uma magia de qualquer círculo e escola que possa lançar. Você pode lançar essas magias vestindo armaduras leves sem precisar de testes de Misticismo.
+
+Seu atributo-chave para lançar magias é Carisma e você soma seu Carisma no seu total de PM. Veja o Capítulo 4 para as regras de magia.
+
+--- H poder-de-bardo p.44
+No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.
+
+--- H ecletico p.45
+A partir do 2º nível, quando vai fazer um teste de perícia, você pode gastar 1 PM para receber os benefícios de ser treinado nessa perícia para este teste.
+
+--- H artista-completo p.45
+No 20º nível, você pode usar Inspiração como uma ação livre. Enquanto estiver sob efeito de sua Inspiração, suas habilidades de bardo (incluindo magias) têm seu custo em PM reduzido pela metade (após aplicar aprimoramentos e quaisquer outros efeitos que reduzam custo).
+
+--- P arte-magica p.44 PRE=null
+Enquanto você estiver sob efeito de sua Inspiração, a CD para resistir a suas habilidades de bardo aumenta em +2.
+
+--- P aumentar-repertorio p.44 PRE=null
+Você aprende duas magias de qualquer círculo que possa lançar. Elas devem pertencer às escolas que você sabe usar, mas podem ser arcanas ou divinas. Você pode escolher este poder quantas vezes quiser.
+
+--- P aumento-de-atributo p.44 PRE=null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+
+--- P danca-das-laminas p.44 PRE="Esgrima Mágica, 10º nível de bardo"
+Quando você lança uma magia com execução de uma ação padrão, pode gastar 1 PM para fazer um ataque corpo a corpo como uma ação livre.
+
+--- P esgrima-magica p.44 PRE=null
+Sua arte mescla esgrima e magia, transformando dança em golpes. Se estiver sob efeito de Inspiração, você pode substituir testes de Luta por testes de Atuação, mas apenas para ataques com armas corpo a corpo leves ou de uma mão.
+
+--- P estrelato p.44 PRE="6º nível de bardo"
+Suas apresentações o tornaram famoso, fazendo com que você seja reconhecido e bem tratado por aqueles que apreciam a arte. Por outro lado, pode ser difícil passar despercebido, especialmente em grandes cidades. Quando usa Atuação para impressionar uma plateia, o bônus recebido em perícias baseadas em Carisma aumenta para +5.
+
+--- P fascinar-em-massa p.44 PRE="Música: Balada Fascinante"
+Quando usa Música: Balada Fascinante, você pode gastar +2 PM. Se fizer isso, afeta todas as criaturas a sua escolha no alcance da música (você faz um único teste de Atuação, oposto pelo teste de Vontade de cada criatura).
+
+--- P golpe-elemental p.45 [M] PRE="Golpe Mágico"
+Enquanto estiver sob efeito de Inspiração, sempre que você acertar um ataque corpo a corpo, pode gastar 1 PM para causar 1d6 de dano extra de ácido, eletricidade, fogo ou frio, a sua escolha. Para cada quatro níveis que possuir, pode gastar +1 PM para aumentar o dano em +1d6.
+
+--- P golpe-magico p.45 [M] PRE="Esgrima Mágica"
+Enquanto estiver sob efeito de Inspiração, sempre que você acertar um ataque corpo a corpo em um inimigo, recebe 2 PM temporários cumulativos. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. Esses pontos temporários desaparecem no final da cena.
+
+--- P inspiracao-marcial p.45 PRE=null
+Quando você usa Inspiração, você e seus aliados aplicam o bônus recebido em rolagens de dano (além de testes de perícia).
+
+--- P lendas-e-historias p.45 PRE="Int 1"
+Você é um arquivo vivo de relatos, canções e folclore. Além de outros benefícios a critério do mestre, quando faz um teste de Conhecimento, Misticismo, Nobreza ou Religião para informação, identificar criaturas ou identificar itens mágicos, você pode gastar 1 PM para rolá-lo novamente.
+
+--- P manipular p.45 PRE="Música: Balada Fascinante"
+Você pode gastar 1 PM para fazer uma criatura fascinada por você ficar enfeitiçada até o fim da cena (Von CD Car anula). Se a criatura passar, fica imune a este efeito por um dia. Usar esta habilidade não conta como ameaça à criatura fascinada.
+
+--- P manipular-em-massa p.45 PRE="Fascinar em Massa, Manipular, 10º nível de bardo"
+Quando usa Manipular, você pode gastar +2 PM. Se fizer isso, afeta todas as criaturas a sua escolha em alcance curto.
+
+--- P musica-balada-fascinante p.45 PRE=null
+Faça um teste de Atuação oposto pelo teste de Vontade de uma criatura no alcance. Se você passar, ela fica fascinada enquanto você se concentrar (uma ação padrão por rodada). Um alvo hostil ou envolvido em combate recebe +5 no teste de resistência e tem direito a um novo teste sempre que você se concentrar. Se a criatura passar, fica imune a este efeito por um dia.
+
+**Músicas de Bardo** (quadro, p. 45)
+
+Alguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.
+
+- Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 158).
+
+- Ativar uma música gasta uma ação padrão e 1 PM.
+
+- Efeitos de músicas têm alcance curto.
+
+--- P musica-cancao-assustadora p.45 PRE=null
+Faça um teste de Atuação oposto pelo teste de Vontade de cada criatura a sua escolha dentro do alcance (você faz um único teste). Alvos que falhem ficam abalados até o fim da cena. Alvos que passem ficam imunes a este efeito por um dia.
+
+**Músicas de Bardo** (quadro, p. 45)
+
+Alguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.
+
+- Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 158).
+
+- Ativar uma música gasta uma ação padrão e 1 PM.
+
+- Efeitos de músicas têm alcance curto.
+
+--- P musica-melodia-curativa p.45 PRE=null
+Criaturas a sua escolha no alcance recuperam 1d6 PV. Quando usa esta habilidade, você pode gastar mais pontos de mana. Para cada PM extra, aumente a cura em +1d6 PV.
+
+**Músicas de Bardo** (quadro, p. 45)
+
+Alguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.
+
+- Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 158).
+
+- Ativar uma música gasta uma ação padrão e 1 PM.
+
+- Efeitos de músicas têm alcance curto.
+
+--- P melodia-restauradora p.45 PRE="Música: Melodia Curativa"
+Quando você usa Música: Melodia Curativa, pode gastar +2 PM. Se fizer isso, escolha uma das condições a seguir: abalado, alquebrado, apavorado, atordoado, cego, confuso, enfeitiçado, esmorecido, exausto, fatigado, frustrado, pasmo ou surdo. Você remove a condição escolhida das criaturas afetadas pela música.
+
+--- P mestre-dos-sussurros p.45 PRE="Car 1, treinado em Enganação e Investigação"
+Você é dissimulado, atento para rumores e ótimo em espalhar fofocas. Quando faz um teste de Investigação para interrogar ou um teste de Enganação para intriga, você rola dois dados e usa o melhor resultado. Além disso, pode fazer esses testes em ambientes sociais (taverna, festival, corte...) sem custo e em apenas um minuto.
+
+--- P parodia p.45 [M] PRE=null
+Uma vez por rodada, quando vê outra criatura lançando uma magia em alcance médio, você pode pagar 1 PM e fazer um teste de Atuação (CD 15 + custo em PM da magia). Se passar, até o final de seu próximo turno você pode lançar essa magia.
+
+--- P prestidigitacao p.45 PRE="6º nível de bardo"
+Quando faz uma ação padrão, você pode aproveitar seus gestos para lançar uma magia com execução de ação completa ou menor. Faça um teste de Atuação (CD 15 + custo em PM da magia). Se passar, você lança a magia como uma ação livre. Se falhar, a magia não funciona, mas você gasta os PM mesmo assim. Outros personagens só percebem que você lançou uma magia com um teste de Misticismo (CD 20).
+
+--- Q musicas-de-bardo -> musica-balada-fascinante,musica-cancao-assustadora,musica-melodia-curativa
+
+########## bucaneiro p.46 | Destreza | PV 16/4 PM 3
+
+PV: Um bucaneiro começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.
+PM: 3 PM por nível.
+PER: Luta (For) ou Pontaria (Des), Reflexos (Des), mais 4 a sua escolha entre Acrobacia (Des), Atletismo (For), Atuação (Car), Enganação (Car), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Jogatina (Car), Luta (For), Ofício (Int), Percepção (Sab), Pilotagem (Des) e Pontaria (Des).
+PROF: Armas marciais.
+
+TAB: 1:Audácia, insolência | 2:Evasão, poder de bucaneiro | 3:Esquiva sagaz +1, poder de bucaneiro | 4:Poder de bucaneiro | 5:Panache, poder de bucaneiro | 6:Poder de bucaneiro | 7:Esquiva sagaz +2, poder de bucaneiro | 8:Poder de bucaneiro | 9:Poder de bucaneiro | 10:Evasão aprimorada, poder de bucaneiro | 11:Esquiva sagaz +3, poder de bucaneiro | 12:Poder de bucaneiro | 13:Poder de bucaneiro | 14:Poder de bucaneiro | 15:Esquiva sagaz +4, poder de bucaneiro | 16:Poder de bucaneiro | 17:Poder de bucaneiro | 18:Poder de bucaneiro | 19:Esquiva sagaz +5, poder de bucaneiro | 20:Poder de bucaneiro, sorte de Nimb
+
+DESC (fim): ...neiros também não se apegam a regras e leis antiquadas. Nos mares, a única lei obrigatória é a da lealdade. Eles lutam sujo, usam armas proibidas no mundo seco e, durante um naufrágio inevitável, não ficam para afundar com o barco.
+
+Bucaneiros Famosos. Nargom, James K., Izzy Tarante, John-de-Sangue.
+
+--- H audacia p.47
+Quando faz um teste de perícia, você pode gastar 2 PM para somar seu Carisma no teste. Você não pode usar esta habilidade em testes de ataque.
+
+--- H insolencia p.47
+Você soma seu Carisma na Defesa, limitado pelo seu nível. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.
+
+--- H evasao p.47
+A partir do 2º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar. Você ainda sofre dano normal se falhar no teste de Reflexos. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.
+
+--- H poder-de-bucaneiro p.47
+No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.
+
+--- H esquiva-sagaz p.48
+No 3º nível, você recebe +1 na Defesa e em Reflexos. Esse bônus aumenta em +1 a cada quatro níveis. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.
+
+--- H panache p.48
+A partir do 5º nível, sempre que faz um acerto crítico em combate ou reduz um inimigo a 0 PV, você recupera 1 PM.
+
+--- H evasao-aprimorada p.48
+A partir do 10º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar e sofre apenas metade do dano se falhar. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel.
+
+--- H sorte-de-nimb p.48
+No 20º nível, você encara os piores desafios e ri na cara deles — pois sabe que tem a sorte ao seu lado. Quando faz um teste, você pode gastar 5 PM para rolá-lo novamente. Qualquer resultado 11 ou mais na segunda rolagem será considerado um 20 natural.
+
+--- P abusar-dos-fracos p.47 PRE="Flagelo dos Mares"
+Quando ataca uma criatura sob efeito de uma condição de medo, seu dano aumenta em um passo.
+
+--- P amigos-no-porto p.47 PRE="Car 1, 6º nível de bucaneiro"
+Quando chega em uma comunidade portuária, você pode fazer um teste de Carisma (CD 10). Se passar, encontra um amigo para o qual pode pedir um favor ou que pode ajudá-lo como parceiro veterano de um tipo a sua escolha por um dia.
+
+--- P aparar p.47 PRE="Esgrimista"
+Uma vez por rodada, quando é atingido por um ataque, você pode gastar 1 PM para fazer um teste de ataque com bônus igual ao seu nível (além do normal). Se o resultado do seu teste for maior que o do oponente, você evita o ataque. Você só pode usar este poder se estiver usando uma arma corpo a corpo leve ou ágil.
+
+--- P apostador p.47 PRE="treinado em Jogatina"
+Você pode gastar um dia para encontrar e participar de uma mesa de wyrt ou outro jogo de azar. Escolha um valor e faça um teste de Jogatina contra a CD correspondente: T$ 100 (CD 15), T$ 200 (CD 20), T$ 400 (CD 25), T$ 800 (CD 30), T$ 1.600 (CD 35) e assim por diante. Se passar, você ganha o valor escolhido (ou um item ou favor equivalente, a critério do mestre). Se falhar, perde esse mesmo o valor. A critério do mestre, o lugar onde você está pode limitar ou impossibilitar o uso deste poder.
+
+--- P ataque-acrobatico p.47 PRE=null
+Quando se aproxima de um inimigo com um salto ou pirueta (em termos de jogo, usando Atletismo ou Acrobacia para se mover) e o ataca no mesmo turno, você recebe +2 nesse teste de ataque e na rolagem de dano.
+
+--- P aumento-de-atributo p.47 PRE=null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+
+--- P aventureiro-avido p.47 PRE=null
+Uma vez por rodada, você pode gastar 5 PM para realizar uma ação padrão ou de movimento adicional. Se possuir o poder Surto Heroico, em vez disso seu custo diminui em –2 PM.
+
+--- P bravata-audaz p.48 PRE=null
+Você jura fazer uma façanha específica, como roubar o tesouro de Sckhar ou ganhar um beijo do príncipe e da princesa até o fim do baile. Se cumprir a bravata, seus PM aumentam em +2 por nível de bucaneiro até o fim da aventura.
+
+**Bravatas** (quadro, p. 48)
+
+Audazes e imprudentes, bucaneiros têm o costume da bravata — a promessa pública de realizar uma façanha, às vezes atrelada a uma restrição, como “Navegarei até Galrasia com um barco furado!”. Todas as Bravatas compartilham as seguintes regras.
+
+- Uma Bravata deve envolver um desafio real. Em termos de jogo, deve ser uma ação com ND igual ou maior que o nível do bucaneiro.
+
+- Você só pode ter uma Bravata de cada tipo ativa por vez. Caso falhe em uma Bravata ou desista dela, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia.
+
+- Quando você cumpre uma Bravata, recebe um benefício que dura até o fim da aventura. De acordo com o mestre, caso isso aconteça perto do fim da aventura, o benefício pode se estender até a próxima.
+
+--- P bravata-imprudente p.48 PRE=null
+Na primeira rodada de um combate, você pode jurar derrotar seus inimigos com uma restrição a sua escolha, como lutar com uma mão nas costas, de guarda aberta (em termos de jogo, desprevenido), de olhos vendados (cego) etc. Uma restrição só é válida se prejudicá-lo (por exemplo, lutar com uma mão nas costas só vale como restrição se você luta com duas armas). O mestre tem a palavra final sobre a validade de uma restrição. Você sofre a penalidade durante todo o combate, mas, se vencer, recebe +2 nos testes de ataque e na margem de ameaça até o fim da aventura.
+
+**Bravatas** (quadro, p. 48)
+
+Audazes e imprudentes, bucaneiros têm o costume da bravata — a promessa pública de realizar uma façanha, às vezes atrelada a uma restrição, como “Navegarei até Galrasia com um barco furado!”. Todas as Bravatas compartilham as seguintes regras.
+
+- Uma Bravata deve envolver um desafio real. Em termos de jogo, deve ser uma ação com ND igual ou maior que o nível do bucaneiro.
+
+- Você só pode ter uma Bravata de cada tipo ativa por vez. Caso falhe em uma Bravata ou desista dela, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia.
+
+- Quando você cumpre uma Bravata, recebe um benefício que dura até o fim da aventura. De acordo com o mestre, caso isso aconteça perto do fim da aventura, o benefício pode se estender até a próxima.
+
+--- P en-garde p.48 PRE="Esgrimista"
+Você pode gastar uma ação de movimento e 1 PM para assumir postura de luta. Até o fim da cena, se estiver usando uma arma corpo a corpo leve ou ágil, você recebe +2 na margem de ameaça com essas armas e +2 na Defesa.
+
+--- P esgrimista p.48 PRE="Int 1"
+Quando usa uma arma corpo a corpo leve ou ágil, você soma sua Inteligência nas rolagens de dano (limitado pelo seu nível).
+
+--- P flagelo-dos-mares p.48 PRE="treinado em Intimidação"
+Você aprende e pode lançar Amedrontar (atributo-chave Carisma). Esta não é uma habilidade mágica e provém de sua capacidade de incutir medo em seus inimigos.
+
+--- P foliao p.48 PRE="Car 1"
+Você sabe fazer amizades durante festas, de noitadas em tavernas a bailes na corte. Nesses locais, você recebe +2 em testes de perícias de Carisma e a atitude de todas as pessoas em relação a você melhora em uma categoria.
+
+--- P grudar-o-cano p.48 PRE="treinado em Luta, Pistoleiro"
+Quando faz um ataque à distância com uma arma de fogo contra um oponente adjacente, você não sofre a penalidade de –5 no teste de ataque e aumenta seu dano em um passo.
+
+--- P pernas-do-mar p.48 PRE=null
+Você recebe +2 em Acrobacia e Atletismo. Além disso, quando está se equilibrando ou escalando, você não fica desprevenido e seu deslocamento não é reduzido à metade.
+
+--- P pistoleiro p.48 PRE=null
+Você recebe proficiência com armas de fogo e +2 nas rolagens de dano com essas armas.
+
+--- P presenca-paralisante p.48 PRE="Car 1, 4º nível de bucaneiro"
+Você soma seu Carisma em Iniciativa e, se for o primeiro na iniciativa, ganha uma ação padrão extra na primeira rodada.
+
+--- P ripostar p.48 PRE="Aparar, 12º nível de bucaneiro"
+Quando usa a habilidade aparar e evita o ataque, você pode gastar 1 PM. Se fizer isso, pode fazer um ataque corpo a corpo imediato contra o inimigo que o atacou (se ele estiver em alcance).
+
+--- P touche p.48 PRE="Esgrimista, 10º nível de bucaneiro"
+Quando se aproxima de um inimigo e o ataca com uma arma corpo a corpo leve ou ágil no mesmo turno, você pode gastar 2 PM para aumentar seu dano em um passo e receber +5 na margem de ameaça neste ataque.
+
+--- Q bravatas -> bravata-audaz,bravata-imprudente
+
+########## cacador p.49 | Força ou Destreza | PV 16/4 PM 4
+
+PV: Um caçador começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.
+PM: 4 PM por nível.
+PER: Luta (For) ou Pontaria (Des), Sobrevivência (Sab), mais 6 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Cura (Sab), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Investigação (Int), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des).
+PROF: Armas marciais e escudos.
+
+TAB: 1:Marca da presa +1d4, rastreador | 2:Poder de caçador | 3:Explorador, poder de caçador | 4:Poder de caçador | 5:Caminho do explorador, marca da presa +1d8, poder de caçador | 6:Poder de caçador | 7:Explorador, poder de caçador | 8:Poder de caçador | 9:Marca da presa +1d12, poder de caçador | 10:Poder de caçador | 11:Explorador, poder de caçador | 12:Poder de caçador | 13:Marca da presa +2d8, poder de caçador | 14:Poder de caçador | 15:Explorador, poder de caçador | 16:Poder de caçador | 17:Marca da presa +2d10, poder de caçador | 18:Poder de caçador | 19:Explorador, poder de caçador | 20:Mestre caçador, poder de caçador
+
+DESC (fim): ...e caçador gostaria de ver cada canto de Arton, descobrir os segredos dentro de cada floresta, nadar em cada rio ou lago. E, para ele, as paisagens deslumbrantes e o cheiro da mata são grandes tesouros por si só.
+
+Caçadores Famosos. Crânio Negro, Ellisa Thorn, Enver, Fren, Matteo, Maryx Corta-Sangue.
+
+--- H marca-da-presa p.50
+Você pode gastar uma ação de movimento e 1 PM para analisar uma criatura em alcance curto. Até o fim da cena, você recebe +1d4 nas rolagens de dano contra essa criatura. A cada quatro níveis, você pode gastar +1 PM para aumentar o bônus de dano (veja a tabela da classe).
+
+--- H rastreador p.50
+Você recebe +2 em Sobrevivência. Além disso, pode se mover com seu deslocamento normal enquanto rastreia sem sofrer penalidades no teste de Sobrevivência.
+
+--- H poder-de-cacador p.50
+No 2º nível, e a cada nível seguinte, você recebe uma habilidade da lista a seguir.
+
+--- H explorador p.51
+No 3º nível, escolha um tipo de terreno entre aquático, ártico, colina, deserto, floresta, montanha, pântano, planície, subterrâneo ou urbano. A partir do 11º nível, você também pode escolher área de Tormenta. Quando estiver no tipo de terreno escolhido, você soma sua Sabedoria (mínimo +1) na Defesa e nos testes de Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência. A cada quatro níveis, escolha outro tipo de terreno para receber o bônus ou aumente o bônus em um tipo de terreno já escolhido em +2.
+
+--- H caminho-do-explorador p.51
+No 5º nível, você pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento e a CD para rastrear você aumenta em +10. Esta habilidade só funciona em terrenos nos quais você tenha a habilidade Explorador.
+
+--- H mestre-cacador p.51
+No 20º nível, você pode usar a habilidade Marca da Presa como uma ação livre. Além disso, quando usa a habilidade, pode pagar 5 PM para aumentar sua margem de ameaça contra a criatura em +2. Se você reduz uma criatura contra a qual usou Marca da Presa a 0 pontos de vida, recupera 5 PM.
+
+--- P ambidestria p.50 PRE="Des 2"
+Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação agredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno.
+
+--- P armadilha-arataca p.50 PRE=null
+A vítima sofre 2d6 pontos de dano de perfuração e fica agarrada. Uma criatura agarrada pode escapar com uma ação padrão e um teste de Força ou Acrobacia (CD Sab).
+
+**Armadilhas** (quadro, p. 51)
+
+Alguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.
+
+- Preparar uma armadilha gasta uma ação completa e 3 PM.
+
+- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.
+
+- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).
+
+- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.
+
+Você não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.
+
+--- P armadilha-espinhos p.50 PRE=null
+A vítima sofre 6d6 pontos de dano de perfuração. Um teste de Reflexos (CD Sab) reduz o dano à metade.
+
+**Armadilhas** (quadro, p. 51)
+
+Alguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.
+
+- Preparar uma armadilha gasta uma ação completa e 3 PM.
+
+- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.
+
+- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).
+
+- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.
+
+Você não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.
+
+--- P armadilha-laco p.50 PRE=null
+A vítima deve fazer um teste de Reflexos (CD Sab). Se passar, fica caída. Se falhar, fica agarrada. Uma criatura agarrada pode se soltar com uma ação padrão e um teste de Força ou Acrobacia (CD Sab).
+
+**Armadilhas** (quadro, p. 51)
+
+Alguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.
+
+- Preparar uma armadilha gasta uma ação completa e 3 PM.
+
+- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.
+
+- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).
+
+- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.
+
+Você não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.
+
+--- P armadilha-rede p.50 PRE=null
+Todas as criaturas na área ficam enredadas e não podem sair da área. Uma vítima pode se libertar com uma ação padrão e um teste de Força ou Acrobacia (CD 25). Além disso, a área ocupada pela rede é considerada terreno difícil. Nesta armadilha você escolhe quantas criaturas precisam estar na área para ativá-la.
+
+**Armadilhas** (quadro, p. 51)
+
+Alguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.
+
+- Preparar uma armadilha gasta uma ação completa e 3 PM.
+
+- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.
+
+- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).
+
+- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.
+
+Você não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.
+
+--- P armadilheiro p.50 PRE="um poder de armadilha, 5º nível de caçador"
+Você soma sua Sabedoria no dano e na CD de suas armadilhas (cumulativo).
+
+--- P arqueiro p.50 PRE="Sab 1"
+Se estiver usando uma arma de ataque à distância, você soma sua Sabedoria nas rolagens de dano (limitado pelo seu nível).
+
+--- P aumento-de-atributo p.50 PRE=null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+
+--- P bote p.50 PRE="Ambidestria, 6º nível de caçador"
+Se estiver empunhando duas armas e fizer uma investida, você pode pagar 1 PM para fazer um ataque adicional com sua arma secundária.
+
+--- P camuflagem p.50 PRE="6º nível de caçador"
+Você pode gastar 2 PM para se esconder mesmo sem camuflagem ou cobertura disponível.
+
+--- P chuva-de-laminas p.50 PRE="Des 4, Ambidestria, 12º nível de caçador"
+Uma vez por rodada, quando usa Ambidestria, você pode pagar 2 PM para fazer um ataque adicional com sua arma primária.
+
+--- P companheiro-animal p.51 PRE="Car 1, treinado em Adestramento"
+Você recebe um companheiro animal. Veja o quadro na página 62.
+
+**Companheiro Animal** (quadro, p. 62)
+
+Um companheiro animal é um amigo valoroso e fiel. Você decide de qual espécie é seu companheiro. Vocês têm um vínculo mental, sendo capazes de entender um ao outro. Seu companheiro animal obedece a você, mesmo que isso arrisque a vida dele.
+
+Em termos de jogo, seu companheiro animal é um parceiro ajudante, assassino, atirador, combatente, fortão, guardião, perseguidor, ou uma montaria, do nível iniciante. No 7º nível ele muda para veterano e, no 15º nível, para mestre (se tiver mais de um tipo, todos mudam de nível). Se o companheiro animal morrer, você fica atordoado por uma rodada. Você pode invocar um novo companheiro após um dia inteiro de prece e meditação.
+
+A seguir, alguns exemplos de animais (mas você é livre para escolher outros). Veja a página 260 para as regras de parceiros.
+
+- **Ajudante.** Corvo, macaco, raposa, serpente ou outro animal ágil ou esperto.
+
+- **Assassino.** Lince, onça ou outro animal treinado para abater presas.
+
+- **Atirador.** Águia, falcão ou outro animal capaz de mergulhar rapidamente nos alvos de seus ataques à distância.
+
+- **Fortão.** Crocodilo, javali, leão, lobo ou outro animal capaz de lutar ao seu lado.
+
+- **Guardião.** Alce, cão, coruja, tartaruga, urso ou outro animal pesado ou atento.
+
+- **Perseguidor.** Gambá, sabujo ou outro animal farejador.
+
+--- P elo-com-a-natureza p.51 [M] PRE="Sab 1, 3º nível de caçador"
+Você soma sua Sabedoria em seu total de pontos de mana e aprende e pode lançar Caminhos da Natureza (atributo-chave Sabedoria).
+
+--- P emboscar p.51 PRE="treinado em Furtividade"
+Você pode gastar 2 PM para realizar uma ação padrão adicional em seu turno. Você só pode usar este poder na primeira rodada de um combate.
+
+--- P empatia-selvagem p.51 PRE=null
+Você pode se comunicar com animais por meio de linguagem corporal e vocalizações. Você pode usar Adestramento com animais para mudar atitude e persuasão (veja Diplomacia, na página 118).
+
+--- P escaramuca p.51 PRE="Des 2, 6º nível de caçador"
+Quando se move 6m ou mais, você recebe +2 na Defesa e Reflexos e +1d8 nas rolagens de dano de ataques corpo a corpo e à distância em alcance curto até o início de seu próximo turno. Você não pode usar esta habilidade se estiver vestindo armadura pesada.
+
+--- P escaramuca-superior p.51 PRE="Escaramuça, 12º nível de caçador"
+Quando usa Escaramuça, seus bônus aumentam para +5 na Defesa e Reflexos e +1d12 em rolagens de dano.
+
+--- P espreitar p.51 PRE=null
+Quando usa a habilidade Marca da Presa, você recebe um bônus de +1 em testes de perícia contra a criatura marcada. Esse bônus aumenta em +1 para cada PM adicional gasto na habilidade e também dobra com a habilidade Inimigo.
+
+--- P ervas-curativas p.51 PRE=null
+Você pode gastar uma ação completa e uma quantidade de PM a sua escolha (limitado por sua Sabedoria) para aplicar ervas que curam ou desintoxicam em você ou num aliado adjacente. Para cada PM que gastar, cura 2d6 PV ou remove uma condição envenenado afetando o alvo.
+
+--- P impeto p.51 PRE=null
+Você pode gastar 1 PM para aumentar seu deslocamento em +6m por uma rodada.
+
+--- P inimigo-de-criatura p.51 PRE=null
+Escolha um tipo de criatura entre animal, construto, espírito, monstro ou morto-vivo, ou duas raças humanoides (por exemplo, orcs e gnolls, ou elfos e qareen). Quando você usa a habilidade Marca da Presa contra uma criatura do tipo ou da raça escolhida, dobra os dados de bônus no dano. O nome desta habilidade varia de acordo com o tipo de criatura escolhida (Inimigo de Monstros, Inimigo de Mortos-Vivos etc.). Você pode escolher este poder outras vezes para inimigos diferentes.
+
+--- P olho-do-falcao p.51 PRE=null
+Você pode usar a habilidade Marca da Presa em criaturas em alcance longo.
+
+--- P ponto-fraco p.51 PRE=null
+Quando usa a habilidade Marca da Presa, seus ataques contra a criatura marcada recebem +2 na margem de ameaça. Esse bônus dobra com a habilidade Inimigo.
+
+--- Q armadilhas -> armadilha-arataca,armadilha-espinhos,armadilha-laco,armadilha-rede
+
+########## cavaleiro p.52 | Força | PV 20/5 PM 3
+
+PV: Um cavaleiro começa com 20 pontos de vida + Constituição e ganha 5 PV + Constituição por nível.
+PM: 3 PM por nível.
+PER: Fortitude (Con) e Luta (For), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Diplomacia (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Nobreza (Int), Percepção (Sab) e Vontade (Sab).
+PROF: Armas marciais, armaduras pesadas e escudos.
+
+TAB: 1:Baluarte +2, código de honra | 2:Duelo +2, poder de cavaleiro | 3:Poder de cavaleiro | 4:Poder de cavaleiro | 5:Caminho do cavaleiro, baluarte +4, poder de cavaleiro | 6:Poder de cavaleiro | 7:Baluarte (aliados adjacentes), duelo +3, poder de cavaleiro | 8:Poder de cavaleiro | 9:Baluarte +6, poder de cavaleiro | 10:Poder de cavaleiro | 11:Poder de cavaleiro, resoluto | 12:Duelo +4, poder de cavaleiro | 13:Baluarte +8, poder de cavaleiro | 14:Poder de cavaleiro | 15:Baluarte (aliados em alcance curto), poder de cavaleiro | 16:Poder de cavaleiro | 17:Baluarte +10, duelo +5, poder de cavaleiro | 18:Poder de cavaleiro | 19:Poder de cavaleiro | 20:Bravura final, poder de cavaleiro
+
+DESC (fim): ...o, mas qualquer reino possui pelo menos uma ordem obscura ou uma família de cavaleiros. O ímpeto de trajar armadura pesada, empunhar a espada e cavalgar em direção à aventura sempre existirá em toda parte.
+
+Cavaleiros Famosos. Alenn Toren Greenfeld, Bernard Branalon, Brigandine, Orion Drake, Pelvas.
+
+--- H codigo-de-honra p.53
+Cavaleiros distinguem-se de meros combatentes por seguir um código de conduta. Fazem isto para mostrar que estão acima dos mercenários e bandoleiros que infestam os campos de batalha. Você não pode atacar um oponente pelas costas (em termos de jogo, não pode se beneficiar do bônus de flanquear), caído, desprevenido ou incapaz de lutar. Se violar o código, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia. Rebaixar-se ao nível dos covardes e desesperados abala a autoconfiança que eleva o cavaleiro.
+
+--- H baluarte p.53
+Quando sofre um ataque ou faz um teste de resistência, você pode gastar 1 PM para receber +2 na Defesa e nos testes de resistência até o início do seu próximo turno. A cada quatro níveis, pode gastar +1 PM para aumentar o bônus em +2.
+
+A partir do 7º nível, quando usa esta habilidade, você pode gastar 2 PM adicionais para fornecer o mesmo bônus a todos os aliados adjacentes. Por exemplo, pode gastar 4 PM ao todo para receber +4 na Defesa e nos testes de resistência e fornecer este mesmo bônus aos outros. A partir do 15º nível, você pode gastar 5 PM adicionais para fornecer o mesmo bônus a todos os aliados em alcance curto.
+
+--- H duelo p.53
+A partir do 2º nível, você pode gastar 2 PM para escolher um oponente em alcance curto e receber +2 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se atacar outro oponente, o bônus termina. A cada cinco níveis, você pode gastar +1 PM para aumentar o bônus em +1.
+
+--- H poder-de-cavaleiro p.53
+No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.
+
+--- H caminho-do-cavaleiro p.55
+No 5º nível, escolha entre Bastião ou Montaria.
+
+- **Bastião.** Se estiver usando armadura pesada, você recebe redução de dano 5 (cumulativa com a RD fornecida por Especialização em Armadura).
+
+- **Montaria.** Você recebe um cavalo de guerra com o qual possui +5 em testes de Adestramento e Cavalgar. Ele fornece os benefícios de um parceiro veterano de seu tipo. No 11º nível, passa a fornecer os benefícios de um parceiro mestre. De acordo com o mestre, você pode receber outro tipo de montaria. Veja a lista de montarias na página 261. Caso a montaria morra, você pode comprar outra pelo preço normal e treiná-la para receber os benefícios desta habilidade com uma semana de trabalho.
+
+--- H resoluto p.55
+A partir do 11º nível, você pode gastar 1 PM para refazer um teste de resistência contra uma condição (como abalado, paralisado etc.) que o esteja afetando. O segundo teste recebe um bônus de +5 e, se você passar, cancela o efeito. Você só pode usar esta habilidade uma vez por efeito.
+
+--- H bravura-final p.55
+No 20º nível, sua virtude vence a morte. Se for reduzido a 0 ou menos PV, pode gastar 3 PM para continuar consciente e de pé. Esta habilidade tem duração sustentada. Quando se encerra, você sofre os efeitos de seus PV atuais, podendo cair inconsciente ou mesmo morrer.
+
+--- P armadura-da-honra p.53 PRE=null
+No início de cada cena, você recebe uma quantidade de pontos de vida temporários igual a seu nível + seu Carisma. Os PV temporários duram até o final da cena.
+
+--- P aumento-de-atributo p.54 PRE=null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+
+--- P autoridade-feudal p.54 PRE="6º nível de cavaleiro"
+Você pode gastar uma hora e 2 PM para conclamar o povo a ajudá-lo (qualquer pessoa sem um título de nobreza ou uma posição numa igreja reconhecida pelo seu reino). Em termos de jogo, essas pessoas contam como um parceiro iniciante de um tipo a sua escolha (aprovado pelo mestre) que lhe acompanha até o fim da aventura. Esta habilidade só pode ser usada em locais onde sua posição carregue alguma influência (a critério do mestre).
+
+--- P desprezar-os-covardes p.54 PRE=null
+Você recebe redução de dano 5 se estiver caído, desprevenido ou flanqueado.
+
+--- P escudeiro p.54 PRE=null
+Você recebe os serviços de um escudeiro, um parceiro especial que cuida de seu equipamento. Suas armas fornecem +1 em rolagens de dano e sua armadura concede +1 na Defesa. Além disso, você pode pagar 1 PM para receber ajuda do escudeiro em combate. Você recebe uma ação de movimento que pode usar para se levantar, sacar um item ou trazer sua montaria. O escudeiro não conta em seu limite de parceiros. Caso ele morra, você pode treinar outro com um mês de trabalho.
+
+--- P especializacao-em-armadura p.54 PRE="12º nível de cavaleiro"
+Se estiver usando armadura pesada, você recebe redução de dano 5 (cumulativa com a RD fornecida por Bastião).
+
+--- P estandarte p.54 PRE="Título, 14º nível de cavaleiro"
+Sua flâmula torna-se um símbolo de inspiração. No início de cada cena, você e todos os aliados que possam ver seu estandarte recebem um número de PM temporários igual ao seu Carisma (mínimo 1). Esses pontos temporários desaparecem no final da cena.
+
+--- P etiqueta p.54 PRE=null
+Você recebe +2 em Diplomacia e Nobreza e quando faz um teste dessas perícias pode gastar 1 PM para rolá-lo novamente.
+
+--- P investida-destruidora p.54 PRE=null
+Quando faz a ação investida, você pode gastar 2 PM. Se fizer isso, causa +2d8 pontos de dano. Você deve usar esta habilidade antes de rolar o ataque.
+
+--- P montaria-corajosa p.54 PRE="Montaria"
+Sua montaria concede +1d6 em rolagens de dano corpo a corpo (cumulativo com qualquer bônus que ela já forneça como parceiro).
+
+--- P pajem p.54 PRE=null
+Você recebe os serviços de um pajem, um parceiro que o auxilia em pequenos afazeres. Você recebe +2 em Diplomacia, por estar sempre aprumado, e sua condição de descanso é uma categoria acima do padrão pela situação (veja a página 106). O pajem pode executar pequenas tarefas, como entregar mensagens e comprar itens, e não conta em seu limite de parceiros. Caso ele morra, você pode treinar outro com uma semana de trabalho.
+
+--- P postura-de-combate-ariete-implacavel p.54 PRE=null
+Ao assumir esta postura, você aumenta o bônus de ataque em investidas em +2. Para cada 2 PM adicionais que gastar quando assumir a postura, aumenta o bônus de ataque em +1. Além disso, se fizer uma investida contra um construto ou objeto, causa +2d8 de dano. Você precisa se deslocar todos os turnos para manter esta postura ativa.
+
+**Posturas de Combate** (quadro, p. 54)
+
+Alguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.
+
+- Assumir uma postura gasta uma ação de movimento e 2 PM.
+
+- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.
+
+- Você só pode manter uma postura por vez.
+
+--- P postura-de-combate-castigo-de-ferro p.54 PRE=null
+Sempre que um aliado adjacente sofrer um ataque corpo a corpo, você pode gastar 1 PM para fazer um ataque na criatura que o atacou.
+
+**Posturas de Combate** (quadro, p. 54)
+
+Alguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.
+
+- Assumir uma postura gasta uma ação de movimento e 2 PM.
+
+- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.
+
+- Você só pode manter uma postura por vez.
+
+--- P postura-de-combate-foco-de-batalha p.54 PRE=null
+Sempre que um inimigo atacá-lo, você recebe 1 PM temporário (cumulativos). Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. Esses pontos temporários desaparecem no final da cena.
+
+**Posturas de Combate** (quadro, p. 54)
+
+Alguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.
+
+- Assumir uma postura gasta uma ação de movimento e 2 PM.
+
+- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.
+
+- Você só pode manter uma postura por vez.
+
+--- P postura-de-combate-muralha-intransponivel p.54 PRE=null
+Para assumir esta postura você precisa estar empunhando um escudo. Você recebe +1 na Defesa e em Reflexos. Além disso, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, não sofre nenhum dano se passar. Para cada 2 PM adicionais que gastar quando assumir a postura, aumente esse bônus em +1. Por fim, enquanto mantiver esta postura, seu deslocamento é reduzido para 3m.
+
+**Posturas de Combate** (quadro, p. 54)
+
+Alguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.
+
+- Assumir uma postura gasta uma ação de movimento e 2 PM.
+
+- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.
+
+- Você só pode manter uma postura por vez.
+
+--- P postura-de-combate-provocacao-petulante p.54 PRE=null
+Enquanto esta postura estiver ativa, todos os inimigos que iniciarem seus turnos em alcance curto devem fazer um teste de Vontade (CD Car). Se falharem, qualquer ação hostil que realizarem deve ter você como alvo (mas suas outras ações não têm esta restrição). Ações hostis incluem ataques e outras ações que causem dano e/ou condições negativas. Mental.
+
+**Posturas de Combate** (quadro, p. 54)
+
+Alguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.
+
+- Assumir uma postura gasta uma ação de movimento e 2 PM.
+
+- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.
+
+- Você só pode manter uma postura por vez.
+
+--- P postura-de-combate-torre-inabalavel p.55 PRE=null
+Você assume uma postura defensiva que o torna imune a qualquer tentativa de tirá-lo do lugar, de forma mundana ou mágica. Enquanto mantiver a postura, você não pode se deslocar, mas soma sua Constituição na Defesa e pode substituir testes de Reflexos e Vontade por testes de Fortitude.
+
+**Posturas de Combate** (quadro, p. 54)
+
+Alguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.
+
+- Assumir uma postura gasta uma ação de movimento e 2 PM.
+
+- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.
+
+- Você só pode manter uma postura por vez.
+
+--- P solidez p.55 PRE=null
+Se estiver usando um escudo, você soma o bônus na Defesa recebido pelo escudo em testes de resistência.
+
+--- P titulo p.55 PRE="Autoridade Feudal, 10º nível de cavaleiro, ter conquistado terras ou realizado um serviço para um nobre que possa se tornar seu suserano"
+Você adquire um título de nobreza. Converse com o mestre para definir os benefícios exatos de seu título. Como regra geral, no início de cada aventura você recebe 20 TO por nível de cavaleiro (rendimentos dos impostos) ou a ajuda de um parceiro veterano (um membro de sua corte).
+
+--- P torre-armada p.55 PRE=null
+Quando um inimigo erra um ataque contra você, você pode gastar 1 PM. Se fizer isso, recebe +5 em rolagens de dano contra esse inimigo até o fim de seu próximo turno.
+
+--- Q posturas-de-combate -> postura-de-combate-ariete-implacavel,postura-de-combate-castigo-de-ferro,postura-de-combate-foco-de-batalha,postura-de-combate-muralha-intransponivel,postura-de-combate-provocacao-petulante,postura-de-combate-torre-inabalavel
+
+--- Q as-ordens-de-cavalaria-de-arton -> 
+
+########## clerigo p.56 | Sabedoria | PV 16/4 PM 5
+
+PV: Um clérigo começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.
+PM: 5 PM por nível.
+PER: Religião (Sab) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).
+PROF: Armaduras pesadas e escudos.
+
+TAB: 1:Devoto fiel, magias (1º círculo) | 2:Poder de clérigo | 3:Poder de clérigo | 4:Poder de clérigo | 5:Magias (2º círculo), poder de clérigo | 6:Poder de clérigo | 7:Poder de clérigo | 8:Poder de clérigo | 9:Magias (3º círculo), poder de clérigo | 10:Poder de clérigo | 11:Poder de clérigo | 12:Poder de clérigo | 13:Magias (4º círculo), poder de clérigo | 14:Poder de clérigo | 15:Poder de clérigo | 16:Poder de clérigo | 17:Magias (5º círculo), poder de clérigo | 18:Poder de clérigo | 19:Poder de clérigo | 20:Mão da divindade, poder de clérigo
+
+DESC (fim): ...a ou tranquila. Sempre há fiéis a proteger, inimigos da fé e hereges a serem combatidos. E mesmo as missões mais mundanas e banais podem esconder algum desígnio no infinito plano das divindades.
+
+Clérigos Famosos. Artorius, Aurora, Gwen, Khorr’benn An-ug’atz, Mestre Arsenal, Nichaela, Vanessa Drake.
+
+--- H devoto-fiel p.57
+Você se torna devoto de um deus maior. Veja as regras de devotos na página 96. Ao contrário de devotos normais, você recebe dois poderes concedidos por se tornar devoto, em vez de apenas um.
+
+Como alternativa, você pode cultuar o Panteão como um todo. Não recebe nenhum Poder Concedido, mas sua única obrigação e restrição é não usar armas cortantes ou perfurantes (porque derramam sangue, algo que clérigos do Panteão consideram proibido). Sua arma preferida é a maça e você pode canalizar energia positiva ou negativa a sua escolha (uma vez feita, essa escolha não pode ser mudada). Cultuar o Panteão conta como sua devoção.
+
+--- H magias p.57
+Você pode lançar magias divinas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).
+
+Você começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar.
+
+Seu atributo-chave para lançar magias é Sabedoria e você soma sua Sabedoria no seu total de PM. Veja o Capítulo 4 para as regras de magia.
+
+--- H poder-de-clerigo p.57
+No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.
+
+--- H mao-da-divindade p.58 [M]
+No 20º nível, você pode gastar uma ação completa e 15 PM para canalizar energia divina. Ao fazer isso, você lança três magias divinas quaisquer (de qualquer círculo, incluindo magias que você não conhece), como uma ação livre e sem gastar PM (mas ainda precisa pagar outros custos). Você pode aplicar aprimoramentos, mas precisa pagar por eles. Após usar esta habilidade, você fica atordoado por 1d4 rodadas (mesmo se for imune a esta condição). Corpos mortais não foram feitos para lidar com tanto poder.
+
+--- P abencoar-arma p.57 [M] PRE=null
+Você se torna proficiente na arma preferida de sua divindade. Se estiver empunhando essa arma, pode gastar uma ação de movimento e 3 PM para infundi-la com poder divino. Até o final da cena, a arma é considerada mágica e emite luz dourada ou púrpura (como uma tocha). Além disso, o dano da arma aumenta em um passo e você pode usar sua Sabedoria em testes de ataque e rolagens de dano com ela, em vez do atributo padrão (não cumulativo com efeitos que somam este atributo).
+
+--- P aumento-de-atributo p.57 PRE=null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+
+--- P autoridade-eclesiastica p.57 PRE="5º nível de clérigo, devoto de um deus maior"
+Você possui uma posição formal em uma igreja reconhecida pelos outros membros de sua fé. Os efeitos deste poder variam de acordo com a igreja e o deus — clérigos de Khalmyr, por exemplo, possuem autoridade como juízes no Reinado — e ficam a cargo do mestre. Como regra geral, você recebe +5 em testes de Diplomacia ou Intimidação ao lidar com devotos de sua divindade e paga metade do preço de itens alquímicos, poções e serviços em templos de sua divindade.
+
+--- P canalizar-energia-positiva-negativa p.57 [M] PRE=null
+Você pode gastar uma ação padrão e PM para liberar uma onda de luz (se sua divindade canaliza energia positiva) ou trevas (se canaliza energia negativa) que afeta criaturas a sua escolha em alcance curto. Para cada PM que gastar, luz cura 1d6 PV em criaturas vivas e causa 1d6 pontos de dano de luz em mortos-vivos (Vontade CD Sab reduz o dano à metade). Trevas tem o efeito inverso — causa dano de trevas a criaturas vivas e cura mortos-vivos.
+
+--- P canalizar-amplo p.58 PRE="Canalizar Energia Positiva ou Negativa"
+Quando você usa a habilidade Canalizar Energia, pode gastar +2 PM para aumentar o alcance dela para médio.
+
+--- P comunhao-vital p.58 [M] PRE=null
+Quando lança uma magia que cure uma criatura, você pode pagar +2 PM para que outra criatura em alcance curto (incluindo você mesmo) recupere uma quantidade de pontos de vida igual à metade dos PV da cura original.
+
+--- P conhecimento-magico p.58 PRE=null
+Você aprende duas magias de qualquer círculo que possa lançar. Você pode escolher este poder quantas vezes quiser.
+
+--- P expulsar-comandar-mortos-vivos p.58 [M] PRE="Canalizar Energia Positiva ou Negativa"
+Você pode gastar uma ação padrão e 3 PM para expulsar (se sua divindade canaliza energia positiva) ou comandar (se canaliza energia negativa) todos os mortos-vivos em alcance curto. Mortos-vivos expulsos ficam apavorados por 1d6 rodadas. Mortos-vivos comandados não inteligentes (Int –4 ou menor) ficam sob suas ordens por um dia (até um limite de ND somados igual a seu nível +3; dar uma ordem a todos eles é uma ação de movimento) e mortos-vivos comandados inteligentes ficam fascinados por uma rodada. Mortos-vivos têm direito a um teste de Vontade (CD Sab) para evitar qualquer destes efeitos.
+
+--- P liturgia-magica p.58 PRE=null
+Você pode gastar uma ação de movimento para executar uma breve liturgia de sua fé. Se fizer isso, a CD para resistir à sua próxima habilidade de clérigo (desde que usada até o final de seu próximo turno) aumenta em +2.
+
+--- P magia-sagrada-profana p.58 PRE=null
+Quando lança uma magia divina que causa dano, você pode gastar +1 PM. Se fizer isso, muda o tipo de dano da magia para luz (se sua divindade canaliza energia positiva) ou trevas (se canaliza energia negativa).
+
+--- P mestre-celebrante p.58 PRE="qualquer poder de Missa, 12º nível de clérigo"
+O número de pessoas que você afeta com uma missa aumenta em dez vezes e os benefícios que elas recebem dobram.
+
+--- P missa-bencao-da-vida p.58 PRE=null
+Os participantes recebem pontos de vida temporários em um valor igual ao seu nível + sua Sabedoria.
+
+**Missas** (quadro, p. 58)
+
+Alguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.
+
+- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.
+
+- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.
+
+- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.
+
+--- P missa-chamado-as-armas p.58 PRE=null
+Os participantes recebem +1 em testes de ataque e rolagens de dano.
+
+**Missas** (quadro, p. 58)
+
+Alguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.
+
+- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.
+
+- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.
+
+- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.
+
+--- P missa-elevacao-do-espirito p.58 PRE=null
+Os participantes recebem pontos de mana temporários em um valor igual a sua Sabedoria.
+
+**Missas** (quadro, p. 58)
+
+Alguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.
+
+- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.
+
+- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.
+
+- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.
+
+--- P missa-escudo-divino p.58 PRE=null
+Os participantes recebem +1 na Defesa e testes de resistência.
+
+**Missas** (quadro, p. 58)
+
+Alguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.
+
+- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.
+
+- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.
+
+- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.
+
+--- P missa-superar-as-limitacoes p.58 PRE=null
+Cada participante recebe +1d6 num único teste a sua escolha e pode usá-lo mesmo após rolar o dado.
+
+**Missas** (quadro, p. 58)
+
+Alguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.
+
+- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.
+
+- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.
+
+- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.
+
+--- P prece-de-combate p.58 PRE=null
+Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si mesmo, você pode gastar +2 PM para lançá-la como uma ação de movimento.
+
+--- P simbolo-sagrado-energizado p.58 [M] PRE=null
+Você pode gastar uma ação de movimento e 1 PM para fazer uma prece e energizar seu símbolo sagrado até o fim da cena. Um símbolo sagrado energizado emite uma luz dourada ou prateada (se sua divindade canaliza energia positiva) ou púrpura ou avermelhada (se canaliza energia negativa) que ilumina como uma tocha. Enquanto você estiver empunhando um símbolo sagrado energizado, o custo em PM para lançar suas magias divinas diminui em 1.
+
+--- Q missas -> missa-bencao-da-vida,missa-chamado-as-armas,missa-elevacao-do-espirito,missa-escudo-divino,missa-superar-as-limitacoes
+
+########## druida p.60 | Sabedoria | PV 16/4 PM 4
+
+PV: Um druida começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.
+PM: 4 PM por nível.
+PER: Sobrevivência (Sab) e Vontade (Sab), mais 4 a sua escolha entre Adestramento (Car) Atletismo (For), Cavalgar (Des), Conhecimento (Int), Cura (Sab), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Ofício (Int), Percepção (Sab) e Religião (Sab).
+PROF: Escudos.
+
+TAB: 1:Devoto fiel, empatia selvagem, magias (1º círculo) | 2:Caminho dos ermos, poder de druida | 3:Poder de druida | 4:Poder de druida | 5:Poder de druida | 6:Magias (2º círculo), poder de druida | 7:Poder de druida | 8:Poder de druida | 9:Poder de druida | 10:Magias (3º círculo), poder de druida | 11:Poder de druida | 12:Poder de druida | 13:Poder de druida | 14:Magias (4º círculo), poder de druida | 15:Poder de druida | 16:Poder de druida | 17:Poder de druida | 18:Poder de druida | 19:Poder de druida | 20:Força da natureza, poder de druida
+
+DESC (fim): ...res numa terra que pertence aos animais e às plantas.
+
+Druidas sabem que a civilização é transitória. Antigamente não havia construções e um dia não haverá mais uma vez. O mundo é selvagem e criaturas inteligentes são meros hóspedes temporários.
+
+Druidas Famosos. Lisandra, Oihana, Shantall, Trebane.
+
+--- H devoto-fiel p.61
+Você se torna devoto de um deus disponível para druidas (Allihanna, Megalokk ou Oceano). Veja as regras de devotos na página 96. Ao contrário de devotos normais, você recebe dois poderes concedidos por se tornar devoto, em vez de apenas um.
+
+--- H empatia-selvagem p.61
+Você pode se comunicar com animais por meio de linguagem corporal e vocalizações. Você pode usar Adestramento com animais para mudar atitude e persuasão (veja a página 118).
+
+--- H magias p.61
+Escolha três escolas de magia. Uma vez feita, essa escolha não pode ser mudada. Você pode lançar magias divinas de 1º círculo que pertençam a essas escolas. À medida que sobe de nível, pode lançar magias de círculos maiores (2º círculo no 6º nível, 3º círculo no 10º nível e 4º círculo no 14º nível).
+
+Você começa com duas magias de 1º círculo. A cada nível par (2º, 4º etc.), aprende uma magia de qualquer círculo e escola que possa lançar.
+
+Seu atributo-chave para lançar magias é Sabedoria e você soma sua Sabedoria no seu total de PM. Veja o Capítulo 4 para as regras de magia.
+
+--- H poder-de-druida p.61
+No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.
+
+--- H caminho-dos-ermos p.63
+No 2º nível, você pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento e a CD para rastreá-lo aumenta em +10. Esta habilidade só funciona em terrenos naturais.
+
+--- H forca-da-natureza p.63
+No 20º nível, você diminui o custo de todas as suas magias em –2 PM e aumenta a CD delas em +2. Os bônus dobram (–4 PM e +4 na CD) se você estiver em terrenos naturais.
+
+--- P aspecto-do-inverno p.61 PRE=null
+Você aprende e pode lançar uma magia de convocação ou evocação, arcana ou divina, de qualquer círculo que possa lançar. Além disso, recebe redução de frio 5 e suas magias que causam dano de frio causam +1 ponto de dano por dado.
+
+--- P aspecto-do-outono p.61 PRE=null
+Você aprende e pode lançar uma magia de necromancia, arcana ou divina, de qualquer círculo que possa lançar. Além disso, pode gastar 1 PM para impor uma penalidade de –2 nos testes de resistência de todos os inimigos em alcance curto até o início do seu próximo turno.
+
+--- P aspecto-da-primavera p.61 PRE=null
+Você aprende e pode lançar uma magia de encantamento ou ilusão, arcana ou divina, de qualquer círculo que possa lançar. Além disso, escolha uma quantidade de magias igual ao seu Carisma (mínimo 1). O custo dessas magias é reduzido em −1 PM.
+
+--- P aspecto-do-verao p.61 [M] PRE=null
+Você aprende e pode lançar uma magia de transmutação, arcana ou divina, de qualquer círculo que possa lançar. Além disso, pode gastar 1 PM para cobrir uma de suas armas com chamas até o fim da cena. A arma causa +1d6 pontos de dano de fogo. Sempre que você acertar um ataque com ela em combate, recebe 1 PM temporário. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível e eles desaparecem no fim da cena.
+
+--- P aumento-de-atributo p.61 PRE=null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+
+--- P companheiro-animal p.61 PRE="Car 1, treinado em Adestramento"
+Você recebe um companheiro animal. Veja o quadro para detalhes. Você pode escolher este poder quantas vezes quiser, mas deve escolher companheiros diferentes e ainda está sujeito ao limite de parceiros que pode ter (veja a página 260).
+
+**Companheiro Animal** (quadro, p. 62)
+
+Um companheiro animal é um amigo valoroso e fiel. Você decide de qual espécie é seu companheiro. Vocês têm um vínculo mental, sendo capazes de entender um ao outro. Seu companheiro animal obedece a você, mesmo que isso arrisque a vida dele.
+
+Em termos de jogo, seu companheiro animal é um parceiro ajudante, assassino, atirador, combatente, fortão, guardião, perseguidor, ou uma montaria, do nível iniciante. No 7º nível ele muda para veterano e, no 15º nível, para mestre (se tiver mais de um tipo, todos mudam de nível). Se o companheiro animal morrer, você fica atordoado por uma rodada. Você pode invocar um novo companheiro após um dia inteiro de prece e meditação.
+
+A seguir, alguns exemplos de animais (mas você é livre para escolher outros). Veja a página 260 para as regras de parceiros.
+
+- **Ajudante.** Corvo, macaco, raposa, serpente ou outro animal ágil ou esperto.
+
+- **Assassino.** Lince, onça ou outro animal treinado para abater presas.
+
+- **Atirador.** Águia, falcão ou outro animal capaz de mergulhar rapidamente nos alvos de seus ataques à distância.
+
+- **Fortão.** Crocodilo, javali, leão, lobo ou outro animal capaz de lutar ao seu lado.
+
+- **Guardião.** Alce, cão, coruja, tartaruga, urso ou outro animal pesado ou atento.
+
+- **Perseguidor.** Gambá, sabujo ou outro animal farejador.
+
+--- P companheiro-animal-aprimorado p.62 PRE="Companheiro Animal, 6º nível de druida"
+Escolha um de seus companheiros animais. Ele recebe um segundo tipo, ganhando os bônus de seu nível. Por exemplo, se você tiver um companheiro guardião veterano, pode adicionar o tipo fortão a ele, tornando-o um guardião fortão veterano que concede +3 na Defesa e +1d12 em uma rolagem de dano corpo a corpo.
+
+--- P companheiro-animal-lendario p.62 PRE="Companheiro Animal, 18º nível de druida"
+Escolha um de seus companheiros animais. Esse animal passa a dobrar os bônus concedidos de seu tipo original.
+
+--- P companheiro-animal-magico p.62 PRE="Companheiro Animal, 8º nível de druida"
+Escolha um de seus companheiros animais. Ele recebe um segundo tipo diferente, entre adepto, destruidor, magivocador ou médico, ganhando os bônus de seu nível.
+
+--- P coracao-da-selva p.62 PRE=null
+A CD para resistir a seus efeitos de veneno aumenta em +2 e estes efeitos causam +1 de perda de vida por dado.
+
+--- P espirito-dos-equinocios p.62 [M] PRE="Aspecto da Primavera, Aspecto do Outono, 10º nível de druida"
+Você pode gastar 4 PM para ficar em equilíbrio com o mundo. Até o final da cena, quando rola um dado, pode rolar novamente qualquer resultado 1.
+
+--- P espirito-dos-solsticios p.62 PRE="Aspecto do Inverno, Aspecto do Verão, 10º nível de druida"
+Você transita entre os extremos do mundo natural. Quando lança uma magia, pode gastar +4 PM para maximizar os efeitos numéricos variáveis dela. Por exemplo, uma magia Curar Ferimentos aprimorada para curar 5d8+5 PV irá curar automaticamente 45 PV, sem a necessidade de rolar dados. Uma magia sem efeitos variáveis não pode ser afetada por este poder.
+
+--- P forca-dos-penhascos p.62 PRE="4º nível de druida"
+Você recebe +2 em Fortitude. Quando sofre dano enquanto em contato com o solo ou uma superfície de pedra, pode gastar uma quantidade de PM limitada por sua Sabedoria. Para cada PM gasto, reduz esse dano em 10.
+
+--- P forma-primal p.62 PRE="18º nível de druida"
+Quando usa Forma Selvagem, você pode se transformar em uma fera primal. Você recebe os benefícios de dois tipos de animais (bônus iguais não se acumulam; use o que você quiser de cada tipo).
+
+--- P forma-selvagem p.62 [M] PRE=null
+Você pode se transformar em animais (veja a seguir).
+
+**Forma Selvagem** (quadro, p. 63)
+
+Você pode gastar uma ação completa e 3 PM para adquirir a forma de uma criatura selvagem. Em termos de jogo, quando usa esta habilidade você adquire as características de uma das formas abaixo. Se ganhar uma arma natural, escolha seu tipo de dano entre corte, impacto e perfuração. Características não mencionadas não mudam.
+
+Na forma selvagem você não pode falar, empunhar itens ou lançar magias. Seu equipamento desaparece (mas você mantém os benefícios de quaisquer itens vestidos), ressurgindo quando você volta ao normal. Outras criaturas podem fazer um teste de Percepção oposto pelo seu teste de Enganação para perceber que você não é um animal comum (você recebe +10 neste teste). Cada transformação dura pelo tempo que você quiser, mas você reverte à forma normal se ficar inconsciente ou morrer.
+
+**Forma Ágil**
+
+Você recebe Destreza +2 e duas armas naturais (dano 1d6 cada, crítico 19). Quando usa a ação agredir, pode atacar com ambas, mas sofre –2 em todos os testes de ataque até o seu próximo turno.
+
+- **Aprimorada.** Você recebe Destreza +4, deslocamento +3m e duas armas naturais (como acima, mas com dano 1d8). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).
+
+- **Superior.** Você recebe Destreza +6, deslocamento +6m e duas armas naturais (como acima, mas com dano 1d10). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).
+
+**Forma Feroz**
+
+Você recebe Força +3, +2 na Defesa e uma arma natural que causa 1d8 pontos de dano.
+
+- **Aprimorada.** Você recebe Força +5, +4 na Defesa e uma arma natural (dano 2d6). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).
+
+- **Superior.** Você recebe Força +10, +6 na Defesa e uma arma natural (dano 4d6). Seu tamanho muda para Enorme (–5 em Furtividade, +5 em testes de manobra).
+
+**Forma Resistente**
+
+Você recebe +5 na Defesa, redução de dano 5 e uma arma natural que causa 1d6 pontos de dano.
+
+- **Aprimorada.** Você recebe Força +3, +8 na Defesa, redução de dano 8 e uma arma natural (dano 1d8). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).
+
+- **Superior.** Você recebe Força +5, +10 na Defesa, redução de dano 10 e uma arma natural (dano 2d6). Seu tamanho muda para Enorme (–5 em Furtividade, +5 em testes de manobra).
+
+**Forma Sorrateira**
+
+Você recebe Destreza +2 e uma arma natural (dano 1d4). Seu tamanho muda para Pequeno (+2 em Furtividade, –2 em testes de manobra).
+
+- **Aprimorada.** Você recebe Destreza +4. Seu tamanho muda para Minúsculo (+5 em Furtividade, –5 em testes de manobra).
+
+- **Superior.** Você recebe Destreza +6 e deslocamento de voo 18m. Seu tamanho muda para Minúsculo (+5 em Furtividade, –5 em testes de manobra).
+
+**Forma Veloz**
+
+Você recebe Destreza +2, uma arma natural que causa 1d6 pontos de dano e um dos benefícios a seguir: deslocamento 15m, deslocamento de escalada 9m ou deslocamento de natação 9m.
+
+- **Aprimorada.** Você recebe Destreza +4, uma arma natural (dano 1d6) e um dos seguintes: deslocamento 18m, deslocamento de escalada 12m ou deslocamento de natação 12m.
+
+- **Superior.** Você recebe Destreza +6, uma arma natural (dano 1d6) e um dos seguintes: deslocamento de natação 18m ou deslocamento de voo 24m.
+
+--- P forma-selvagem-aprimorada p.62 [M] PRE="Forma Selvagem, 6º nível de druida"
+Quando usa Forma Selvagem, você pode gastar 6 PM ao todo para assumir uma forma aprimorada.
+
+--- P forma-selvagem-superior p.62 [M] PRE="Forma Selvagem Aprimorada, 12º nível de druida"
+Quando usa Forma Selvagem, você pode gastar 10 PM ao todo para assumir uma forma superior.
+
+--- P liberdade-da-pradaria p.62 PRE=null
+Você recebe +2 em Reflexos. Se estiver ao ar livre, sempre que lança uma magia, pode gastar 1 PM para aumentar o alcance dela em um passo (de toque para curto, de curto para médio ou de médio para longo).
+
+--- P magia-natural p.62 PRE="Forma Selvagem"
+Em forma selvagem, você pode lançar magias e empunhar catalisadores e esotéricos.
+
+--- P presas-afiadas p.63 PRE=null
+A margem de ameaça de suas armas naturais aumenta em +2.
+
+--- P segredos-da-natureza p.63 PRE=null
+Você aprende duas magias de qualquer círculo que possa lançar. Elas devem pertencer às escolas que você sabe usar, mas podem ser arcanas ou divinas. Você pode escolher este poder quantas vezes quiser.
+
+--- P tranquilidade-dos-lagos p.63 PRE=null
+Você recebe +2 em Vontade. Se estiver portando um recipiente com água (não precisa estar empunhando), uma vez por rodada, quando faz um teste de resistência, pode pagar 1 PM para refazer a rolagem.
+
+--- Q companheiro-animal -> companheiro-animal
+
+--- Q forma-selvagem -> forma-selvagem

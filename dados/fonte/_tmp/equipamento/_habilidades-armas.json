@@ -1,0 +1,504 @@
+{
+ "adaga": {
+  "habilidades": [
+   "arremesso",
+   "ocultavel"
+  ],
+  "modos": []
+ },
+ "espada-curta": {
+  "habilidades": [],
+  "modos": []
+ },
+ "foice": {
+  "habilidades": [],
+  "modos": []
+ },
+ "clava": {
+  "habilidades": [],
+  "modos": []
+ },
+ "lanca": {
+  "habilidades": [
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "maca": {
+  "habilidades": [],
+  "modos": []
+ },
+ "bordao": {
+  "habilidades": [
+   "dupla"
+  ],
+  "modos": []
+ },
+ "pique": {
+  "habilidades": [
+   "alongada"
+  ],
+  "modos": []
+ },
+ "tacape": {
+  "habilidades": [],
+  "modos": []
+ },
+ "azagaia": {
+  "habilidades": [
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "besta-leve": {
+  "habilidades": [],
+  "modos": []
+ },
+ "funda": {
+  "habilidades": [],
+  "modos": []
+ },
+ "arco-curto": {
+  "habilidades": [],
+  "modos": []
+ },
+ "machadinha": {
+  "habilidades": [
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "cimitarra": {
+  "habilidades": [
+   "agil"
+  ],
+  "modos": []
+ },
+ "espada-longa": {
+  "habilidades": [],
+  "modos": []
+ },
+ "florete": {
+  "habilidades": [
+   "agil"
+  ],
+  "modos": []
+ },
+ "machado-de-batalha": {
+  "habilidades": [],
+  "modos": []
+ },
+ "mangual": {
+  "habilidades": [
+   "versatil"
+  ],
+  "modos": []
+ },
+ "martelo-de-guerra": {
+  "habilidades": [],
+  "modos": []
+ },
+ "picareta": {
+  "habilidades": [],
+  "modos": []
+ },
+ "tridente": {
+  "habilidades": [
+   "versatil",
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "alabarda": {
+  "habilidades": [
+   "alongada"
+  ],
+  "modos": []
+ },
+ "alfange": {
+  "habilidades": [],
+  "modos": []
+ },
+ "gadanho": {
+  "habilidades": [],
+  "modos": []
+ },
+ "lanca-montada": {
+  "habilidades": [
+   "alongada"
+  ],
+  "modos": []
+ },
+ "machado-de-guerra": {
+  "habilidades": [],
+  "modos": []
+ },
+ "marreta": {
+  "habilidades": [],
+  "modos": []
+ },
+ "montante": {
+  "habilidades": [],
+  "modos": []
+ },
+ "arco-longo": {
+  "habilidades": [],
+  "modos": []
+ },
+ "besta-pesada": {
+  "habilidades": [],
+  "modos": []
+ },
+ "chicote": {
+  "habilidades": [
+   "agil",
+   "versatil"
+  ],
+  "modos": []
+ },
+ "espada-bastarda": {
+  "habilidades": [
+   "adaptavel"
+  ],
+  "modos": []
+ },
+ "katana": {
+  "habilidades": [
+   "adaptavel",
+   "agil"
+  ],
+  "modos": []
+ },
+ "machado-anao": {
+  "habilidades": [],
+  "modos": []
+ },
+ "corrente-de-espinhos": {
+  "habilidades": [
+   "agil",
+   "dupla",
+   "versatil"
+  ],
+  "modos": []
+ },
+ "machado-taurico": {
+  "habilidades": [
+   "desbalanceada"
+  ],
+  "modos": []
+ },
+ "rede": {
+  "habilidades": [],
+  "modos": []
+ },
+ "pistola": {
+  "habilidades": [],
+  "modos": []
+ },
+ "mosquete": {
+  "habilidades": [],
+  "modos": []
+ },
+ "bastao-ludico": {
+  "habilidades": [],
+  "modos": []
+ },
+ "besta-de-mao": {
+  "habilidades": [
+   "surpreendente"
+  ],
+  "modos": []
+ },
+ "adaga-oposta": {
+  "habilidades": [],
+  "modos": []
+ },
+ "agulha-de-ahlen": {
+  "habilidades": [],
+  "modos": []
+ },
+ "cinquedea": {
+  "habilidades": [],
+  "modos": []
+ },
+ "dirk": {
+  "habilidades": [],
+  "modos": []
+ },
+ "martelo-leve": {
+  "habilidades": [
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "espada-larga": {
+  "habilidades": [],
+  "modos": []
+ },
+ "espadim": {
+  "habilidades": [],
+  "modos": []
+ },
+ "maca-estrela": {
+  "habilidades": [],
+  "modos": []
+ },
+ "serrilheira": {
+  "habilidades": [],
+  "modos": []
+ },
+ "bico-de-corvo": {
+  "habilidades": [
+   "alongada",
+   "versatil"
+  ],
+  "modos": []
+ },
+ "desmontador": {
+  "habilidades": [
+   "alongada",
+   "versatil"
+  ],
+  "modos": []
+ },
+ "espada-de-execucao": {
+  "habilidades": [],
+  "modos": []
+ },
+ "lanca-de-justa": {
+  "habilidades": [
+   "alongada"
+  ],
+  "modos": []
+ },
+ "malho": {
+  "habilidades": [
+   "versatil"
+  ],
+  "modos": []
+ },
+ "martelo-longo": {
+  "habilidades": [
+   "alongada"
+  ],
+  "modos": []
+ },
+ "tan-korak": {
+  "habilidades": [
+   "versatil"
+  ],
+  "modos": []
+ },
+ "tai-tai": {
+  "habilidades": [],
+  "modos": []
+ },
+ "arco-montado": {
+  "habilidades": [],
+  "modos": []
+ },
+ "besta-dupla": {
+  "habilidades": [],
+  "modos": []
+ },
+ "kimbata": {
+  "habilidades": [
+   "ocultavel",
+   "surpreendente"
+  ],
+  "modos": []
+ },
+ "clava-grao": {
+  "habilidades": [],
+  "modos": []
+ },
+ "espada-canora": {
+  "habilidades": [
+   "agil"
+  ],
+  "modos": []
+ },
+ "espada-gadanho": {
+  "habilidades": [
+   "agil",
+   "surpreendente"
+  ],
+  "modos": []
+ },
+ "khopesh": {
+  "habilidades": [
+   "versatil"
+  ],
+  "modos": []
+ },
+ "lanca-de-falange": {
+  "habilidades": [
+   "alongada",
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "machado-de-haste": {
+  "habilidades": [
+   "adaptavel",
+   "alongada"
+  ],
+  "modos": []
+ },
+ "rapieira": {
+  "habilidades": [
+   "agil"
+  ],
+  "modos": []
+ },
+ "marrao": {
+  "habilidades": [
+   "desbalanceada"
+  ],
+  "modos": []
+ },
+ "montante-cinetico": {
+  "habilidades": [],
+  "modos": []
+ },
+ "boleadeira": {
+  "habilidades": [
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "chakram": {
+  "habilidades": [
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "arco-de-guerra": {
+  "habilidades": [
+   "desbalanceada"
+  ],
+  "modos": []
+ },
+ "balestra": {
+  "habilidades": [],
+  "modos": []
+ },
+ "besta-de-repeticao": {
+  "habilidades": [],
+  "modos": []
+ },
+ "garrucha": {
+  "habilidades": [
+   "ocultavel",
+   "surpreendente"
+  ],
+  "modos": []
+ },
+ "canhao-portatil": {
+  "habilidades": [
+   "desbalanceada"
+  ],
+  "modos": []
+ },
+ "sifao-caustico": {
+  "habilidades": [],
+  "modos": []
+ },
+ "porrete": {
+  "habilidades": [],
+  "modos": []
+ },
+ "zarabatana": {
+  "habilidades": [],
+  "modos": []
+ },
+ "neko-te": {
+  "habilidades": [],
+  "modos": []
+ },
+ "gladio": {
+  "habilidades": [],
+  "modos": []
+ },
+ "tetsubo": {
+  "habilidades": [
+   "versatil"
+  ],
+  "modos": []
+ },
+ "traque": {
+  "habilidades": [],
+  "modos": []
+ },
+ "arcabuz": {
+  "habilidades": [
+   "desbalanceada"
+  ],
+  "modos": []
+ },
+ "bacamarte": {
+  "habilidades": [],
+  "modos": []
+ },
+ "acoite-finntroll": {
+  "habilidades": [],
+  "modos": []
+ },
+ "espada-vespa": {
+  "habilidades": [],
+  "modos": []
+ },
+ "pistola-punhal": {
+  "habilidades": [
+   "agil",
+   "hibrida"
+  ],
+  "modos": [
+   [
+    "agil"
+   ],
+   []
+  ]
+ },
+ "mordida-do-diabo": {
+  "habilidades": [
+   "agil",
+   "versatil"
+  ],
+  "modos": []
+ },
+ "presa-de-serpente": {
+  "habilidades": [
+   "agil"
+  ],
+  "modos": []
+ },
+ "lanca-de-fogo": {
+  "habilidades": [
+   "alongada",
+   "hibrida"
+  ],
+  "modos": [
+   [
+    "alongada"
+   ],
+   []
+  ]
+ },
+ "shuriken": {
+  "habilidades": [
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "arpao": {
+  "habilidades": [
+   "arremesso"
+  ],
+  "modos": []
+ },
+ "bacamarte-cdr": {
+  "habilidades": [],
+  "modos": []
+ }
+}

@@ -1,0 +1,1188 @@
+
+===== Heróis p. 227 (PDF 229) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Itens gerais
+Equipamento de Aventura
+Ábaco. Este instrumento desenvolvido pelos sábios sar-allan fornece a seu usuário a capacidade de fazer operações matemáticas complexas em pouco tempo. Muito útil para determinar custos e margens de lucro! Para usar um ábaco você precisa ser treinado em Conhecimento. Se você fizer um teste de Ofício para sustento, recebe TO, em vez de T$. Além disso, se possuir Poder Monetário, o limite de TO que você pode gastar por dia aumenta em +2.
+Ampulheta. Um objeto delicado, usado para medir o tempo. Um ciclo da ampulheta normalmente equivale a uma hora. Usada por nobres para manter controle de seus compromissos e por alquimistas para medir o tempo de certas reações. Quando escolhe 10 em um teste de Ofício (alquimista), você considera o resultado do d20 como um 12 automático.
+Aparelho de Chá. Um conjunto de xícaras delicadas, pires e um bule. Qualquer um que se depare com um aparelho de chá fica automaticamente mais predisposto a conversar. Uma vez por cena, você recebe +1d4 em um teste de Diplomacia ou Enganação feito com alguém que esteja tomando chá com você.
+Armação para Mochila. Uma armação para mochila é uma estrutura de metal amarrada aos ombros, tórax e cintura do usuário. A mochila de aventureiro então é encaixada nessa estrutura, garantindo que o peso seja mais bem distribuído, diminuindo a fadiga. Com uma armação, uma mochila de aventureiro passa a aumentar sua capacidade de carga em 6 espaços (em vez de 2). Entretanto, a ação necessária para sacar seus itens aumenta em um passo (de livre para movimento, de movimento para padrão e de padrão para completa).
+Asas do Texugo. Criada por uma serelepe tribo de kobolds, este implemento deixou inúmeros engenhoqueiros goblins se perguntando: “Por que não pensei nisso antes?”. Consiste em uma mochila vestida às costas, da qual se projetam duas asas retráteis. Pedais, manivelas e roldanas permitem o “bater” das asas, sustentando um voo um tanto irregular, mas controlável. Para voar com as asas do texugo, é necessário gastar uma ação de movimento para estender as asas (quando não estão em uso, elas ficam dobradas dentro da “mochila”). Isso faz com que você passe a ocupar o espaço de uma criatura uma categoria de tamanho maior que a sua. Para sair do chão é necessário fazer um teste de Atletismo para saltar (CD 15) para pegar
+
+impulso. Se passar, você recebe deslocamento de voo 12m por 1 rodada, +1 rodada para cada 5 pontos pelos quais o resultado superar a CD. Saltar de um ponto elevado, como do telhado de um celeiro, fornece +5 nesse teste. Ao fim do tempo de voo, você plana rumo ao chão (como no efeito básico da magia Queda Suave). Enquanto está voando, você fica vulnerável e em condição ruim para lançar magias (você ignora essas penalidades se for treinado em Pilotagem).
+Astrolábio. Um avançado instrumento de navegação, que usa a posição relativa das estrelas para guiar seu usuário. Sua complexidade, no entanto, limita seu uso a pessoas que receberam educação avançada. Você pode usar Conhecimento no lugar de Sobrevivência para orientar-se.
+Bainha Adornada. Coberta de fios de ouro, gemas e outros ornamentos, esta bainha permite que você use armas como parte de um traje da corte (Tormenta20, p. 159). Com isso você pode participar de bailes, festas e encontros da nobreza devidamente armado, sem chamar atenção.
+Bússola. Este avançadíssimo instrumento de navegação funciona por princípios simples, mas depende de materiais raros. Por meio de um ímã, a bússola sempre aponta para o norte. Quando faz um teste de Sobrevivência para orientar-se, você rola dois dados e usa o melhor resultado.
+Cinto de Utilidades. Um cinturão de couro cheio de bolsos e fivelas, com espaço para os vários equipamentos esquisitos de um inventor. Se você estiver vestindo um cinto de utilidades, pode sacar e guardar engenhocas como uma ação livre.
+Condecoração Militar. Condecorações não são compradas, são conquistadas! Uma condecoração militar é concedida por um reino ou igreja após uma missão bem-sucedida. Se estiver ostentando sua condecoração, no início de cada combate, você recebe uma quantidade de PV temporários, cumulativos com outros bônus de itens e com outras condecorações, igual a 3x o patamar em que a condecoração foi conquistada (por exemplo, 6 PV para uma condecoração obtida em patamar veterano).
+Dente Falso. Um minúsculo frasco disfarçado como um dente, dentro de sua boca. Permite que você carregue um preparado alquímico consumível ou uma poção sem ocupar espaços. Além disso, permite ingerir esse item como uma ação de movimento. É preciso quebrar o dente falso para ingerir seu conteúdo: uma vez que você faça isso, o dente falso é perdido. Você só pode ter um dente falso instalado em sua boca por vez (a menos que, de alguma forma, possua mais de uma boca…).
+
+Arsenal dos Heróis 227
+
+===== Heróis p. 228 (PDF 230) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Tabela 3-4: Itens Gerais
+
+Item
+
+Preço Espaços Equipamento de Aventura
+
+Item
+
+Preço Espaços
+
+Ferramentas — Instrumentos Musicais (continuação)
+
+Ábaco
+
+T$ 45
+
+1
+
+Gaita de foles
+
+T$ 500
+
+1
+
+Ampulheta
+
+T$ 45
+
+1
+
+Lira de casco de tartaruga
+
+T$ 300
+
+1
+
+Aparelho de chá
+
+T$ 30
+
+1
+
+Marionetes
+
+T$ 90
+
+1
+
+Astrolábio
+
+T$ 90
+
+1
+
+Pandeiro das estradas
+
+T$ 200
+
+1
+
+Armação para mochila
+
+T$ 50
+
+—
+
+Tamborete marcial
+
+T$ 80
+
+1
+
+Asas do texugo
+
+T$ 200
+
+2
+
+Trombeta tapistana
+
+T$ 300
+
+1
+
+Bainha adornada
+
+T$ 100
+
+1
+
+Violino soprano
+
+T$ 300
+
+1
+
+Bússola
+
+T$ 45
+
+1
+
+Vestuário
+
+Cinto de utilidades
+
+T$ 50
+
+1
+
+Avental de forja
+
+T$ 75
+
+1
+
+Condecoração militar
+
+—
+
+1
+
+Camisolão
+
+T$ 12
+
+1
+
+Dente falso
+
+T$ 300
+
+—
+
+Capa com dragonas
+
+T$ 50
+
+1
+
+Diagrama anatômico
+
+T$ 75
+
+1
+
+Casaca de apetrechos
+
+T$ 75
+
+—
+
+Espelho refletor
+
+T$ 45
+
+1
+
+Chapéu emplumado
+
+T$ 50
+
+1
+
+Estetoscópio
+
+T$ 60
+
+1
+
+Elmo leve
+
+T$ 15
+
+1
+
+Estrepes (bolsa para 3m)
+
+T$ 5
+
+1
+
+Elmo pesado
+
+T$ 200
+
+1
+
+Favor da pessoa amada
+
+—
+
+1
+
+Jaqueta de couro
+
+T$ 15
+
+1
+
+Lampião de foco
+
+T$ 15
+
+1
+
+Luva de falcoaria
+
+T$ 15
+
+1
+
+Leque
+
+T$ 3
+
+1
+
+Luva magnética
+
+T$ 20
+
+1
+
+Livro de métodos anti-Nimb T$ 100
+
+1
+
+Máscara bucal
+
+T$ 3
+
+1
+
+Lupa
+
+T$ 30
+
+1
+
+Máscara completa
+
+T$ 15
+
+1
+
+Mapa
+
+T$ 30
+
+1
+
+Máscara de baile
+
+T$ 25
+
+1
+
+Mecanismo de mola
+
+T$ 25
+
+1
+
+Máscara de soldador
+
+T$ 50
+
+1
+
+Mochila discreta
+
+T$ 20
+
+1
+
+Monóculo
+
+T$ 50
+
+1
+
+Prancheta
+
+T$ 5
+
+1
+
+Óculos de aeronauta
+
+T$ 15
+
+1
+
+Sinete
+
+T$ 50
+
+1
+
+Palmar
+
+T$ 12
+
+1
+
+Ferramentas — Gerais
+
+Peruca
+
+T$ 20
+
+1
+
+Apito de caça
+
+T$ 6
+
+1
+
+Rondel
+
+T$ 150
+
+1
+
+Baralho marcado
+
+T$ 15
+
+1
+
+Roupão elegante
+
+T$ 150
+
+1
+
+Espelho cirúrgico
+
+T$ 12
+
+1
+
+Rufo
+
+T$ 25
+
+1
+
+Estandarte
+
+T$ 15
+
+1
+
+Sapatos confortáveis
+
+T$ 6
+
+1
+
+Estandarte portátil
+
+T$ 20
+
+1
+
+Sapatos de salto alto
+
+T$ 18
+
+1
+
+Molde pré-fabricado
+
+T$ 500
+
+1
+
+Veste acolchoada
+
+T$ 60
+
+1
+
+Ferramentas — Instrumentos Musicais
+
+Esotéricos
+
+Clarim deheoni
+
+T$ 150
+
+1
+
+Compasso místico
+
+T$ 600
+
+1
+
+Cítara heptatônica
+
+T$ 250
+
+1
+
+Flauta convocadora
+
+T$ 300
+
+1
+
+Cornamusa de Doherimm
+
+T$ 750
+
+2
+
+Mandala onírica
+
+T$ 300
+
+1
+
+Flauta sar-allan
+
+T$ 150
+
+1
+
+Varinha armamentista
+
+T$ 600
+
+1
+
+228 Capítulo 3
+
+===== Heróis p. 229 (PDF 231) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Tabela 3-4: Itens Gerais (Continuação)
+
+Item
+
+Preço Espaços Alquímicos — Preparados
+
+Ácido concentrado
+
+T$ 60
+
+0,5
+
+Análgésico
+
+T$ 60
+
+0,5
+
+Estalinho Gury
+
+T$ 30
+
+0,5
+
+Extrato de gelo eterno
+
+T$ 60
+
+0,5
+
+Extrato de oxxdon
+
+T$ 180
+
+0,5
+
+Frasco abissal
+
+T$ 300
+
+0,5
+
+Pó de cinza
+
+T$ 5
+
+0,5
+
+Pó do aparecimento
+
+T$ 30
+
+0,5
+
+Visco persistente
+
+T$ 25
+
+0,5
+
+Alquímicos — Catalisadores
+
+Cristal reflexivo
+
+T$ 30
+
+0,5
+
+Essência fantasmal
+
+T$ 30
+
+0,5
+
+Noz saltadora
+
+T$ 90
+
+0,5
+
+Presa de Hyninn
+
+T$ 45
+
+0,5
+
+Alquímicos — Venenos
+
+Bolor hemorrágico
+
+T$ 60
+
+0,5
+
+Fumaça onírica
+
+T$ 150
+
+0,5
+
+Gás moroso
+
+R$ 60
+
+0,5
+
+Seiva necrótica
+
+T$ 120
+
+0,5
+
+Aparatos
+
+Captador de luz
+
+T$ 450
+
+*
+
+Comutador
+
+T$ 300
+
+*
+
+Conversor-alimentador
+
+T$ 300
+
+*
+
+Engenho de automação
+
+T$ 600
+
+*
+
+Espera para melhorias
+
+T$ 150
+
+*
+
+Estabilizador
+
+T$ 900
+
+*
+
+Estimulador de sobrecarga
+
+T$ 750
+
+*
+
+Gatilho de corda
+
+T$ 1.500
+
+*
+
+Giroscópio
+
+T$ 450
+
+*
+
+Ligação de convergência
+
+T$ 300
+
+*
+
+Remontagem de portabilidade
+
+T$ 300
+
+*
+
+Sequenciador de ativação
+
+T$ 600
+
+*
+
+Sistema de refrigeração
+
+T$ 900
+
+*
+
+Supressor de segurança
+
+T$ 300
+
+*
+
+Transformador místico
+
+T$ 600
+
+*
+
+Alimentação — Pratos Especiais
+
+Baga celeste cozida
+
+T$ 15
+
+—
+
+Cozido de pimenta
+
+T$ 10
+
+—
+
+Item
+
+Preço Espaços
+
+Alimentação — Pratos Especiais (continuação)
+
+Manjar de sombras
+
+T$ 20
+
+—
+
+Alimentação — Bebidas
+
+Baba de troll
+
+T$ 30
+
+0,5
+
+Barba queimada
+
+T$ 45
+
+0,5
+
+Cerveja deheoni
+
+T$ 15
+
+0,5
+
+Dilínio
+
+T$ 600
+
+0,5
+
+Grogue negro
+
+T$ 15
+
+0,5
+
+Grogue rubro
+
+T$ 45
+
+0,5
+
+Hidromel uivante
+
+T$ 21
+
+0,5
+
+Licor feérico
+
+T$ 450
+
+0,5
+
+Sidra ahleniense
+
+T$ 45
+
+0,5
+
+Vinho Pruss
+
+T$ 60
+
+0,5
+
+Vinho élfico
+
+T$ 90
+
+0,5
+
+Animais
+
+Armadura de montaria leve
+
+T$ 600
+
+2
+
+Armadura de montaria pesada
+
+T$ 3.000
+
+5
+
+Arreios namalkahnianos
+
+T$ 50
+
+1
+
+Caparazão
+
+T$ 75
+
+1
+
+Estribos
+
+T$ 60
+
+1
+
+Ornamento
+
+T$ 50
+
+1
+
+Veículos
+
+Barcaça
+
+T$ 3.000
+
+—
+
+Biga de guerra
+
+T$ 250
+
+—
+
+Dirigível goblin
+
+T$ 1.200
+
+—
+
+Jangada
+
+T$ 60
+
+—
+
+Veleiro
+
+T$ 10.000
+
+—
+
+Serviços
+
+Banho quente
+
+T$ 10
+
+—
+
+Bigode encerado
+
+T$ 20
+
+—
+
+Instrução marcial
+
+T$ 300
+
+—
+
+Maquiagem profissional
+
+T$ 30
+
+—
+
+Mercenário (por cena)
+
+parceiro iniciante
+
+T$ 30
+
+—
+
+parceiro veterano
+
+T$ 150
+
+—
+
+capangas iniciantes
+
+T$ 90
+
+—
+
+capangas veteranos
+
+T$ 300
+
+—
+
+Ópera
+
+T$ 200
+
+—
+
+Sarau informativo
+
+T$ 150
+
+—
+
+*Aparatos acoplados a uma engenhoca não ocupam espaços. Aparatos não acoplados ocupam 1 espaço cada.
+
+Arsenal dos Heróis 229
+
+===== Heróis p. 230 (PDF 232) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Diagrama Anatômico. Este pergaminho com esquemas detalhados do corpo das principais raças humanoides à primeira vista parece feito para auxiliar curandeiros... No entanto, basta um olhar mais atento para perceber que ele mostra as regiões mais vulneráveis desses corpos, além de explicar as melhores maneiras de atacá-las. Quando usa Ataque Furtivo, você recebe +1 na margem de ameaça.
+Espelho Refletor. Este pequeno espelho pode ser usado para refletir qualquer luz nos olhos de um inimigo, cegando-o temporariamente. Você pode gastar uma ação de movimento para fazer um teste de Ladinagem oposto a um teste de Reflexos de uma criatura em alcance curto. Se você vencer o teste oposto, ela fica desprevenida contra seu próximo ataque realizado até o fim do seu próximo turno. Pode ser usado apenas uma vez por cena — após isso, os inimigos sabem que devem se proteger contra o truque.
+Estetoscópio. Médicos de Salistick usam este aparato sofisticado para auscultar o coração de pacientes. No entanto, criminosos costumam usá-lo para ouvir os movimentos de mecanismos internos de fechaduras e armadilhas, facilitando seu trabalho ardiloso. Você pode gastar uma ação padrão para fazer um teste de Investigação para ajudar a si mesmo e aplicar o bônus a um teste de Cura, ou de Ladinagem para abrir fechadura ou sabotar, que você realize até o fim do seu próximo turno.
+Estrepes. Pequenas peças de metal com pontas afiadas. Você pode gastar uma ação padrão para cobrir um quadrado de até 3m de lado com os estrepes. Eles causam 1d4 pontos de dano de perfuração em qualquer criatura que pise na área. Uma criatura que sofra dano dos estrepes fica lenta até o fim do próximo turno dela.
+Favor da Pessoa Amada. Este item não pode ser comprado nem fabricado, apenas conquistado por meio de interpretação — deve ser dado espontaneamente para que tenha efeito em regras. O favor da pessoa amada é uma mecha de cabelo, lenço perfumado, bilhete de amor, flor seca ou outro item pessoal (mas sem valor monetário) que alguém muito querido dá a um herói. Em geral, é mantido preso sob a armadura ou roupa, em contato com o corpo. Fornece +2 PM, cumulativo com bônus de outros itens. Se você e sua pessoa amada tiverem uma desavença ou decepcionarem um ao outro de alguma forma, este item para de funcionar.
+Lampião de Foco. Esta lanterna sofisticada funciona como um lampião, mas possui uma cobertura e pequenos espelhos que concentram a luz em um cone de 24m.
+
+Leque. Permite que damas e cavalheiros se abanem ou escondam a boca, para fofocar em paz. Muitos usuários se abanam como uma verdadeira mania, principalmente após ouvir algo ultrajante. Uma vez por cena, quando faz um teste de Vontade, você pode se abanar para usar seu Carisma em vez de Sabedoria nesse teste.
+Livro de Métodos Anti-Nimb. Jogos de azar recebem esse nome porque dependem do acaso. Os melhores jogadores são capazes de usar seu magnetismo natural, frieza e capacidade de blefar para garantir vitória em quase qualquer mesa. Este livro, contudo, contém métodos que permitem trocar toda essa aleatoriedade e malandragem por racionalidade: cálculos de estatísticas e probabilidades, truques para contar cartas, gráficos com projeções de ganhos e perdas... Você pode gastar 1 minuto consultando o livro e 1 PM para substituir testes de Jogatina por testes de Conhecimento até o fim da cena. Certos cassinos, tavernas e grupos de jogadores que notem alguém consultando um destes livros podem bani-lo do jogo (ou fazer coisa bem pior).
+Lupa. Uma lente de aumento em uma armação metálica, com cabo de madeira. Equipamento indispensável para detetives. Quando faz um teste de Investigação para procurar usando uma lupa, você pode rolar dois dados e usar o melhor resultado.
+Mapa. Um mapa de uma região (determinada pelo mestre ao ser adquirido). Fornece +5 em testes de Sobrevivência para orientar-se nessa região.
+Mecanismo de Mola. Esta estrutura de metal com molas é presa ao antebraço e fica engatilhada até que seja ativada, com um movimento do pulso do usuário. Você pode manter uma arma leve com a qualidade ocultável no mecanismo de mola. Ao ativá-lo, saca essa arma como uma ação livre e ela recebe a qualidade surpreendente para esse ataque.
+Mochila Discreta. Como uma mochila normal, mas tem um compartimento oculto onde o usuário pode esconder objetos equivalentes a 1 espaço. Esses itens contam em sua capacidade de carga, mas você recebe +5 em testes de Ladinagem para ocultá-los (cumulativo com qualquer bônus concedido pelo próprio item). Uma mochila discreta deve ser vestida, mas não ocupa espaço de carga do personagem.
+Prancheta. Uma simples tabuleta de madeira com um pergaminho, no qual o usuário pode fingir escrever alguma coisa. Alguém que carrega uma prancheta é imediatamente identificado como uma figura de autoridade — talvez um inspetor de alguma guilda, ou um enviado de um nobre. Você pode fazer testes de Nobreza para etiqueta mesmo sem ser treinado.
+
+230 Capítulo 3
+
+===== Heróis p. 231 (PDF 233) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Sinete. Um estojo de madeira ou metal contendo cera, papéis e um anel ou carimbo com o símbolo pessoal do usuário. Reduz em –1 PM o custo das habilidades Autoridade Feudal e Favor e de outras habilidades em que, a critério do mestre, seu símbolo pessoal tenha algum peso.
+Ferramentas
+Gerais
+Apito de Caça. Este pequeno apito fornece +1 em Adestramento e permite usar manejar animal com um parceiro não inteligente (Int –4 ou –5) como ação livre uma vez por rodada.
+Baralho Marcado. Um baralho com marcações sutis, que só o usuário é capaz de reconhecer. Uma inspeção casual não revela nada além de um baralho comum. Você recebe +2 em testes de Jogatina com cartas. Contudo, se rolar 1 natural em um teste de Jogatina com este baralho, você é descoberto, o que pode levar a uma bela briga de taverna...
+Espelho Cirúrgico. Uma haste de metal ou madeira com um espelho na ponta, dotada de mecanismos que permitem controlar o ângulo do reflexo a partir da outra extremidade. Muito usado por médicos de campo que só podem contar consigo mesmos para suturar seus ferimentos. Se estiver usando um espelho cirúrgico, você não sofre a penalidade de –5 em testes de Cura em si mesmo.
+Estandarte. Um pedaço de tecido, geralmente retangular e com enfeites, com uma representação do brasão ou símbolo de uma família, senhor feudal ou deus. Montado em uma estrutura de madeira reforçada com metal, precisa ser empunhado com uma mão. Se você estiver empunhando um estandarte, seus capangas recebem +1 na Defesa e em rolagens de dano.
+Estandarte Portátil. Igual ao estandarte, mas feito para ser usado nas costas ou preso à sela de uma montaria. Deixa as mãos livres. Contudo, se estiver preso às costas, impõe uma penalidade de armadura de –2 e, se estiver preso à montaria, conta como um item vestido dela (veja p. 238).
+Molde Pré-Fabricado. A maior parte das engenhocas usa alguns princípios básicos, modificados e personalizados por cada inventor. Um molde pré-fabricado é um conjunto de peças já montadas, presentes em diversos tipos de engenhocas. Existe um molde para cada escola de magias. Usar um molde pré-fabricado diminui o tempo de fabricação de uma engenhoca que simule uma magia da respectiva escola para três dias.
+
+Instrumentos Musicais
+Clarim Deheoni. Feito de um fino metal, este clarim produz um som marcial, que muitos associam a um chamado às armas. Criaturas a sua escolha sob efeito de sua Inspiração recebem um bônus adicional de +1 em testes de resistência.
+Cítara Heptatônica. Um instrumento peculiar, com som misterioso, que gera uma atmosfera mística. Criaturas a sua escolha sob efeito de sua Inspiração recebem +2 na CD da primeira habilidade mágica que usarem.
+Cornamusa de Doherimm. Criada pelos anões para reverberar na acústica de cavernas, este instrumento é similar a uma gaita de foles, mas possui roncões imensos, que sobem pelas costas do músico numa curva e repousam em seus ombros. Diferente de outros instrumentos, a cornamusa é vestida e não empunhada (mas você ainda precisa ter pelo menos uma mão livre para usá-la). Enquanto você estiver vestindo a cornamusa, o custo de sua Inspiração é reduzido –1 PM, mas você sofre –2 na Defesa.
+Flauta Sar-Allan. Uma flauta de Halak-Tûr, que produz um som característico, capaz de hipnotizar certos animais. Concede +5 no teste de Atuação para usar uma Música de bardo, mas apenas contra criaturas reptilianas como cobras, nagahs, medusas, trogs e outras a critério do mestre.
+Gaita de Foles. Um instrumento polêmico — algumas culturas adoram seu som, mas a maioria das pessoas odeia! Apenas um músico muito habilidoso consegue transformar o lamento da gaita de foles em algo agradável. Ao usar Inspiração, faça um teste de Atuação (CD 20 + total de PM gastos na habilidade). Se passar, o bônus concedido pela Inspiração aumenta em +1. Se falhar, a habilidade não tem efeito, mas os PM são gastos da mesma forma.
+Lira de Casco de Tartaruga. Um instrumento suave, que produz um som pacífico e acalentador. Bardos que usam liras costumam ser belos jovens em togas esvoaçantes. Suas Músicas e magias de bardo de cura recuperam +1 PV por dado de cura.
+Marionetes. Embora não produza nenhum som, este conjunto de bonecos articulados pode ser empregado como um “instrumento musical”. Você recebe +2 no teste oposto de Atuação para usar os poderes Música: Balada Fascinante e Fascinar em Massa, e na CD dos poderes Manipular e Manipular em Massa.
+Pandeiro das Estradas. Um instrumento de ritmos populares, que convida todos a se juntar ao seu som. Você pode gastar uma ação de movimento, em vez de uma ação padrão, para manter a concentração em uma Música de bardo que exija concentração.
+
+Arsenal dos Heróis 231
+
+===== Heróis p. 232 (PDF 234) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Tamborete Marcial. Menor que um tambor, este instrumento é tocado com um par de baquetas pequenas. Produz um som rápido e cadenciado. Criaturas a sua escolha sob efeito de sua Inspiração recebem +3m em deslocamento.
+Trombeta Tapistana. Usado por incontáveis exércitos ao longo dos séculos, este instrumento produz um som que qualquer guerreiro reconhece — o som da peleja! Quando você usa Inspiração, cada criatura a sua escolha sob efeito dessa habilidade recebe uma ação de movimento extra em seu próximo turno.
+Violino Soprano. Um instrumento difícil de ser dominado, usado pelos bardos mais habilidosos. Ver um mestre violinista em ação é um grande incentivo ao virtuosismo em qualquer área. cada criatura a sua escolha sob efeito dessa Inspiração recebe um bônus adicional de +1d4 em seu próximo teste de perícia (exceto testes de ataque).
+Vestuário
+Avental de Forja. Um avental grosso, feito de couro tratado alquimicamente. Um artesão protegido dessa forma não precisa se preocupar com faíscas e pequenas gotas de metal derretido respingando sobre seu peito. Evitando ferimentos sérios, pode se arriscar mais ao trabalhar. Se estiver usando um avental de forja, você pode perder 1d6 PV para receber +1 em um teste de Ofício (cumulativo com outros itens).
+Camisolão. Esta roupa de dormir pode não ser muito elegante, mas com certeza é confortável! Feita de tecido macio (de preferência listrado), aberta o bastante para ser fresca no calor, aconchegante o suficiente para aquecer no frio, proporciona uma boa noite de sono a qualquer um. Inclui gorro com pompom (um acessório indispensável). Dormir com um camisolão e nenhum outro item vestido transforma condições de descanso confortáveis em luxuosas.
+Capa com Dragonas. Uma capa elegante com ombreiras, utilizada como parte de uniformes. Enquanto você estiver vestindo esta capa, sua armadura conta como um traje da corte e pode ser usada em bailes, festas e encontros da nobreza sem chamar atenção.
+Casaca de Apetrechos. Este casacão pesado recobre todo o corpo do usuário, estendendo-se até abaixo de seus joelhos. É forrado de bolsos por dentro e por fora, sendo ideal para carregar muitos pequenos itens de utilidade variada. Uma casaca de apetrechos aumenta sua capacidade de carga em 4 espaços (ela própria não gasta um espaço). Por ser volumosa e desajeitada, impõe uma penalidade de armadura de –2 e não pode ser usada com armadura.
+
+Chapéu Emplumado. Popular entre capitães piratas e duelistas fanfarrões, este enorme chapéu tem abas largas e uma gigantesca pluma. Na primeira rodada de um combate, você pode gastar uma ação de movimento para saudar seus inimigos. Se fizer isso, você recebe 1 PM temporário que dura até o fim da cena.
+Elmo Leve. Um capuz de couro ou peles, ou um capacete aberto. Fornece fortificação 25%, mas impõe –2 em Iniciativa e Percepção. Se você tiver proficiência com armaduras pesadas, anula essa penalidade.
+Elmo Pesado. Uma coifa (capuz de cota de malha) ou capacete fechado. Fornece fortificação 50%, mas impõe –5 em Iniciativa e Percepção. Se você tiver proficiência com armaduras pesadas, reduz essa penalidade para –2.
+Jaqueta de Couro. Uma jaqueta feita de couro que protege costas e braços, mas é aberta na frente. O couro pode variar de preto a marrom, com ou sem gola. Comum entre exploradores, ladinos e qualquer humanoide com aparência bonita e “perigosa”. Você recebe +1 em testes de Investigação para interrogar e gasta apenas metade do dinheiro (arredondado para cima) neles.
+Luva de Falcoaria. Esta luva recobre o antebraço do usuário, permitindo que uma ave de rapina pouse sobre ele sem machucá-lo com suas garras. Concede +2 em testes de Adestramento com pássaros e criaturas semelhantes (a critério do mestre).
+Luva Magnética. Poucos em Arton sabem como os ímãs funcionam — mas muitos sabem que eles podem atrair certos metais. Esta luva tem pequenos ímãs nas pontas dos dedos, sendo útil para surrupiar objetos ferrosos sem chamar a atenção. A vítima de um teste de Ladinagem para punga sofre uma penalidade de –5 no teste de Percepção para notar que foi vítima disso.
+Máscara Bucal. Esta máscara nada mais é que um pano que cobre nariz e boca do usuário. Ela permite respirar mas esconde boa parte das feições, deixando à mostra apenas olhos, testa e orelhas. A preferida de onze entre dez bandoleiros de estradas. Qualquer pessoa que veja um personagem usando uma máscara bucal deve passar em um teste de Percepção (CD 25) para ser capaz de descrevê-lo mais tarde (útil para fugir das autoridades após um crime).
+Máscara Completa. Esta máscara cobre totalmente o rosto. Como a área da máscara é maior, geralmente ela tem a forma de uma criatura ou entidade — ursos, demônios, golens, javalis... Tudo que couber na imaginação do artesão. Pode ser feita de argila, madeira, porcelana ou metal. Escolha uma perícia baseada em Carisma. A máscara concede
+
+232 Capítulo 3
+
+===== Heróis p. 233 (PDF 235) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
++1 em testes dessa perícia, de acordo com sua forma (uma máscara de demônio pode ajudar em Intimidação, por exemplo).
+Máscara de Baile. Tapa a região dos olhos, testa e às vezes o nariz, deixando à mostra a boca, o queixo e as orelhas. Muito popular em bailes e festas requintadas… Ou picantes. Uma vez por cena, se estiver em um baile, festa ou outra situação apropriada (de acordo com o mestre), você pode colocar uma máscara de baile (ou trocar de máscara) para repetir um teste de Diplomacia ou Enganação.
+Máscara de Soldador. Uma chapa metálica que recobre o rosto, com um visor protegido por uma lente grossa e escurecida. A máscara garante maior segurança para os olhos e o rosto de um artesão, permitindo que ele chegue bem perto do item no qual está trabalhando e examine os mínimos detalhes. Quando faz um teste de Ofício, você pode fazer um teste de Percepção para ajudar a si mesmo e aplicar o bônus a esse teste.
+Monóculo. Uma lente corretiva utilizada para enxergar melhor com um olho, encaixada na órbita ocular do usuário. Isso é o que dizem para os tolos — na verdade, o monóculo é um símbolo de dignidade, austeridade e empáfia. Quando você usa a habilidade Orgulho em um teste de Vontade, o bônus fornecido por ela aumenta em +2.
+Óculos de Aeronauta. Esta proteção para os olhos é indispensável para baloeiros e aeronautas em geral. Fornece +1 em Pilotagem (cumulativo com outros bônus de itens). Certas pessoas que não são aeronautas gostam de usar estes óculos apenas por estilo... o que pode provocar a fúria de alguns! Segundo a decisão do mestre, personagens que valorizem muito a profissão de aeronauta ou que estejam fartos de ver estes óculos como um mero acessório estético têm sua atitude piorada em uma categoria em relação a usuários que não sejam aeronautas.
+Palmar. Este equipamento é usado nas mãos, parecendo leques ou pequenas pranchas que as recobrem. Um personagem usando palmares não pode empunhar nada em nenhuma das mãos. Contudo, quando passa em um teste de Atletismo para natação, avança seu deslocamento inteiro (em vez de metade).
+Peruca. Muitos aristocratas desejam penteados extravagantes sem todo o trabalho necessário para moldar seus cabelos. Ou simplesmente estão com piolhos, raspam a cabeça e desejam continuar bonitos. De qualquer forma, uma peruca permite que um personagem com Carisma menor que 0 seja considerado como se tivesse Carisma 0 para fins de perícias originalmente baseadas nesse atributo (ex-
+
+ceto Adestramento) durante uma cena. Após a cena, a peruca deve ser penteada, limpa e recolocada, um processo que demora 1 hora e gasta T$ 10.
+Rondel. Dois discos de aço costurados rebitados na armadura. Aumentam o bônus na Defesa de sua armadura em +1 (cumulativo com outros bônus de itens), mas afetam seus movimentos, impondo –2 em testes de ataque. Se você tiver proficiência com armaduras pesadas, anula essa penalidade.
+Roupão Elegante. Este traje de veludo é refinado e casual ao mesmo tempo, dando ao usuário uma aparência de descontração, autoconfiança e requinte. Você recebe +5 em testes de Diplomacia dentro de uma de suas estruturas (como sua base, negócio ou domínio) — é preciso estar em casa para que este item tenha efeito. Contudo, o roupão exige um ar relaxado: você não recebe seu benefício se estiver vestindo um item que forneça algum bônus em perícias baseadas em Força, Destreza ou Constituição, ou uma armadura.
+Rufo. Esta gola adornada e apertada é ajustada ao redor do pescoço, dando a aparência de que o usuário está sufocando... mas aumentando muito sua elegância em certos círculos. Se você usar um traje da corte em conjunto com um rufo, o traje passa a fornecer +1 em Diplomacia (cumulativo com quaisquer bônus do próprio traje).
+Sapatos Confortáveis. Calçados apropriados para uso em jornadas longas, preservando os pés do usuário. Se estiver vestindo sapatos confortáveis, você ignora o primeiro teste de Fortitude para marcha forçada (Tormenta20, p. 270). A critério do mestre, esse benefício pode se aplicar em outros testes de Fortitude para situações semelhantes.
+Sapatos de Salto Alto. Para alguns, a elegância vem antes do conforto, e a prova são estes verdadeiros instrumentos de tortura em nome da moda. Com estes sapatos, seu deslocamento é reduzido em –1,5m e você falha automaticamente em testes de Fortitude para marcha forçada. Em compensação, uma vez por cena você pode escolher uma criatura e caminhar na frente dela (uma ação completa). Se fizer isso, você pode usar o poder Atraente pelo restante da cena contra essa criatura (se já tiver esse poder, em vez disso o bônus que ele fornece contra essa criatura aumenta para +5).
+Veste Acolchoada. Este traje completo (casaco, calças, capuz) é feito de tecido resistente estofado com lã ou algodão. Usado sob uma armadura, aumenta sua penalidade de armadura em –2, mas reduz o multiplicador de crítico de qualquer ataque sofrido em –1 (mínimo x2).
+
+Arsenal dos Heróis 233
+
+===== Heróis p. 234 (PDF 236) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Esotéricos
+Compasso Místico. Este compasso ostenta marcações geométricas combinadas com símbolos arcanos. Quando lança uma magia com efeito em área, você pode excluir um alvo da área afetada.
+Flauta Convocadora. Esta réplica de flauta é esculpida em um único pedaço de cristal. Quando lança uma magia que conjura capangas, você conjura um capanga adicional do mesmo tipo.
+Mandala Onírica. Esta mandala é feita de delicados fios metálicos entrelaçados. Quando ao menos um inimigo falha no teste de Vontade de uma de suas magias, você recebe 1 PM temporário (limitado pelo total de PM gasto na magia).
+Varinha Armamentista. Feita de metal ou marfim, esta varinha canaliza seu poder pessoal para a energia da magia. Aumenta o bônus de dano fornecido pelo poder Arcano de Batalha em +2.
+Alquímicos
+Preparados
+Ácido Concentrado. Como ácido, mas o alvo sofre 4d8 pontos de dano de ácido e fica vulnerável até o fim da cena (Reflexos CD Des reduz à metade e evita a condição).
+Analgésico. Mais barato e menos eficiente que cura verdadeira, um analgésico apenas mascara os sintomas dos ferimentos, permitindo que um personagem continue lutando por pura força de vontade. Usar um analgésico é uma ação padrão. Ao usá-lo, role 2d4. Esse é o máximo de pontos de mana que você poderá gastar com essa dose do analgésico. Até o fim da cena, ou até atingir esse máximo de PM, sempre que sofrer dano você pode gastar 1 PM para reduzir esse dano em 5.
+Estalinho Gury. Este preparado, desenvolvido pelo famoso alquimista Jozhen Gury, gera uma onda de choque e um estouro muito alto (o tal “estalinho”) quando detonado. Para usá-lo, você precisa empunhá-lo e gastar uma ação padrão para arremessá-lo em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 4d6 pontos de dano de impacto e ficam surdas (Fortitude CD Des reduz à metade e evita a condição).
+Extrato de Gelo Eterno. Um frasco de vidro contendo um líquido congelante. Para usar o extrato, você gasta uma ação padrão e escolhe uma criatura em alcance curto. Essa criatura sofre 2d12 pontos de dano de frio e fica lenta por 1 rodada (Reflexos CD Des reduz à metade e evita a condição).
+
+Extrato de Oxxdon. Este frasco de vidro contém um extrato da substância secretada pelo oxxdon, capaz de arruinar objetos metálicos. Para usá-lo, você deve gastar uma ação padrão e arremessá-lo em um quadrado de 1,5m em alcance curto. Objetos não mágicos de metal na área são destruídos e criaturas de metal (como golens) ficam fatigadas, mesmo que sejam imunes a essa condição. Em ambos os casos, um teste de Fortitude (CD Des) para cada item ou criatura evita o efeito. Remover a fadiga causada pelo extrato exige 1 hora de trabalho, T$ 50 em materiais e passar em um teste de Ofício (artesão) contra CD 20.
+Frasco Abissal. Este temido preparado alquímico é proibido no Reinado, pois faz o próprio ar pegar fogo. Para usar o frasco abissal, você gasta uma ação padrão e arremessa-o em um ponto em alcance curto. Todas as criaturas a até 3m desse ponto sofrem 6d6 pontos de dano de fogo e ficam em chamas (Reflexos CD Des reduz à metade e evita a condição). As chamas causadas por este preparado são mais fortes: causam 2d6 pontos de dano de fogo por rodada e exigem que a vítima gaste uma ação completa e passe em um teste de Reflexos (CD 20) ou mergulhe em água para apagá-las.
+Pó de Cinza. Este pó mineral serve como lubrificante para mecanismos. Gastar uma dose de pó de cinza fornece +5 em um teste de Ladinagem para abrir fechaduras ou sabotar (cumulativo com o bônus fornecido por outros itens).
+Pó do Aparecimento. Um item favorito de aventureiros que se deparam com muitos inimigos invisíveis. Um frasco contendo um pó de alguma cor berrante bastante grudento. Para usá-lo, você gasta uma ação padrão e escolhe um ponto em alcance curto. Criaturas invisíveis a até 3m desse ponto deixam de estar invisíveis e passam a ter apenas camuflagem leve. Remover o pó do aparecimento demora 1 minuto.
+Visco Persistente. O líquido leitoso contido neste frasco se transforma em uma gosma corrosiva instantaneamente em contato com o ar. Para usá-lo, você gasta uma ação padrão e escolhe uma criatura em alcance curto. Essa criatura sofre 4d4 pontos de dano de ácido e fica enredada (Fortitude CD Des reduz à metade e evita a condição). Uma criatura enredada pode se soltar com uma ação padrão e um teste de Atletismo contra a CD do visco.
+Catalisadores
+Cristal Reflexivo. Um fragmento de um material refletor como espelho, que duplica as propriedades divinatórias de certas magias. Quando lança uma magia de adivinhação, você recebe +1 na Defesa pela duração da magia.
+
+234 Capítulo 3
+
+===== Heróis p. 235 (PDF 237) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Essência Fantasmal. Uma pasta fabricada a partir de ectoplasma encontrado em locais de aparições fantasmagóricas. A magia ignora 5 pontos da RD de todas as criaturas afetadas.
+Noz Saltadora. Uma semente encantada com uma fagulha de magia de teletransporte. Após lançar a magia, você pode se teletransportar para qualquer espaço desocupado em 4,5m.
+Presa de Hyninn. Extraída dos temíveis tigres-de-Hyninn, esta presa concede uma parte da capacidade ilusória dessas criaturas. Você recebe 25% de chance de ignorar ataques e efeitos (incluindo de área) por 1 rodada.
+Venenos
+Bolor Hemorrágico. Esta pasta marrom reduz a capacidade de cicatrização. Contato, vítima fica sangrando e a CD para remover essa condição aumenta em +5 (fica sangrando).
+Fumaça Onírica. Este gás de cores variadas afeta a mente, fazendo a vítima experimentar ilusões encantadoras. Inalação, vítima fica fascinada por 3 rodadas, apenas uma vez por cena (ofuscada por 1 rodada). Este veneno é resistido com Vontade.
+Gás Moroso. Este gás azulado inibe as reações, reduzindo as capacidades de defesa. Inalação, vítima fica vulnerável (vulnerável por 1 rodada).
+Seiva Necrótica. Preparada a partir da seiva de plantas impregnadas de energia negativa, esta substância causa ferimentos que não cicatrizam naturalmente. Ferimento, perde 2d6 PV por rodada durante 3 rodadas (perde 2d6 PV). Pontos de vida perdidos por seiva necrótica só podem ser recuperados com efeitos mágicos de luz.
+Aparatos
+Aparatos são itens utilizados por inventores para modificar o funcionamento de suas engenhocas. Um aparato é acoplado a uma engenhoca e, enquanto estiver acoplado, não ocupa espaços. Cada engenhoca pode ter até dois aparatos diferentes. Usar um aparato aumenta a CD para ativar a engenhoca em +2. Usar dois aparatos aumenta em +5. Certos aparatos podem ser acoplados a mais de uma engenhoca. Nesses casos, você paga o custo de um único aparato, mas ele conta no limite (e no modificador da CD de ativação) de cada uma das engenhocas às quais estiver acoplado. Acoplar ou remover um aparato exige 1 hora de trabalho. Aparatos são fabricados com Ofício (engenhoqueiro) e a CD para fabricá-los é 20.
+Captador de Luz. Um conjunto de lentes e cristais adaptado à engenhoca, capaz de não apenas
+
+captar a luz mundana do ambiente, mas também a energia positiva presente nela. Toda cura de luz fornecida pela engenhoca aumenta em +1 por dado. Funciona apenas com engenhocas com efeitos de cura de luz.
+Comutador. Uma bobina de metal místico, capaz de captar e potencializar a energia do ambiente. Diminui o custo total dos aprimoramentos da engenhoca em –1 PM.
+Conversor-Alimentador. Este frasco de vidro é ligado a tubos de metal e estranhos mecanismos em forma de antena. Comporta três doses de essência de mana (ou outros preparados alquímicos que forneçam PM). Quando ativa a engenhoca, você pode gastar um preparado alquímico que forneça PM e usar os PM fornecidos para pagar seu custo de aprimoramentos e para sustentá-la (caso se aplique).
+Engenho de Automação. Este aparato envolve dezenas de engrenagens e pistões que funcionam sob a instrução de cartões perfurados, agindo por si só segundo um padrão programado. Acoplado a uma engenhoca que simula uma magia com duração sustentada, permite que ela não conte no limite de magias que você pode sustentar simultaneamente. Você só pode ter uma engenhoca sustentada adicional dessa forma por vez. Pré-requisito: conversor-alimentador.
+Espera para Melhorias. Este aparato funciona como um adaptador que permite instalar melhorias de outros itens na engenhoca. Fazer isso segue as mesmas regras e custos para aplicar melhorias em itens convencionais. De forma geral, se uma melhoria afeta uma característica da magia simulada pela engenhoca, ela pode ser aplicada (uma engenhoca que simula Armadura Arcana poderia receber melhorias de armaduras, por exemplo). Para materiais especiais, o custo da melhoria é baseado no tipo de efeito que ela vai gerar (arma, armadura ou esotérico — se mais de um for aplicável, você deve escolher apenas uma). Uma engenhoca pode receber mais de uma espera, e cada uma permite instalar uma melhoria (mas efeitos iguais não se acumulam, como normal). A critério do mestre, melhorias que não se apliquem naturalmente a engenhocas ainda podem ser aplicadas.
+Estabilizador. Uma gaiola de arame fino que envolve uma engenhoca. Aumenta a CD para resistir ao efeito da engenhoca em +2.
+Estimulador de Sobrecarga. Um mecanismo de aparência agressiva, com engrenagens barulhentas que giram de forma independente. Aumenta o dano provocado pela engenhoca em +1 dado. Funciona apenas em engenhocas que causam dano.
+Gatilho de Corda. Um mecanismo simples, com algumas engrenagens e uma chave. Este aparato
+
+Arsenal dos Heróis 235
+
+===== Heróis p. 236 (PDF 238) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+só pode ser instalado em engenhocas que simulem magias com execução de ação padrão, e permite que você ative a engenhoca com uma ação de movimento. Contudo, uma vez que a engenhoca seja ativada, você só poderá ativá-la novamente após dar corda no gatilho, o que exige uma ação completa.
+Giroscópio. Este sistema de contrapesos, amortecedores e roldanas é instalado ao redor da engenhoca, deixando-a sempre estável. Você não aplica sua penalidade de armadura por armadura nos testes de ativação da engenhoca (mas aplica penalidades de armadura de outras fontes).
+Ligação de Convergência. Este aparato deve ser acoplado a duas engenhocas (nem mais, nem menos), transformando ambas em uma. As duas engenhocas contam como uma só para efeitos do limite de engenhocas que você pode manter ao mesmo tempo. Contudo, uma vez que uma delas seja ativada, a outra não pode ser ativada na mesma cena. Nas cenas seguintes, é possível ativar a outra engenhoca, mas se o efeito da anterior ainda estiver ativo (como por durar 1 dia), ele é dissipado.
+Remontagem de Portabilidade. Este aparato é na verdade uma modificação total da engenhoca: uma série de molas, hastes e fios que permite que a engenhoca seja “desmontada” e unida a um item de vestuário. A engenhoca não ocupa nenhum espaço e, enquanto o item estiver vestido, conta como se também estivesse vestida (sem contar no limite de itens vestidos). Contudo, ela modifica drasticamente o item de vestuário. Qualquer um que o veja pode notar que há uma engenhoca mesclada ao item. Você só pode ter uma engenhoca vestida desta forma por vez.
+Sequenciador de Ativação. Este mecanismo complexo, cheio de partes móveis, alavancas e engrenagens, é acoplado simultaneamente a três engenhocas. Uma vez por cena, você pode gastar uma ação completa para ativar o sequenciador. No início de cada um dos seus próximos turnos, uma das engenhocas acopladas ao sequenciador é ativada como uma ação livre, em uma ordem definida ao acoplá-las ao aparato. Não é possível diminuir a ação necessária para ativar o sequenciador. Você faz os testes de Ofício (engenhoqueiro) normalmente para cada engenhoca. Se algum dos testes falhar, além de essa engenhoca não ser ativada, a sequência de ativação termina (as próximas não serão mais ativadas como ação livre).
+Sistema de Refrigeração. Um conjunto de ventoinhas que fazem ar fresco circular entre os componentes da engenhoca e tubos cheios d’água, que dissipam calor por sua correnteza interna. Uma
+
+vez por dia, você pode gastar uma ação completa e 1 PM para acionar as ventoinhas e resfriar a engenhoca. Fazer isso reduz a CD de ativação da engenhoca em –5.
+Supressor de Segurança. Este sistema de mecanismos de contingência é instalado dentro da engenhoca e interrompe a operação do item em caso de mau funcionamento. Uma vez por cena, a engenhoca não enguiça com uma falha no teste de ativação (ela não ativa seu efeito, mas a CD para o próximo teste não aumenta e ela continua funcionando sem precisar ser consertada).
+Transformador Místico. Um conjunto de cristais ligados a mecanismos complexos, capaz de captar a energia mágica inerente a certos objetos e convertê-la para que possa ser usada em engenhocas. Permite acoplar um item esotérico à engenhoca, que fornece seus benefícios à magia simulada por ela (sem necessidade de ser empunhado). Acoplar ou remover o esotérico exige 1 hora de trabalho.
+Alimentação
+Pratos Especiais
+Baga Celeste Cozida. Encontradas originalmente nas encostas invertidas de Vectora, estas bagas se espalharam por toda Arton. Preparadas adequadamente, fornecem qualidades místicas de flutuação. Todo dano de queda que você sofre é reduzido em −1d6.
+Cozido de Pimenta. Um prato forte, capaz de trazer lágrimas aos olhos do mais resistente dos comensais. Fornece +1 em Fortitude (cumulativo com bônus de outros itens).
+Manjar de Sombras. A origem da receita original deste prato se perdeu, mas sua essência se manteve inalterada. Consiste em um manjar com ingredientes cultivados em terras próximas de cemitérios, que protege o corpo contra energias sombrias. Você ignora os próximos 10 pontos de dano de trevas que sofrer.
+Bebidas
+Baba de Troll. Uma bebida sem álcool, à base de leite, castanhas, nozes e mel. Fornece +1d4 em um teste a sua escolha até o fim do dia. Não é alcoólica e não exige teste de Fortitude.
+Barba Queimada. Forte e amarga, esta cerveja anã fortalece o corpo e o espírito. Fornece redução de dano 2. CD 20.
+Cerveja Deheoni. A bebida mais comum nas tavernas do Reinado. Fornece +1 em testes de resistência. CD 15.
+
+236 Capítulo 3
+
+===== Heróis p. 237 (PDF 239) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Dilínio. Destilado de Mortenstenn, antigo reino de Lamnor, feito com um cereal que só cresce no continente sul. A receita se perdeu após as invasões duyshidakk e poucos barris chegaram ao Reinado, o que explica seu altíssimo preço. Seu limite de gasto de PM aumenta em +1. CD 20. Não é possível fabricar este item.
+Grogue Negro. Rum misturado com especiarias. Seu nome não vem de sua coloração (a bebida tem um tom dourado claro), mas de sua origem — a receita foi criada por piratas do Conclave, que atuam no Mar Negro. Quando você usa Audácia, o bônus fornecido pelo poder aumenta em +1. CD 15.
+Grogue Rubro. Uma variação do grogue negro, com especiarias picantes que fazem a bebida adquirir uma coloração avermelhada — e quem a bebe, certa inclinação para a violência. Você pode usar Audácia para testes de ataque. CD 20.
+Hidromel Uivante. Fabricada nas montanhas geladas, esta bebida aquece e incita. Fornece +2 em rolagens de dano corpo a corpo. CD 20.
+Licor Feérico. De aparência enevoada, esta bebida tem gosto adocicado, difícil de descrever. Dizem que é feito na Pondsmânia e trazido para o resto do Reinado com muita dificuldade. Alguns duvidam; dizem que isso é invenção dos taverneiros para cobrar mais caro! Mas, depois de experimentar uma dose, não duvidam mais. Escolha uma habilidade. O custo para ativar essa habilidade diminui em –1 PM. CD 25.
+Sidra Ahleniense. Esta bebida doce deixa qualquer um mais falante, fornecendo +2 em testes de perícias originalmente baseadas em Carisma. CD 15.
+Vinho Pruss. Batizado em homenagem ao antigo Rei-Imperador Thormy — dizem que era o favorito do monarca. Fornece 3 PM temporários. CD 15.
+Vinho Élfico. De sabor complexo, aguça a mente, fornecendo +1 na CD para resistir a suas habilidades. CD 20.
+Animais
+Arreios Namalkahnianos. Feitos de couro com nós e fivelas que permitem ajustes precisos, estes arreios permitem que um animal de tração puxe um veículo da forma mais confortável e eficiente possível. Contam como um item vestido do animal e aumentam o deslocamento de um veículo de tração animal em +3m.
+Armadura de Montaria Leve. Esta armadura permite que a montaria se exponha mais e, consequentemente, auxilie seu cavaleiro com mais eficiência. Deve ser vestida pela montaria e aumenta um bônus numérico fornecido por ela em +1 (se for fixo) ou em um passo (se for um bônus rolado).
+
+Eu Bebo Sim
+Fabricar uma bebida exige um teste de Ofício (cozinheiro) com CD 20 e segue as regras normais de fabricação de itens consumíveis (com 1 dia você faz uma bebida, ou duas se aceitar uma penalidade de –5 no teste).
+Consumir uma bebida leva alguns minutos — embora seja possível tomar alguns goles rapidamente, para receber os benefícios dela você precisa ingeri-la com calma! Benefícios de bebida duram 1 dia e se acumulam com outros benefícios de alimentação (incluindo de bebidas diferentes).
+Quando você ingere uma bebida alcoólica, deve fazer um teste de Fortitude (CD indicada no item; cada dose adicional no mesmo dia aumenta a CD em +5). Se falhar, fica embriagado (–2 em testes baseados em Destreza e Carisma). Se já estava embriagado, fica bebum (desprevenido, –5 em testes baseados em Destreza e Carisma). Por fim, se já estava bebum, cai inconsciente. Todas as condições duram até o fim do dia.
+Efeitos que evitem penalidades impostas por bebidas também anulam seus benefícios, pois eles andam lado a lado. Afinal, um personagem só recebe redução de dano ou bônus em perícias sociais ao beber por estar levemente embriagado! Um personagem com imunidade a efeitos prejudiciais de itens ingeríveis (como pelo poder Vida Rústica) pode abrir mão dessa imunidade ao beber para receber os benefícios da bebida. Nesse caso, ele recebe +5 em seu teste de Fortitude.
+Use estas regras apenas se todos os membros do grupo forem maiores de idade. E, por mais que tavernas e bebidas alcoólicas sejam comuns em obras de fantasia, não custa lembrar: na vida real, consuma com moderação!
+Arsenal dos Heróis 237
+
+===== Heróis p. 238 (PDF 240) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Nova Regra: Montarias e Itens Vestidos
+A menos que algo seja especificado em contrário em sua descrição, uma montaria pode ser equipada com dois itens vestidos, como uma sela ou um alforje (Tormenta20, pp. 158 e 162) ou outro dos itens para animais descritos aqui.
+Armadura de Montaria Pesada. Como a armadura de montaria leve, mas aumenta o bônus em +2 ou em dois passos. Contudo, diminui o deslocamento da montaria em –3m. Montarias voadoras não podem usar armaduras pesadas.
+Caparazão. Uma espécie de “roupa” para montarias, o caparazão é uma cobertura de tecido finamente decorado que adorna e protege o corpo do animal. Uma montaria vestindo um caparazão fornece +1 em Diplomacia e Intimidação (além de seus benefícios usuais).
+Estribos. Estes apoios para os pés fazem parte do equipamento básico de um ginete. Parecem simples, mas representam uma enorme inovação na tecnologia artoniana, possibilitando várias táticas de cavalaria que não eram viáveis anteriormente. Deve ser vestido pela montaria. Quando você faz uma investida montada, causa +1d8 pontos de dano.
+Ornamento. Muito usado em desfiles, justas e outras ocasiões em que uma montaria precisa se mostrar garbosa. Uma vez por cena, se você estiver montado e for treinado em Cavalgar, pode se exibir com sua montaria para receber +1d4 em um teste de perícia baseada em Carisma.
+Serviços
+Mercenários
+Você pode contratar mercenários como parceiros (Tormenta20, p. 260). O valor listado representa o preço para contratar o NPC por uma cena. Ele o acompanha, contando no seu limite de parceiros, mas sem oferecer benefícios, até que você peça sua ajuda. Então fornece seu benefício até o fim da cena. Após ajudá-lo, o mercenário vai embora. De acordo com o mestre, pode ser possível contratar um mercenário para uma aventura inteira pelo triplo do preço listado. A descrição de cada mercenário indica seu tipo e nível.
+Alquimista de Batalha. Um artesão especializado em preparados alquímicos e no seu uso em combate. Destruidor veterano.
+
+Aprendiz de Guilda. Um auxiliar treinado, capaz de ajudá-lo em seu ofício. Ajudante (Conhecimento e Ofício) iniciante.
+Aprendiz de Mago. Um estudioso das artes arcanas, o aprendiz pode ajudá-lo com as suas magias (embora ainda não consiga lançar feitiços por si só). Magivocador iniciante.
+Arauto. Um servo treinado para anunciá-lo de forma solene. Ajudante (Diplomacia, Intuição e Nobreza) veterano.
+Arqueiros. Um grupamento de arqueiros, soldados irregulares ou caçadores em busca de algum soldo. Você precisa ser treinado em Guerra para contratar e comandar os arqueiros. Unidade de arqueiros veterana (veja Capangas).
+Besteiro. Um combatente especializado em armas de disparo. Atirador iniciante.
+Bando de Aldeões. Um grupo de esfarrapados descalços portando ancinhos, porretes e outras armas improvisadas. Você precisa ser treinado em Guerra para contratar e comandar um bando de aldeões. Turba de camponeses iniciante (veja Capangas).
+Batedor. Um guia atento e acostumado com os ermos. Vigilante veterano.
+Bibliotecário Místico. Um entusiasta de magia, repleto de tomos e pergaminhos. Adepto veterano.
+Conselheiro. Um estudioso de diversos assuntos. Ajudante (Conhecimento, Misticismo e Nobreza) veterano.
+Guarda-Costas. Um mercenário especializado em proteger seu contratante e enfrentar seus inimigos. Guardião iniciante.
+Herbalista. Um conhecedor de ervas e unguentos medicinais. Médico iniciante.
+Homem de Armas. Um soldado treinado em armas corpo a corpo, como espadas e machados. Fortão iniciante.
+Irregulares. Soldados que não fazem parte de nenhum exército ou companhia mercenária regular, com pouco treinamento e equipamento díspar. Você precisa ser treinado em Guerra para contratar e comandar os irregulares. Pelotão de infantaria veterano (veja Capangas).
+Matador. Um assassino de aluguel, discreto e letal. Assassino veterano.
+Sombra. Um mercenário acostumado a agir discretamente e desvendar segredos bem guardados. Ajudante (Enganação, Furtividade e Investigação) veterano.
+
+238 Capítulo 3
+
+===== Heróis p. 239 (PDF 241) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Outros Serviços
+Banho Quente. Disponível em casas de banho e algumas estalagens, um bom banho é relaxante, limpa o corpo e fortalece a imunidade. Você recebe +1d6 em seu próximo teste de resistência feito até o fim do próximo dia (cumulativo com bônus de outros itens).
+Bigode Encerado. Um barbeiro especializado, além de extrair dentes e realizar pequenas cirurgias, pode aparar e moldar com cera a barba e (principalmente) o bigode de um cliente. Um bigode de respeito impõe esse respeito a todos. A primeira criatura inteligente (Int –3 ou maior) que usar um efeito que exija um teste de Vontade contra você em uma cena deve fazer ela própria um teste de Vontade (CD Car). Se falhar, perde sua ação. O efeito do bigode só funciona uma vez por cena. Um bigode encerado dura 1 dia. Um personagem treinado em Ofício (barbeiro) pode gastar 1 hora de trabalho e T$ 2 para encerar o bigode de alguém (incluindo o seu).
+Instrução Marcial. Algumas horas de treino com um mestre de armas custam caro, mas afiam as habilidades de qualquer um. Role 1d4; você recebe o resultado dessa rolagem em d4 de auxílio. Até o fim da aventura, quando faz um teste de ataque, você pode gastar 1d4 e adicionar o resultado como bônus no teste (cumulativo com bônus de outros itens).
+Maquiagem Profissional. Um maquiador especializado, além de criar disfarces e ouvir os últimos boatos da corte, pode realizar uma verdadeira transformação no rosto de um cliente, ressaltando seus olhos, afinando seu nariz, escondendo cicatrizes etc. Com uma maquiagem profissional, você causa uma primeira impressão mais impactante. Quando faz seu primeiro teste de Diplomacia para mudar atitude em cada cena, você rola dois dados e usa o melhor resultado. Uma maquiagem profissional dura 1 dia.
+Ópera. Disponíveis em grandes cidades onde a cultura seja valorizada e apreciada, as óperas têm um impacto profundo naqueles que possuem uma compreensão artística apurada. Se você for treinado em Atuação ou Conhecimento e assistir a uma ópera, seu total de PM aumenta em +1d4 até o fim da aventura.
+Sarau Informativo. Em alguns lugares, é comum viajantes ou eruditos se reunirem para compartilhar as notícias da região. Passar algumas horas em um destes encontros permite se manter informado a respeito dos últimos acontecimentos. Role 1d4; você recebe o resultado dessa rolagem em d4 de auxílio. Até o fim da aventura, quando faz um teste de Conhecimento ou Nobreza, você pode gastar 1d4 e adicionar o resultado como bônus no teste (cumulativo com bônus de outros itens).
+
+Itens Superiores
+Novas Melhorias
+Balístico. O escudo possui um mecanismo que usa a energia de balas de armas de fogo para aumentar o impacto de seus golpes. Quando faz um ataque com o escudo, você pode ativar o mecanismo e gastar uma bala para aumentar o dano do escudo em +2d6. Esta melhoria só pode ser aplicada em escudos. Ela tem espaço para 2 balas e recarregá-la exige uma ação completa e o gasto das balas. Pré-requisito: reforçado.
+Brasonado. Esta melhoria também é conhecida como “de grife”. O item é estampado com o brasão da guilda, loja ou casa comercial famosa que o fabricou ou vendeu, de forma muito proeminente, quase como um anúncio. Por exemplo, traz o brasão da alfaiataria Legrasse & Legrasse, de Valkaria, ou da Guilda Comercial Joia do Poente, de Halak-Tûr. Quando faz seu primeiro teste de de Diplomacia para mudar atitude em uma cena, você pode substituí-lo por um teste de outra perícia na qual o item forneça bônus (mas apenas com pessoas que admiram ostentação, a critério do mestre). Um item não pode ser brasonado e discreto.
+Deslumbrante. O item não é apenas decorado com metais ou pedras preciosas, ele é um ícone de ostentação dourada e brilhante, uma verdadeira pilha de luxo e exagero. A CD para resistir às suas habilidades baseadas em Carisma aumenta em +1. Só pode ser aplicada em armaduras e vestuários. Pré-requisito: banhado a ouro ou cravejado de gemas.
+Farpada. A arma possui farpas ou espinhos que aumentam a gravidade de seus golpes. Uma criatura atingida por um acerto crítico da arma fica sangrando e sofre –5 em testes de Constituição para remover essa condição até o fim da cena. Só pode ser aplicada em armas de corte ou perfuração. Pré-requisito: cruel.
+Fósforo. Esta melhoria só pode ser aplicada em munições. A munição possui uma pequena carga de pó incandescente que a deixa mais leve (seu dano diminui em um passo). Entretanto, quando atinge o alvo, ela irrompe em um lampejo luminoso momentâneo que o deixa ofuscado por 1 rodada.
+Guarda. A arma possui uma proteção elaborada próxima a sua empunhadura, que fornece +1 na Defesa e em testes contra manobras. Só pode ser aplicada em armas corpo a corpo.
+Potencializador. O esotérico possui duas gemas místicas que, combinadas, permitem que você canalize mais mana do que normalmente seria capaz. O máximo de PM que você pode gastar em magias aumenta em +2. Pré-requisito: canalizador.
+
+Arsenal dos Heróis 239
+
+===== Heróis p. 240 (PDF 242) — E:\RPG\Tormenta 20\livros\T20-Herois-de-Arton-Miolo-1.0.pdf =====
+Tabela 3-5: Novas Melhorias
+
+Melhoria
+
+Efeito
+
+Farpada Fósforo Guarda Incendiária Pressurizada
+
+Melhorias para armas
+Acertos críticos provocam sangramento
+Munição ofusca o alvo
++1 na Defesa e em testes contra manobras
+Munição causa dano por fogo e pode deixar em chamas
++2 em ataque e dano ao acionar mecanismo
+
+Melhorias para armaduras e escudos
+
+Balístico
+
+Ataques com escudo podem causar dano adicional
+
+Injetora
+
+Usa um efeito de preparado ou poção
+
+Prudente
+
+Atenua uma falha crítica
+
+Melhorias para esotéricos
+
+Potencializador
+
++2 no limite de PM
+
+Melhorias para ferramentas e vestuário
+
+Brasonado
+
+Usa a perícia do item para mudar atitude
+
+Usado
+
+Pode rolar novamente 1 natural
+
+Melhorias para qualquer das categorias acima
+
+Deslumbrante
+
++1 na CD de habilidades baseadas em Carisma
+
+Pressurizada. A arma possui um mecanismo articulado em seu interior, formado por um pistão e uma pequena câmara de ar. Você pode gastar uma ação completa para puxar o pistão e pressurizar a câmara. Quando faz um ataque com a arma, se ela estiver pressurizada, você pode descarregar a pressão para aumentar o impacto da arma. Se fizer isso, você recebe +2 no teste de ataque e na rolagem de dano. Esta melhoria só pode ser aplicada a armas corpo a corpo de impacto e armas de fogo.
+Prudente. Alguns aventureiros temem mais seus próprios erros do que os golpes dos adversários. Para eles existe esta melhoria, que pode ser aplicada a qualquer armadura. Representa dezenas de pequenos e grandes ajustes feitos para minimizar a chance de que um descuido do usuário cause sua ruína: grevas são equipadas com suportes para dificultar escorregões, elmos são abertos em pontos estratégicos para melho-
+
+rar a audição e a visão, manoplas recebem cobertura aderente para impedir que armas sejam derrubadas... Se estiver usando a regra opcional Falhas Críticas (p. 300), uma vez por dia você pode rolar duas vezes na Tabela 4-6 e escolher o resultado que preferir.
+Incendiária. Esta melhoria só pode ser aplicada em munições. A munição causa +1 ponto de dano de fogo e, se acertar por 5 ou mais, deixa o alvo em chamas.
+Injetora. Um minúsculo frasco de cerâmica ou vidro é inserido dentro da armadura, junto a um mecanismo injetor ativado com um gesto específico. Você pode gastar uma ação de movimento para acionar o mecanismo e ingerir uma dose de um preparado ou poção. A melhoria tem espaço para 1 dose. Carregá-la exige uma ação completa e o gasto da dose.
+Usado. O item não foi comprado assim que foi fabricado — já está gasto e mostra marcas de uso, tendo passado pelas mãos de vários aventureiros, plebeus, nobres, bandidos... Em compensação, está “amaciado”, ajustando-se melhor do que qualquer peça recém-feita e ainda não testada. Uma vez por dia, você pode rolar novamente um resultado 1 natural em um teste de perícia com o item. Esta melhoria não pode ser aplicada por um artesão, apenas adquirida quando o item é comprado de segunda mão.
+Capangas
+Capangas são criaturas simplificadas que agem em grupo. Individualmente, são fracos, mas graças aos números, tornam-se perigosos. Eles usam as seguintes regras.
+• Para usar um grupo de capangas em combate, primeiro você deve posicioná-los. Para isso, você gasta uma ação completa e posiciona cada capanga do grupo em um espaço desocupado em alcance curto.
+• Uma vez que os capangas estejam posicionados, você pode usar uma ação de movimento para fazê-los se mover ao deslocamento deles, ou uma ação padrão para fazê-los causar dano automático a criaturas adjacentes (apenas uma vez por rodada). Capangas não agem sem receber ordens.
+• Exceto quando dito o contrário, capangas têm 1 PV e falham automaticamente em qualquer teste oposto. Um capanga reduzido a 0 PV não pode ser usado pelo restante da cena.
+• Se o tamanho de um capanga não for indicado em sua descrição, ele é Médio.
+
+240 Capítulo 3

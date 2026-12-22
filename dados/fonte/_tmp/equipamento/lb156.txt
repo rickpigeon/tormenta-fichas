@@ -1,0 +1,887 @@
+
+===== LB p. 156 (PDF 162) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Tabela 3-6: Itens Gerais
+
+Item
+
+Preço Espaços Equipamento de Aventura
+
+Item
+
+Preço Vestuário (continuação)
+
+Água benta
+
+T$ 10
+
+0,5
+
+Chapéu arcano
+
+T$ 50
+
+Algemas
+
+T$ 15
+
+1
+
+Enfeite de elmo
+
+T$ 15
+
+Arpéu
+
+T$ 5
+
+1
+
+Farrapos de ermitão
+
+T$ 1
+
+Bandoleira de poções
+
+T$ 20
+
+1
+
+Gorro de ervas
+
+T$ 75
+
+Barraca
+
+T$ 10
+
+1
+
+Luva de pelica
+
+T$ 5
+
+Corda
+
+T$ 1
+
+1
+
+Manopla
+
+T$ 10
+
+Espelho
+
+T$ 10
+
+1
+
+Manto camuflado
+
+T$ 12
+
+Lampião
+
+T$ 7
+
+1
+
+Manto eclesiástico
+
+T$ 20
+
+Mochila
+
+T$ 2
+
+—
+
+Robe místico
+
+T$ 50
+
+Mochila de aventureiro
+
+T$ 50
+
+—
+
+Sapatos de camurça
+
+T$ 8
+
+Óleo
+
+T$ 0,1
+
+0,5
+
+Tabardo
+
+T$ 10
+
+Organizador de pergaminhos T$ 25
+
+1
+
+Traje da corte
+
+T$ 100
+
+Pé de cabra
+
+T$ 2
+
+1
+
+Traje de viajante
+
+T$ 10
+
+Saco de dormir
+
+T$ 1
+
+1
+
+Veste de seda
+
+T$ 25
+
+Símbolo sagrado
+
+T$ 5
+
+1
+
+Tocha
+
+T$ 0,1
+
+1
+
+Esotéricos
+
+Vara de madeira (3m)
+
+T$ 0,2
+
+1
+
+Bolsa de pó
+
+T$ 300
+
+Cajado arcano
+
+T$ 1.000
+
+Ferramentas
+
+Cetro elemental
+
+T$ 750
+
+Alaúde élfico
+
+T$ 300
+
+1
+
+Costela de lich
+
+T$ 300
+
+Coleção de livros
+
+T$ 75
+
+1
+
+Dedo de ente
+
+T$ 200
+
+Equipamento de viagem
+
+T$ 10
+
+1
+
+Luva de ferro
+
+T$ 150
+
+Estojo de disfarces
+
+T$ 50
+
+1
+
+Medalhão de prata
+
+T$ 750
+
+Flauta mística
+
+T$ 150
+
+1
+
+Orbe cristalino
+
+T$ 750
+
+Gazua
+
+T$ 5
+
+1
+
+Tomo hermético
+
+T$ 1.500
+
+Instrumentos de <ofício>
+
+T$ 30
+
+1
+
+Varinha arcana
+
+T$ 100
+
+Instrumento musical
+
+T$ 35
+
+1
+
+Luneta
+
+T$ 100
+
+1
+
+Alquímicos — Preparados
+
+Maleta de medicamentos
+
+T$ 50
+
+1
+
+Ácido
+
+T$ 10
+
+Sela
+
+T$ 20
+
+1
+
+Bálsamo restaurador
+
+T$ 10
+
+Tambor das profundezas
+
+T$ 80
+
+1
+
+Bomba
+
+T$ 50
+
+Cosmético
+
+T$ 30
+
+Vestuário
+
+Elixir do amor
+
+T$ 100
+
+Andrajos de aldeão
+
+T$ 1
+
+1
+
+Essência de mana
+
+T$ 50
+
+Bandana
+
+T$ 5
+
+1
+
+Fogo alquímico
+
+T$ 10
+
+Botas reforçadas
+
+T$ 20
+
+1
+
+Pó do desaparecimento
+
+T$ 100
+
+Camisa bufante
+
+T$ 25
+
+1
+
+Capa esvoaçante
+
+T$ 25
+
+1
+
+Alquímicos — Catalisadores
+
+Capa pesada
+
+T$ 15
+
+1
+
+Baga-de-fogo
+
+T$ 30
+
+Casaco longo
+
+T$ 20
+
+1
+
+Dente-de-dragão
+
+T$ 45
+
+Espaços
+1 1 1 1 1 1 1 1 1 1 1 1 — 1
+1 2 1 1 1 1 1 1 1 1
+0,5 0,5 0,5 0,5 0,5 0,5 0,5 0,5
+0,5 0,5
+
+156 Capítulo Três
+
+===== LB p. 157 (PDF 163) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Tabela 3-6: Itens Gerais (Continuação)
+
+Item
+
+Preço Espaços
+
+Alquímicos — Catalisadores (continuação)
+
+Item
+
+Preço Animais
+
+Espaços
+
+Essência abissal
+
+T$ 150
+
+0,5
+
+Alforje
+
+T$ 30
+
+—
+
+Líquen lilás
+
+T$ 30
+
+0,5
+
+Cão de caça
+
+T$ 150
+
+—
+
+Musgo púrpura
+
+T$ 45
+
+0,5
+
+Cavalo
+
+T$ 75
+
+—
+
+Ossos de monstro
+
+T$ 45
+
+0,5
+
+Cavalo de guerra
+
+T$ 400
+
+—
+
+Pó de cristal
+
+T$ 30
+
+0,5
+
+Estábulo (por dia)
+
+T$ 0,1
+
+—
+
+Pó de giz
+
+T$ 30
+
+0,5
+
+Pônei
+
+T$ 5
+
+—
+
+Ramo verdejante
+
+T$ 45
+
+0,5
+
+Pônei de guerra
+
+T$ 30
+
+—
+
+Saco de sal
+
+T$ 45
+
+0,5
+
+Trobo
+
+T$ 60
+
+—
+
+Seixo de âmbar
+
+T$ 30
+
+0,5
+
+Terra de cemitério
+
+T$ 30
+
+0,5
+
+Veículos
+
+Balão goblin
+
+T$ 200
+
+—
+
+Alquímicos — Venenos
+
+Carroça
+
+T$ 150
+
+—
+
+Beladona
+
+T$ 1.500
+
+0,5
+
+Carruagem
+
+T$ 500
+
+—
+
+Bruma sonolenta
+
+T$ 150
+
+0,5
+
+Canoa
+
+T$ 70
+
+—
+
+Cicuta
+
+T$ 60
+
+0,5
+
+Veleiro
+
+T$ 10.000
+
+—
+
+Essência de sombra
+
+T$ 100
+
+0,5
+
+Névoa tóxica
+
+T$ 30
+
+0,5
+
+Serviços
+
+Peçonha comum
+
+T$ 15
+
+0,5
+
+Estadia (por noite)
+
+Peçonha concentrada
+
+T$ 90
+
+0,5
+
+comum
+
+T$ 0,5
+
+—
+
+Peçonha potente
+
+T$ 600
+
+0,5
+
+confortável
+
+T$ 4
+
+—
+
+Pó de lich
+
+T$ 3.000
+
+0,5
+
+luxuosa
+
+T$ 20
+
+—
+
+Riso de Nimb
+
+T$ 150
+
+0,5
+
+Condução
+
+terrestre
+
+T$ 0,5 por km —
+
+Alimentação
+
+marítima
+
+T$ 0,1 por km —
+
+Batata valkariana
+
+T$ 2
+
+0,5
+
+aérea
+
+T$ 10 por km
+
+—
+
+Gorad quente
+
+T$ 18
+
+0,5
+
+Curandeiro
+
+T$ 5
+
+—
+
+Macarrão de Yuvalin
+
+T$ 6
+
+0,5
+
+Magia
+
+Prato do aventureiro
+
+T$ 1
+
+0,5
+
+1º círculo
+
+T$ 10
+
+—
+
+Ração de viagem (por dia)
+
+T$ 0,5
+
+0,5
+
+2º círculo
+
+T$ 90
+
+—
+
+Refeição comum
+
+T$ 0,3
+
+0,5
+
+3º círculo
+
+T$ 360
+
+—
+
+Sopa de peixe
+
+T$ 1
+
+0,5
+
+Mensageiro
+
+T$ 0,5 por km —
+
+sabem onde vão passar a noite. Dormir ao relento sem um acampamento e um saco de dormir diminui sua recuperação de PV e PM (veja a página 106).
+Símbolo Sagrado. Um medalhão de madeira ou metal com o símbolo de uma divindade. Se você estiver vestindo (normalmente com uma corrente ao redor do pescoço) ou empunhando o símbolo sagrado de um deus do qual é devoto, recebe +1 em testes de resistência.
+
+Tocha. Um bastão de madeira com algum combustível na ponta (geralmente trapos embebidos em parafina). Acender uma tocha é uma ação padrão. Ela ilumina um raio de 9m e dura uma cena. Pode ser usada como uma arma simples leve (dano 1d4 de impacto mais 1 de fogo, crítico x2).
+Vara de Madeira. Uma haste com 3m de comprimento. Útil para alcançar pontos distantes, mas frágil demais para servir como arma.
+
+Equipamento 157
+
+===== LB p. 158 (PDF 164) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Instrumentos Musicais
+Alguns itens da categoria ferramentas são instrumentos musicais. Tais itens são de grande importância para bardos e possuem as regras a seguir.
+• Você precisa empunhar um instrumento musical com as duas mãos para receber seus benefícios e para usar Músicas de Bardo (veja a página 45).
+• Instrumentos musicais podem ser usados como esotéricos por bardos (permitindo que lance magias usando a mão que empunha o instrumento).
+• Instrumentos musicais podem receber melhorias de ferramentas (contam como itens ligados a Atuação) e de esotéricos (mas afetam apenas magias lançadas por bardos).
+Ferramentas
+Itens desta categoria afetam testes de perícia, eliminando penalidades ou fornecendo bônus. A CD para fabricar qualquer ferramenta é 20.
+Alaúde Élfico. Feito com madeira de alta qualidade e manufatura delicada, este alaúde gera notas vívidas e emocionantes. Enquanto empunha este item, você pode usar a habilidade Inspiração como uma ação de movimento. Conta como um instrumento musical.
+Coleção de Livros. Uma pequena coleção de tomos e tratados sobre um assunto. Fornece +1
+em Conhecimento, Guerra, Misticismo, Nobreza ou Religião (definido quando o item é comprado ou fabricado).
+Equipamento de Viagem. Um saco de lona contendo instru-
+mentos úteis para sobreviver nos ermos, como pederneira
+
+(pedra para fazer fogo), panelas e talheres para cozinhar, anzól e linha para pescar e uma pequena pá. Um personagem sem este item sofre –5 em testes de Sobrevivência para fazer um acampamento. Não inclui saco de dormir ou barraca.
+Estojo de Disfarces. Um conjunto de cosméticos, tintas para cabelo e algumas próteses simples (como bigodes e narizes falsos). Um personagem sem este item sofre –5 em testes de Enganação para disfarce.
+Flauta Mística. Um instrumento delicado, repleto de runas e pequenas gemas místicas. Um bardo que empunhe este item aumenta a CD para resistir às magias lançadas por ele em +1. Conta como um instrumento musical.
+Gazua. Uma barra fina de ferro, com a ponta torta ou em forma de gancho. Um personagem sem este item sofre –5 em testes de Ladinagem para abrir fechaduras.
+Instrumentos de <Ofício>. Existe uma versão deste item para cada perícia de Ofício. Por exemplo, martelo, pregos e serrote para Ofício (carpinteiro), pergaminhos em branco, tinta e pena para Ofício (escriba) e assim por diante. Um personagem sem os instrumentos de seu Ofício sofre –5 nessa perícia.
+Instrumento Musical. Um instrumento típico, como um bandolim, flauta ou lira. Veja o quadro acima para as regras deste item.
+Luneta. Este instrumento valioso consiste de um cilindro metálico com duas lentes. Fornece +5 em testes de Percepção para observar coisas em alcance longo ou além.
+Maleta de Medicamentos. Caixa de madeira com ervas, unguentos, bandagens e outros materiais úteis. Um personagem sem este item sofre –5 em Cura.
+Sela. Uma peça de couro e pelego colocada sobre o lombo da montaria, sobre a qual o cavaleiro se senta. Inclui arreios para conduzir o animal. Um personagem montado em uma montaria sem sela sofre –5 em testes de Cavalgar. Usada no animal, a sela não ocupa espaço de carga do personagem.
+Tambor das Profundezas. Um instrumento típico de anões de Doherimm, capaz de sons graves e retumbantes. Enquanto empunha este item, o alcance da habilidade Inspiração e de qualquer Música de Bardo é dobrado. Conta como um instrumento musical.
+
+158 Capítulo Três
+
+===== LB p. 159 (PDF 165) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Vestuário
+Todos os itens desta seção precisam ser vestidos para fornecerem seus benefícios. A CD para fabricar qualquer vestuário é 20.
+Andrajos de Aldeão. Roupas típicas de camponês. Consiste de camisa larga e calças soltas ou blusa e saia e não inclui botas — os mais pobres andam descalços. Fornece +2 em testes de Investigação para interrogar (ninguém se importa com o que um aldeão escuta) e, se você possuir o poder Aparência Inofensiva, a CD para resistir a ele aumenta em +2. Porém, impõe –2 em perícias baseadas em Carisma contra pessoas que se importam com classe social.
+Bandana. Um lenço tipicamente usado por bandidos e piratas. Fornece +1 em Intimidação.
+Botas Reforçadas. Grossas e resistentes, estas botas de cano alto protegem contra perigos do terreno. Aumentam seu deslocamento em +1,5m se ele for reduzido por terreno difícil (após a redução).
+Camisa Bufante. Blusa colorida, com mangas e golas longas e encrespadas. Fornece +1 em Atuação.
+Capa Esvoaçante. Favorita entre heróis ousados, esta capa de seda produz movimentos amplos e chamativos, que fornecem +1 em Enganação.
+Capa Pesada. Uma capa de couro grossa e resistente. Protege e aquece o corpo, fornecendo +1 em Fortitude.
+Casaco Longo. Feito de peles ou couro grosso forrado com lã, e impermeabilizado com óleo, este casaco é quente e pesado. Fornece +5 em testes de Fortitude para resistir a efeitos de frio, mas impõe penalidade de armadura de –2.
+Chapéu Arcano. Com pinturas e bordados de símbolos místicos, este chapéu pontudo ajuda a canalizar energias mágicas. Ele fornece +1 ponto de mana, mas apenas se você possuir a habilidade de classe Caminho do Arcanista.
+Enfeite de Elmo. Um adorno chamativo, como crina de cavalo, plumas, asas ou um totem de animal. Fornece resistência a medo +2.
+Farrapos de Ermitão. Trapos “adornados” com plantas e raízes. Uma pessoa vestindo farrapos de ermitão não parece muito civilizada, e sofre –2 em Diplomacia e em testes de Investigação para interrogar. Entretanto, recebe +2 em Adestramento.
+Gorro de Ervas. Formado por duas camadas de tecido, este chapéu é preenchido com ervas preparadas para auxiliar a concentração do usuário. Fornece +1 em Vontade.
+
+Luva de Pelica. Estas luvas delicadas preservam o tato e impedem que o suor deixe os dedos escorregadios. Fornecem +1 em Ladinagem.
+Manopla. Luva metálica que permite socos mais perigosos — o dano de seus ataques desarmados torna-se letal. Uma manopla conta como uma arma para receber melhorias e encantos para usá-los em seus ataques desarmados.
+Manto Camuflado. Um manto camuflado é feito para um tipo de terreno específico (veja a habilidade Explorador, na página 51). Por exemplo, um manto camuflado para floresta pode ser verde e marrom e coberto de folhas, enquanto um manto urbano pode ser cinza ou negro. Usar um manto camuflado no terreno correto fornece +2 em Furtividade.
+Manto Eclesiástico. Um manto típico de igrejas e templos. Fornece +1 em Religião.
+Robe Místico. Um manto longo, adornado com temas arcanos. Fornece +1 em Misticismo.
+Sapatos de Camurça. Leves e resistentes, aprimoram o equilíbrio e a firmeza dos pés, fornecendo +1 em Acrobacia.
+Tabardo. Uma peça de tecido usada como um colete, cobrindo o peito e as costas. Geralmente ostenta a heráldica de um reino, igreja, casa nobre ou ordem de cavaleiros. Fornece +1 em Diplomacia.
+Traje da Corte. Roupas de luxo, feitas sob medida e adequadas à nobreza e realeza. Inclui algumas joias, como aneis e colares. Em certos ambientes (um baile, um salão de palácio), um personagem que não esteja vestindo este item sofre –5 em perícias baseadas em Carisma.
+Traje de Viajante. Inclui botas, calças ou saias, cinto, camisa de linho e capa com capuz. A roupa padrão de aventureiros.
+Veste de Seda. Esta roupa leve e elegante deixa seus movimentos os mais livres possíveis. Fornece +1 em Reflexos.
+Esotéricos
+Itens utilizados por conjuradores para lançar magias de forma mais eficiente. Para usar um esotérico, você precisa empunhá-lo com a mão que usará para gesticular ao lançar a magia. Uma magia só pode receber os benefícios de um esotérico por vez. A CD para fabricar qualquer esotérico é 20 e para fabricá-lo você deve ser treinado em Misticismo.
+Bolsa de Pó. Uma bolsa com pó multicolorido, fabricado a partir das pétalas trituradas de flores que
+
+Equipamento 159
+
+===== LB p. 160 (PDF 166) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+nascem apenas na Pondsmânia. Quando lança uma magia de encantamento ou ilusão, você recebe +2 PM para gastar em aprimoramentos.
+Cajado Arcano. Um cajado típico, feito de madeira de boa qualidade e entalhado com runas. O limite de PM que você pode gastar em magias arcanas e a CD para resistir a elas aumentam em +1. Para fornecer seus benefícios, um cajado precisa ser empunhado com as duas mãos. Ele pode ser usado como arma, com as estatísticas de um bordão.
+Cetro Elemental. Este cetro possui uma pedra preciosa em sua ponta: esmeralda (ácido), topázio (eletricidade), rubi (fogo) ou safira (frio). Quando lança uma magia que causa dano do tipo da pedra, o dano aumenta em um dado do mesmo tipo.
+Costela de Lich. Esta varinha é feita a partir do osso de um morto-vivo. Quando lança uma magia, ela causa +1d6 pontos de dano de trevas. Se estiver empunhando esta varinha você não recupera PV por efeitos mágicos de cura.
+Dedo de Ente. Uma varinha feita da madeira de uma árvore senciente. Sempre que gastar pelo menos 1 PM para lançar uma magia, role 1d4. Com um resultado 4, você recupera 1 PM.
+Luva de Ferro. Um conjunto de dedais interligados por correntes. Suas magias arcanas pessoais que concedem bônus na Defesa ou em testes de resistências têm esse bônus aumentado em +1.
+Medalhão de Prata. Gravado com uma runa pessoal do conjurador, este medalhão de prata diminui em –1 PM o custo de magias de alcance pessoal.
+Orbe Cristalino. Esta esfera perfeita concentra seu poder mágico. O limite de PM que você pode gastar em magias arcanas aumenta em +1.
+Tomo Hermético. Um livro de tratados que aumentam a sua compreensão sobre uma escola de magia específica. A CD para resistir a suas magias arcanas dessa escola aumenta em +2.
+Varinha Arcana. Uma varinha típica, feita de madeira de boa qualidade e entalhada com runas. A CD para resistir a suas magias arcanas aumenta em +1.
+Alquímicos
+Inclui preparados, catalisadores e venenos.
+Preparados
+Itens de uso único que geram efeitos variados quando usados. A CD para fabricar qualquer preparado é 15.
+
+Ácido. Frasco de vidro contendo um ácido alquímico altamente corrosivo. Para usar o ácido, você gasta uma ação padrão e escolhe uma criatura em alcance curto. Essa criatura sofre 2d4 pontos de dano de ácido (Reflexos CD Des reduz à metade).
+Bálsamo Restaurador. Uma pasta verde e fedorenta, feita de ervas medicinais. Usá-la é uma ação completa e recupera 2d4 pontos de vida.
+Bomba. Uma granada rudimentar. Para usar a bomba, você precisa empunhá-la, gastar uma ação de movimento para acender seu pavio e uma ação padrão para arremessá-la em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 6d6 pontos de dano de impacto (Reflexos CD Des reduz à metade).
+Cosmético. Perfume ou maquiagem. Usá-lo é uma ação completa e fornece +2 em testes de perícias baseadas em Carisma até o fim da cena.
+Elixir do Amor. Um humanoide que beba este líquido adocicado fica apaixonado pela primeira criatura que enxergar (condição enfeitiçado; Vontade CD Car anula). O efeito dura 1d3 dias.
+Essência de Mana. Esta poção feita de ervas raras e compostos alquímicos recupera energia pessoal. Beber a essência de mana é uma ação padrão e recupera 1d4 pontos de mana.
+Fogo Alquímico. Frasco de cerâmica contendo uma substância que entra em combustão em contato com o ar. Para usar o fogo alquímico, você gasta uma ação padrão e escolhe uma criatura em alcance curto. Essa criatura sofre 1d6 pontos de dano de fogo e fica em chamas. Um teste de Reflexos (CD Des) reduz o dano à metade e evita as chamas.
+Pó do Desaparecimento. Uma criatura ou objeto coberto por este pó torna-se invisível (como em Invisibilidade) por 2d6 rodadas. O usuário não sabe quando a invisibilidade vai terminar.
+Catalisadores
+Substâncias preparadas através de processos alquímicos, catalisadores são itens de uso único que melhoram o efeito de uma magia quando ela é lançada.
+Você precisa estar empunhando um catalisador para usá-lo e só pode usar um catalisador por vez. Reduções de custo de catalisadores acumulam com outras reduções de custo. Catalisadores que aumentam o dano só funcionam em magias que já causem dano. A CD para fabricar qualquer catalisador é 15 e para fabricá-lo você deve ser treinado em Misticismo.
+Baga-de-Fogo. Pequeno fruto vermelho, apreciado por seu sabor picante. Usado como catalisador, adiciona +1d6 de dano de fogo a magias.
+
+160 Capítulo Três
+
+===== LB p. 161 (PDF 167) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Dente-de-Dragão. Uma flor comum em regiões montanhosas, especialmente nas Sanguinárias, possui formato parecido com uma presa de monstro. Suas propriedades místicas aumentam o dano de magias em um dado do mesmo tipo.
+Essência Abissal. Um líquido espesso, produzido através do sangue de criaturas demoníacas. Aumenta os dados de dano de magias de fogo em uma categoria — d4 para d6, d6 para d8, d8 para d10 e d10 para d12 (o máximo).
+Líquen Lilás. Esta estranha planta tem aspecto cristalino e cresce em abundância na região das Uivantes. Adiciona +1d6 de dano de frio a magias.
+Musgo Púrpura. Encontrado em florestas fechadas, esse fungo cintilante possui propriedades que fornecem +2 na CD de magias de ilusão.
+Ossos de Monstro. Pequenas falanges de criaturas monstruosas, tratadas com óleos alquímicos. Fornece +2 na CD de magias de necromancia.
+Pó de Cristal. Uma pitada de pó de um mineral cristalino puro, como quartzo ou topázio. Diminui o custo de magias de encantamento em –1 PM.
+Pó de Giz. Calcário esmagado em pó, uma substância comum que, usada como catalisador, diminui o custo de magias de convocação em –1 PM.
+Ramo Verdejante. Esta combinação de ervas potencializa magias de cura, aumentando sua cura em +1 PV por dado.
+Saco de Sal. Um pequeno saco de couro com sal marinho. Fornece +2 na CD de magias de abjuração.
+Seixo de Âmbar. Essa “gema” feita de seiva de árvore fossilizada diminui o custo de magias de transmutação em –1 PM.
+Terra de Cemitério. Um punhado de terra cinzenta, colhida à noite de um cemitério. Adiciona +1d6 de dano de trevas a magias.
+Venenos
+Substâncias naturais ou preparadas perigosas para seres vivos. Exceto se indicado o contrário, a CD para fabricar qualquer veneno é 20.
+Beladona. Planta extremamente tóxica que afeta o sistema nervoso da vítima. Ingestão, vítima fica paralisada (lenta) por 3 rodadas. A CD para fabricar e para resistir a este veneno aumenta em +5.
+Bruma Sonolenta. Um gás sonífero. Inalação, vítima fica inconsciente (enjoada por 1 rodada).
+Cicuta. Planta cuja ingestão pode causar náusea, dores e até morte. Ingestão, perde 1d12 PV por rodada durante 3 rodadas (perde 1d12 PV).
+
+Regras de Venenos
+Venenos são classificados de acordo com o método de inoculação.
+Contato. Inoculados via um ataque que acerte (ou se a vítima toca o objeto envenenado). Aplicar um veneno em uma arma exige uma ação de movimento e uma rolagem de 1d6. Se você rolar 1, se envenena acidentalmente (mas veja o poder Venefício). O veneno permanece na arma até acertar um ataque ou até o fim da cena (o que acontecer primeiro).
+Inalação. Inoculados via respiração. São armazenados em frascos que podem ser arremessados em alcance curto. Quando o frasco se quebra, libera o veneno num cubo com 3m de lado. Todas as criaturas na área são expostas — prender a respiração não impede a inoculação, pois o veneno pode entrar por canais lacrimais, membranas nasais e outras partes do corpo.
+Ingestão. Inoculados através da ingestão de comida ou bebida.
+Uma criatura exposta a um veneno deve fazer um teste de Fortitude (CD definida pelo aplicador do veneno, atributo-chave Int). Se falhar, sofre o efeito do veneno (efeitos em parênteses afetam vítimas que passem no teste de resistência). Efeitos que não sejam instantâneos, como perda de PV recorrente ou condições, deixam a vítima com a condição envenenada, e curar esta condição encerra quaisquer efeitos de veneno (mas não recupera PV perdidos).
+Essência de Sombra. Produzido a partir de compostos alquímicos que canalizam energia de trevas. Contato, vítima fica debilitada (fraca).
+Névoa Tóxica. Este gás verde queima e corrói a pele e os pulmões. Inalação, perde 1d12 PV por rodada durante 3 rodadas (perde 1d12 PV).
+Peçonha Comum. Veneno típico, extraído de animais ou plantas tóxicas. Contato, perde 1d12 PV.
+
+Equipamento 161
+
+===== LB p. 162 (PDF 168) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+Pratos Especiais
+A seção Alimentação traz pratos especiais, refeições feitas com ingredientes selecionados e que fornecem um benefício. Um prato especial deve ser consumido ao ser comprado ou fabricado. Seu bônus dura um dia e você só pode receber um bônus de alimentação por dia.
+Note que, se estiver usando a regra de custo de vida (veja a página 277), você não precisa se preocupar com a alimentação de seu personagem — refeições corriqueiras são apenas pano de fundo. Assim, use pratos especiais apenas quando quiser um benefício — e estiver disposto a pagar por ele!
+Fabricar um prato especial leva 1 hora e exige um teste de Ofício (cozinheiro) contra CD 15. Você pode sofrer –5 no teste para fabricar até cinco pratos (pagando o custo de todos).
+Peçonha Concentrada. Dose concentrada da peçonha comum. Contato, perde 1d12 PV por rodada durante 3 rodadas (perde 1d12 PV).
+Peçonha Potente. Veneno poderoso, extraído de animais ou plantas perigosos. Contato, perde 2d12 PV por rodada durante 3 rodadas (perde 2d12 PV).
+Pó de Lich. Veneno letal, usado para assassinar alvos poderosos. Ingestão, perde 4d12 PV por rodada durante 5 rodadas (perde 4d12 PV). A CD para fabricar e para resistir a este veneno aumenta em +5.
+Riso de Nimb. Este gás púrpura faz a vítima rir descontroladamente e agir de forma caótica. Inalação, vítima fica confusa (lenta por 1 rodada).
+Alimentação
+Batata Valkariana. Batatas cortadas em tiras e mergulhadas em óleo fervente. Gordurentas e pouco nutritivas, são o tipo de prato que só é servido numa metrópole como Valkaria. Apesar disso, são gostosas e deixam qualquer um empolgado. Você recebe +1d6 em um teste a sua escolha realizado até o fim do dia. Para não esquecer, deixe 1d6 em cima da sua ficha. De preferência, amarelo.
+Gorad Quente. Gorad e leite, servidos quentes. Não tem erro. O gorad ativa o cérebro, fornecendo +2 PM temporários.
+
+Macarrão de Yuvalin. Yuvalin é uma cidade mineradora em Zakharov, na fronteira com as Montanhas Uivantes. Seus habitantes criaram este prato reforçado (macarrão, bacon e creme de leite!) para encarar suas árduas jornadas de trabalho nas minas. Delicioso, o prato se espalhou por outras cidades e reinos. Você recebe +5 PV temporários.
+Prato do Aventureiro. Um cozido de galinha com legumes, esta é uma refeição simples, mas nutritiva. Em sua próxima noite de sono, você aumenta a sua recuperação de pontos de vida em +1 por nível.
+Ração de Viagem. Própria para viagens, uma porção desta ração alimenta uma pessoa por um dia. É feita de alimentos conservados, como carne defumada, frutas secas, pão, queijo e biscoitos. Se mantida seca dura bastante, mas quando molhada se estraga em 24 horas.
+Refeição Comum. Uma refeição típica inclui pão, queijo, cozido de carne ou galinha com legumes e uma caneca de bebida, geralmente cidra, vinho ou cerveja.
+Sopa de Peixe. Um cozido de peixe com verduras. É um prato humilde, mas garante um descanso relaxante. Em sua próxima noite de sono, você aumenta a sua recuperação de pontos de mana em +1 por nível.
+Animais
+Animais funcionam como parceiros (veja a página 260). Animais comprados são parceiros iniciantes. Para parceiros de maior nível, você precisa adquiri-los através de uma habilidade.
+Alforje. Sacos de couro feitos para serem presos em uma sela. Permitem que um parceiro montaria carregue até 10 espaços de item para você.
+Cão de Caça. Este cachorro valente e leal pode ser usado como parceiro perseguidor por personagens treinados em Adestramento ou montaria por personagens Pequenos e Minúsculos.
+Cavalo. A montaria mais comum no Reinado. Pode ser usado como parceiro montaria (veja a página 262). Cavalos sem treinamento se assustam facilmente, sendo necessário um teste de Cavalgar (CD 20) por rodada para permanecer montado durante um combate. Cavalos de guerra dispensam esse teste.
+Estábulo. Inclui alimentação para o animal.
+Pônei. A montaria mais comum entre raças Pequenas. Pode ser usado como parceiro montaria
+
+162 Capítulo Três
+
+===== LB p. 163 (PDF 169) — E:\RPG\Tormenta 20\livros\Tormenta20-Edicao-Jogo-do-Ano-v1.3-corrigido-1.pdf =====
+(veja a página 262). Pôneis sem treinamento se assustam facilmente, sendo necessário um teste de Cavalgar (CD 20) por rodada para permanecer montado durante um combate. Pôneis de guerra dispensam esse teste.
+Trobo. Estas enormes aves, também chamadas de pássaros-touros, são parecidas com avestruzes com chifres, couro e cascos. Não têm asas. Possuem poucas penas, que servem apenas como ornamento. Muito dóceis, trobos são usados em áreas rurais como animais de carga e tração, mas também podem ser usados como montaria (veja a página 262).
+Veículos
+Balão Goblin. Feito de imensas bolsas de couro e outros tecidos remendados, com uma gôndola parecida com um grande cesto, o balão goblin é um engenho tecnológico sem igual em Arton. Um balão tem tamanho Enorme, deslocamento voo 12m, Defesa 5 (+ Des do baloeiro), 100 PV e pode carregar até 8 criaturas Médias ou 160 espaços. Ao contrário do que possa parecer, quedas de balões raramente são fatais. Quando o balão perde mais da metade de seus PV, começa a perder ar e flutua lentamente na direção do solo. Cada ocupante sofre 4d6 pontos de dano de impacto (Ref CD 15 reduz à metade). Um balão só cai de forma perigosa caso perca todos os seus PV. Neste caso, os ocupantes sofrem dano normal pela queda, de acordo com a altura. Remendar um balão em pleno voo exige uma ação completa e um teste de Ofício (artesão) contra CD 15. Se você passar no teste, recupera 1d8 PV do balão.
+Carroça. Veículo de duas ou quatro rodas, aberto, normalmente usado para transportar cargas pesadas. É puxada por dois cavalos ou um trobo. Inclui os arreios necessários para controlar os animais. Uma carroça tem tamanho Grande, deslocamento 9m, Defesa 8 (+ Des do condutor), 50 PV e pode carregar até 4 criaturas Médias ou 80 espaços.
+Carruagem. Veículo de quatro rodas, capaz de transportar até quatro pessoas em uma cabine fechada, mais dois condutores do lado de fora. É puxada por dois cavalos ou um trobo. Inclui os arreios necessários para controlar os animais. Tem as mesmas estatísticas de uma carroça, mas fornece cobertura leve a seus passageiros.
+Canoa. Construída a partir de um único tronco de árvore, é a mais simples das embarcações. Tem as mesmas estatísticas de uma carroça, mas com deslocamento de natação.
+Veleiro. Com três mastros, é o típico navio de viagem, muito popular entre mercadores.
+
+Serviços
+Hospedagem
+Estalagens e tavernas são lugares onde aventureiros descansam ou se preparam para suas próximas missões. Estalagens são como hospedarias, onde se pode alugar quartos para dormir e fazer refeições. Tavernas são como bares, com refeições, bebidas e às vezes espetáculos, geralmente realizados por bardos, além de bons lugares para conseguir informações. As estadias a seguir têm preços por noite, incluem uma refeição comum e determinam sua recuperação de PV e PM (veja mais na página 106).
+Comum. Um espaço no salão comunal. Se tiver sorte, o taverneiro deixará a lareira acesa para que você não passe frio. Pelo menos não ficará sozinho — pulgas e ratos lhe farão companhia. A refeição consiste de pão, sopa e água. Recupera 1 PV e 1 PM por nível.
+Confortável. Um quarto pequeno, mas privativo, com uma cama com colchão de palha e um baú para guardar seus pertences. A refeição inclui pão, queijo, cozido de galinha com legumes e cerveja ou vinho (aguado). Recupera 2 PV e 2 PM por nível.
+Luxuosa. Um quarto grande, com colchão de algodão ou penas, cortinas nas janelas, uma bacia de água quente para banho e outros luxos. A refeição inclui carne, frutas, doces e uma taça de vinho de boa safra. Acomodações desta categoria estão disponíveis apenas nas melhores estalagens, normalmente apenas em cidades e metrópoles. Recupera 3 PV e 3 PM por nível.
+Outros Serviços
+Condução. Inclui viagens terrestres (em carroças), marítimas (em navios) ou aéreas (balões goblins). Viajar em balões goblins é arriscado: a cada 100 km há 1 chance em 20 de queda (não fatal).
+Curandeiro. O preço para você receber cuidados prolongados ou tratamento contra uma doença ou veneno (veja a página 117). Isso considera que você vai até a casa do curandeiro ou onde quer que ele receba seus pacientes — curandeiros não aceitam acompanhar aventureiros em suas jornadas.
+Mensageiro. Inclui mensagens entregues a pé, por cavaleiros ou navios.
+Magias. Este é o preço para lançar uma magia em uma situação comum. Ou seja, você vai até o conjurador e lançar a magia não oferece risco para ele. Se você pedir ao conjurador para acompanhá-lo numa aventura, a resposta padrão será “não, obrigado”.
+
+Equipamento 163

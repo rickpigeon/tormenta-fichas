@@ -1,0 +1,140 @@
+[
+ {
+  "nome": "distinções",
+  "livro": "herois",
+  "pagina": 104,
+  "texto": "A rton é um mundo de aventureiros que perseguem os mais diversos caminhos. Entretanto, há aqueles para os quais o trivial não é suficiente — não importa quanto poder venha disso. O sinistro e implacável Cavaleiro do Corvo. O orgulhoso e melancólico arqueiro de Lenórienn. São exemplos de aventureiros que desejam pertencer a algo maior. Eles buscam uma distinção.\n\nDistinções são um novo conjunto de regras para Tormenta20. São ligadas a algum elemento específico, como uma organização militar, um grupo de estudiosos, os adeptos de uma filosofia e assim por diante. Os bruxos da Tormenta, os mutagenistas e os médicos de Salistick são ótimos exemplos. Distinções também podem representar o resultado de eventos ou escolhas específicas na história de um personagem. Isso inclui, por exemplo, o chapéu-preto e o gigante furioso.\n\nConquistar uma distinção transforma o personagem, aproxima-o de Arton — de suas organizações, ideologias, divindades... Mais do que cumprir requisitos mecânicos e receber bônus, obter uma distinção é parte da história do aventureiro."
+ },
+ {
+  "nome": "Distinções em jogo",
+  "livro": "herois",
+  "pagina": 104,
+  "texto": "Em termos de regras, uma distinção é um conjunto de poderes exclusivos, disponíveis apenas para personagens que sejam admitidos entre seus membros. Cada distinção é formada por três elementos: admissão, marca da distinção e poderes da distinção. Algumas oferecem um benefício adicional para personagens que obtenham uma certa quantidade de poderes da distinção.\n\nO caminho de uma distinção é árduo — apenas aventureiros com certa bagagem conseguem dominar este tipo de conhecimento. Assim, embora qualquer personagem possa tentar realizar os passos necessários para cumprir os critérios de admissão de uma distinção, apenas aqueles de patamar veterano (ou seja, a partir do 5º nível) ou acima podem obter seus poderes."
+ },
+ {
+  "nome": "Admissão",
+  "livro": "herois",
+  "pagina": 104,
+  "texto": "Admissão é o conjunto de tarefas e requisitos necessários para conquistar uma distinção. De forma geral, envolve ações dentro da história e não critérios puramente mecânicos. Assim, para se tornar um dracomante real é preciso, em jogo, ter contato com um Dragão-Real. A capacidade mecânica de lançar magias não basta.\n\nUma admissão não acontece no passado do personagem. Começar o jogo com um personagem em nível avançado não dá direito a distinções automáticas. Da mesma forma, admissões nunca acontecem “fora de cena”, nos intervalos entre as sessões. Ocorrem estritamente na mesa de jogo.\n\nEscolher e ingressar em uma distinção deve ser algo especial, um momento-chave na vida de cada personagem. Por isso, cada admissão é descrita de forma a permitir que o mestre a transforme em parte de sua história, como uma aventura para o grupo ou um interlúdio individual. O mestre tem a palavra final sobre como aplicar os critérios de admissão.\n\nCumpridos os critérios de admissão, o candidato passa a fazer parte da distinção. Como isso ocorre varia, mas o personagem recebe sempre a marca da distinção correspondente e ganha acesso a seus poderes."
+ },
+ {
+  "nome": "Marca da Distinção",
+  "livro": "herois",
+  "pagina": 104,
+  "texto": "Uma habilidade especial recebida automaticamente quando o personagem conquista a distinção."
+ },
+ {
+  "nome": "Poderes de distinção",
+  "livro": "herois",
+  "pagina": 104,
+  "texto": "Uma lista de poderes exclusivos que podem ser escolhidos como poderes gerais e, assim como esses, podem possuir outros pré-requisitos mecânicos. Poderes de distinção seguem todas as regras para poderes.\n\nMuitas distinções têm poderes ou habilidades com efeitos que variam de acordo com o número de “poderes da distinção” que você possui. Quando isso acontece, refere-se apenas aos poderes da distinção específica que fornece esse poder ou habilidade. Mesmo que você tenha mais de uma distinção, esses efeitos nunca contam os poderes das outras. Algumas distinções possuem poderes que podem ser escolhidos\n\nmais de uma vez. A cada vez que o poder é escolhido, conta como um poder separado para efeitos baseados na quantidade de poderes da distinção que você possui."
+ },
+ {
+  "nome": "Usando distinções",
+  "livro": "herois",
+  "pagina": 105,
+  "texto": "Além de oferecer novas opções para personagens, as distinções criam novas oportunidades narrativas para mestres e jogadores. Isso é o principal ao usar distinções em uma campanha: a história!\n\nA disponibilidade de cada distinção depende do tema da campanha e de como a história transcorre. Uma jornada ambientada em Halak-Tûr dificilmente oferecerá uma chance de visitar o Ninho do Corvo, tornando praticamente impossível conquistar a distinção Cavaleiro do Corvo. Por outro lado, os jogadores são encorajados a conversar com o mestre e apresentar seus objetivos de antemão.\n\nO que nos leva a outro ponto. Diferente de muitos outros recursos de regras, distinções não são garantidas. Uma distinção não é um direito do personagem, é algo a ser conquistado. E esse processo de conquista ocorre essencialmente através de ideias e ações dentro da narrativa. Uma distinção deve ser a recompensa por esforço, criatividade e construção da história."
+ },
+ {
+  "nome": "Aplicando admissões",
+  "livro": "herois",
+  "pagina": 105,
+  "texto": "Os critérios de admissão são propositalmente descritos em termos narrativos, não exclusivamente sob a forma de requisitos mecânicos (como ter ou não determinada perícia ou poder). O mestre tem liberdade para aplicá-los da forma que melhor funcionar para seu grupo e campanha."
+ },
+ {
+  "nome": "Aventuras de admissão",
+  "livro": "herois",
+  "pagina": 105,
+  "texto": "Certas admissões podem ser resolvidas como uma aventura completa, ou parte de uma aventura. O navio que um capitão do Conclave Pirata deve obter, por exemplo, pode ser conquistado após uma luta contra uma tripulação purista que assolava a costa. Assim, ainda que o teste seja o objetivo de um personagem, o grupo todo poderá participar. Diversas distinções indicarão que há partes da admissão possíveis de serem realizadas pelo grupo todo. O objetivo é facilitar a inclusão desses requisitos sem que os outros jogadores fiquem de lado. Desse modo, todos podem colaborar com o objetivo de um de seus membros."
+ },
+ {
+  "nome": "Tempo entre aventuras e testes estendidos",
+  "livro": "herois",
+  "pagina": 105,
+  "texto": "Sempre que possível, as etapas de uma admissão devem ser resolvidas como parte de uma aventura. Entretanto, em alguns casos, a tarefa pode ser exclusiva do candidato, ou pode ser algo em que só alguém com conhecimento apropriado poderia ajudar\n\n(como construir a máquina voadora de um aeronauta goblin). Nesses casos, usar uma ação de tempo entre aventuras pode funcionar, mas com moderação. Não resolva toda a admissão usando essa ferramenta. Guarde esse recurso para pequenas partes da admissão ou tarefas bastante objetivas e específicas.\n\nTestes estendidos podem ser usados em casos semelhantes, como para resolver desafios propostos por um mentor ou examinador, tal como um teste estendido de Misticismo para demonstrar domínio sobre magia. Funcionam muito bem para representar tarefas complexas dentro de uma etapa maior da admissão."
+ },
+ {
+  "nome": "História e ideias",
+  "livro": "herois",
+  "pagina": 105,
+  "texto": "Como já dissemos, o processo de admissão deve ser resolvido dentro da história. Isso inclui a boa e velha interpretação. Nenhuma das mecânicas anteriores permitirá encontrar um mentor automaticamente, por exemplo, a menos que o personagem esteja empenhado nessa tarefa. É preciso visitar locais ligados à distinção, investigar boatos... Como principal interessado em conquistar uma distinção, o jogador é o responsável por dedicar todo o esforço necessário."
+ },
+ {
+  "nome": "Mentores de distinções",
+  "livro": "herois",
+  "pagina": 105,
+  "texto": "Algumas distinções exigem a orientação de um mentor. Alguém que conhece os mais variados aspectos da distinção e, sobretudo, que tem vontade, tempo, disposição e paciência para ensinar outras pessoas. Em termos de regras, um mentor deve ser um NPC de pelo menos patamar veterano e possuir no mínimo três poderes da distinção. Distinções que representam organizações formais podem possuir critérios adicionais para que alguém seja considerado um mentor. Em todos os casos, o mestre tem a palavra final."
+ },
+ {
+  "nome": "e agora?",
+  "livro": "herois",
+  "pagina": 105,
+  "texto": "Conquistar uma distinção sempre será um marco na história do personagem. Em alguns casos, isso será acompanhado de uma cerimônia formal (como a iniciação de um Cavaleiro do Corvo), enquanto em outros será simplesmente um sentimento de realização profunda. Por fim, algumas distinções promovem verdadeiras transformações físicas no candidato, como o processo de se tornar um gigante furioso.\n\nTornar-se um Cavaleiro do Corvo, por exemplo, significa aceitar o estigma de fora da lei ou mesmo vilão, dedicar sua vida ao combate à Tormenta e perder grande parte de sua individualidade. Mesmo assim, as mudanças promovidas por uma distinção não são obrigações cumpridas a contragosto, mas escolhas conscientes do personagem.\n\nEm suma, conquistar uma distinção não significa apenas ter acesso a um novo conjunto de poderes. Ao receber uma distinção, o personagem se torna algo diferente e especial."
+ },
+ {
+  "nome": "Distinções em jogo",
+  "livro": "deuses",
+  "pagina": 68,
+  "texto": "Em termos de regras, uma distinção é um conjunto de poderes exclusivos, disponíveis apenas para a personagens que cumpriram os critérios necessários para conquistá-la. Cada distinção é formada por três elementos: admissão, marca da distinção e poderes da distinção. Algumas oferecem um benefício adicional para personagens que obtenham uma certa quantidade de poderes da distinção.\n\nO caminho de uma distinção é árduo. Por isso, apenas aventureiros com certa bagagem conseguem dominar este tipo de conhecimento. Assim, embora qualquer personagem possa realizar os passos necessários para cumprir os critérios de admissão de uma distinção, apenas aqueles de patamar veterano (ou seja, a partir do 5º nível) ou acima podem obter seus poderes."
+ },
+ {
+  "nome": "Admissão",
+  "livro": "deuses",
+  "pagina": 68,
+  "texto": "Admissão é o conjunto de tarefas e requisitos necessários para conquistar uma distinção. De forma geral, envolve ações dentro da história e não critérios puramente mecânicos. Assim, para se tornar um\n\ntaumaturgista é preciso, em jogo, levar a melhor num pacto com uma entidade extraplanar. A capacidade mecânica de lançar magias de invocação não basta.\n\nUma admissão não acontece no passado do personagem. Começar o jogo com um personagem em nível avançado não dá direito a distinções automáticas. Da mesma forma, admissões nunca acontecem “fora de cena”, nos intervalos entre as sessões. Ocorrem estritamente na mesa de jogo.\n\nEscolher e ingressar em uma distinção deve ser algo especial, um momento-chave na vida de cada personagem. Por isso, cada admissão é descrita de forma a permitir que o mestre a transforme em parte de sua história, como uma aventura para o grupo ou um interlúdio individual. O mestre tem a palavra final sobre como aplicar os critérios de admissão.\n\nCumpridos os critérios de admissão, o candidato passa a fazer parte da distinção. Como isso ocorre varia, mas o personagem recebe sempre a marca da distinção correspondente e ganha acesso a seus poderes."
+ },
+ {
+  "nome": "Marca da Distinção",
+  "livro": "deuses",
+  "pagina": 68,
+  "texto": "Uma habilidade especial recebida automaticamente quando o personagem conquista a distinção."
+ },
+ {
+  "nome": "Poderes dA distinção",
+  "livro": "deuses",
+  "pagina": 68,
+  "texto": "Uma lista de poderes exclusivos que podem ser escolhidos como poderes gerais. Poderes de distinção seguem todas as regras para poderes (e podem inclusive possuir outros pré-requisitos mecânicos).\n\nMuitas distinções têm poderes ou habilidades com efeitos que variam de acordo com o número de “poderes da distinção” que você possui. Quando isso acontece, refere-se apenas aos poderes da distinção específica que fornece esse poder ou habilidade. Mesmo que você tenha mais de uma distinção, esses efeitos nunca contam os poderes das outras. Algumas distinções possuem poderes que podem ser escolhidos mais de uma vez. A cada vez que o poder é escolhido, conta como um poder separado para efeitos baseados na quantidade de poderes da distinção que você possui."
+ },
+ {
+  "nome": "Usando distinções",
+  "livro": "deuses",
+  "pagina": 68,
+  "texto": "Além de oferecer novas opções para personagens, as distinções criam novas oportunidades narrativas para mestres e jogadores. Isso é o principal ao usar distinções em uma campanha: a história!\n\nA disponibilidade de cada distinção depende do tema da campanha e de como a história transcorre.\n\nUma jornada ambientada em Halak-Tûr dificilmente oferecerá uma chance de visitar o Mosteiro de Khalmyr, tornando praticamente impossível conquistar a distinção cavaleiro de Khalmyr. Por outro lado, os jogadores são encorajados a conversar com o mestre e apresentar seus objetivos de antemão.\n\nO que nos leva a outro ponto. Diferente de muitos outros recursos de regras, distinções não são garantidas. Uma distinção não é um direito do personagem, é algo a ser conquistado. E esse processo de conquista ocorre essencialmente através de ideias e ações dentro da narrativa. Uma distinção deve ser a recompensa por esforço, criatividade e construção da história."
+ },
+ {
+  "nome": "Aplicando admissões",
+  "livro": "deuses",
+  "pagina": 69,
+  "texto": "Os critérios de admissão são propositalmente descritos em termos narrativos, não exclusivamente sob a forma de requisitos mecânicos (como ter ou não determinada perícia ou poder). O mestre tem liberdade para aplicá-los da forma que melhor funcionar para seu grupo e campanha."
+ },
+ {
+  "nome": "Aventuras de admissão",
+  "livro": "deuses",
+  "pagina": 69,
+  "texto": "Certas admissões podem ser resolvidas como uma aventura completa, ou parte de uma aventura. O “problema arcano” que um inquisidor de Wynna deve resolver, por exemplo, pode envolver o combate a um vilão que está dominando as crianças de uma aldeia. Assim, ainda que o teste seja o objetivo de um personagem, o grupo todo poderá participar. Diversas distinções indicam que há partes da admissão possíveis de serem realizadas pelo grupo todo. O objetivo é facilitar a inclusão desses requisitos sem que os outros jogadores fiquem de lado. Desse modo, todos podem colaborar com o objetivo de um de seus membros."
+ },
+ {
+  "nome": "Tempo entre aventuras e testes estendidos",
+  "livro": "deuses",
+  "pagina": 69,
+  "texto": "Sempre que possível, as etapas de uma admissão devem ser resolvidas como parte de uma aventura. Entretanto, em alguns casos, a tarefa pode ser exclusiva do candidato, ou pode ser algo em que só alguém com conhecimento apropriado poderia ajudar (como fabricar as armas de um mestre de armearia). Nesses casos, usar uma ação de tempo entre aventuras pode funcionar. Contudo, tome cuidado para não resolvar toda a admissão usando essa ferramenta. Guarde esse recurso para partes pequenas ou específicas dela.\n\nTestes estendidos podem ser usados em casos semelhantes, como para resolver desafios propostos por um mentor ou examinador, tal como um teste estendido de Misticismo para demonstrar domínio sobre magia. Essa mecânica funciona muito bem para representar tarefas complexas dentro de uma etapa maior da admissão."
+ },
+ {
+  "nome": "História e ideias",
+  "livro": "deuses",
+  "pagina": 69,
+  "texto": "Como já dissemos, o processo de admissão deve ser resolvido dentro da história. Isso inclui a boa e velha interpretação. Nenhuma das mecânicas anteriores permitirá encontrar um mentor automaticamente, por exemplo, a menos que o personagem esteja empenhado nessa tarefa. É preciso visitar locais ligados à distinção, investigar boatos... Como principal interessado em conquistar uma distinção, o jogador é o responsável por dedicar todo o esforço necessário."
+ },
+ {
+  "nome": "Mentores de distinções",
+  "livro": "deuses",
+  "pagina": 69,
+  "texto": "Algumas distinções exigem a orientação de um mentor. Alguém que conhece os mais variados aspectos da distinção e, sobretudo, que tem vontade, tempo, disposição e paciência para ensinar outras pessoas. Em termos de regras, um mentor deve ser um NPC de pelo menos patamar veterano e possuir no mínimo três poderes da distinção. Distinções que representam organizações formais podem possuir critérios adicionais para que alguém seja considerado um mentor. Em todos os casos, o mestre tem a palavra final."
+ },
+ {
+  "nome": "e agora?",
+  "livro": "deuses",
+  "pagina": 69,
+  "texto": "Conquistar uma distinção sempre será um marco na história do personagem. Em alguns casos, isso será acompanhado de uma cerimônia formal (como a sagração de um cavaleiro de Khalmyr), enquanto em outros será simplesmente um sentimento de realização profunda. Por fim, algumas distinções promovem verdadeiras transformações físicas no candidato, como o processo de se tornar um colecionador monstruoso.\n\nTornar-se um cavaleiro de Khalmyr, por exemplo, significa abrir mão de status, seguir uma Norma rígida e ser visto com desconfiança por certos nobres. Mesmo assim, as mudanças promovidas por uma distinção não são obrigações cumpridas a contragosto, mas escolhas conscientes do personagem.\n\nEm suma, conquistar uma distinção não significa apenas ter acesso a um novo conjunto de poderes. Ao receber uma distinção, o personagem se torna algo diferente e especial."
+ }
+]
