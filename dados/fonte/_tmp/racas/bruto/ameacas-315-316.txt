@@ -1,0 +1,58 @@
+315| açados. Sua carne é iguaria das mais apreciadas; um destes monstros servido sobre uma enorme mesa costuma ser prato tradicional em grandes ocasiões, tanto em festejos regionais quanto em jantares de gala em palácios. Seu preparo exige que a criatura seja morta apenas minutos antes de servir — portanto, o bicho deve ser capturado com vida. O preço por um canceronte vivo pode igualar um tesouro de masmorra.
+315| Muito mais impressionante — e perigoso — é o canceronte de guerra. Este monstro é cultivado ao longo de anos por druidas de povos marinhos, crescendo até dimensões gigantescas e recebendo variados implementos de combate. Ao final do processo, a criatura não é mais um animal natural, mas uma máquina de batalha.
+315| Com seus mais de dez metros de diâmetro, o canceronte de guerra inclui câmaras seladas para uma pequena tripulação de tritões ou elfos-do-mar. Embora seu propósito seja atacar fortificações humanas em terra firme, derrubando muros para despejar tropas em seu interior, alguns podem ser encontrados protegendo cidadelas de povos submarinos.
+315| Canceronte
+315| Animal Grande
+315| ND 3
+315| Iniciativa +8, Percepção +4, visão na penumbra Defesa 21, Fort +15, Ref +9, Von +3, fortificação 25% Pontos de Vida 110 Deslocamento 6m (4q), natação 12m (8q)
+315| Corpo a Corpo Duas garras +14 (1d8+6). Autotomia (Livre) O canceronte pode sacrificar uma de suas
+315| garras para se livrar de um perigo maior. Quando faz isso, ele automaticamente passa em um teste para evitar uma condição de movimento (como um teste de ataque para se libertar de um agarramento), mas perde um de seus ataques de garra. Uma garra sacrificada desta forma se regenera em um mês. Quebrar Tudo! O canceronte recebe +2 em testes de ataque para quebrar (teste total +18) e causa +1d8 pontos de dano contra objetos.
+315| For 4, Des 2, Con 5, Int –4, Sab 0, Car –2
+315| Tesouro 1d6 postas de canceronte (CD 18 para extrair; cada posta vale T$ 12 para preparar um banquete de
+315| canceronte ).
+315| Monstro Colossal Canceronte de Guerra ND 16
+315| Iniciativa +10, Percepção +11, visão na penumbra Defesa 53, Fort +30, Ref +24, Von +16, fortificação 25%,
+315| imunidade a encantamento, redução de dano 15 Pontos de Vida 825 Deslocamento 12m (8q), natação 18m (12q)
+315| Corpo a Corpo Quatro garras +45 (4d10+25).
+315| Abordagem Um personagem pode gastar uma ação de movimento e fazer um teste de Atletismo (CD 30) para escalar o canceronte de guerra. Se falhar por 5 ou mais, cai na frente do monstro e sofre 4d6 pontos de dano da queda. Se passar em três desses testes, chega na escotilha em sua barriga. Abrir a escotilha exige um teste de Ladinagem ou Força (CD 30). Cada canceronte possui uma equipe de cinco sahuagin (ataque +35, 3d6+25 pontos de dano de perfuração, Defesa 28, 60 PV e usa os testes de resistência do canceronte) em seu interior, para impedir que intrusos cheguem à concha de comando. Na concha de comando está o capitão (ataque +36, 3d8+25 pontos de dano de perfuração, Defesa 30, 100 PV e usa os testes de resistência do canceronte). Uma vez que o capitão seja morto, o canceronte para de lutar.
+315| Agarrar Aprimorado (Livre) Garra (teste +55). Atropelamento (Completa) O canceronte percorre até o dobro
+315| de seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atropeladas desta forma sofrem 10d10+50 pontos de dano de impacto e ficam caídas (Ref CD 42 reduz à metade e evita a condição). Recarga (movimento). Autotomia (Livre) O canceronte pode sacrificar uma de suas garras para se livrar de um perigo maior. Quando faz isso, ele automaticamente passa em um teste para evitar uma condição de movimento (como um teste de ataque para se libertar de um agarramento), mas perde um de seus ataques de garra. Uma garra sacrificada desta forma se regenera em um mês. Guilhotinar (Padrão) Se o canceronte começar seu turno agarrando uma criatura menor que ele, poderá fazer um teste de agarrar contra ela. Se vencer, a criatura sofre 8d10+50 pontos de dano de impacto e fica debilitada (ou inconsciente, se já estiver debilitada). Máquina de Cerco O canceronte recebe +2 em testes de ataque para quebrar (teste total +57) e seus ataques ignoram redução de dano de objetos.
+315| For 10, Des 0, Con 8, Int –4, Sab 0, Car –2
+315| Tesouro Metade mais 2d4 postas de canceronte (CD 31 para extrair; cada posta vale T$ 12 para preparar um banquete
+315| de canceronte ).
+315| Elfo-do-Mar
+315| “Temos histórias de guerra entre nosso povo e eles. Nunca ouviu nenhuma? Pois então.”
+315| — Marcielle, sereia barda
+315| Este ser lembra um elfo terrestre, embora mais baixo e corpulento, de ombros largos. Tem pele lustrosa, perolada, azul-acinzentada. As grandes orelhas têm raios, como barbatanas de peixe. Tem cabelo branco, longo, e olhos azuis amendoados. Veste apenas uma tanga leve que parece feita de algas, enquanto empunha um tridente farpado, de aspecto muito perigoso.
+315| Em contraste com sereias e tritões, mais inclinados à conjuração de magias, elfos-do-mar são bárbaros orgulhosos e perigosos. Lançam ataques contra em-
+316| Elfos-do-Mar e Selako
+316| barcações e comunidades costeiras para matar, saquear e — principalmente — roubar objetos de metal, que eles próprios não podem forjar em seu habitat.
+316| Estes são apenas os fatos mais conhecidos sobre os elfos-do-mar. A verdade é que muitos são pacíficos, cuidando da própria vida em suas comunidades submarinas, sem nenhum interesse em guerrear com o Reinado. Várias de suas aldeias, em regiões de ar molhado, aceitam visitantes da superfície e até moradores fixos sem receios — justamente para comercializar instrumentos e itens da terra seca, em troca de pescado, materiais únicos e tesouros do mar.
+316| Não é raro que estes elfos acabem se unindo a grupos de aventureiros; no passado, uma elfa-do-mar chamada Lenora foi aliada a heróis ilustres como Vladislav Tpish e o próprio Paladino de Arton. Apenas os membros mais rebeldes e malignos da raça se tornam saqueadores — infelizmente são estes que trazem infâmia aos demais.
+316| Elfo-do-Mar Pescador
+316| Humanoide (elfo-do-mar) Médio
+316| ND 2
+316| Iniciativa +7, Percepção +7, percepção às cegas (apenas embaixo d’água), visão na penumbra
+316| Defesa 18, Fort +8, Ref +11, Von +3
+316| Elfo-do-Mar: Habilidades de Raça
+316| Destreza +2, Constituição +1, Inteligência –1.
+316| Arsenal do Oceano. Você recebe proficiência em arpão, rede e tridente e +2 em testes de ataque com essas armas. Se receber proficiência em uma dessas armas novamente, pode considerá-la uma arma leve.
+316| Cria das Águas. Você possui deslocamento de natação igual a seu deslocamento em terra e visão na penumbra. Quando dentro d’água, você
+316| recebe percepção às cegas e +2 na Defesa e, em Furtividade e Sobrevivência.
+316| Dependência de Água. Se permanecer mais de um dia
+316| sem contato com água, você não recupera PM com descanso até voltar para a água (ou, pelo menos, tomar um bom banho!).
+316| Longevidade. x2.
+316| Devotos. Allihanna, Arsenal, Hyninn, Megalokk, Oceano.
+316| Pontos de Vida 14 Deslocamento 9m (6q), natação 9m (6q)
+316| Corpo a Corpo Arpão +12 (1d10+6, x3). À Distância Arpão +14 (1d10+10, x3). Caçador Submarino Quando faz um teste de perícia (exceto
+316| testes de ataque) em um terreno aquático, o elfo-do-mar pescador rola dois dados e usa o melhor resultado.
+316| For 2, Des 4, Con 3, Int –1, Sab 2, Car 0
+316| Perícias Furtividade +7, Sobrevivência +7 (+9 embaixo d’água).
+316| Equipamento Arpão , gibão de peles. Tesouro Metade.
+316| Elfo-do-Mar Chefe
+316| Humanoide (elfo-do-mar) Médio
+316| ND 6
+316| Iniciativa +12, Percepção +10, percepção às cegas (apenas embaixo d’água), visão na penumbra
+316| Defesa 29, Fort +12, Ref +18, Von +6 Pontos de Vida 230 Deslocamento 9m (6q), natação 9m (6q)
+316| Corpo a Corpo Tridente x2 +22 (1d8+15). À Distância Rede +20 (agarrar). Caçador Submarino Quando faz um teste de perícia (exceto
+316| testes de ataque) em um terreno aquático, o elfo-do-mar chefe rola dois dados e usa o melhor resultado. Ginete de Selako O elfo-do-mar possui um selako como parceiro montaria Grande. Se estiver montado, seu deslo-

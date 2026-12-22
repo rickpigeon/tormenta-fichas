@@ -1,0 +1,75 @@
+156| Kaijin
+156| “Você tem a mácula. Ainda assim, sinto honra em você. Por Lin-Wu, como isso é possível?”
+156| — Kanemi Hino, Alta-Magistrada Imperial
+156| O monstro aberrante é, obviamente, um demônio da Tormenta — mas algo parece diferente. É monstruoso, mas também humanoide. Tem um braço em forma de garra imensa, mas no outro há uma mão. A carapaça é insetoide e horrenda, mas também lembra a armadura de um samurai tamuraniano. É um homem-monstro perigoso, por certo; ainda assim, parece existir algo humano nele.
+156| Kaijin é como os meios-demônios da Tormenta são chamados em Tamu-ra. No entanto, uma vez que sua terra foi corrompida pela tempestade por tantos anos, estes seres são ainda mais fortes e monstruosos.
+156| Diferente dos lefou, poucos kaijin apresentam traços humanos. Seus corpos são revestidos de verrugas, couro, pelagem ou carapaça. Seus rostos são amontoados de crostas, olhos, presas, quelíceras e antenas. Braços e pernas são longos ou curtos demais, ou dobram-se em lugares errados. Suas mãos podem ser garras, pinças ou tentáculos. Espinhos e lâminas projetam-se de todas as partes. Exceto por manter uma estrutura humanoide básica (cabeça, tronco, dois braços, duas pernas), são pouco diferentes de outros lefeu.
+156| Quase todos os kaijin são criaturas selvagens, insanas, amaldiçoadas, pouco ou nada restando de sua alma humana. Ainda que alguns demonstrem inteligência cruel, são cheios de ódio pelo que se tornaram, com o único propósito de causar morte e sofrimento. São os vilões monstruosos que surgem regularmente com intenções de “destruir a humanidade”.
+156| Kaijin normalmente agem sozinhos — pois sua reação natural, ao encontrar outro kaijin, é lutar até a morte. Os mais fortes e espertos conseguem comandar capangas, ou até mesmo ninjas, para executar seus loucos planos de vingança contra o mundo.
+156| Kaijin
+156| Kaijin Capanga
+156| Monstro (kaijin) Médio
+156| ND 6
+156| Iniciativa +5, Percepção +8 Defesa 26, Fort +17, Ref +12, Von +7, fortificação 50%,
+156| redução de dano 5, resistência a lefeu e Tormenta +5 Pontos de Vida 60 Deslocamento 9m (6q)
+156| Corpo a Corpo Duas garras +22 (2d6+15, 19). Mutação Rubra O kaijin capanga possui duas mutações,
+156| escolhidas entre as seguintes. • Asas de Inseto. O kaijin tem deslocamento de voo 9m. • Carapaça Superior (Reação). Uma vez por rodada, quando
+156| sofre dano, o kaijin pode reduzir esse dano à metade. • Deslocado. O kaijin tem camuflagem leve contra todos os
+156| ataques e ignora terreno difícil. • Insanidade da Tormenta. Criaturas que vejam o kaijin
+156| perdem 2d4 PM (Von CD 22 evita). Uma criatura só pode ser afetada por essa habilidade uma vez por dia.
+156| • Mãos Aderentes. O kaijin tem deslocamento de escalada 9m. • Mente Alienígena. Quando faz um teste de Vontade, o kaijin
+156| rola dois dados e usa o melhor. Além disso, quando faz um teste de Vontade para resistir a um efeito, ele causa 5d6 pontos de dano psíquico na criatura que gerou o efeito. • Sangue Corrosivo (Reação). Uma vez por rodada, quando o kaijin sofre dano, todas as criaturas adjacentes a ele sofrem 3d6 pontos de dano de ácido.
+156| For 5, Des 2, Con 4, Int –1, Sab 1, Car –3
+156| Perícias Intimidação +10. Tesouro Metade.
+157| Kaijin BRUTO
+157| Monstro (kaijin) Grande
+157| ND 11
+157| Iniciativa +7, Percepção +12 Defesa 42, Fort +24, Ref +12, Von +17, fortificação 50%,
+157| redução de dano 10, resistência a lefeu e Tormenta +5 Pontos de Vida 600 Deslocamento 9m (6q)
+157| Corpo a Corpo Duas garras +32 (1d10+20, 19), pinça +32 (1d12+20, 18/x3) e tentáculo +32 (2d4+18).
+157| Agarrar Aprimorado (Livre) Tentáculo (teste +34). Dilacerar Se o kaijin bruto acerta os dois ataques de garra
+157| em uma mesma criatura no mesmo turno, causa mais 2d10+20 pontos de dano. Mutação Rubra O kaijin possui três mutações, escolhidas entre as seguintes. • Asas de Inseto. O kaijin tem deslocamento de voo 9m (6q). • Carapaça Superior (Reação). Uma vez por rodada, quando sofre dano, o kaijin pode reduzir esse dano à metade. • Deslocado. O kaijin tem camuflagem leve contra todos os ataques e ignora terreno difícil. • Insanidade da Tormenta. Criaturas que vejam o kaijin perdem 1d10 PM (Von CD 32 evita). Uma criatura só pode ser afetada por essa habilidade uma vez por dia. • Mãos Aderentes. O kaijin tem deslocamento de escalada 9m. • Mente Alienígena. Quando faz um teste de Vontade, o kaijin rola dois dados e usa o melhor. Além disso, quando faz um teste de Vontade para resistir a um efeito, ele causa 6d6 pontos de dano psíquico na criatura que gerou o efeito. • Sangue Corrosivo (Reação). Uma vez por rodada, quando o kaijin sofrer dano, todas as criaturas adjacentes a ele sofrem 4d6 pontos de dano de ácido.
+157| For 8, Des 1, Con 6, Int –2, Sab 1, Car –4
+157| Perícias Atletismo +21, Intimidação +21. Tesouro Metade.
+157| Kaijin Ninja
+157| Monstro (kaijin) Médio
+157| ND 13
+157| Iniciativa +17, Percepção +12 Defesa 36, Fort +20, Ref +26, Von +12, evasão, redução de
+157| dano 5, resistência a lefeu e Tormenta +5 Pontos de Vida 450 Deslocamento 12m (8q), escalada 9m (6q)
+157| Pontos de Mana 48 Corpo a Corpo Espada curta x3 +32 (2d6+20, 19). À Distância Zarabatana +34 (1d4+15, x3, mais veneno). Ataque Furtivo +6d6. Sangue Corrosivo Uma vez por rodada, quando o kaijin
+157| ninja sofre dano, todas as criaturas adjacentes a ele sofrem 4d6 pontos de dano de ácido. Sombra O kaijin não sofre penalidade em testes de Furtividade por se mover ao seu deslocamento normal e reduz a penalidade em Furtividade por atacar e fazer outras ações chamativas para –10. Truques Ninjas O kaijin pode lançar as seguintes magias simuladas (veja p. 376) como um conjurador arcano de 12º nível (CD 37).
+157| Kaijin: Habilidades de Raça
+157| Força +2, Constituição +1, Carisma –2.
+157| Couraça Rubra. Você recebe redução de dano 2. Sua couraça conta como um poder da Tormenta, exceto para perda de Carisma.
+157| Cria da Tormenta. Você é uma criatura do tipo monstro e recebe +5 em testes de resistência contra efeitos causados por lefeu e pela Tormenta. Além disso, efeitos da Tormenta que não afetem lefou também não afetam você.
+157| Disforme. Por sua anatomia anômala, você não pode empunhar nem vestir itens, a menos que sejam mágicos ou especialmente adaptados para você (o que demora um dia e custa 50% do preço do item, sem contar melhorias). Seus itens iniciais, e aqueles recebidos por sua origem ou habilidades, são adaptados para você. Esta habilidade conta como um poder da Tormenta, exceto para perda de Carisma.
+157| Terror Vivo. Você pode usar Força como atributo-chave de Intimidação (em vez de Carisma) e recebe um poder da Tormenta a sua escolha, que não conta para perda de Carisma.
+157| Longevidade. Normal.
+157| Devotos. Arsenal, Lin-Wu.
+157| • Imagem Espelhada (Padrão, 5 PM) O kaijin cria 4 cópias ilusórias de si mesmo que fornecem +8 na Defesa. Cada vez que um ataque contra ele erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada.
+157| • Invisibilidade (Padrão, 6 PM) O kaijin fica invisível até o fim da cena (recebe camuflagem total, +10 em Furtividade contra ouvir e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques). A magia termina se o kaijin fizer uma ação hostil contra uma criatura.
+157| • Névoa (Padrão, 8 PM) Forma uma nuvem que ocupa um cubo de 6m em alcance curto e dura até o fim da cena. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (o kaijin ignora essa camuflagem). Um vento forte dispersa a névoa em 4 rodadas e um vendaval a dispersa em 1 rodada. Criaturas dentro da nuvem têm seu deslocamento reduzido para 3m e sofrem –2 em testes de ataque e rolagens de dano.
+157| • Primor Atlético (Padrão, 4 PM) Até o fim da cena, o kaijin recebe deslocamento +9m, +10 em Atletismo e, quando faz um teste de uma perícia baseada em Força, Destreza e Constituição, exceto de ataque ou resistência, rola dois dados e escolhe o melhor.
+158| • Teia (Padrão, 4 PM) O kaijin cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.
+158| Veneno Essência de sombra (debilitado, Fort CD 37 reduz para fraco).
+158| For 2, Des 7, Con 4, Int 3, Sab 2, Car –2
+158| Perícias Acrobacia +17, Furtividade +27, Ladinagem +17. Equipamento Dardos x20, espada curta certeira, essência
+158| de sombra x1d4, gazua, manto camuflado aprimorado,
+158| zarabatana certeira (todos adaptados). Tesouro Padrão.
+158| Kappa
+158| “Mas essa postura de luta… será isso algum tipo de… tartaruga ninja?”
+158| — Yellsew Sadlac, qareen bucaneiro
+158| Os estranhos seres aquáticos têm o aspecto de tartarugas bípedes, com faces reptilianas, olhos redondos e vermelhos, escamas verde-amareladas e uma grande carapaça às costas. Têm pés com três dedos e mãos com quatro. Seus movimentos demonstram ser mais rápidos e ágeis do que sugere o parentesco animal.
+158| Demônio aquático tamuraniano, o kappa começou a surgir também em vários outros pontos de Arton — sobretudo rios e lagos nas proximidades de aldeias onde vivem nativos de Tamu-ra ou devotos de Lin-Wu. É como se estivessem perdidos e buscando alguma proximidade com o antigo lar — mas ao mesmo tempo são orgulhosos e arrogantes demais para admitir isso.
+158| Talvez o traço mais curioso sobre os kappa seja a depressão que trazem no alto da cabeça, como uma tigela ou vasilha, contendo um pouco d’água. Se essa água é derramada, o kappa fica enfraquecido. Tal façanha, no entanto, não é simples: por sua extrema agilidade, um kappa consegue manter a depressão sempre cheia, mesmo enquanto luta. De fato, estes seres são artistas marciais exímios.
+158| Kappa: Habilidades de Raça
+158| Destreza +2, Constituição +1, Carisma –1.
+158| Alma da Água. Você é uma criatura do tipo espírito e tem deslocamento de natação igual ao seu deslocamento terrestre.
+158| Carapaça Kappa. Você não pode ser flanqueado e recebe cobertura leve se estiver submerso ou caído. Você soma sua Constituição na Defesa, limitado pelo seu nível, mas apenas se não estiver usando armaduras pesadas (se já faz isso, como pela habilidade Casca Grossa, em vez disso você recebe +2 na Defesa).
+158| Cura das Águas. Você pode lançar a magia Curar Ferimentos (atributo-chave Sabedoria). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. Você não pode usar esta habilidade se a água de sua cabeça estiver derramada. e
+158| Tigela D’água. Sempre que falhar por 5 ou mais em um teste para evitar ser agarrado, derrubado ou empurrado, você derrama a água
+158| de sua cabeça. Você fica enjoado até encher a tigela novamente (o que exige uma fonte de água e uma ação padrão).
+158| Longevidade. x2.
+158| Devotos. Hyninn, Lena, Lin-Wu, Oceano.
+158| Embora não sejam extremamente cruéis, kappa são pouco honrados e muito inquietos. É possível negociar com eles usando de diplomacia e paciência, com muito cuidado para não os aborrecer. Quando cooperativos, podem prover informações importantes sobre a região. Caso se enfureça, contudo, um kappa ataca e tenta afogar seus inimigos, derrubando-os e segurando-os sob a água com manobras de artes marciais.
+158| Kappa

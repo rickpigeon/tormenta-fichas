@@ -1,0 +1,55 @@
+84| Hobgoblin: Habilidades de Raça
+84| Constituição +2, Destreza +1, Carisma –1.
+84| Arte da Guerra. Você é treinado em Guerra e recebe proficiência em armas marciais. Se receber essa proficiência novamente,
+84| recebe +2 em rolagens de dano com essas armas.
+84| Metalurgia Hobgoblin. Você recebe +2 em Ofício (armeiro) e, se for treinado nesta perícia, pode fabricar armas e armaduras superiores com uma melhoria. Se aprender a fabricar itens superiores desses tipos por outra habilidade, gasta apenas ¼ do preço das melhorias que aplica nesses itens (em vez de ⅓).
+84| Táticas de Guerrilha. Você recebe visão no escuro e +2 em Furtividade.
+84| Longevidade. Normal.
+84| Devotos. Arsenal, Megalokk, Tenebra.
+84| Hobgoblin Atirador e Comandante Tático
+84| Hobgoblin Atirador
+84| Humanoide (hobgoblin) Médio
+84| ND 5
+84| Iniciativa +13, Percepção +6, visão no escuro Defesa 22, Fort +11, Ref +16, Von +6, imunidade a ofuscado Pontos de Vida 38
+84| Deslocamento 9m (6q)
+84| Corpo a Corpo Lança de fogo +17 (1d10+6, 19/x3). À Distância Lança de fogo +20 (3d8+20, 18/x3). Fuzileiro O hobgoblin atirador não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode recarregar suas armas de fogo como uma ação livre. Lança de Fogo Quando acerta um ataque à distância em um alvo adjacente, o atirador causa +1d8 pontos de dano. Quando acerta um ataque corpo a corpo, ele pode disparar sua arma para causar +2d8 pontos de dano. Mira Apurada (Movimento) O atirador recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno.
+84| For 1, Des 5, Con 2, Int 1, Sab 2, Car –2
+84| Perícias Acrobacia +5, Furtividade +7, Ofício (armeiro) +7.
+84| Equipamento Balas x20, couraça, lança de fogo , instrumentos de Ofício (armeiro). Tesouro Metade.
+84| Hobgoblin Comandante Tático
+84| “Estou certo disso, posso apostar, aquele deve ser o líder. Sério, quer apostar?” — Plieer Cheershat, herdeiro do coelho bucaneiro
+84| Em meio aos soldados hobgoblins em suas armaduras escuras, um se destaca. A veste de aço é ainda mais imponente, o elmo fechado reforça sua presença e autoridade. Uma mão empunha uma magnífica espada longa; a outra, uma flâmula com o símbolo de Thwor.
+84| Enquanto goblins são caóticos e engenhosos, e bugbears são assassinos brutais, hobgoblins são os mais disciplinados entre os duyshidakk. Organizam-se em tropas eficientes, obedecendo a hierarquias, seguindo ordens de seus comandantes. Um grupo hobgoblin é uma máquina de guerra bem ajustada.
+84| Para atingir tal objetivo, existem entre os hobgoblins aqueles que planejam, comandam e coordenam. Escolhidos entre os membros mais astutos da raça, estes comandantes sabem lutar quando necessário, mas
+85| sua especialidade é estudar as condições de batalha e vociferar ordens para os demais, extraindo eficiência máxima de suas forças.
+85| Apesar do título pomposo, um chefe tático não existe apenas em meio aos grandes exércitos de Lamnor — ele pode surgir em bandos duyshidakk menores que rondam o Reinado, atacando caravanas ou vilas.
+85| Hobgoblin Comandante Tático
+85| Humanoide (hobgoblin) Médio
+85| ND 11
+85| Iniciativa +27, Percepção +13, visão no escuro Defesa 40, Fort +22, Ref +14, Von +17, imunidade a confusão,
+85| redução de dano 5 Pontos de Vida 425 Deslocamento 6m (4q)
+85| Corpo a Corpo Lança montada x2 +32 (2d8+27, x4) ou espada longa x2 +32 (1d8+25, 17).
+85| Carga Odiosa Quando faz uma investida montada, o hobgoblin comandante tático pode fazer dois ataques corpo a corpo contra o mesmo alvo, e ambos recebem +6d8 nas rolagens de dano.
+85| Corcel Duyshidakk O comandante cavalga um fiel warg (veja p. 224). Enquanto o comandante estiver montado, seu deslocamento se torna 12m e ele recebe +2d6 em rolagens de dano corpo a corpo.
+85| Estandarte de Thwor Aliados em alcance médio recebem +2 na Defesa e em testes de perícia.
+85| Manobras Evasivas (Reação) Uma vez por rodada, quand o faz um teste de resistência, o comandante substitui esse teste por um teste de Guerra. Se ele passar, todos os aliados em alcance curto que fizerem este teste de resistência nesta rodada também passarão.
+85| Ordens de Ataque (Livre) Uma vez por rodada, o comandante ordena um aliado em alcance médio a fazer uma ação agredir como uma reação, imediatamente.
+85| For 6, Des 2, Con 4, Int 4, Sab 2, Car 1
+85| Perícias Cavalgar +27, Guerra +29, Intimidação +26. Equipamento Armadura completa reforçada, escudo pesado,
+85| espada longa precisa, lança montada, poção de Curar Ferimentos (10d8+10). Tesouro Padrão.
+85| Hobgoblin Gladiador
+85| “Então eles também têm combates gladiatórios. Pois quero duelar com aquele ali!”
+85| — PJIH, golem lutador
+85| Este hobgoblin usa armadura, mas deixa entrever uma musculatura possante, elástica. Os passos precisos e a forma como movimenta suas armas demonstram ser um guerreiro extraordinário.
+85| Não sendo surpresa que os duyshidakk apreciem entretenimento violento, muitos hobgoblins se tornam gladiadores profissionais — em combates de arena tão teatrais quanto letais, muito mais sangrentos que aqueles vistos no Reinado. Como resultado, apenas os melhores lutadores permanecem vivos e em atividade, levando suas habilidades além dos limites. Por sua extrema perícia, não é raro que também participem de ataques e missões importantes contra os humanos.
+85| Em meio a estes seres belicosos e habituados a combater em grupos, o gladiador está entre os mais temidos lutadores individuais. Quando ataca, quase sempre o faz sozinho — ou recebendo apoio à distância de atiradores ou magos de batalha. Por seu valor e prestígio na sociedade duyshidakk, gladiadores são destacados apenas para enfrentar os mais poderosos adversários. Mas também há aqueles que, por orgulho guerreiro, tomam a iniciativa de encontrar e desafiar aventureiros fortes.
+85| Hobgoblin Gladiador
+85| Humanoide (hobgoblin) Médio
+85| ND 16
+85| Iniciativa +25, Percepção +18, faro, visão no escuro Defesa 46, Fort +24, Ref +32, Von +16, imunidade a medo,
+85| resistência a magia +5 Pontos de Vida 1.000 Deslocamento 9m (6q)
+85| Corpo a Corpo Corrente de espinhos x4 +42 (2d4+25, 16) Agraciado por Thwor Os ataques do hobgoblin gladiador
+85| ignoram 5 pontos da RD dos alvos e são considerados lancinantes, e ele recebe +5 em testes de ataque contra oponentes caídos, desprevenidos, flanqueados ou indefesos. Campeão Bestial (Movimento) Combinando ferocidade e treinamento, o gladiador se torna Grande até o fim da cena. Nesta forma, ele recebe redução de dano 10 e +4 em Força (ataque +46, dano 1d10+29, 16). Lento Demais! (Reação) Uma vez por rodada, quando é alvo de um ataque corpo a corpo, o gladiador pode fazer um teste de ataque oposto ao resultado desse ataque. Se vencer, ele evita o dano e pode fazer um ataque corpo a corpo contra o atacante. Não Tão Rápido! (Reação) Uma vez por rodada, quando uma criatura no alcance natural do gladiador fica desprevenida ou se move voluntariamente para fora desse alcance, ele faz um ataque corpo a corpo contra ela. Venha Aqui e Lute! (Completa) O gladiador faz uma manobra agarrar (teste +44, ou +50 se estiver Grande) com sua corrente contra um alvo em alcance curto. Se vencer, pode puxar o alvo para dentro de seu alcance natural e causa o dano de um ataque corpo a corpo contra esse alvo.
+85| For 8, Des 6, Con 5, Int 0, Sab 2, Car 4
+85| Perícias Atletismo +28, Furtividade +25, Intimidação +20. Equipamento Corrente de espinhos de mitral ameaçadora,
+85| couraça reforçada abascanta, poção de Físico Divino (aprimoramento para os três atributos). Tesouro Metade.

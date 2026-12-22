@@ -1,0 +1,85 @@
+180| Enxame Larval
+180| “As paredes! Essas malditas coisas estão saindo das paredes! Saindo dos ovos!”
+180| — Hadger Lacke, elfo ladino
+180| O poder elemental sangra das paredes, escorrendo e gotejando como fogo líquido. Em cada canto, cada fresta, dúzias de formas esféricas de couro pulsam com vida profana: são ovos de kobolds, brotando como fungos. Com a aproximação de vocês, os ovos liberam sua carga horrenda: grandes bandos compactos de criaturas larvais que lembram lagartos revestidos de gosma e muco.
+180| Entre os poucos dispostos a discorrer sobre o assunto, existe dúvida quanto a kobolds serem de fato seres vivos. Eles não se reproduzem como outras criaturas, eles se formam. São um subproduto do poder elemental dos dragões. Nascem de ovos viscosos, repelentes, que brotam em lugares onde os grandes répteis permanecem por muito tempo.
+180| Em lugares com grande concentração desses ovos, a aproximação de criaturas não dracônicas pode fazê-los eclodir rapidamente. As dezenas de larvas formam enxames que avançam contra o invasor. Atravessar a área com cautela, contudo, evita que as criaturas apareçam.
+180| Enxame Larval
+180| Enxame Larval
+180| ND 1
+180| Monstro (kobold) Médio
+180| Iniciativa +7, Percepção +3, sensibilidade a luz, visão no escuro
+180| Defesa 16, Fort +5, Ref +11, Von +0, imunidade a corte e perfuração
+180| Pontos de Vida 30 Deslocamento 6m (4q), escavação 6m (4q)
+180| Enxame 3d4 perfuração. Distração Uma criatura que comece seu turno dentro do
+180| espaço do enxame não pode fazer ações que exijam concentração (como lançar magias) e sofre –2 em perícias (Fort CD 15 evita ambos). Estes efeitos duram até ela sair da área do enxame e se livrar dos kobolds (veja abaixo). Entrar nas Roupas Quando uma criatura sai do espaço do enxame, algumas larvas ficam dentro de suas roupas. Se falhou no teste de resistência, a criatura continua sofrendo os efeitos de Distração até gastar uma ação padrão para se livrar das larvas.
+180| For –1, Des 2, Con 0, Int –4, Sab –1, Car –3
+180| Tesouro Nenhum.
+180| Kobold
+180| “Está enganado. Kobolds são incapazes de pensamento individual. Alguém os controla.” — Domenika, golem clériga de Tanna-Toh
+180| São pouco mais de uma dúzia. Nenhum dos pequenos monstros chega a mais de um metro. Cabeça alongada, focinho proeminente, meio lagarto, meio cão. Pele escamada, variando entre o verde e vermelho. Orelhas minúsculas, pontudas. Pequenos chifres. Caudas curtas. Pouca ou nenhuma roupa. Barulhentos, frenéticos, latindo seu idioma estranho.
+180| Um kobold mediano é muito menor e mais fraco que um humano; mesmo um camponês armado com uma ferramenta agrícola pode derrotar um deles. No
+180| entanto, assim como acontece com lobos, é muito raro encontrar um kobold solitário. Eles sempre andam em grupos. Um típico grupo kobold é composto por seis ou mais indivíduos.
+180| Kobolds fazem suas emboscadas em florestas fechadas e outros lugares escuros, pois odeiam a luz do
+180| dia. Ele não “caçam” no sentido mais conhecido — são covardes demais para isso. Sua estratégia
+181| típica é preparar armadilhas em pontos de passagem e então aguardar de tocaia por toda a volta. Assim que uma vítima cai na armadilha, eles atacam. Começam a luta atirando com suas fundas, chegando mais perto apenas quando os inimigos estão enfraquecidos. Se percebem a qualquer momento que não estão mais em larga vantagem, os restantes fogem.
+181| Clérigos de Kallyadranoch costumam invocar kobolds em seu auxílio, ou mantê-los como guardas. Alguns dragões, especialmente os jovens, usam kobolds como servos; os adultos apenas permitem que eles rondem seu covil, eliminando ameaças menores. Há ainda quem adote um kobold como aliado.
+181| Kobold Patrulheiro
+181| Monstro (kobold) Pequeno
+181| ND 1/2
+181| Iniciativa +4, Percepção +0, sensibilidade a luz, visão no escuro
+181| Defesa 14, Fort +3, Ref +5, Von +0 Pontos de Vida 6 Deslocamento 9m (6q)
+181| Corpo a Corpo Lança +9 (1d6+1). À Distância Funda +9 (1d4+6). Peste Oportunista Os ataques do kobold patrulheiro cau-
+181| sam +1d4 pontos de dano contra inimigos que já sofreram dano na rodada.
+181| For 1, Des 2, Con 0, Int –1, Sab 0, Car –1
+181| Perícias Furtividade +8. Equipamento Funda, lança, pedras x20. Tesouro Metade.
+181| Kobold Veterano
+181| Monstro (kobold) Pequeno
+181| ND 2
+181| Iniciativa +5, Percepção +1, sensibilidade a luz, visão no escuro
+181| Defesa 19, Fort +7, Ref +12, Von +3 Pontos de Vida 13 Deslocamento 9m (6q)
+181| Corpo a Corpo Lança +14 x2 (1d6+6). À Distância Funda +14 (2d4+12). Muito Já Apanhei O kobold veterano ignora todo o dano do
+181| primeiro ataque que sofre em cada cena. Peste Oportunista Os ataques do kobold causam +1d4
+181| pontos de dano contra inimigos que já sofreram dano na rodada.
+181| For 1, Des 2, Con 0, Int –1, Sab 0, Car –1
+181| Perícias Furtividade +9. Equipamento Armadura de couro, funda, lança, pedras x20.
+181| Tesouro Metade.
+181| Patrulha Kobold
+181| Monstro (kobold) Médio
+181| ND 4
+181| Iniciativa +6, Percepção +2, sensibilidade a luz, visão no escuro Defesa 23, Fort +10, Ref +15, Von +5
+181| Quem Não Tem Cão Caça com Kobold
+181| Embora kobolds sejam normalmente considerados pestes, sob as circunstâncias certas um kobold solitário pode ser convencido a ajudar um aventureiro. Tal kobold pode servir como um parceiro especial (combatente) que fornece os benefícios a seguir. Iniciante: você recebe +1 em testes de ataque e rolagens de dano contra inimigos que esteja flanqueando (para um total de +3 de ataque). Veterano: os bônus acima aumentam para +2. Mestre: você pode flanquear mesmo criaturas que não podem ser flanqueadas.
+181| Conjurando Kobolds (Por que…?!?)
+181| Personagens realmente desesperados podem conjurar kobolds usando a magia Conjurar Monstro. Para isso, adicione a ela os seguintes aprimoramentos.
+181| +1 PM: em vez de um monstro, você invoca 4 kobolds Pequenos, que têm For 1, Des 1, Def 12, 1 PV cada e causam, cada um, 1d6-1 pontos de dano com uma ordem atacar. Você pode comandar todos os kobolds com a mesma ação padrão, mas eles devem receber o mesmo tipo de ordem e não podem seguir a ordem lançar magia. Você pode usar este aprimoramento mais vezes para aumentar o número de kobolds em +1, mas não pode usá-lo em conjunto com outros aprimoramentos.
+181| +3 PM: como acima, mas cada kobold tem For 4, Des 1, Def 19, 15 PV e causa 2d6+1 pontos de dano de corte com uma ordem atacar. Requer 2º círculo.
+181| Pontos de Vida 30 Deslocamento 9m (6q)
+181| Corpo a Corpo [Bando] Lança +17 (1d6+1). À Distância [Bando] Funda +17 (1d4+6). Peste Oportunista Os ataques da patrulha kobold causam
+181| +1d4 pontos de dano contra inimigos que já sofreram dano na rodada.
+181| For 1, Des 2, Con 0, Int –1, Sab 0, Car –1
+181| Perícias Furtividade +8. Equipamento Funda, lança, pedras x20 (1d8 de cada).
+181| Tesouro Metade.
+182| Pequenas pestes acostumadas a saquear e pilhar, kobolds raramente possuem as características e a inclinação necessárias para se tornarem aventureiros. Entretanto, como tudo em Arton, isso também tem suas exceções. Assim, é possível que, inspirados pelas lendas de algum herói, um pequeno grupo de kobolds de algum recanto do mundo reúna coragem suficiente para explorar o mundo e tentar seguir os passos de outros aventureiros.
+182| Um personagem kobolds é, na verdade, um pequeno grupo dessas criaturinhas. Ainda que em termos de regras seja tratado como um único indivíduo, em termos narrativos é um amontoado de kobolds que encontram nos números, e no trabalho coletivo e minimamente coordenado, a força e a capacidade de enfrentar grandes perigos.
+182| Ao jogar com kobolds, você certamente encontrará alguns desafios descritivos. Como seus kobolds vestem
+182| uma armadura? Talvez eles se empilhem em uma forma vagamente humanoide, vestindo a armadura como um construto gigante, ou então um dos membros pode ser escolhido para trajar a armadura e ficar à frente dos demais. Da mesma forma, um ataque com uma espada pode representar diversas lâminas menores, ou uma única arma empunhada por uma profusão de bracinhos escamosos. Aqui o que vale é a criatividade.
+183| Kobolds: Habilidades de Raça
+183| Destreza +2, Força –1.
+183| Ajuntamento Escamoso. Embora sejam um grupo de kobolds, para todos os efeitos vocês são uma única criatura Média com dois braços. Entretanto, contam como Pequenos para efeitos dos espaços por onde podem passar e, quando fazem um teste de resistência contra um efeito que afeta apenas uma criatura e não causa dano, rolam dois dados e usam o melhor resultado. Por fim, têm vulnerabilidade a dano de área.
+183| Praga Monstruosa. Vocês são criaturas do tipo monstro e recebem visão no escuro e +2 em Sobrevivência.
+183| Sensibilidade a Luz. Quando expostos à luz do sol ou similar, vocês ficam ofuscados.
+183| Talentos do Bando. Escolham dois dos poderes a seguir. Uma vez por patamar, vocês podem escolher outro desses poderes no lugar de um poder de classe.
+183| • Amontoados. Vocês são considerados uma criatura Grande para efeitos de espaço ocupado e modificadores de manobras de combate. Além disso, podem se organizar em qualquer forma equivalente a quatro cubos de 1,5m, desde cada um tenha pelo menos um lado adjacente a outro. Efeitos que aumentem seu tamanho se acumulam com este poder, e permitem que vocês se organizem em mais cubos (9 cubos de 1,5m para Enorme e 9 cubos de 3m para Colossal). Vocês podem mudar de configuração sempre que fizerem uma ação de movimento para se deslocar.
+183| • Armadilha Terrível. Escolham uma magia de 1º círculo que tenha como alvo uma criatura ou que tenha um efeito em área e que cause dano ou um efeito negativo (como uma condição ou penalidade). Vocês possuem uma armadilha portátil que contém essa magia. Sua armadilha usa as mesmas regras de engenhocas (veja Tormenta20, p. 70), mas é acionada com Sobrevivência e tem Sabedoria como atributo-chave. Vocês podem escolher esta habilidade mais de uma vez para magias diferentes.
+183| • Diferentão. Escolham um poder de outra classe cujos requisitos vocês cumpram (como um poder de bardo da lista de Poderes de Bardo). Vocês recebem o poder escolhido; para efeitos de nível na classe desse poder, considere seu nível de personagem −4.
+183| • Ex-Familiar. Vocês recebem +2 PM e os benefícios de um tipo de familiar, escolhidos entre os familiares básicos de arcanista (veja Tormenta20, p. 38). Se não
+183| tiverem um atributo-chave para conjuração, para efeitos desta habilidade vocês usam Carisma.
+183| • O Ousado. Uma vez por cena, vocês podem gastar 1 PM e uma ação de movimento para que um membro do bando se afaste e aja sozinho. Ele age a partir da sua próxima rodada, tem deslocamento 9m e pode gastar uma ação padrão para causar 2d4 pontos de dano de corte em uma criatura adjacente (a cada patamar além de iniciante, cada dado desse dano aumenta em um passo). Ele é Pequeno, tem as mesmas características do restante do bando, 1 PV, e retorna ao bando quando “morto” ou ao fim da cena. Usos criativos para o ousado ficam a critério do mestre.
+183| • Os do Fundo. Vocês conseguem formar o equivalente a um terceiro braço, que pode empunhar um objeto (mas não concede ações extras). Se usarem-no para empunhar uma arma leve, uma vez por rodada, quando usam a ação agredir para atacar com outra arma, podem gastar 1 PM para fazer um ataque corpo a corpo extra com essa arma. Pré-requisito: Organizadinhos.
+183| • Organizadinhos. Vocês podem usar Destreza para estabelecer seu limite de carga (em vez de Força) e podem se beneficiar de um item vestido adicional.
+183| • Pestes Oportunistas. Uma vez por rodada, quando causam dano em uma criatura que já sofreu dano nessa rodada, vocês causam +1d6 pontos de dano do mesmo tipo. A cada patamar além de iniciante, esse dano extra aumenta em um passo.
+183| • Somos Explosivos. Vocês podem gastar uma ação completa, 1 PM e uma quantidade de PV (limitado pelo seu nível) para arremessar um kobold explosivo em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 1d6 pontos de dano de impacto por PV gasto (Ref CD Des reduz à metade). Sempre que rolar o valor máximo em um dos dados de dano, o dano aumenta em +1d6.
+183| • Tática de Enxame. Vocês podem gastar 2 PM para assumir uma forma de enxame com duração sustentada. Nessa forma, vocês podem ocupar o espaço de criaturas inimigas, tornam-se imunes a manobras de combate e sofrem apenas metade do dano de armas. Entretanto, não podem fazer nenhuma ação que exija coordenação e concentração (como usar a perícia Furtividade ou lançar magias). Criaturas dentro do espaço que vocês ocupam são consideradas em condição ruim para lançar magias. Pré-requisito: Amontoados.
+183| Longevidade. Normal.
+183| Devotos. Kallyadranoch, Khalmyr, Lena, Megalokk, Tenebra.

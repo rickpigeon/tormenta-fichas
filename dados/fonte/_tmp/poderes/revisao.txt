@@ -1,0 +1,1009 @@
+a-ferramenta-certa | deuses42 | concedido | hyninn | M |  | 
+  PRE: null
+  Você pode gastar 1 PM para fazer uma ferramenta ou um equipamento de aventura de até T$ 400 aparecer na sua mão ou em um espaço adjacente. O item dura até o fim da cena, ou até deixar sua posse.
+abraco-da-fenix | deuses42 | concedido | thyatis |  |  | 
+  PRE: null
+  Você se torna imune a fogo. Se fosse sofrer dano mágico de fogo, em vez disso cura PV em quantidade igual à metade desse dano (se já faz isso por outro efeito, cura a quantidade completa).
+abrir-a-guarda | herois92 | grupo |  |  |  | 
+  PRE: treinado em Luta ou Pontaria
+  Numa luta individual, as mãos e pés de um combatente agem em conjunto, bloqueando, fintando e golpeando. Seu grupo é como um só corpo: em combate, cada um assume um papel, de forma perfeitamente coordenada. Quando você agarra ou derruba um inimigo, aliados com este poder em alcance curto desse inimigo podem gastar 2 PM para fazer um ataque contra ele. Cada personagem só pode fazer um ataque dessa forma por rodada.
+acrobatico | lb129 | destino |  |  |  | 
+  PRE: Des 2
+  Você pode usar sua Destreza em vez de Força em testes de Atletismo. Além disso, terreno difícil não reduz seu deslocamento nem o impede de realizar investidas.
+acuidade-com-arma | lb124 | combate |  |  |  | 
+  PRE: Des 1
+  Quando usa uma arma corpo a corpo leve ou uma arma de arremesso, você pode usar sua Destreza em vez de Força nos testes de ataque e rolagens de dano.
+adaga-noturna | deuses42 | concedido | tenebra | M |  | 
+  PRE: null
+  Você pode gastar 1 PM para fazer uma arma de perfuração que esteja usando causar +1d6 pontos de dano de frio até o fim da cena.
+adestrar-montaria | ameacas223 | destino |  |  |  | 
+  PRE: treinado em Adestramento, 7º nível de personagem
+  Você recebe +2 em Adestramento. Além disso, escolha um dos efeitos a seguir. Sua montaria se torna veterana ou recebe a habilidade de um outro tipo de parceiro iniciante, entre ajudante, assassino, besta de carga (veja a página 416), combatente, fortão, guardião ou vigilante. No caso do ajudante, o mestre deve aprovar as perícias escolhidas. Você só pode ter uma montaria treinada desta forma por vez e, se perdê-la, pode aplicar um treinamento a outra com uma semana de trabalho.
+afinidade-com-a-tormenta | lb132 | concedido | aharadak |  |  | 
+  PRE: null
+  Você recebe +10 em testes de resistência contra efeitos da Tormenta, de suas criaturas e de devotos de Aharadak. Além disso, seu primeiro poder da Tormenta não conta para perda de Carisma.
+ajuda-do-amador | herois92 | grupo |  |  |  | 
+  PRE: null
+  Num bom grupo de aventureiros, nem todos precisam ser combatentes letais. Alguns podem apenas auxiliar em combate, então brilhar em outras áreas. Você pode gastar uma ação padrão e fazer um teste para ajudar, mas para atrapalhar um inimigo em alcance curto, usando qualquer perícia que possa justificar e que seja aprovada pelo mestre. Se fizer isso, seus aliados com este poder aplicam o bônus da ajuda em seus testes de ataque contra esse inimigo por 1 rodada.
+alimentar-se-do-pavor | deuses42 | concedido | kallyadranoch+megalokk |  |  | 
+  PRE: null
+  Quando uma criatura em alcance curto sob efeito de uma condição de medo morre, você recebe pontos de vida temporários iguais ao dobro do seu ND, que duram até o fim da cena.
+alma-de-mudanca | deuses42 | concedido | thwor+valkaria |  |  | 
+  PRE: null
+  No início de cada aventura, você pode trocar uma quantidade de poderes (limitada por sua Sabedoria) por poderes diferentes cujos pré-requisitos cumpra. Você não pode trocar este poder.
+alma-livre | herois80 | destino |  |  |  | 
+  PRE: null
+  Arton tem muitas maravilhas a serem exploradas, muitos caminhos a serem percorridos — e você não é louco de se prender a um só. Escolha uma classe. Você pode escolher um poder dessa classe como se pertencesse a ela (para efeitos de nível na classe desse poder, considere seu nível de personagem −4). Note que você não recebe o poder, apenas o direito de escolhê-lo mais tarde.
+almejar-o-impossivel | lb132 | concedido | thwor+valkaria |  |  | 
+  PRE: null
+  Quando faz um teste de perícia, um resultado de 19 ou mais no dado sempre é um sucesso, não importando o valor a ser alcançado.
+anatomia-insana | lb136 | tormenta |  |  |  | 
+  PRE: null
+  Você tem 25% de chance (resultado “1” em 1d4) de ignorar o dano adicional de um acerto crítico ou ataque furtivo. A chance aumenta em +25% para cada dois outros poderes da Tormenta que você possui.
+andarilho-carregado | deuses42 | concedido | valkaria |  |  | 
+  PRE: null
+  Sua mochila de aventureiro não conta no seu limite de itens vestidos e, se estiver vestindo uma dessas mochilas, você pode usar Sabedoria para estabelecer seu limite de carga (em vez de Força). A critério do mestre, este poder pode ser aplicado a outro item equivalente (como uma mochila de carga).
+andarilho-urbano | herois80 | destino |  |  |  | 
+  PRE: null
+  Nas tavernas mais sujas e nos becos mais escuros... você está em casa. Se estiver em uma cidade, você recebe +2 na Defesa, em Enganação e em Investigação.
+anfibio | lb132 | concedido | oceano |  |  | 
+  PRE: null
+  Você pode respirar embaixo d’água e adquire deslocamento de natação igual a seu deslocamento terrestre.
+antenas | lb136 | tormenta |  |  |  | 
+  PRE: null
+  Você recebe +1 em Iniciativa, Percepção e Vontade. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+ao-sabor-do-destino | lb129 | destino |  |  |  | 
+  PRE: 6º nível de personagem
+  Confiando em suas próprias habilidades (ou em sua própria sorte), você abre mão de usar itens mágicos. Sua autoconfiança fornece diversos benefícios, de acordo com seu nível de personagem e a tabela da página seguinte. ¶ | Nível | Benefício |
+|---|---|
+| 6º | +2 em uma perícia |
+| 7º | +1 na Defesa |
+| 8º | +1 nas rolagens de dano |
+| 9º | +1 em um atributo |
+| 11º | +2 em uma perícia |
+| 12º | +2 na Defesa |
+| 13º | +2 nas rolagens de dano |
+| 14º | +1 em um atributo |
+| 16º | +2 em uma perícia |
+| 17º | +3 na Defesa |
+| 18º | +3 nas rolagens de dano |
+| 19º | +1 em um atributo | ¶ Os bônus não são cumulativos (os bônus em atributos e perícias devem ser aplicados num atributo ou perícia diferente a cada vez). Se você utilizar voluntariamente qualquer item mágico (exceto poções), perde o benefício deste poder até o fim da aventura. Você ainda pode lançar magias, receber magias benéficas ou beneficiar-se de itens usados por outros — por exemplo, pode “ir de carona” em um tapete voador, mas não pode você mesmo conduzi-lo.
+aparencia-inofensiva | lb130 | destino |  |  |  | 
+  PRE: Car 1
+  A primeira criatura inteligente (Int –3 ou maior) que atacar você em uma cena deve fazer um teste de Vontade (CD Car). Se falhar, perderá sua ação. Este poder só funciona uma vez por cena; independentemente de a criatura falhar ou não no teste, poderá atacá-lo nas rodadas seguintes.
+apontar-fraqueza | herois92 | grupo |  |  |  | 
+  PRE: null
+  Alguns membros do grupo são curandeiros, outros são diplomatas, outros são furtivos… E outros sabem bater onde dói. Vocês estão acostumados a seguir o exemplo deles — ainda bem que esses desgraçados estão do seu lado! Quando você faz um acerto crítico, cada aliado com este poder pode gastar 2 PM em seu primeiro ataque contra o mesmo alvo nessa rodada. Se acertar, o ataque é um crítico. Cada personagem só pode fazer um acerto crítico dessa forma por cena.
+apostar-com-o-trapaceiro | lb132 | concedido | hyninn | M |  | 
+  PRE: null
+  Quando faz um teste de perícia, você pode gastar 1 PM para apostar com Hyninn. Você e o mestre rolam 1d20, mas o mestre mantém o resultado dele em segredo. Você então escolhe entre usar seu próprio resultado ou o resultado oculto do mestre (neste caso, ele revela o resultado).
+arma-secundaria-grande | lb124 | combate |  |  |  | 
+  PRE: Estilo de Duas Armas
+  Você pode empunhar duas armas de uma mão com o poder Estilo de Duas Armas.
+armadilha-divina | deuses42 | concedido | hyninn | M |  | 
+  PRE: null
+  Você recebe um poder de Armadilha do caçador (Tormenta20, p. 50) a sua escolha. Por ser criada a partir de energia divina, essa armadilha pode ser preparada em locais sem os materiais propícios.
+armadura-de-ossos | deuses42 | concedido | tenebra | M |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e 2 PM para receber +2 na Defesa e em Intimidação, e redução de corte, frio e trevas 5 até o fim da cena.
+armamento-aberrante | lb136 | tormenta |  |  |  | 
+  PRE: outro poder da Tormenta
+  Você pode gastar uma ação de movimento e 1 PM para produzir uma versão orgânica de qualquer arma corpo a corpo ou de arremesso com a qual seja proficiente — ela brota do seu braço, ombro ou costas como uma planta grotesca e então se desprende. O dano da arma aumenta em um passo para cada dois outros poderes da Tormenta que você possui. A arma dura pela cena, então se desfaz numa poça de gosma.
+armas-da-ambicao | lb132 | concedido | valkaria |  |  | 
+  PRE: null
+  Você recebe +1 em testes de ataque e na margem de ameaça com armas nas quais é proficiente.
+armas-da-destruicao | deuses42 | concedido | arsenal |  |  | 
+  PRE: null
+  Você recebe +1 nas rolagens de dano e no multiplicador de crítico com armas nas quais é proficiente.
+armas-da-selvageria | deuses42 | concedido | megalokk |  |  | 
+  PRE: null
+  Para você, armas naturais são armas favoritas de Megalokk. Você recebe +2 em rolagens de dano com elas, pode usar Abençoar Arma (Tormenta20, p. 57) nelas e, quando usa esse poder ou a magia Armamento da Natureza, pode aplicar seus benefícios a todas as suas armas naturais (sem custo adicional).
+arremesso-devastador | herois78 | combate |  |  |  | 
+  PRE: Arremesso Potente
+  Quando faz um ataque à distância com uma arma de arremesso, você pode gastar 1 PM. Se fizer isso e acertar o ataque, além do dano você faz uma manobra derrubar ou empurrar contra o alvo, usando o resultado do ataque como o teste de manobra.
+arremesso-multiplo | lb124 | combate |  |  |  | 
+  PRE: Des 1, Estilo de Arremesso
+  Uma vez por rodada, quando faz um ataque com uma arma de arremesso, você pode gastar 1 PM para fazer um ataque adicional contra o mesmo alvo, arremessando outra arma de arremesso.
+arremesso-potente | lb124 | combate |  |  |  | 
+  PRE: For 1, Estilo de Arremesso
+  Quando usa uma arma de arremesso, você pode usar sua Força em vez de Destreza nos testes de ataque. Se você possuir o poder Ataque Poderoso, poderá usá-lo com armas de arremesso.
+arsenal-das-profundezas | lb132 | concedido | oceano |  |  | 
+  PRE: null
+  Você recebe +2 nas rolagens de dano com azagaias, lanças e tridentes e seu multiplicador de crítico com essas armas aumenta em +1.
+articulacoes-flexiveis | lb136 | tormenta |  |  |  | 
+  PRE: null
+  Você recebe +1 em Acrobacia, Furtividade e Reflexos. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+as-da-cozinha | herois309 | destino |  |  |  | 
+  PRE: treinado em Ofício (cozinheiro), 5º nível de personagem
+  Você aprende três novas receitas. Quando atinge o patamar campeão, e novamente quando atinge o patamar lendário, aprende mais três novas receitas. Além disso, quando prepara um prato especial, você pode acumular os benefícios de dois pratos (bônus iguais não se acumulam). Por exemplo, pode preparar um sashimi com salada élfica que fornece +1 em testes de ataque à distância e +2 em rolagens de dano. A CD do teste de Ofício (cozinheiro) é igual à CD do prato mais difícil +5 e você deve gastar os ingredientes de ambos os pratos.
+asas-insetoides | lb136 | tormenta |  |  |  | 
+  PRE: quatro outros poderes da Tormenta
+  Você pode gastar 1 PM para receber deslocamento de voo 9m até o fim do seu turno. O deslocamento aumenta em +1,5m para cada outro poder da Tormenta que você possui.
+astucia-da-serpente | lb132 | concedido | sszzaas |  |  | 
+  PRE: null
+  Você recebe +2 em Enganação, Furtividade e Intuição.
+ataque-com-escudo | lb124 | combate |  |  |  | 
+  PRE: Estilo de Arma e Escudo
+  Uma vez por rodada, se estiver empunhando um escudo e fizer a ação agredir, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com o escudo. Este ataque não faz você perder o bônus do escudo na Defesa.
+ataque-com-o-cabo | herois78 | combate |  |  |  | 
+  PRE: Estilo de Arma Longa
+  Uma vez por rodada, quando usa a ação agredir enquanto empunha uma arma alongada, você pode gastar 2 PM. Se fizer isso, pode fazer um ataque extra com o cabo da arma. Você usa as mesmas estatísticas de um ataque normal da arma, mas seu dano básico se torna 1d6 (impacto) e seu crítico se torna x2.
+ataque-em-arco | herois78 | combate |  |  |  | 
+  PRE: treinado em Luta, 4º nível de personagem
+  Quando faz um ataque corpo a corpo, você pode gastar 2 PM. Se fizer isso, seu ataque pode acertar até três criaturas adjacentes entre si que estejam em seu alcance (faça um único teste de ataque e compare-o com a Defesa de cada criatura). Se você estiver atacando um bando, em vez disso seu ataque causa 50% a mais de dano.
+ataque-pesado | lb124 | combate |  |  |  | 
+  PRE: Estilo de Duas Mãos
+  Quando faz um ataque corpo a corpo com uma arma de duas mãos, você pode pagar 1 PM. Se fizer isso e acertar o ataque, além do dano você faz uma manobra derrubar ou empurrar contra o alvo como uma ação livre (use o resultado do ataque como o teste de manobra).
+ataque-piedoso | lb132 | concedido | lena+thyatis |  |  | 
+  PRE: null
+  Você pode usar armas corpo a corpo para causar dano não letal sem sofrer a penalidade de –5 no teste de ataque.
+ataque-poderoso | lb124 | combate |  |  |  | 
+  PRE: For 1
+  Sempre que faz um ataque corpo a corpo, você pode sofrer –2 no teste de ataque para receber +5 na rolagem de dano.
+ataque-preciso | lb124 | combate |  |  |  | 
+  PRE: Estilo de Uma Arma
+  Se estiver empunhando uma arma corpo a corpo em uma das mãos e nada na outra, você recebe +2 na margem de ameaça e +1 no multiplicador de crítico com ela.
+atletico | lb130 | destino |  |  |  | 
+  PRE: For 2
+  Você recebe +2 em Atletismo e +3m em seu deslocamento.
+atraente | lb130 | destino |  |  |  | 
+  PRE: Car 1
+  Você recebe +2 em testes de perícias baseadas em Carisma contra criaturas que possam se sentir fisicamente atraídas por você.
+aura-de-medo | lb132 | concedido | kallyadranoch | M |  | 
+  PRE: null
+  Você pode gastar 2 PM para gerar uma aura de medo de 9m de raio e duração até o fim da cena. Todos os inimigos que entrem na aura devem fazer um teste de Vontade (CD Car) ou ficam abalados até o fim da cena. Uma criatura que passe no teste de Vontade fica imune a esta habilidade por um dia.
+aura-de-paz | lb132 | concedido | marah | M |  | 
+  PRE: null
+  Você pode gastar 2 PM para gerar uma aura de paz com 9m de raio e duração de uma cena. Qualquer inimigo dentro da aura que tente fazer uma ação hostil contra você deve fazer um teste de Vontade (CD Car). Se falhar, perderá sua ação. Se passar, fica imune a esta habilidade por um dia.
+aura-restauradora | lb132 | concedido | lena |  |  | 
+  PRE: null
+  Efeitos de cura usados por você e seus aliados em um raio de 9m recuperam +1 PV por dado.
+aventureiro-inquieto | deuses42 | concedido | valkaria |  |  | 
+  PRE: null
+  Uma vez por busca (Tormenta20, p. 278), você pode rolar novamente um teste recém-realizado (mas deve aceitar o novo resultado) e, quando recebe uma recompensa ou um castigo aleatório por uma busca (incluindo rolagens na Tabela 8-1; Tormenta20, p. 328), rola dois dados e escolhe entre os dois resultados.
+baforada-draconica | deuses42 | concedido | kallyadranoch |  |  | 
+  PRE: null
+  Escolha um elemento entre ácido, eletricidade, fogo, frio, luz ou trevas (uma vez feita, essa escolha não pode ser mudada). Uma vez por rodada, você pode gastar PM (limitados por sua Constituição) para desferir um sopro elemental em uma criatura em alcance curto. Para cada PM que você gastar, o alvo sofre 1d10 pontos de dano do tipo escolhido (Reflexos CD Con reduz à metade). Recarga (movimento).
+barragem-de-golpes | herois92 | grupo |  |  |  | 
+  PRE: null
+  Quando um de vocês acerta, o golpe é duro. Quando dois acertam, é ainda mais. E quanto mais membros do grupo acertam, mais cada um castiga o oponente. Quando você causa dano em um inimigo, seus aliados com este poder recebem um bônus de +1 em rolagens de dano contra o mesmo alvo pela cena (limitado, para cada personagem, pelo nível dele). O bônus acaba se nenhum personagem com este poder causar dano ao inimigo em uma rodada.
+barreira-de-coral | deuses42 | concedido | oceano | M |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e 3 PM para cobrir seu corpo de coral. Até o fim da cena, você recebe +5 na Defesa e, sempre que sofrer um ataque corpo a corpo, o atacante sofre dano de perfuração igual a 1d6 + sua Constituição. Para cada patamar acima de iniciante, esse dano aumenta em +1d6.
+barreira-mistica | herois82 | magia |  | M |  | 
+  PRE: null
+  Você usa a energia residual da conjuração de feitiços para materializar escudos capazes de protegê-lo de ataques físicos. Quando lança uma magia, você pode gastar 1 PM. Se fizer isso, você recebe +4 na Defesa até o início do seu próximo turno.
+belo-presente | deuses42 | concedido | wynna |  |  | 
+  PRE: null
+  Uma vez por cena, você pode pedir a Wynna o conhecimento de uma magia que tenha visto sendo lançada nessa aventura e que seja de um círculo a que você tenha acesso. Gaste uma ação padrão e faça um teste de Religião (CD 15 + custo em PM da magia). ¶ Se passar, você pode lançar essa magia até o fim do seu próximo turno (pagando seus custos normais).
+bencao-do-mana | lb132 | concedido | wynna |  |  | 
+  PRE: null
+  Você recebe +1 PM a cada nível ímpar.
+biblioteca-divina | deuses43 | concedido | tanna-toh |  |  | 
+  PRE: null
+  Você recebe uma perícia treinada. A cada patamar de jogo (Tormenta20, p. 35) acima de iniciante, recebe mais uma perícia treinada.
+bloqueio-com-escudo | lb124 | combate |  |  |  | 
+  PRE: Estilo de Arma e Escudo
+  Quando sofre dano, você pode gastar 1 PM para receber redução de dano igual ao bônus na Defesa que seu escudo fornece contra este dano. Você só pode usar este poder se estiver usando um escudo.
+bode-expiatorio | herois93 | grupo |  |  |  | 
+  PRE: null
+  Você e seu grupo estão sempre dispostos a assumir a culpa uns pelos outros, mesmo que precisem “forçar os limites da verdade” para isso. Sempre que a categoria de atitude de um NPC piorar em relação a um personagem com este poder, você pode automaticamente assumir a culpa por qualquer evento ou interação que tenha causado isso. A categoria de atitude do NPC piora para você, permanecendo a mesma para seu aliado.
+bolsoes-insanos | herois83 | tormenta |  |  |  | 
+  PRE: null
+  Seu corpo possui espaços vazios sob sua pele ou carapaça, possibilitando que você carregue mais itens, em lugares nos quais eles dificilmente serão achados. Seu limite de carga aumenta em 2 espaços, mais 1 espaço para cada outro poder da Tormenta que você possui, e você recebe +5 em testes de Ladinagem para ocultar itens nesses espaços.
+bom-de-garfo | herois309 | destino |  |  |  | 
+  PRE: Con 1
+  Você recebe +3 PV por patamar e pode comer até dois pratos especiais por dia, recebendo os benefícios de ambos (bônus iguais não se acumulam).
+bote-coletivo | herois93 | grupo |  |  |  | 
+  PRE: treinado em Iniciativa
+  Seu grupo é especialista em saltar para a ação como um só, surpreendendo os inimigos com uma saraivada de ataques antes que eles consigam se preparar. Você recebe um bônus igual ao número de aliados com este poder em testes de Iniciativa e, na primeira rodada de cada combate, em testes de perícia e na CD de suas habilidades.
+bravura-indomita | herois78 | combate |  |  |  | 
+  PRE: treinado em Vontade
+  Se estiver adjacente a dois ou mais inimigos aptos a atacá-lo, você recebe +2 em testes de ataque e na margem de ameaça.
+briga-de-rua | herois78 | combate |  |  |  | 
+  PRE: Briga ou Estilo Desarmado
+  Você sabe chutar áreas sensíveis dos inimigos e usar outros truques sujos. Uma vez por rodada, quando faz uma finta, você pode gastar 1 PM. Se fizer isso e vencer o teste oposto da finta, além dos efeitos de fintar, você pode fazer um ataque desarmado contra o alvo como uma ação livre. Se acertar esse ataque, causa +2d6 pontos de dano.
+cancioneiro-da-esperanca | deuses43 | concedido | marah |  |  | 
+  PRE: null
+  Você pode gastar uma ação padrão e 2 PM para entoar uma canção de superação e paz. Criaturas escolhidas (limitadas por seu Carisma) em alcance curto recebem +2 em testes (exceto testes de ataque) e +3m de deslocamento até o fim da cena. Se uma criatura afetada for executar uma ação hostil, perde esses bônus.
+carapaca | lb136 | tormenta |  |  |  | 
+  PRE: null
+  Sua pele é recoberta por placas quitinosas. Você recebe +1 na Defesa. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+carapaca-corrompida | herois83 | tormenta |  |  |  | 
+  PRE: Carapaça
+  As placas quitinosas que recobrem seu corpo são especialmente grossas, formadas por matéria vermelha que parece repelir os elementos físicos de Arton. Você recebe redução de dano 1. Essa RD aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+carga-de-cavalaria | lb124 | combate |  |  |  | 
+  PRE: Ginete
+  Quando faz uma investida montada, você causa +2d8 pontos de dano. Além disso, pode continuar se movendo depois do ataque. Você deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.
+caricia-sombria | lb132 | concedido | tenebra | M |  | 
+  PRE: null
+  Você pode gastar 1 PM e uma ação padrão para cobrir sua mão com energia negativa e tocar uma criatura em alcance corpo a corpo. A criatura sofre 2d6 pontos de dano de trevas (Fortitude CD Sab reduz à metade) e você recupera PV iguais à metade do dano causado. Você pode aprender Toque Vampírico como uma magia divina. Se fizer isso, o custo dela diminui em –1 PM.
+caricias-revigorantes | herois80 | destino |  |  |  | 
+  PRE: Car 2, Sedução Lasciva
+  Você sabe como aliviar as dores e tristezas de uma pessoa. Você pode gastar 1 minuto e 2 PM para recuperar 2d4 PM de uma criatura adjacente. Uma mesma criatura só pode receber os benefícios deste poder uma vez por dia.
+catafractario | herois78 | combate |  |  |  | 
+  PRE: Encouraçado, Ginete
+  Antigos guerreiros montados de Lamnor, os catafractários eram famosos por suas táticas defensivas. Embora suas unidades não existam mais, suas técnicas perduraram. Se estiver montado e vestindo armadura pesada, você recebe +1 na Defesa por nível de parceiro de sua montaria.
+celebrar-ritual | lb131 | magia |  |  |  | 
+  PRE: treinado em Misticismo ou Religião, 8º nível de personagem
+  Você pode lançar magias como rituais. Isso dobra seu limite de PM, mas muda a execução para 1 hora (ou o dobro, o que for maior) e exige um gasto de T$ 10 por PM gasto (em incensos, oferendas...). Assim, um arcanista de 8º nível pode lançar uma magia de 16 PM gastando T$ 160. Magias lançadas como rituais não podem ser armazenadas em itens.
+centelha-magica | lb132 | concedido | wynna |  |  | 
+  PRE: null
+  Escolha uma magia arcana ou divina de 1º círculo. Você aprende e pode lançar essa magia.
+cerimonialista-divino | deuses43 | concedido | lin-wu |  |  | 
+  PRE: null
+  Uma vez por dia, você pode gastar 1 hora para executar uma cerimônia tradicional que afeta até 1 + seu Carisma criaturas por 1 dia. Faça um teste de Religião com um bônus igual ao seu Carisma. Para cada 10 pontos do resultado, cada criatura afetada recebe um dado de auxílio. Quando faz um teste de atributo ou perícia (exceto Enganação, Furtividade e Ladinagem), a criatura pode gastar um deles para receber +1d6 de bônus no teste. Para criaturas que gastarem T$ 25 em oferendas no ritual, esse bônus muda para +1d8.
+chamado-monstruoso | deuses43 | concedido | megalokk | M |  | 
+  PRE: null
+  Você aprende e pode lançar Conjurar Monstro e pode lançar e sustentar essa magia sem violar suas Obrigações & Restrições. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+chuva-de-golpes | herois78 | combate |  |  |  | 
+  PRE: Briga ou Estilo Desarmado, Estilo de Duas Armas
+  Quando ataca com duas armas empunhadas usando o poder Estilo de Duas Armas, você pode fazer um ataque desarmado adicional.
+comandar | lb130 | destino |  |  |  | 
+  PRE: Car 1
+  Você pode gastar uma ação de movimento e 1 PM para gritar ordens para seus aliados em alcance médio. Eles recebem +1 em testes de perícia até o fim da cena.
+combate-defensivo | lb125 | combate |  |  |  | 
+  PRE: Int 1
+  Quando usa a ação agredir, você pode usar este poder. Se fizer isso, até seu próximo turno, sofre –2 em todos os testes de ataque, mas recebe +5 na Defesa.
+combate-montado | ameacas223 | combate |  |  |  | 
+  PRE: Ginete
+  Enquanto estiver montado, você recebe +2 em testes de ataque e rolagens de dano com armas.
+companheiro-celeste | deuses43 | concedido | lena+marah |  |  | 
+  PRE: null
+  Você possui um luminar (veja p. 277) que o acompanha como um parceiro iniciante. Se perder esse luminar, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas.
+companheiro-silvestre | deuses43 | concedido | allihanna |  |  | 
+  PRE: null
+  Você possui um espírito da natureza que o acompanha como um parceiro perseguidor iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um bogum inciante (p. 190). Se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas.
+compreender-os-ermos | lb132 | concedido | allihanna |  |  | 
+  PRE: null
+  Você recebe +2 em Sobrevivência e pode usar Sabedoria para Adestramento (em vez de Carisma).
+conforto-familiar | herois93 | grupo |  |  |  | 
+  PRE: null
+  Sabendo que podem contar uns com os outros, você e seu grupo conseguem relaxar e descansar melhor quando estão juntos. Independente das condições de descanso, sempre que você dorme perto de aliados com este poder (na mesma estalagem, no mesmo acampamento, na mesma ala do castelo...), para cada um desses aliados com este poder, você começa o dia seguinte com 3 PV e 1 PM temporários por patamar. Por exemplo, se você e outros dois personagens com este poder em patamar veterano dormirem juntos, os três começarão o dia seguinte com 18 PV e 6 PM temporários.
+conhecimento-enciclopedico | lb132 | concedido | tanna-toh |  |  | 
+  PRE: null
+  Você se torna treinado em duas perícias baseadas em Inteligência a sua escolha.
+conjurar-arma | lb132 | concedido | arsenal | M |  | 
+  PRE: null
+  Você pode gastar 1 PM para invocar uma arma corpo a corpo ou de arremesso com a qual seja proficiente. A arma surge em sua mão, fornece +1 em testes de ataque e rolagens de dano, é considerada mágica e dura pela cena. Você não pode criar armas de disparo, mas pode criar 20 munições.
+conselhos-salvadores | herois93 | grupo |  |  |  | 
+  PRE: null
+  Você e seu grupo sabem reconhecer as forças e fraquezas uns dos outros, e ouvem os especialistas quando suas vidas estão em jogo. Você pode gastar 2 PM para fazer um teste de resistência usando o valor de perícia de um aliado em alcance curto que tenha este poder.
+contra-ataque | herois78 | combate |  |  |  | 
+  PRE: Combate Defensivo
+  Uma vez por rodada, se uma criatura atacá-lo e errar, você pode gastar 2 PM para fazer um ataque corpo a corpo contra essa criatura.
+conviccao-ambiciosa | deuses44 | concedido | valkaria |  |  | 
+  PRE: null
+  Quando luta em desvantagem (um encontro contra o dobro de inimigos que seu grupo, ou com ND maior que o do grupo), você recebe +2 em testes de perícia até o fim da cena. Além disso, se houver um ou mais inimigos de ND igual ou maior que seu nível, você recebe uma ação padrão extra em seu primeiro turno de combate.
+coracao-de-dragao | ameacas67 | destino |  |  |  | 
+  PRE: Car 2, 3º nível de personagem
+  Você recebe +2 PV e +2 PM. Além disso, para você, um dragão jovem conta como um único parceiro para seu limite de parceiros.
+coragem-aguerrida | herois78 | combate |  |  |  | 
+  PRE: treinado em Vontade
+  Quando estiver com metade ou menos de seus PV totais, você recebe +2 em testes de perícia e na Defesa.
+coragem-total | lb133 | concedido | arsenal+khalmyr+lin-wu+valkaria |  |  | 
+  PRE: null
+  Você é imune a efeitos de medo, mágicos ou não. Este poder não elimina fobias raciais (como o medo de altura dos minotauros).
+corpo-aberrante | lb136 | tormenta |  |  |  | 
+  PRE: outro poder da Tormenta
+  Crostas vermelhas em várias partes de seu corpo tornam seus ataques mais perigosos. Seu dano desarmado aumenta em um passo, mais um passo para cada quatro outros poderes da Tormenta que você possui.
+corrente-de-corpos | herois94 | grupo |  |  |  | 
+  PRE: null
+  No campo de batalha, entregar rapidamente itens como preparados alquímicos, poções e até armas pode ser a diferença entre a vida e a morte. Uma vez por rodada, você pode entregar um item que esteja empunhando a qualquer aliado com este poder como uma ação livre. Para isso, vocês devem estar em alcance curto um do outro ou deve haver outros aliados com este poder entre os dois.
+corromper-equipamento | deuses44 | concedido | aharadak |  |  | 
+  PRE: null
+  Você pode gastar 2 PM para cobrir uma arma, um escudo ou um esotérico que esteja empunhando com carapaça quitinosa. Até o fim da cena, o item recebe os benefícios de matéria vermelha (Tormenta20, p. 167), cumulativo com outros materiais especiais. Se usar este poder em uma arma produzida com Armamento Aberrante, seu custo é reduzido em –1 PM.
+corte-lacerante | herois78 | combate |  |  |  | 
+  PRE: treinado em Luta
+  Quando ataca com uma arma corpo a corpo de corte, você pode gastar 2 PM. Se acertar o ataque, você causa +1d10 pontos de dano e o alvo fica sangrando.
+costas-largas | lb130 | destino |  |  |  | 
+  PRE: Con 1, For 1
+  Seu limite de carga aumenta em 5 espaços e você pode se beneficiar de um item vestido adicional.
+cura-gentil | lb133 | concedido | lena |  |  | 
+  PRE: null
+  Você soma seu Carisma aos PV restaurados por seus efeitos mágicos de cura.
+curandeira-perfeita | lb133 | concedido | lena |  |  | 
+  PRE: null
+  Você sempre pode escolher 10 em testes de Cura. Além disso, não sofre penalidade por usar essa perícia sem uma maleta de medicamentos. Se possuir o item, recebe +2 no teste de Cura (ou +5, se ele for aprimorado).
+curar-o-espirito | deuses44 | concedido | lena |  |  | 
+  PRE: null
+  Você pode gastar uma ação completa para inspirar esperança em uma criatura que possa tocar. Faça um teste de Carisma (CD 10). Se você passar, a criatura recupera 1d4+1 PM. Você só pode usar este poder uma vez por dia numa mesma criatura.
+cuspir-enxame | lb136 | tormenta |  | M |  | 
+  PRE: null
+  Você pode gastar uma ação completa e 2 PM para criar um enxame de insetos rubros em um ponto a sua escolha em alcance curto e com duração sustentada. O enxame tem tamanho Médio e pode passar pelo espaço de outras criaturas. Uma vez por rodada, você pode gastar uma ação de movimento para mover o enxame 9m. No final do seu turno, o enxame causa 2d6 pontos de dano de ácido a qualquer criatura no espaço que ele estiver ocupando. Para cada dois outros poderes da Tormenta que possui, você pode gastar +1 PM quando usa este poder para aumentar o dano do enxame em +1d6.
+dedo-verde | lb133 | concedido | allihanna | M |  | 
+  PRE: null
+  Você aprende e pode lançar Controlar Plantas. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+defesa-armada | herois78 | combate |  |  |  | 
+  PRE: Estilo de Duas Mãos
+  Sua arma é tão grande que funciona como um escudo, protegendo-o dos ataques de seus inimigos! Se estiver usando uma arma corpo a corpo de duas mãos, você recebe +2 na Defesa e em Fortitude.
+defesa-do-martir | herois94 | grupo |  |  |  | 
+  PRE: null
+  Lutando juntos há muito tempo, você e seu grupo aprenderam a defender uns aos outros em momentos de necessidade. Uma vez por rodada, quando um aliado em alcance curto que também tenha este poder sofrer dano, você pode gastar 2 PM para sofrer esse dano no lugar dele.
+dentes-afiados | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Você recebe uma arma natural de mordida (dano 1d4, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida.
+derrubar-aprimorado | lb125 | combate |  |  |  | 
+  PRE: Combate Defensivo
+  Você recebe +2 em testes de ataque para derrubar. Quando derruba uma criatura com essa manobra, pode gastar 1 PM para fazer um ataque extra contra ela.
+desarmar-aprimorado | lb125 | combate |  |  |  | 
+  PRE: Combate Defensivo
+  Você recebe +2 em testes de ataque para desarmar. Quando desarma uma criatura, pode gastar 1 PM para arremessar a arma dela para longe. Para definir onde a arma cai, role 1d8 para a direção (sendo “1” diretamente à sua frente, “2” à frente e à direita e assim por diante) e 1d6 para a distância (medida em quadrados de 1,5m a partir da criatura desarmada).
+descanso-natural | lb133 | concedido | allihanna |  |  | 
+  PRE: null
+  Para você, dormir ao relento conta como condição de descanso confortável.
+desprezar-a-realidade | lb137 | tormenta |  |  |  | 
+  PRE: quatro outros poderes da Tormenta
+  Você pode gastar 2 PM para ficar no limiar da realidade até o início de seu próximo turno. Nesse estado, você ignora terreno difícil e causa 20% de chance de falha em efeitos usados contra você (não apenas ataques). Para cada dois outros poderes de Tormenta que você possuir, essa chance aumenta em 5% (máximo de 50%).
+diligente | herois80 | destino |  |  |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento para se concentrar na tarefa à frente. Se fizer isso, recebe +2 em um teste de perícia (exceto testes de ataque) que exija no máximo uma ação completa para ser realizado e que seja realizado até o fim do seu próximo turno.
+dinheiro-atrai-dinheiro | herois94 | grupo |  |  |  | 
+  PRE: null
+  Cada um de vocês, sozinho, poderia fazer trabalhos lucrativos... Mas juntos vocês são uma mina de ouro! Cada personagem com este poder adiciona 5% ao resultado das tabelas em todas as rolagens de tesouro do grupo. Esse benefício só vale para tesouro rolado (não recompensas fixas) e só para tesouro encontrado por todo o grupo (não para algo que tenha surgido num momento em que só um personagem está presente).
+discurso-conciliador | deuses44 | concedido | marah |  |  | 
+  PRE: null
+  Quando faz um teste de Diplomacia para mudar atitude, você pode rolar dois dados e usar o melhor resultado ou ambos (como se tivesse usado mudar atitude duas vezes). Se passar em ambos, as mudanças de atitude são cumulativas.
+disparo-preciso | lb125 | combate |  |  |  | 
+  PRE: Estilo de Disparo ou Estilo de Arremesso
+  Você pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque.
+disparo-rapido | lb125 | combate |  |  |  | 
+  PRE: Des 1, Estilo de Disparo
+  Se estiver empunhando uma arma de disparo que possa recarregar como ação livre e gastar uma ação completa para agredir, pode fazer um ataque adicional com ela. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno.
+dois-como-um | ameacas223 | destino |  |  |  | 
+  PRE: Ginete
+  Quando faz um teste de Atletismo, Cavalgar, Iniciativa, Luta, Percepção, Pontaria ou Reflexos enquanto montado, você pode gastar 2 PM para rolar dois dados e usar o melhor resultado.
+dom-da-esperanca | lb133 | concedido | marah |  |  | 
+  PRE: null
+  Você soma sua Sabedoria em seus PV em vez de Constituição, e se torna imune às condições alquebrado, esmorecido e frustrado.
+dom-da-furtividade | deuses44 | concedido | hyninn |  |  | 
+  PRE: null
+  Você soma sua Sabedoria em Furtividade e, para você, lançar magias é um ato pouco chamativo, o que reduz a penalidade para se esconder após conjurar para –10 (mas você ainda precisa de gestos e palavras).
+dom-da-imortalidade | lb133 | concedido | thyatis | M |  | 
+  PRE: null
+  Você é imortal. Sempre que morre, não importando o motivo, volta à vida após 3d6 dias. Apenas paladinos podem escolher este poder. Um personagem pode ter Dom da Imortalidade ou Dom da Ressurreição, mas não ambos.
+dom-da-profecia | lb133 | concedido | thyatis | M |  | 
+  PRE: null
+  Você pode lançar Augúrio. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. Você também pode gastar 2 PM para receber +2 em um teste.
+dom-da-ressurreicao | lb133 | concedido | thyatis | M |  | 
+  PRE: null
+  Você pode gastar uma ação completa e todos os PM que possui (mínimo 1 PM) para tocar o corpo de uma criatura morta há menos de um ano e ressuscitá-la. A criatura volta à vida com 1 PV e 0 PM, e perde 1 ponto de Constituição permanentemente. Este poder só pode ser usado uma vez em cada criatura. Apenas clérigos podem escolher este poder. Um personagem pode ter Dom da Imortalidade ou Dom da Ressurreição, mas não ambos.
+dom-da-verdade | lb133 | concedido | khalmyr |  |  | 
+  PRE: null
+  Você pode pagar 2 PM para receber +5 em testes de Intuição, e em testes de Percepção contra Enganação e Furtividade, até o fim da cena.
+dom-da-vontade | deuses44 | concedido | khalmyr |  |  | 
+  PRE: null
+  Você recebe +2 em Vontade e, uma vez por cena, quando passa em um teste de Vontade contra um efeito de um inimigo ou de um perigo apresentado pelo mestre, recebe 1d4 PM temporários.
+dom-dos-segredos | deuses44 | concedido | sszzaas |  |  | 
+  PRE: null
+  Você pode gastar uma ação padrão e 2 PM para suplicar a Sszzaas por um segredo místico. Faça um teste de Carisma (CD 10, +2 para cada vez que usou este poder no mesmo dia). Se passar, você aprende e pode lançar uma magia de 1º círculo até o fim da cena (atributo-chave Car ou o seu atributo de conjuração, se houver).
+egide-dos-mares | deuses44 | concedido | oceano |  |  | 
+  PRE: null
+  Você possui um espírito das águas que o acompanha como um parceiro guardião iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um escudeiro inciante (p. 191). Em ambos os casos, se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas.
+empunhadura-poderosa | lb125 | combate |  |  |  | 
+  PRE: For 3
+  Ao usar uma arma feita para uma categoria de tamanho maior que a sua, a penalidade que você sofre nos testes de ataque diminui para –2 (normalmente, usar uma arma de uma categoria de tamanho maior impõe –5 nos testes de ataque).
+empunhadura-rubra | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Você pode gastar 1 PM para cobrir suas mãos com uma carapaça rubra. Até o final da cena, você recebe +1 em Luta. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+encantar-itens-maiores | herois82 | magia |  | M |  | 
+  PRE: lançar magias de 5º círculo, Encantar Itens Médios
+  Como Encantar Itens Menores, mas você pode encantar itens maiores.
+encantar-itens-medios | herois82 | magia |  | M |  | 
+  PRE: lançar magias de 4º círculo, Encantar Itens Menores
+  Como Encantar Itens Menores, mas você pode encantar itens médios.
+encantar-itens-menores | herois82 | magia |  | M |  | 
+  PRE: lançar magias de 3º círculo, treinado em Misticismo ou Religião
+  Você pode encantar itens mágicos menores permanentes. Fazer isso segue as mesmas regras para fabricar esses itens, mas você usa Misticismo (se lança magias arcanas) ou Religião (se lança magias divinas) no lugar de Ofício e precisa já possuir o item base (você não fabrica o item, apenas adiciona os efeitos mágicos a ele).
+encastelado | herois78 | combate |  |  |  | 
+  PRE: Encouraçado, 5º nível de personagem
+  Se estiver usando uma armadura pesada, você recebe redução de dano 2. Essa RD aumenta em +1 para cada outro poder que você possua que tenha Encouraçado como pré-requisito.
+encouracado | lb125 | combate |  |  |  | 
+  PRE: proficiência com armaduras pesadas
+  Se estiver usando uma armadura pesada, você recebe +2 na Defesa. Esse bônus aumenta em +2 para cada outro poder que você possua que tenha Encouraçado como pré-requisito.
+escamas-draconicas | lb133 | concedido | kallyadranoch |  |  | 
+  PRE: null
+  Você recebe +2 na Defesa e em Fortitude.
+escrever-pergaminho | lb131 | magia |  |  |  | 
+  PRE: habilidade de classe Magias, treinado em Ofício (escriba)
+  Você pode usar a perícia Ofício (escriba) para fabricar pergaminhos com magias que conheça. Veja a página 121 para a regra de fabricar itens e as páginas 333 e 341 para as regras de pergaminhos. De acordo com o mestre, você pode usar objetos similares, como runas, tabuletas de argila etc.
+escudo-heroico | herois79 | combate |  |  |  | 
+  PRE: Ataque com Escudo
+  Você pode empunhar e soltar seu escudo como ação livre e, quando ataca com ele, pode tratá-lo como uma arma de arremesso com alcance curto. Sempre que arremessa o escudo, você pode gastar 1 PM. Se fizer isso e acertar o ataque, você pode fazer com que ele retorne à sua mão (pegá-lo é uma reação) ou ricocheteie contra outro alvo; nesse caso, você faz um novo ataque à distância com uma penalidade cumulativa de –5. Você pode continuar atacando novos alvos até recuperar o escudo ou errar um ataque.
+escudo-magico | lb133 | concedido | wynna | M |  | 
+  PRE: null
+  Quando lança uma magia, você recebe um bônus na Defesa igual ao círculo da magia lançada até o início do seu próximo turno.
+escudo-vivo | herois94 | grupo |  |  |  | 
+  PRE: null
+  Você e seu grupo são mais do que companheiros de aventuras — são amigos leais, que dariam a vida um pelo outro. Quando mais de um personagem com este poder for afetado por dano em área, você pode gastar 2 PM para sofrer o dano no lugar desses aliados que estejam em alcance curto. Cada um faz um teste de resistência normalmente. Você sofre todo o dano que seus aliados sofreriam de acordo com seus testes de resistência. Suas próprias imunidades e RD se aplicam normalmente.
+esoterismo | herois82 | magia |  |  |  | 
+  PRE: lançar magias de 2º círculo
+  Quando lança uma magia, você pode pagar +2 PM para canalizá-la através de dois itens esotéricos diferentes simultaneamente, recebendo os benefícios de ambos.
+espada-justiceira | lb133 | concedido | khalmyr | M |  | 
+  PRE: null
+  Você pode gastar 1 PM para encantar sua espada (ou outra arma corpo a corpo de corte que esteja empunhando). Ela tem seu dano aumentado em um passo até o fim da cena.
+espada-solar | lb133 | concedido | azgher | M |  | 
+  PRE: null
+  Você pode gastar 1 PM para fazer uma arma corpo a corpo de corte que esteja empunhando causar +1d6 de dano por fogo até o fim da cena.
+espalhar-a-corrupcao | deuses44 | concedido | aharadak |  |  | 
+  PRE: null
+  Quando chega em uma comunidade, você pode gastar um dia e fazer um teste de Religião (CD 20). Se passar, você planta a semente da corrupção no coração das pessoas em uma área equivalente a uma aldeia, um castelo ou um bairro de uma cidade grande. Por uma semana, ou até você partir do lugar, a categoria de atitude dessas pessoas em relação umas às outras piora em um passo, à medida que o senso moral delas se deteriora e seus piores desejos vêm à tona. Isso pode ser útil para gerar conflitos entre elas, embora caiba a você descobrir exatamente como se aproveitar deles.
+especializacao-em-magia | herois82 | magia |  |  |  | 
+  PRE: Foco em Magia com a magia escolhida
+  Escolha uma magia que possa lançar. A CD para resistir a essa magia aumenta em +2.
+espirito-animal | deuses44 | concedido | allihanna | M |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e 2 PM para conjurar um espírito animal que o envolve e luta com você. Até o fim da cena, você não pode ser flanqueado e recebe 10 PV temporários e uma arma natural (dano 1d6, crítico x2, tipo a sua escolha entre corte, impacto ou perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com essa arma. Quando usa este poder, você pode gastar PM adicionais (custo total limitado por sua Sabedoria). Para cada PM adicional, os PV temporários aumentam em +5.
+espirito-de-uniao | herois94 | grupo |  |  |  | 
+  PRE: Exército de Um Grupo Só, outro poder de grupo
+  Seu grupo luta junto até o fim! Este poder é diferente de outros poderes de grupo — ele só funciona se todos os membros do grupo o tiverem escolhido, independente de quantos sejam. Cada personagem com este poder pode gastar 2 PM. Se fizerem isso, até o fim da cena, em vez de pontos de vida individuais, esses personagens compartilham de um total de PV igual à soma dos PV de cada um. Dano, recuperação e perda de vida são todos aplicados a esse total (após aplicar quaisquer habilidades, como RD do alvo original do efeito). Entretanto, se o total de PV acabar, todos os personagens sofrem os efeitos de serem reduzidos a 0 PV ou menos (cada um ainda morre no seu limite individual de pontos de vida). No fim da cena, divida os PV restantes igualmente entre os personagens.
+espirito-do-conhecimento | deuses44 | concedido | tanna-toh | M |  | 
+  PRE: null
+  Você pode gastar uma ação padrão e 2 PM para invocar uma manifestação do saber em um espaço desocupado em alcance curto. Ela é um espírito Minúsculo que tem deslocamento de voo 6m, Força nula, Defesa 15, 1 PV, visão no escuro e falha em qualquer teste oposto. No início de seus turnos, ela pode usar a ação movimentar-se uma vez. Você pode perceber tudo que a manifestação for capaz de perceber e pode lançar magias a partir dela (exceto magias de alcance pessoal com alvo você). A manifestação desaparece quando morre ou no fim da cena.
+esquiva | lb125 | combate |  |  |  | 
+  PRE: Des 1
+  Você recebe +2 na Defesa e Reflexos.
+estilo-de-arma-e-escudo | lb125 | combate |  |  |  | 
+  PRE: treinado em Luta, proficiência com escudos
+  Se você estiver usando um escudo, o bônus na Defesa que ele fornece aumenta em +2.
+estilo-de-arma-longa | lb125 | combate |  |  |  | 
+  PRE: For 1, treinado em Luta
+  Você recebe +2 em testes de ataque com armas alongadas e pode atacar alvos adjacentes com essas armas.
+estilo-de-arremesso | lb125 | combate |  |  |  | 
+  PRE: treinado em Pontaria
+  Você pode sacar armas de arremesso como uma ação livre e recebe +2 nas rolagens de dano com elas. Se também possuir o poder Saque Rápido, também recebe +2 nos testes de ataque com essas armas.
+estilo-de-disparo | lb125 | combate |  |  |  | 
+  PRE: treinado em Pontaria
+  Se estiver usando uma arma de disparo, você soma sua Destreza nas rolagens de dano.
+estilo-de-duas-armas | lb125 | combate |  |  |  | 
+  PRE: Des 2, treinado em Luta
+  Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação agredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno. Se possuir Ambidestria, em vez disso não sofre penalidade para usá-lo.
+estilo-de-duas-maos | lb128 | combate |  |  |  | 
+  PRE: For 2, Treinado em Luta
+  Se estiver usando uma arma corpo a corpo com as duas mãos, você recebe +5 nas rolagens de dano. Este poder não pode ser usado com armas leves.
+estilo-de-uma-arma | lb128 | combate |  |  |  | 
+  PRE: treinado em Luta
+  Se estiver usando uma arma corpo a corpo em uma das mãos e nada na outra, você recebe +2 na Defesa e nos testes de ataque com essa arma (exceto ataques desarmados).
+estilo-desarmado | lb128 | combate |  |  |  | 
+  PRE: treinado em Luta
+  Seus ataques desarmados causam 1d6 pontos de dano e podem causar dano letal ou não letal (sem penalidades).
+estilo-esoterico | herois82 | magia |  |  |  | 
+  PRE: treinado em Luta e Misticismo, 5º nível de personagem
+  Uma vez por rodada, quando faz a ação agredir em corpo a corpo enquanto empunha um item esotérico, você pode gastar 2 PM para lançar uma magia como uma ação livre. A magia precisa ter execução original de movimento, padrão ou completa.
+estocada-pungente | herois79 | combate |  |  |  | 
+  PRE: treinado em Luta
+  Quando ataca com uma arma corpo a corpo de perfuração, você pode gastar 2 PM. Se acertar, o alvo sofre –5 em rolagens de dano por 1 rodada.
+estouro-da-trobada | deuses44 | concedido | allihanna |  |  | 
+  PRE: null
+  Você pode gastar uma ação completa e 2 PM para convocar uma manada de trobos (ou outro animal da região) em um ponto desocupado a sua escolha em alcance curto com duração sustentada. A manada é Enorme e pode passar pelo espaço de outras criaturas. Você pode gastar uma ação de movimento para mover a manada 12m em linha reta. Criaturas pelas quais ela passar sofrem 3d6 pontos de dano de impacto e ficam caídas (Fort CD Sab reduz à metade e evita a condição).
+estudar-o-adversario | herois79 | combate |  |  |  | 
+  PRE: Int 1
+  Na primeira vez na rodada em que erra um ataque, você recebe um bônus cumulativo de +2 em testes de ataque contra o mesmo alvo até o fim da cena.
+exaltar-honra | deuses45 | concedido | lin-wu |  |  | 
+  PRE: null
+  Você pode gastar 2 PM para gerar uma aura de honradez de 9m de raio que dura até o fim da cena. Dentro dessa área, devotos de Lin-Wu e personagens que sigam algum código de conduta (como Código de Honra ou Código do Herói) recebem +5 em Diplomacia e Nobreza, e todas as criaturas na área sofrem –5 em perícias desonradas (Enganação, Furtividade e Ladinagem). Apenas personagens com a habilidade Abençoado ou Devoto Fiel podem escolher este poder.
+exercito-de-um-grupo-so | herois95 | grupo |  |  |  | 
+  PRE: treinado em Guerra
+  Você e seu grupo são mais que um bando de aventureiros — com disciplina inquebrável, estratégias coordenadas e planejamento meticuloso, são soldados e generais de seu próprio exército. Juntos, lutam como uma tropa organizada. Você pode gastar uma ação padrão e 2 PM para formar um bando com seus aliados com este poder, desde que cada um gaste uma ação padrão e 2 PM na mesma rodada. Enquanto estiverem formando um bando com você, os aliados não podem executar ações (exceto reações), mas cada um fornece +2 em seus testes de ataque. Quando você ataca, causa metade do dano mesmo que erre e, se acertar por 10 ou mais, seus aliados podem rolar o dano de um único ataque que poderiam fazer com uma ação padrão e somar ao dano do seu ataque (esse dano não é multiplicado em caso de acerto crítico). O bando se mantém até um personagem desfazer a formação (uma ação livre) ou ficar inconsciente, ou até o fim da cena.
+explosao-fulgente | herois82 | magia |  |  |  | A
+  PRE: null
+  Suas chamas mágicas emitem um brilho intenso. Um alvo que falhe no teste de resistência fica cego por 1 rodada (ou ofuscado, se já ficou cego por este aprimoramento nessa cena). Este aprimoramento só pode ser aplicado em magias que causam dano de fogo e permitem testes de resistência. Custo: +1 PM.
+expurgar-a-derrota | deuses45 | concedido | arsenal |  |  | 
+  PRE: null
+  Se estiver com 0 PM, você pode gastar seus pontos de vida (exceto PV temporários) no lugar de mana, à taxa de 3 PV por 1 PM. Você não pode reduzir seus PV a 0 ou menos dessa forma e não pode usar este poder se estiver sob efeito de ter descumprido suas Obrigações & Restrições. Pontos de vida gastos dessa forma só podem ser recuperados com descanso.
+extase-da-loucura | lb133 | concedido | aharadak+nimb |  |  | 
+  PRE: null
+  Toda vez que uma ou mais criaturas falham em um teste de Vontade contra uma de suas habilidades mágicas, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena desta forma igual a sua Sabedoria.
+familiar-elemental | deuses45 | concedido | wynna |  |  | 
+  PRE: null
+  Você possui um espírito arcano que o acompanha como um familiar com as habilidades de um adepto iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um familiar elemental inciante, escolhido entre aquin'ne, t'peel, pakk ou terrier (p. 88). Em ambos os casos, se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas.
+familiar-ofidico | lb133 | concedido | sszzaas |  |  | 
+  PRE: null
+  Você recebe um familiar cobra (veja a página 38) que não conta em seu limite de parceiros.
+fanatico | lb128 | combate |  |  |  | 
+  PRE: 12º nível de personagem, Encouraçado
+  Seu deslocamento não é reduzido por usar armaduras pesadas.
+farsa-do-fingidor | lb133 | concedido | hyninn |  |  | 
+  PRE: null
+  Você aprende e pode lançar Criar Ilusão. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+fe-guerreira | lb133 | concedido | arsenal |  |  | 
+  PRE: null
+  Você pode usar Sabedoria para Guerra (em vez de Inteligência). Além disso, em combate, quando vai fazer um teste de perícia, você pode gastar 2 PM para substituí-lo por um teste de Guerra (exceto para testes de ataque).
+ferramentas-da-guerra | deuses45 | concedido | arsenal | M |  | 
+  PRE: null
+  Uma vez por dia, você pode gastar 1 hora e T$ 10 por item para abençoar uma quantidade de itens limitada por sua Sabedoria. Armas abençoadas dessa forma fornecem +2 em rolagens de dano, e armaduras e escudos fornecem RD 2. Se o usuário de um item abençoado for derrotado em combate, o item é destruído. Os efeitos da bênção duram 1 dia.
+finta-aprimorada | lb128 | combate |  |  |  | 
+  PRE: treinado em Enganação
+  Você recebe +2 em testes de Enganação para fintar e pode fintar como uma ação de movimento.
+firula-inspiradora | herois79 | combate |  |  |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e 1 PM para realizar uma firula qualquer (girar sua arma, fazer uma dancinha…). Faça um teste de Atuação (CD 10). Se passar, você recebe +1 em testes de perícia e na Defesa, +1 adicional para cada 10 pontos pelos quais o resultado do teste exceder a CD, até o início do seu próximo turno.
+foco-em-arma | lb128 | combate |  |  | R | 
+  PRE: proficiência com a arma
+  Escolha uma arma. Você recebe +2 em testes de ataque com essa arma. Você pode escolher este poder outras vezes para armas diferentes.
+foco-em-habilidade | herois80 | destino |  |  | R | 
+  PRE: null
+  Escolha uma habilidade. A CD para resistir a essa habilidade aumenta em +2. Você pode escolher este poder outras vezes para habilidades diferentes. Este poder não pode ser aplicado a magias (mas veja Foco em Magia e Especialização em Magia).
+foco-em-magia | lb131 | magia |  |  | R | 
+  PRE: null
+  Escolha uma magia que possa lançar. Seu custo diminui em –1 PM (cumulativo com outras reduções de custo). Você pode escolher este poder outras vezes para magias diferentes.
+foco-em-pericia | lb130 | destino |  |  | R | 
+  PRE: treinado na perícia escolhida
+  Escolha uma perícia. Quando faz um teste dessa perícia, você pode gastar 1 PM para rolar dois dados e usar o melhor resultado. Você pode escolher este poder outras vezes para perícias diferentes. Este poder não pode ser aplicado em Luta e Pontaria (mas veja Foco em Arma).
+fome-de-mana | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Quando passa em um teste de resistência para resistir a uma habilidade mágica de um inimigo, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena desta forma igual ao número de poderes da Tormenta que possui.
+forma-de-macaco | lb134 | concedido | hyninn | M |  | 
+  PRE: null
+  Você pode gastar uma ação completa e 2 PM para se transformar em um macaco. Você adquire tamanho Minúsculo (o que fornece +5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de escalar 9m. Seu equipamento desaparece (e você perde seus benefícios) até você voltar ao normal, mas suas outras estatísticas não são alteradas. A transformação dura indefinidamente, mas termina caso você faça um ataque, lance uma magia ou sofra dano.
+fulgor-solar | lb134 | concedido | azgher |  |  | 
+  PRE: null
+  Você recebe redução de frio e trevas 5. Além disso, quando é alvo de um ataque você pode gastar 1 PM para emitir um clarão solar que deixa o atacante ofuscado por uma rodada.
+furia-divina | lb134 | concedido | thwor | M |  | 
+  PRE: null
+  Você pode gastar 2 PM para invocar uma fúria selvagem, tornando-se temível em combate. Até o fim da cena, você recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode executar nenhuma ação que exija paciência ou concentração (como usar a perícia Furtividade ou lançar magias). Se usar este poder em conjunto com a habilidade Fúria, ela também dura uma cena (e não termina se você não atacar ou for alvo de uma ação hostil).
+genese-elemental | herois82 | magia |  |  |  | A
+  PRE: lançar magias de 2° círculo
+  Além do normal, a magia cria 1d4 (+1 por círculo) capangas elementais Pequenos em espaços desocupados adjacentes ao alvo ou dentro da área de efeito da magia (deslocamento 9m, Defesa 15, dano 1d6+1 do tipo da magia, imunidade a atordoamento, cansaço, dano do seu elemento, dano não letal, efeitos de metabolismo e paralisia). Eles desaparecem quando são reduzidos a 0 PV ou no fim da cena. Custo: +3 PM.
+ginete | lb128 | combate |  |  |  | 
+  PRE: treinado em Cavalgar
+  Você passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano. Além disso, não sofre penalidades para atacar à distância ou lançar magias quando montado.
+golpe-semantico | deuses45 | concedido | tanna-toh |  |  | 
+  PRE: null
+  Você pode substituir testes de Diplomacia e Intimidação por Conhecimento.
+golpe-tempestuoso | deuses45 | concedido | oceano |  |  | 
+  PRE: null
+  Quando acerta um ataque corpo a corpo, você pode gastar 2 PM. Se fizer isso, a criatura é empurrada 3m em uma direção a sua escolha e fica desprevenida por 1 rodada.
+golpista-divino | lb134 | concedido | hyninn |  |  | 
+  PRE: null
+  Você recebe +2 em Enganação, Jogatina e Ladinagem.
+grandao | herois80 | destino |  |  |  | 
+  PRE: Con 2
+  Você conta como uma categoria de tamanho maior para propósitos do modificador de Furtividade e manobras, espaço ocupado e alcance natural. Além disso, sua capacidade de carga aumenta em 5 espaços.
+guardei-para-voce | deuses233 | concedido | mauziell | M |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e 1 PM para produzir uma lembrança, na forma de uma memória ou de um objeto, para um aliado em alcance curto. Uma memória fornece +1d4 em um teste de perícia feito até o fim da cena, enquanto um objeto é uma versão mundana e não superior de um item não consumível a sua escolha, que dura até o fim da cena ou até ser largado pelo aliado. Você só pode produzir uma lembrança para cada aliado na mesma cena.
+habitante-do-deserto | lb134 | concedido | azgher | M |  | 
+  PRE: null
+  Você recebe redução de fogo 10 e pode pagar 1 PM para criar água pura e potável suficiente para um odre (ou outro recipiente pequeno).
+heroi-dos-sete-instrumentos | herois80 | destino |  |  |  | 
+  PRE: null
+  Você aprendeu de tudo um pouco e um pouco de tudo. Você recebe um bônus de +1 em testes de perícias nas quais não é treinado. No 7º nível esse bônus aumenta para +2 e, no 15º nível, aumenta para +3.
+imolacao-sagrada | deuses45 | concedido | azgher+thyatis | M |  | 
+  PRE: null
+  Você pode gastar uma ação padrão e 1 PM para cobrir seus braços com chamas com duração sustentada. Nesse estado, seus ataques corpo a corpo causam +1d6 pontos de dano de fogo.
+impostor | herois80 | destino |  |  |  | 
+  PRE: Car 3, Foco em Perícia (Enganação)
+  Graças a seu extremo charme e autoconfiança, você consegue convencer outras pessoas — e você mesmo! — de que tem certas habilidades que, na verdade, não possui. Uma vez por cena, você pode gastar 2 PM para substituir um teste de qualquer perícia que exija no máximo uma ação completa para ser realizado por um teste de Enganação.
+incentivador-da-economia | deuses233 | concedido | tibar |  |  | 
+  PRE: null
+  A cada T$ 50 x seu nível que gastar em uma aventura, você recebe +1 PM cumulativo até o fim da aventura.
+inexpugnavel | lb128 | combate |  |  |  | 
+  PRE: Encouraçado, 6º nível de personagem
+  Se estiver usando uma armadura pesada, você recebe +2 em todos os testes de resistência.
+inimigo-de-tenebra | lb134 | concedido | azgher |  |  | 
+  PRE: null
+  Seus ataques e habilidades causam +1d6 pontos de dano contra mortos-vivos. Quando você usa um efeito que gera luz, o alcance da iluminação dobra.
+inventario-organizado | lb130 | destino |  |  |  | 
+  PRE: Int 1
+  Você soma sua Inteligência no limite de espaços que pode carregar. Para você, itens muito leves ou pequenos, que normalmente ocupam meio espaço, em vez disso ocupam 1/4 de espaço.
+investigador | lb130 | destino |  |  |  | 
+  PRE: Int 1
+  Você recebe +2 em Investigação e soma sua Inteligência em Intuição.
+jubilo-na-dor | deuses45 | concedido | aharadak |  |  | 
+  PRE: null
+  Quando causa ou sofre dano, você recebe redução de dano 1. Esse efeito é cumulativo e limitado por sua Sabedoria e termina se você passar 1 rodada sem causar ou sofrer dano.
+jurista-divino | deuses45 | concedido | khalmyr+lin-wu |  |  | 
+  PRE: null
+  Você pode usar Sabedoria para Nobreza (em vez de Inteligência) e pode usar essa perícia no lugar de Diplomacia e Intimidação.
+kiai-divino | lb134 | concedido | lin-wu |  |  | 
+  PRE: null
+  Uma vez por rodada, quando faz um ataque corpo a corpo, você pode pagar 3 PM. Se acertar o ataque, causa dano máximo, sem necessidade de rolar dados.
+larva-explosiva | lb137 | tormenta |  | M |  | 
+  PRE: Dentes Afiados
+  Se uma criatura que tenha sofrido dano de sua mordida nesta cena for reduzida a 0 ou menos PV, ela explode em chuva cáustica, morrendo e causando 4d4 pontos de dano de ácido em criaturas adjacentes. Para cada dois outros poderes da Tormenta que você possui, o dano aumenta em +2d4. Você é imune a esse dano.
+legiao-aberrante | lb137 | tormenta |  |  |  | 
+  PRE: Anatomia Insana, três outros poderes da Tormenta
+  Seu corpo se transforma em uma massa de insetos rubros. Você pode atravessar qualquer espaço por onde seja possível passar uma moeda (mas considera esses espaços como terreno difícil) e recebe +1 em testes contra manobras de combate e de resistência contra efeitos que tenham você como alvo (mas não efeitos de área). Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+liberdade-divina | lb134 | concedido | valkaria | M |  | 
+  PRE: null
+  Você pode gastar 2 PM para receber imunidade a efeitos de movimento por uma rodada.
+liberdade-irrestrita | deuses231 | concedido | gwendolynn |  |  | 
+  PRE: null
+  Você recebe +2 em testes de manobra para evitar ser agarrado e de resistência contra efeitos mentais, de medo, de metamorfose e de movimento. Além disso, se falhar num desses testes, pode rolá-lo novamente. Se ainda assim falhar, no início de cada um de seus turnos pode rolar esse teste novamente, como uma ação livre e com um bônus cumulativo de +2, até se libertar.
+lideranca-inspiradora | herois80 | destino |  |  |  | 
+  PRE: Car 1
+  Seu magnetismo pessoal deixa seus seguidores ávidos para ajudá-lo. Você gasta uma ação padrão (em vez de completa) para posicionar seus capangas em combate. Além disso, uma vez por rodada, pode gastar uma ação livre para fazê-los movimentar-se ou atacar (mas continua só podendo fazê-los atacar uma vez por rodada).
+lobo-solitario | lb130 | destino |  |  |  | 
+  PRE: null
+  Você recebe +1 em testes de perícia e Defesa se estiver sem nenhum aliado em alcance curto. Você não sofre penalidade por usar Cura em si mesmo.
+magia-acelerada | lb131 | magia |  |  |  | A
+  PRE: lançar magias de 2º círculo
+  Muda a execução da magia para ação livre. Você só pode aplicar este aprimoramento em magias com execução de movimento, padrão ou completa e só pode lançar uma magia como ação livre por rodada. Custo: +4 PM.
+magia-ampliada | lb131 | magia |  |  |  | A
+  PRE: null
+  Aumenta o alcance da magia em um passo (de curto para médio, de médio para longo) ou dobra a área de efeito da magia. Por exemplo, uma Bola de Fogo ampliada tem seu alcance aumentado para longo ou sua área aumentada para 12m de raio. Custo: +2 PM.
+magia-caotica | deuses45 | concedido | nimb |  |  | 
+  PRE: null
+  Quando lança uma magia, você pode gastar +2 PM. Se fizer isso, a CD para resistir a essa magia é calculada com 1d20 + seus modificadores, em vez de 10 + seus modificadores.
+magia-comunitaria | herois95 | grupo |  |  |  | 
+  PRE: null
+  Você e seu grupo são tão íntimos que sua magia trata seus companheiros como se fossem você mesmo. Uma vez por rodada, quando você lança uma magia com alvo você ou 1 criatura, para cada aliado em alcance curto com este poder você pode pagar o custo da magia novamente para que ele também se beneficie do efeito. Se o efeito tiver duração sustentada, cada personagem afetado precisa pagar seu custo individualmente.
+magia-discreta | lb131 | magia |  |  |  | A
+  PRE: null
+  Você lança a magia sem gesticular e falar, usando apenas concentração. Isso permite lançar magias com as mãos presas, amordaçado etc. Também permite lançar magias arcanas usando armadura sem teste de Misticismo. Outros personagens só percebem que você lançou uma magia se passarem num teste de Misticismo (CD 20). Custo: +2 PM.
+magia-dividida | herois82 | magia |  |  |  | A
+  PRE: lançar magias de 2° círculo
+  A área da magia é dividida em duas, cada uma com metade do tamanho da original, que não podem se sobrepor. Por exemplo, uma Bola de Fogo (raio de 6m) pode ser dividida em duas áreas com 3m de raio. Custo: +2 PM.
+magia-ilimitada | lb131 | magia |  |  |  | 
+  PRE: null
+  Você soma seu atributo-chave no limite de PM que pode gastar numa magia. Por exemplo, um arcanista de 5º nível com Int 4 e este poder pode gastar até 9 PM em cada magia.
+magia-piedosa | deuses45 | concedido | lena+thyatis |  |  | 
+  PRE: null
+  Quando lança uma magia que causa dano, você pode fazer com que ela cause dano não letal.
+magia-suspensa | herois82 | magia |  |  |  | 
+  PRE: null
+  Quando lança uma magia com execução de ação padrão ou de movimento, você pode aumentar sua execução para uma ação completa ou para 2 ou 3 rodadas. Se fizer isso, a CD para resistir à magia aumenta respectivamente em +1, +2 ou +5.
+magia-venenosa | deuses45 | concedido | sszzaas |  |  | 
+  PRE: null
+  Suas magias com resistência Fortitude recebem o seguinte aprimoramento. +1 PM: além do normal, criaturas que falharem perdem 1d12 PV por veneno, ou 1d6 se passarem na resistência.
+mahou-jutsu | cdr80 | combate |  |  |  | 
+  PRE: Briga ou Estilo Desarmado, lançar magias arcanas
+  Você soma seu bônus de Força ou Sabedoria (o que for maior) nos seus PM. Quando aprimora uma magia de toque para lançá-la com um ataque desarmado, recebe +2 no teste de ataque. ¶ Se o grupo possuir o livro Império de Jade, o mestre pode permitir que o personagem aprenda jutsus com as palavras “toque” ou “golpe” no nome no lugar de magias.
+manto-ardiloso | deuses45 | concedido | sszzaas | M |  | 
+  PRE: null
+  Você aprende a magia Disfarce Ilusório (CD Car). Na primeira vez que interage com alguém enquanto está sob efeito dessa magia, você recebe +10 no teste de Diplomacia para mudar a atitude dela. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+manto-da-penumbra | lb134 | concedido | tenebra | M |  | 
+  PRE: null
+  Você aprende e pode lançar Escuridão. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+mao-amiga | herois95 | grupo |  |  |  | 
+  PRE: null
+  Você e seu grupo de aventureiros sabem assumir o papel de ajudantes uns para os outros, facilitando tarefas longas e maçantes. Sempre que você fizer uma ação que demora mais de uma semana, seus aliados com este poder podem ajudá-lo. Cada aliado que gastar uma semana ao mesmo tempo que você adiciona uma semana ao tempo de sua ação. Por exemplo, se você quiser fabricar um item superior (uma tarefa que exige um mês), três aliados com este poder podem gastar cada um uma semana, ao mesmo tempo que você. Assim, a fabricação demora apenas uma semana (pois quatro semanas equivalem a um mês).
+maos-membranosas | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Você recebe +1 em Atletismo, Fortitude e testes de agarrar. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+mar-revolto | deuses45 | concedido | oceano | M |  | 
+  PRE: null
+  Você pode gastar 1 PM para gerar uma aura de 6m de raio com duração sustentada. No início de seus turnos, criaturas a sua escolha na área devem passar em um teste de Acrobacia (CD Sab, +5 se a criatura estiver dentro da água) para não cair.
+matador-de-monstros | herois79 | combate |  |  |  | 
+  PRE: 5º nível de personagem
+  Você recebe +1d10 nas rolagens de dano contra criaturas de tamanho Grande ou maior, e essas criaturas não recebem bônus por tamanho em testes de manobras de combate contra você.
+mediador-da-tempestade | deuses46 | concedido | aharadak |  |  | 
+  PRE: null
+  Você pode se comunicar com lefeu inteligentes (Int –3 ou maior) livremente e recebe +5 em testes de Diplomacia e Intuição com criaturas da Tormenta e devotos de Aharadak.
+medicina | lb130 | destino |  |  |  | 
+  PRE: Sab 1, treinado em Cura
+  Você pode gastar uma ação completa para fazer um teste de Cura (CD 15) em uma criatura. Se você passar, ela recupera 1d6 PV, mais 1d6 para cada 5 pontos pelos quais o resultado do teste exceder a CD (2d6 com um resultado 20, 3d6 com um resultado 25 e assim por diante). Você só pode usar este poder uma vez por dia numa mesma criatura.
+meditacao-autoafirmativa | herois80 | destino |  |  |  | 
+  PRE: Sab 1, Car 1, 5º nível de personagem
+  Você pode entrar em um transe hipnótico no qual convence a si mesmo de que possui certas habilidades. Para usar este poder, você deve escolher um benefício da tabela abaixo e meditar por 1 dia. No fim do dia, faça um teste de Carisma (CD conforme o benefício escolhido). Se passar, você adquire esse benefício por uma semana ou até usar este poder novamente. ¶ | Benefício | CD |
+|---|---|
+| “Eu sei lutar.” +1 em testes de ataque | 15 |
+| “Eu sei lutar muito bem.” +2 em testes de ataque | 20 |
+| “Por Anilatir, como eu luto bem!” +3 em testes de ataque | 25 |
+| “Ninguém toca em mim.” +2 na Defesa | 20 |
+| “Nada me afeta.” +5 em testes de resistência | 20 |
+| “Eu sei fazer isso.” Torna-se treinado em uma perícia | 17 |
+| “Eu sou bom demais!” Pode usar um poder cujos pré-requisitos você cumpra | 22 | ¶ Enquanto medita, você fica fascinado. Você pode meditar por mais de um dia; nesse caso, cada dia fornece um bônus de +1 no teste de Carisma, até um máximo de +7 para uma semana. Mestres malvados podem exigir testes de Fortitude para personagens que passem vários dias sem se alimentar (veja “Fome e Sede”, Tormenta20, p. 319).
+membros-estendidos | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Seus braços e armas naturais são grotescamente mais longos que o normal, o que aumenta seu alcance natural para ataques corpo a corpo em +1,5m. Para cada quatro outros poderes da Tormenta que você possui, esse alcance aumenta em +1,5m.
+membros-extras | lb137 | tormenta |  |  |  | 
+  PRE: quatro outros poderes da Tormenta
+  Você possui duas armas naturais de patas insetoides que saem de suas costas, ombros ou flancos. Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 2 PM para fazer um ataque corpo a corpo extra com cada uma (dano 1d4, crítico x2, corte). Se possuir Ambidestria ou Estilo de Duas Armas, pode empunhar armas leves em suas patas insetoides (mas ainda precisa pagar 2 PM para atacar com elas e sofre a penalidade de –2 em todos os ataques).
+mente-aberrante | lb137 | tormenta |  | M |  | 
+  PRE: null
+  Você recebe resistência a efeitos mentais +1. Além disso, sempre que precisa fazer um teste de Vontade para resistir a uma habilidade, a criatura que usou essa habilidade sofre 1d6 pontos de dano psíquico. Para cada dois outros poderes da Tormenta que você possui o bônus em testes de resistência aumenta em +1 e o dano aumenta em +1d6.
+mente-analitica | lb134 | concedido | tanna-toh |  |  | 
+  PRE: null
+  Você recebe +2 em Intuição, Investigação e Vontade.
+mente-vazia | lb134 | concedido | lin-wu |  |  | 
+  PRE: null
+  Você recebe +2 em Iniciativa, Percepção e Vontade.
+mestre-de-si | deuses46 | concedido | lin-wu |  |  | 
+  PRE: null
+  Você passa automaticamente no primeiro teste de Vontade contra um efeito de um inimigo que fizer a cada cena.
+mestre-dos-mares | lb134 | concedido | oceano | M |  | 
+  PRE: null
+  Você pode falar com animais aquáticos (como o efeito da magia Voz Divina) e aprende e pode lançar Acalmar Animal, mas só contra criaturas aquáticas. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+miasma-toxico | herois82 | magia |  |  |  | A
+  PRE: null
+  A magia exala vapores nocivos. Um alvo que falhe no teste de resistência fica enjoado por 1 rodada. Este aprimoramento só pode ser aplicado em magias que causam dano de ácido e permitem testes de resistência. ¶ Custo: +1 PM.
+mira-apurada | lb128 | combate |  |  |  | 
+  PRE: Sab 1, Disparo Preciso
+  Quando usa a ação mirar, você recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno.
+mobilidade | herois79 | combate |  |  |  | 
+  PRE: Esquiva
+  Quando usa a ação movimentar-se e percorre pelo menos 6m, você recebe +2 em testes de ataque e na Defesa até o início do seu próximo turno.
+mordida-de-vibora | deuses46 | concedido | sszzaas |  |  | 
+  PRE: null
+  Você recebe uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Suas presas são retráteis e podem armazenar até 2 doses de veneno de contato. Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se acertar, pode inocular uma das doses de veneno no alvo.
+na-mosca | herois79 | combate |  |  |  | 
+  PRE: Estilo de Arremesso ou Estilo de Disparo
+  Se fizer um ataque à distância, você pode gastar 1 PM. Se acertar o ataque, você causa um dado extra de dano do mesmo tipo (por exemplo, com uma besta pesada, causa +1d12).
+navegador-sagrado | deuses46 | concedido | oceano |  |  | 
+  PRE: null
+  Você pode usar Sabedoria para Pilotagem (em vez de Destreza) e, enquanto estiver em uma embarcação aquática, suas magias divinas custam –2 PM.
+nimb | deuses46 | concedido | nimb | M |  | 
+  PRE: null
+  Você é Nimb. Ou um filho ou filha dele. Ou uma casca de banana na qual ele escorregou certa vez. Você pode gastar uma ação padrão e 2 PM para gerar uma habilidade única. Para isso, role 1d6 em cada coluna abaixo. ¶ | 1d6 | Área/Alvo | Efeito |
+|---|---|---|
+| 1 | Criaturas em um cone de 6m. | Ficam verdes por 1 dia; sofrem –2 em testes baseados em Carisma. |
+| 2 | Até 1d3 criaturas em alcance médio. | Curam 3d6 PV. |
+| 3 | Criaturas em um raio de 9m. | Em seu próximo teste, rolam 2 dados e você escolhe o resultado. |
+| 4 | Criaturas em uma esfera com 6m de raio em alcance curto. | Perdem 3d6+3 pontos de vida. |
+| 5 | Criaturas em 1d3 linhas de 15m. | Recebem 1d4 PM temporários que duram 1 rodada. |
+| 6 | Criaturas escolhidas em alcance curto. | Podem usar Poder Oculto (Tormenta20, p. 134) até o fim da cena. |
+o-dobro-ou-nada | deuses46 | concedido | hyninn+nimb |  |  | 
+  PRE: null
+  Quando usa uma habilidade com custo em PM, você pode pagar o dobro desse custo (após aplicar efeitos que alterem o custo) para aumentar a CD da habilidade em +5. Se pelo menos um alvo passar no teste de resistência, você fica alquebrado. Este poder não pode ser usado em magias, incluindo simuladas.
+o-futuro-que-vier-disso | deuses46 | concedido | thwor |  |  | 
+  PRE: null
+  Quando faz um teste, você pode rolar um dado a sua escolha (d4 a d20) e somar o resultado a esse teste. Quando você faz isso, o mestre recebe um dado do mesmo tipo, que pode gastar para aplicar como penalidade em um de seus testes até o fim da próxima sessão. Você não pode usar este poder novamente na mesma sessão até que o mestre use o dado que recebeu.
+o-sol-que-nos-aquece | deuses46 | concedido | allihanna+azgher | M |  | 
+  PRE: null
+  Você pode gastar uma ação padrão e 2 PM para projetar uma aura de luz solar em um raio de 6m. Nessa área, habilidades mágicas de fogo ou luz e relacionadas a plantas (como Controlar Plantas) custam –1 PM (cumulativo com outras reduções) e criaturas com sensibilidade a luz e mortos-vivos ficam vulneráveis.
+olhar-amedrontador | lb134 | concedido | megalokk+thwor | M |  | 
+  PRE: null
+  Você aprende e pode lançar Amedrontar. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+olhos-vermelhos | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Você recebe visão no escuro e +1 em Intimidação. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+palavra-de-poder | deuses46 | concedido | tanna-toh | M |  | 
+  PRE: null
+  Você aprende e pode lançar Comando. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+palavras-de-bondade | lb134 | concedido | marah | M |  | 
+  PRE: null
+  Você aprende e pode lançar Enfeitiçar. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+pancada-estonteante | herois79 | combate |  |  |  | 
+  PRE: treinado em Luta
+  Quando ataca com uma arma corpo a corpo de impacto, você pode gastar 2 PM. Se você acertar o ataque, o alvo fica desprevenido por uma rodada (ou seja, até o fim do seu próximo turno).
+parceiro | lb130 | destino |  |  |  | 
+  PRE: treinado em Adestramento (parceiro animal) ou Diplomacia (parceiro humanoide), 5º nível de personagem
+  Você possui um parceiro animal ou humanoide que o acompanha em aventuras. Escolha os detalhes dele, como nome, aparência e personalidade. Em termos de jogo, é um parceiro iniciante de um tipo a sua escolha (veja a página 260). O parceiro obedece às suas ordens e se arrisca para ajudá-lo, mas, se for maltratado, pode parar de segui-lo (de acordo com o mestre). Se perder seu parceiro, você recebe outro no início da próxima aventura.
+parede-de-escudos | herois95 | grupo |  |  |  | 
+  PRE: null
+  Você e seu grupo treinaram em uma das táticas mais consagradas e eficientes da história militar artoniana, sendo capazes de proteger uns aos outros e formar uma muralha intransponível contra os inimigos. Se você estiver usando um escudo, pode gastar uma ação de movimento para formar uma parede de escudos com um ou mais aliados adjacentes com este poder que também estejam usando escudos. Enquanto permanecerem adjacentes, os participantes da parede recebem +5 na Defesa e RD 5.
+passo-sombrio | deuses46 | concedido | tenebra | M |  | 
+  PRE: null
+  Uma vez por rodada, você pode gastar 2 PM para se teleportar para um espaço desocupado em alcance curto. Se tanto você quanto esse espaço estiverem sob escuridão, o custo deste poder diminui em –1 PM. Você não pode usar este poder se estiver imóvel.
+pele-corrompida | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Sua carne foi mesclada à matéria vermelha. Você recebe redução de ácido, eletricidade, fogo, frio, luz e trevas 2. Esta RD aumenta em +2 para cada dois outros poderes da Tormenta que você possui.
+perceber-farsas | deuses46 | concedido | tanna-toh |  |  | 
+  PRE: null
+  Você recebe +5 em Intuição e se torna imune a efeitos de ilusão.
+percepcao-temporal | lb134 | concedido | aharadak |  |  | 
+  PRE: null
+  Você pode gastar 3 PM para somar sua Sabedoria (limitado por seu nível e não cumulativo com efeitos que somam este atributo) a seus ataques, Defesa e testes de Reflexos até o fim da cena.
+pesquisa-abencoada | lb134 | concedido | tanna-toh |  |  | 
+  PRE: null
+  Se passar uma hora pesquisando seus livros e anotações, você pode rolar novamente um teste de perícia baseada em Inteligência ou Sabedoria que tenha feito desde a última cena. Se tiver acesso a mais livros, você recebe um bônus no teste: +2 para uma coleção particular ou biblioteca pequena e +5 para a biblioteca de um templo ou universidade.
+pilar-de-heredrimm | deuses46 | concedido | khalmyr |  |  | 
+  PRE: null
+  Você pode gastar 2 PM para receber +2 na Defesa e redução de dano 5 até o fim da cena ou até encerrar este poder (uma ação livre). Enquanto esse efeito estiver ativo, seu deslocamento é reduzido à metade.
+piqueiro | lb128 | combate |  |  |  | 
+  PRE: Estilo de Arma Longa
+  Uma vez por rodada, se estiver empunhando uma arma alongada e um inimigo entrar voluntariamente em seu alcance corpo a corpo, você pode gastar 1 PM para fazer um ataque corpo a corpo contra este oponente com esta arma. Se o oponente tiver se aproximado fazendo uma investida, seu ataque causa dois dados de dano extra do mesmo tipo.
+poder-do-vinculo | deuses46 | concedido | wynna |  |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e uma quantidade de PM (limitada ao círculo de magias a que tem acesso) para tocar em uma criatura capaz de lançar magias. O custo em PM da próxima magia que ela lançar diminui em um valor igual aos PM que você gastou.
+poder-oculto | lb134 | concedido | nimb | M |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e 2 PM para invocar a força, a rapidez ou o vigor dos loucos. Role 1d6 para receber +2 em Força (1 ou 2), Destreza (3 ou 4) ou Constituição (5 ou 6) até o fim da cena. Você pode usar este poder várias vezes, mas bônus no mesmo atributo não são cumulativos.
+poder-sem-limites | deuses47 | concedido | kallyadranoch |  |  | 
+  PRE: null
+  A CD e os limites de PM de suas habilidades (exceto magias e habilidades que as simulem) aumentam em um valor igual ao seu patamar.
+pose-assustadora | herois80 | destino |  |  |  | 
+  PRE: Car 1, treinado em Intimidação
+  Você recebe +2 em Intimidação e pode gastar 1 PM para assustar como uma ação de movimento.
+precisao-letal | herois79 | combate |  |  |  | 
+  PRE: 11º nível de personagem
+  A margem de ameaça de seus ataques aumenta em +1.
+preparar-pocao | lb131 | magia |  |  |  | 
+  PRE: habilidade de classe Magias, treinado em Ofício (alquimista)
+  Você pode usar a perícia Ofício (alquimista) para fabricar poções com magias que conheça de 1º e 2º círculos. Veja a página 121 para a regra de fabricar itens e as páginas 333 e 341 para as regras de poções.
+presas-primordiais | lb135 | concedido | kallyadranoch+megalokk | M |  | 
+  PRE: null
+  Você pode gastar 1 PM para transformar seus dentes em presas afiadas até o fim da cena. Você recebe uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se já possuir outro ataque natural de mordida, em vez disso, o dano desse ataque aumenta em dois passos.
+presas-venenosas | lb135 | concedido | sszzaas |  |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e 1 PM para envenenar uma arma corpo a corpo que esteja empunhando. Em caso de acerto, a arma causa perda de 1d12 pontos de vida. A arma permanece envenenada até atingir uma criatura ou até o fim da cena, o que acontecer primeiro.
+presenca-aterradora | lb128 | combate |  |  |  | 
+  PRE: treinado em Intimidação
+  Você pode gastar uma ação padrão e 1 PM para assustar todas as criaturas a sua escolha em alcance curto. Veja a perícia Intimidação para as regras de assustar.
+presenca-luminosa | herois95 | grupo |  |  |  | 
+  PRE: null
+  Todo grupo de aventureiros pode ter um druida que não toma banho, um ladino que não sabe a hora de calar a boca, um paladino rígido demais... Mas os heróis carismáticos compensam por esses chatos. Todos os personagens com este poder podem gastar 2 PM. Se fizerem isso, até o fim da cena, cada personagem pode usar o maior valor de cada perícia baseada em Carisma de cada personagem com este poder em suas rolagens.
+presente-de-wynlla | atlas111 | magia |  |  |  | 
+  PRE: lançar magia arcana
+  Escolha uma magia arcana de 1º círculo que você saiba lançar. Quando lança esta magia, o custo total de seus aprimoramentos é reduzido em –1 PM. Quanto está em Wynlla, em vez disso o custo em PM total dos aprimoramentos de suas magias arcanas é reduzido em um valor igual ao seu atributo-chave para magias arcanas. Estes efeitos são cumulativos com reduções no custo básico da magia. ¶ Para nativos de Wynlla, este poder é parte da lista de poderes das seguintes origens: Acólito, Aristocrata, Artesão, Artista, Assistente de Laboratório, Curandeiro, Estudioso, Guarda, Marujo, Membro de Guilda, Mercador, Minerador, Soldado, Trabalhador.
+prisao-gelida | herois83 | magia |  |  |  | A
+  PRE: null
+  A magia cobre os alvos com cristais de gelo. Um alvo que falhe no teste de resistência fica enredado por 1 rodada. Este aprimoramento só pode ser aplicado em magias que causam dano de frio e permitem testes de resistência. Custo: +1 PM.
+proeminencia-solar | deuses47 | concedido | azgher |  |  | 
+  PRE: null
+  Suas magias que causam dano de fogo e que têm um teste de resistência recebem o seguinte aprimoramento: +1 PM: criaturas que falhem na resistência ficam em chamas e lentas até apagarem as chamas.
+proficiencia | lb129 | combate |  |  | R | 
+  PRE: null
+  Escolha uma proficiência: armas marciais, armas de fogo, armaduras pesadas ou escudos (se for proficiente em armas marciais, você também pode escolher armas exóticas). Você recebe essa proficiência. Você pode escolher este poder outras vezes para proficiências diferentes.
+quebrar-aprimorado | lb129 | combate |  |  |  | 
+  PRE: Ataque Poderoso
+  Você recebe +2 em testes de ataque para quebrar. Quando reduz os PV de uma arma para 0 ou menos, você pode gastar 1 PM para realizar um ataque extra contra o usuário dela. O ataque adicional usa os mesmos valores de ataque e dano, mas os dados devem ser rolados novamente.
+quebrar-encanto | deuses47 | concedido | khalmyr | M |  | 
+  PRE: null
+  Você recebe +2 em testes de ataque para quebrar. Quando usa essa manobra, você pode gastar 2 PM. Se você acertar o ataque, o item e seu portador sofrem o efeito de Dissipar Magia, usando o resultado do teste de quebrar como teste de Misticismo e CD para resistir.
+redirecionar-destino | deuses47 | concedido | thyatis | M |  | 
+  PRE: null
+  No início de cada dia, role um d20 e anote seu valor. Uma vez por rodada, quando uma criatura em alcance curto faz um teste, você pode gastar 3 PM para substituir o resultado do d20 desse teste pelo último valor anotado para este poder. O resultado do d20 substituído se torna seu novo valor anotado.
+reflexos-de-combate | lb129 | combate |  |  |  | 
+  PRE: Des 1
+  Você ganha uma ação de movimento extra no seu primeiro turno de cada combate.
+rejeicao-divina | lb135 | concedido | aharadak |  |  | 
+  PRE: null
+  Você recebe resistência a magia divina +5.
+remorso-do-belicista | deuses47 | concedido | marah |  |  | 
+  PRE: null
+  Uma vez por rodada, quando sofre dano de um inimigo, você pode gastar 1 PM. Se fizer isso, ele sofre uma penalidade cumulativa de –2 em testes de ataque e rolagens de dano até o fim da cena. Mental.
+reparar-injustica | lb135 | concedido | khalmyr |  |  | 
+  PRE: null
+  Uma vez por rodada, quando um oponente em alcance curto acerta um ataque em você ou em um de seus aliados, você pode gastar 2 PM para fazer este oponente repetir o ataque, escolhendo o pior entre os dois resultados.
+repulsivo | herois83 | tormenta |  |  |  | 
+  PRE: Car –1 ou menor
+  A presença da Tempestade Rubra em você é tão forte que é difícil olhar em sua direção. O primeiro ataque de cada inimigo contra você em cada cena sofre uma penalidade igual ao total de poderes da Tormenta que você possui (incluindo este). Após o primeiro ataque, os inimigos já se acostumaram com sua aparência atroz e não sofrem mais essa penalidade.
+resistencia-montada | ameacas223 | combate |  |  |  | 
+  PRE: Combate Montado
+  Enquanto estiver montado, sempre que precisar fazer um teste de resistência, você pode gastar 2 PM para usar Cavalgar no lugar da perícia exigida. Se o teste for contra um efeito que permite um teste para reduzir o dano à metade, você não sofre dano algum se passar. Você ainda sofre dano normal se falhar no teste.
+resplendor-divino | deuses47 | concedido | azgher | M |  | 
+  PRE: null
+  Você pode gastar 2 PM para gerar uma aura de luz solar com 9m de raio que dura até o fim da cena. Além de sofrer os efeitos de exposição à luz, criaturas dentro da aura perdem toda camuflagem por escuridão e efeitos semelhantes (como da cobertura de sombras do aprimoramento da magia Escuridão).
+sangue-acido | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Quando você sofre dano por um ataque corpo a corpo, o atacante sofre 1 ponto de dano de ácido por poder da Tormenta que você possui.
+sangue-de-ferro | lb135 | concedido | arsenal | M |  | 
+  PRE: null
+  Você pode pagar 3 PM para receber +2 em rolagens de dano e redução de dano 5 até o fim da cena.
+sangue-ofidico | lb135 | concedido | sszzaas |  |  | 
+  PRE: null
+  Você recebe resistência a veneno +5 e a CD para resistir aos seus venenos aumenta em +2.
+sanguinario | herois79 | combate |  |  |  | 
+  PRE: null
+  Sempre que você causar 10 ou mais pontos de dano em um ou mais inimigos, recebe um bônus cumulativo de +1 em rolagens de dano até o fim da cena (limitado pela sua Força).
+saque-celestial | deuses47 | concedido | lin-wu |  |  | 
+  PRE: null
+  Você pode gastar 1 PM para sacar ou guardar uma arma como uma ação livre. Se sacar sua arma e fizer um ataque corpo a corpo no mesmo turno, você recebe +2 nesse teste de ataque e seu dano aumenta em dois passos (apenas uma vez contra cada criatura por cena).
+saque-rapido | lb129 | combate |  |  |  | 
+  PRE: treinado em Iniciativa
+  Você recebe +2 em Iniciativa e pode sacar ou guardar itens como uma ação livre (em vez de ação de movimento). Além disso, a ação que você gasta para recarregar armas de disparo diminui em uma categoria (ação completa para padrão, padrão para movimento, movimento para livre).
+saude-coletiva | herois95 | grupo |  |  |  | 
+  PRE: null
+  Os sacerdotes e curandeiros de seu grupo conhecem muito bem seus pacientes, seu histórico e seu organismo, sendo capazes de curá-los melhor do que qualquer curandeiro desconhecido. Sempre que você curar outro membro do grupo que também possui este poder, os PV recuperados aumentam em +2 por dado de cura.
+secrecao-cicatrizante | herois83 | tormenta |  |  |  | 
+  PRE: null
+  Você pode gastar uma ação padrão e 2 PM para secretar um fluido rubro e viscoso sobre você mesmo ou uma criatura adjacente. O alvo recupera 2d6+2 PV mas fica enjoado por 1 rodada (Fort CD Con evita). Para cada dois outros poderes da Tormenta que você possui, a cura aumenta em +1d6+1 e a CD aumenta em +1.
+seducao-lasciva | herois82 | destino |  |  |  | 
+  PRE: Car 1, treinado em Enganação
+  Você pode seduzir pessoas com olhares, palavras, dança… Faça um teste de Enganação oposto pelo teste de Vontade de seu alvo. Se você vencer, o alvo fica enfeitiçado por 1 dia (se voce falhar, não pode mais tentar com esse alvo nessa cena). Usar este poder gasta alguns minutos de interação e 3 PM.
+sentidos-agucados | lb130 | destino |  |  |  | 
+  PRE: Sab 1, treinado em Percepção
+  Você recebe +2 em Percepção, não fica desprevenido contra inimigos que não possa perceber e, sempre que erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha.
+sentinela-implacavel | herois79 | combate |  |  |  | 
+  PRE: Sab 1, treinado em Iniciativa e Percepção, Estilo de Disparo
+  Uma vez por rodada, se você estiver empunhando uma arma de disparo carregada e um inimigo se mover dentro do alcance da arma, você pode gastar 2 PM para fazer um ataque contra essa criatura usando essa arma.
+sequencia-de-golpes | herois79 | combate |  |  |  | 
+  PRE: null
+  Você desfere uma tempestade de golpes, usando a força de um movimento para impulsionar o outro, sem dar chance para sua vítima reagir. Quando você acerta um ataque corpo a corpo em uma criatura, recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano contra a mesma criatura nesse turno (limitado pela sua Força).
+servos-do-dragao | lb135 | concedido | kallyadranoch | M |  | 
+  PRE: null
+  Você pode gastar uma ação completa e 2 PM para invocar 2d4+1 kobolds capangas em espaços desocupados em alcance curto. Você pode gastar uma ação de movimento para fazer os kobolds andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6–1 pontos de dano de perfuração cada). Os kobolds têm For –1, Des 1, Defesa 12, 1 PV e falham automaticamente em qualquer teste de resistência ou oposto. Eles desaparecem quando morrem ou no fim da cena. Os kobolds não agem sem receber uma ordem. Usos criativos para capangas fora de combate ficam a critério do mestre.
+simetria-radial | herois83 | tormenta |  |  |  | 
+  PRE: quatro outros poderes da Tormenta
+  Aos poucos, seu físico se rearranjou, abandonando a anatomia artoniana quase que por completo. Seus olhos ficam em lados opostos da cabeça e sua boca fica no topo. Seu tórax adquiriu forma tubular e seus braços e pernas são distribuídos em seu corpo de forma que você não tem mais dois “lados”. Você não pode ser flanqueado ou ficar caído e recebe um bônus de +5 para evitar ser agarrado.
+so-os-loucos-sabem | deuses47 | concedido | nimb |  |  | 
+  PRE: null
+  Role duas perícias na Tabela 6-6 (Tormenta20, p. 279). Você se torna treinado nelas (se já for, recebe +3 nessa perícia). No começo de cada dia, você pode gastar 3 PM para rolar novas perícias.
+sopro-do-mar | lb135 | concedido | oceano | M |  | 
+  PRE: null
+  Você pode gastar uma ação padrão e 1 PM para soprar vento marinho em um cone de 6m. Criaturas na área sofrem 2d6 pontos de dano de frio (Reflexos CD Sab reduz à metade). Você pode aprender Sopro das Uivantes como uma magia divina. Se fizer isso, o custo dela diminui em –1 PM.
+sorte-dos-loucos | lb135 | concedido | nimb |  |  | 
+  PRE: null
+  Quando faz um teste, você pode pagar 1 PM para rolá-lo novamente (você pode fazer isso mais de uma vez por teste). Se ainda assim falhar, perde 1d6 PM para cada vez que utilizou este poder neste teste.
+sortudo | lb131 | destino |  |  |  | 
+  PRE: null
+  Quando faz um teste, você pode gastar 3 PM para rolá-lo novamente.
+sorvo-de-mana | deuses47 | concedido | wynna |  |  | 
+  PRE: null
+  Sempre que falhar no teste de resistência contra uma magia de um inimigo, você recupera uma quantidade de PM igual ao círculo dela.
+surto-heroico | lb131 | destino |  |  |  | 
+  PRE: null
+  Uma vez por rodada, você pode gastar 5 PM para realizar uma ação padrão ou de movimento adicional.
+talento-artistico | lb135 | concedido | marah |  |  | 
+  PRE: null
+  Você recebe +2 em Acrobacia, Atuação e Diplomacia.
+temor-arcano | deuses47 | concedido | kallyadranoch |  |  | 
+  PRE: null
+  Quando um inimigo em alcance médio sob efeito de uma condição de medo falha em um teste de resistência contra uma de suas magias, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível, e eles desaparecem no fim da cena.
+tempo-mistico | herois83 | tormenta |  |  |  | 
+  PRE: dois outros poderes da Tormenta
+  Você é capaz de acessar uma pequena parte do controle dos lefeu sobre o tempo. Uma vez por rodada, quando você lança uma magia com execução de movimento, padrão ou completa, pode gastar 2 PM e perder 1d6, 1d8 ou 1d12 PV para diminuir o tempo de execução da magia em um, dois ou três passos, respectivamente (até um mínimo de ação livre). Essa perda de vida só pode ser curada com descanso.
+terror-profundo | deuses47 | concedido | kallyadranoch+megalokk+thwor |  |  | 
+  PRE: null
+  Você recebe +2 em Intimidação e na CD de seus efeitos de medo.
+teurgista-mistico | lb135 | concedido | wynna |  |  | 
+  PRE: habilidade de classe Magias
+  Até uma magia de cada círculo que você aprender poderá ser escolhida entre magias divinas (se você for um conjurador arcano) ou entre magias arcanas (se for um conjurador divino).
+toque-de-nao-vida | deuses47 | concedido | tenebra | M |  | 
+  PRE: null
+  Você pode gastar uma ação de movimento e 2 PM para fornecer a si mesmo ou a uma criatura adjacente 2d12 PV temporários (que são sempre os primeiros a serem perdidos) e, enquanto os PV temporários durarem, camuflagem leve.
+torcida | lb131 | destino |  |  |  | 
+  PRE: Car 1
+  Você recebe +2 em testes de perícia e Defesa quando tem a torcida a seu favor. Entenda-se por “torcida” qualquer número de criaturas inteligentes em alcance médio que não esteja realizando nenhuma ação além de torcer por você.
+tradicao-de-lin-wu | lb135 | concedido | lin-wu |  |  | 
+  PRE: null
+  Você considera a katana uma arma simples e, se for proficiente em armas marciais, recebe +1 na margem de ameaça com ela.
+transbordar-cura | deuses47 | concedido | lena |  |  | 
+  PRE: null
+  Quando você usa um efeito de cura, quaisquer pontos de vida excedentes desse efeito se tornam pontos de vida temporários, até um valor máximo igual ao dobro do nível do alvo.
+transmissao-da-loucura | lb135 | concedido | nimb | M |  | 
+  PRE: null
+  Você pode lançar Sussurros Insanos (CD Car). Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+treinamento-em-pericia | lb131 | destino |  |  | R | 
+  PRE: null
+  Você se torna treinado em uma perícia a sua escolha. Você pode escolher este poder outras vezes para perícias diferentes.
+trespassar | lb129 | combate |  |  |  | 
+  PRE: Ataque Poderoso
+  Quando você faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance.
+trilha-desimpedida | deuses47 | concedido | allihanna | M |  | 
+  PRE: null
+  Você aprende e pode lançar a magia Caminhos da Natureza. Se aprender essa magia, o custo dela diminui em –1 PM.
+tropas-duyshidakk | lb135 | concedido | thwor | M |  | 
+  PRE: null
+  Você pode gastar uma ação completa e 2 PM para invocar 1d4+1 goblinoides capangas em espaços desocupados em alcance curto. Você pode gastar uma ação de movimento para fazer os goblinoides andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6+1 pontos de dano de corte cada). Os goblinoides têm For 1, Des 1, Defesa 15, 1 PV e falham automaticamente em qualquer teste de resistência ou oposto. Eles desaparecem quando morrem ou no fim da cena. Os goblinoides não agem sem receber uma ordem. Usos criativos para capangas fora de combate ficam a critério do mestre.
+trovao-retumbante | herois83 | magia |  |  |  | A
+  PRE: null
+  A magia emite um estrondo poderoso. Um alvo que falhe no teste de resistência fica caído (apenas uma vez por cena) e surdo. Este aprimoramento só pode ser aplicado em magias que causam dano de eletricidade e permitem testes de resistência. Custo: +1 PM.
+truque-da-mao-lesta | herois79 | combate |  |  |  | 
+  PRE: Estilo de Uma Arma
+  Se estiver usando uma arma corpo a corpo em uma mão e nada na outra, você pode trocar a arma de mãos rapidamente para confundir um inimigo adjacente. Esse inimigo fica desprevenido até o fim do seu turno e, se você acertá-lo nesse turno, seu dano com a arma aumenta em dois passos. Você pode usar este poder uma vez por inimigo em cada cena.
+uma-mao-lava-a-outra | herois95 | grupo |  |  |  | 
+  PRE: Mão Amiga
+  É sempre mais fácil encarar desafios cercado de companheiros. Mesmo quando tudo parece perdido, basta uma olhada para seus amigos para saber que tudo ficará bem. Quando faz um teste de perícia, você pode gastar 1 PM para rolar novamente esse teste. Você pode usar este poder um número de vezes por cena igual ao total de membros do grupo com este poder. Este poder não funciona em cenas de combate.
+urro-divino | lb136 | concedido | megalokk |  |  | 
+  PRE: null
+  Quando faz um ataque ou lança uma magia, você pode pagar 1 PM para somar sua Constituição (mínimo +1) à rolagem de dano desse ataque ou magia.
+ushultt | deuses47 | concedido | thwor |  |  | 
+  PRE: null
+  Escolha um de seus aliados como seu ushultt. Enquanto estiverem em alcance curto um do outro, vocês recebem +2 em testes de ataque e rolagens de dano (esse bônus aumenta para +3 se o ushultt também for duyshidakk). Você pode trocar seu ushultt uma vez por aventura.
+veneficio | lb131 | destino |  |  |  | 
+  PRE: treinado em Ofício (alquimista)
+  Quando usa um veneno, você não corre risco de se envenenar acidentalmente. Além disso, a CD para resistir aos seus venenos aumenta em +2.
+ventriloquismo | herois82 | destino |  |  |  | 
+  PRE: treinado em Atuação e Enganação
+  Você pode gastar 1 PM para fazer sua voz parecer vir de outro lugar (como de outra criatura, de uma estátua, de trás de uma porta, do fim de um corredor...) por 1 rodada. De acordo com o mestre, se um uso deste poder gerar uma situação muito suspeita, você precisará fazer um teste de Enganação oposto pela Intuição de quem está tentando enganar. Se a criatura vencê-lo, percebe que o som vem de você.
+visao-nas-trevas | lb136 | concedido | tenebra |  |  | 
+  PRE: null
+  Você enxerga perfeitamente no escuro, incluindo em magias de escuridão.
+visco-rubro | lb137 | tormenta |  |  |  | 
+  PRE: null
+  Você pode gastar 1 PM para expelir um líquido grosso e corrosivo. Até o final da cena, você recebe +1 nas rolagens de dano corpo a corpo. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui.
+vitalidade | lb129 | combate |  |  |  | 
+  PRE: Con 1
+  Você recebe +1 PV por nível de personagem e +2 em Fortitude.
+vitoria-a-qualquer-custo | deuses47 | concedido | arsenal |  |  | 
+  PRE: null
+  Quando faz um teste de ataque, de resistência ou de Guerra, você pode gastar 2 PM para rolar novamente esse teste. Você pode fazer isso várias vezes no mesmo teste, mas cada novo uso aumenta o custo em +1 PM.
+vontade-de-ferro | lb131 | destino |  |  |  | 
+  PRE: Sab 1
+  Você recebe +1 PM para cada dois níveis de personagem e +2 em Vontade.
+voz-da-civilizacao | lb136 | concedido | tanna-toh | M |  | 
+  PRE: null
+  Você está sempre sob efeito de Compreensão.
+voz-da-natureza | lb136 | concedido | allihanna | M |  | 
+  PRE: null
+  Você pode falar com animais (como o efeito da magia Voz Divina) e aprende e pode lançar Acalmar Animal, mas só contra animais. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.
+voz-dos-monstros | lb136 | concedido | megalokk | M |  | 
+  PRE: null
+  Você conhece os idiomas de todos os monstros inteligentes e pode se comunicar livremente com monstros não inteligentes (Int –4 ou menor), como se estivesse sob efeito da magia Voz Divina.
+zumbificar | lb136 | concedido | tenebra | M |  | 
+  PRE: null
+  Você pode gastar uma ação completa e 3 PM para reanimar o cadáver de uma criatura Pequena ou Média adjacente por um dia. O cadáver funciona como um parceiro iniciante de um tipo a sua escolha entre combatente, fortão ou guardião. Além disso, quando sofre dano, você pode sacrificar esse parceiro; se fizer isso, você sofre apenas metade do dano, mas o cadáver é destruído.

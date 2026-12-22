@@ -1,0 +1,108 @@
+30| Meio-Orc
+30| Arton é um mundo de muitos povos — seres inteligentes que vivem em sociedade. Nenhum desses povos é maligno por natureza. Praticar o bem ou o mal são escolhas pessoais, não inatas.
+30| Ainda assim, existem povos perigosos que assolam Arton — seres humanoides ou monstruosos de cultura agressiva, sociedades baseadas em saquear, pilhar, guerrear e matar. Enquanto alguns apenas desconhecem outro modo de vida, outros cultuam divindades de violência e selvageria (sobretudo Megalokk) ou são guiados por líderes, entidades ou poderes malignos. Não aceitam convivência pacífica ou cooperação mútua com aqueles que são diferentes; para eles, todos os outros seres no mundo são inimigos. Ou ainda, podem simplesmente ter costumes ou pontos de vista que os colocam em antagonismo com os heróis.
+30| Estes povos estão em conflito constante com os humanos e outras raças, desde escaramuças ocasionais até grandes batalhas. Desbaratar bandos que rondam rotas comerciais ou ameaçam povoados remotos é trabalho comum para aventureiros. Mas nem sempre precisa ser o caso; embora seja um comportamento comum, nem todos os povos guerreiros atacam e matam à primeira vista, nem todas as suas comunidades abraçam a violência como única forma de relação com outros. Quando o temor pelo diferente é vencido, existe chance para acordo, cooperação. Grupos de heróis podem receber missões não apenas para derrotar estes seres, mas para atuar como diplomatas; fazer contatos, pactos, alianças. Vitória muito maior que dizimar uma cultura vizinha.
+30| Ainda, membros de qualquer dos povos a seguir podem também se tornar aventureiros. Qualquer ser inteligente pode escolher rejeitar um modo de vida hostil e seguir o caminho dos heróis. Estes muitas vezes se tornam párias em suas sociedades (ou, algum dia, exemplos a serem seguidos). Também não há qualquer restrição quanto à carreira que podem escolher; mesmo um ogro ou orc supostamente “bruto” pode surpreender o mundo como um brilhante arcanista ou inventor.
+30| Meio-Orc
+30| “Acha que essa cara feia me assusta? Venha, tenho trabalho para você na minha estalagem.”
+30| — Ned Kallrogan, ex-aventureiro
+30| O forasteiro poderia ser descrito apenas como um “humano grande e feroz”, mas é algo mais. A pele possui tom cinza-esverdeado, os caninos inferiores são maiores, as orelhas e o nariz também parecem grandes demais para o resto da face.
+30| Meios-orcs não unem, necessariamente, o melhor das duas raças. São mais inteligentes e determinados que orcs, mas não tanto quanto humanos. São mais fortes que humanos, mas não se equiparam a orcs. Sua aparência pode causar repulsa entre humanos e entre orcs. Sua própria existência muitas vezes é rejeitada, pois a maior parte das duas raças não acredita que seus membros podem conviver em paz, respeito e até amor.
+30| No Reinado, meios-orcs se isolam nos ermos ou vivem em comunidades populosas, onde são apenas “mais um na multidão”. Vários detestam suas linhagens, revoltam-se quando lembrados de que são apenas “metade” de alguma coisa. Ficam mais confortáveis sozinhos.
+30| A maior parte dos povos trata um meio-orc como trataria um orc puro — atacando-o ou expulsando-o. Sua entrada será barrada na maioria das tavernas, estalagens ou mesmo cidades. Mas pessoas de bom coração podem, às vezes, dar-lhes chance de provar que são civilizados. E isso pode ser tudo de que precisam: estes seres são variados em personalidade, capazes de se adaptar, surpreender. Um meio-orc amistoso é raro — porque também é raro que o mundo seja amistoso com ele.
+30| Por sua maior esperteza e adaptabilidade, um meio-orc pode chefiar uma tribo orc de forma inteligente, até mesmo fazendo acordos com outros povos — ou atacando de formas mais astutas. De fato, quando um bando orc cresce a ponto de ameaçar as comunidades do Reinado, muitas vezes isso acontece sob a liderança de um meio-orc.
+30| Muitos meios-orcs se tornam aventureiros. Ser dono do próprio destino, viver sem se importar com o que outros pensam, desafiar todas as expectativas… essa pode ser a vida mais sonhada!
+31| Meio-Orc Bandoleiro
+31| Humanoide (meio-orc) Médio
+31| ND 1
+31| Iniciativa +5, Percepção +1 (+3 em subterrâneo), visão no escuro
+31| Defesa 15, Fort +10, Ref +5, Von +1 Pontos de Vida 15 Deslocamento 9m (6q)
+31| Corpo a Corpo Espada curta +11 (1d6+13, 19). À Distância Adaga +9 (1d4+7, 19). Ataque Furtivo +2d6.
+31| For 3, Des 1, Con 2, Int 0, Sab –1, Car –1
+31| Equipamento Adaga x2, armadura de couro, espada curta. Tesouro Metade.
+31| Meio-Orc Capanga
+31| Humanoide (meio-orc) Médio
+31| ND 1
+31| Iniciativa +6, Percepção +3 (+5 em subterrâneo), visão no escuro
+31| Defesa 16, Fort +11, Ref +4, Von +2 Pontos de Vida 12 Deslocamento 9m (6q)
+31| Corpo a Corpo Maça +11 (1d8+12). Ímpeto Agressor O meio-orc capanga recebe +1d10 na
+31| rolagem de dano de seu primeiro ataque na cena.
+31| For 3, Des 1, Con 2, Int 0, Sab –1, Car –1
+31| Equipamento Couro batido, maça. Tesouro Metade.
+31| Meio-Orc Chefe
+31| Humanoide (meio-orc) Médio
+31| ND 5
+31| Iniciativa +6, Percepção +4 (+6 em subterrâneo), visão no escuro
+31| Defesa 24, Fort +17, Ref +11, Von +6 Pontos de Vida 190 Deslocamento 9m (6q)
+31| Corpo a Corpo Machado de batalha +18 (2d8+30, x3). Ataque Furtivo +3d6. Ordens (Movimento) O meio-orc chefe grita ordens para
+31| seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena. Urro Selvagem (Movimento) O chefe recebe +2 em testes de ataque e rolagens de dano corpo a corpo até o fim da cena, mas não pode fazer nenhuma ação que exige calma e concentração.
+31| For 5, Des 2, Con 4, Int 1, Sab 0, Car –1
+31| Perícias Intimidação +7, Sobrevivência +6 (+8 em subterrâneo). Equipamento Gibão de peles, machado de batalha.
+31| Tesouro Padrão.
+31| Meio-Orc: Habilidades de Raça
+31| Força +2, +1 em outro atributo (exceto Carisma).
+31| Adaptável. Você recebe +2 em Intimidação e se torna treinado em uma perícia a sua escolha.
+31| Criatura das Profundezas. Você recebe visão no escuro e +2 em testes de Percepção e Sobrevivência realizados no subterrâneo.
+31| Sangue Orc. Você recebe +1 em rolagens de dano com armas corpo a corpo e de arremesso e é considerado um orc para efeitos relacionados a raça.
+31| Longevidade. Normal.
+31| Devotos. Qualquer.
+32| Orc
+32| “Você diz que orcs são impuros por serem miscigenados? Traz o narizinho mais perto e repete isso…”
+32| — Brivaria, meia-elfa lutadora
+32| O bando é formado por humanoides musculosos, com pele verde-acinzentada, focinho suíno e presas inferiores que se projetam fora da boca. Os olhos trazem um sinistro brilho avermelhado.
+32| Quando alguém diz que humanoides monstruosos são violentos e estúpidos, quase sempre está falando de orcs.
+32| Orcs são, talvez, o povo humanoide mais brutal e violento de Arton. Orcs existem em números vastos, espalhados por todo o mundo — de fato, é uma surpresa que nunca tenham formado reinos ou mesmo erguido impérios. Vivem em cavernas e túneis sob Arton, tanto por hábito quanto por necessidade: são sensíveis à luz do sol, que ofusca sua visão e reduz suas habilidades de combate.
+32| A origem dos orcs é um mistério. Alguns afirmam que eles podem ter sido o povo mais antigo do mundo — ainda um esboço rudimentar, uma primeira tentativa dos deuses para povoar Arton. Para outros, orcs seriam seres misturados, mestiços, uma combinação de traços vistos em outras grandes raças. Talvez nem tenham sido criados pelos deuses; podem ser uma ocorrência acidental, ou então nascidos de algum experimento doentio.
+32| Orcs existem há muito tempo, mas não parecem capazes de evoluir. Não aprendem nada novo, nem absorvem conhecimentos de outras culturas — a maior parte mal domina o fogo. Também não se organizam em grandes comunidades; formam apenas pequenas tribos que fazem guerra com as demais, lutando por território e recursos. Não sabem plantar ou criar animais, vivendo puramente de caça e pilhagem de outros povos. Talvez a única atividade “produtiva” que conseguem desempenhar bem seja a mineração: por viverem sob a terra, sabem escavar e encontrar minérios úteis, que usam para fabricar suas armas simples, mas letais.
+32| Embora a raça orc apresente variações físicas extremas, todos são mental e culturalmente muito parecidos: ferozes e brutais, incapazes de entender qualquer linguagem exceto a força. Em combate, são rudes e óbvios — avançam em fúria aos urros, agitando as armas, sem qualquer tática ou estratégia. É quase impossível intimidar um orc: mesmo diante de coisas que não compreendem, como magia, sua reação imediata é atacar. Para o orc típico, não existe poder maior que a força bruta, nem resposta melhor que a violência.
+33| Orcs são liderados por um chefe, que conquista esse posto pela força e selvageria. É raro um líder se manter no comando por muito tempo — logo será desafiado e vencido por alguém mais forte, jovem ou oportunista.
+33| O destino de qualquer orc um pouco mais esperto que seus iguais é abandonar a tribo, ou ser logo massacrado. Esses podem se tornar aventureiros, com muito custo; ainda que bandos de heróis sejam conhecidos por acolher todo tipo de criatura inusitada, mesmo entre eles um orc será raro. Aqueles que conseguem ser aceitos precisam se esforçar em dobro para provar seu valor.
+33| Orc Combatente
+33| Humanoide (orc) Médio
+33| ND 1/2
+33| Iniciativa +4, Percepção +1 (+3 em subterrâneo), sensibilidade a luz, visão no escuro
+33| Defesa 14, Fort +5, Ref +3, Von +0 Pontos de Vida 8 Deslocamento 9m (6q)
+33| Corpo a Corpo Maça +9 (1d8+7).
+33| For 4, Des 1, Con 2, Int –1, Sab –1, Car –1
+33| Equipamento Couro batido, maça. Tesouro Metade.
+33| Orc Veterano
+33| Humanoide (orc) Médio
+33| ND 1
+33| Iniciativa +4, Percepção +1 (+3 em subterrâneo), sensibilidade a luz, visão no escuro
+33| Defesa 16, Fort +10, Ref +5, Von +1 Pontos de Vida 14 Deslocamento 9m (6q)
+33| Corpo a Corpo Marreta +11 (3d4+9).
+33| For 4, Des 1, Con 3, Int –1, Sab –1, Car –1
+33| Equipamento Couro batido, marreta. Tesouro Metade.
+33| Orc chefe
+33| Humanoide (orc) Médio
+33| ND 2
+33| Iniciativa +5, Percepção +3 (+5 em subterrâneo), sensibilidade a luz, visão no escuro
+33| Defesa 19, Fort +13, Ref +7, Von +2 Pontos de Vida 66 Deslocamento 9m (6q)
+33| Corpo a Corpo Machado de batalha +11 (1d8+12, x3). Urro Selvagem (Movimento) O orc chefe recebe +2 em
+33| testes de ataque e rolagens de dano corpo a corpo até o fim da cena, mas não pode fazer nenhuma ação que exija calma e concentração.
+33| For 5, Des 2, Con 4, Int 0, Sab 0, Car 0
+33| Perícias Intimidação +4, Sobrevivência +5 (+7 em subterrâneo).
+33| Equipamento Gibão de peles, machado de batalha. Tesouro Padrão.
+33| Orc: Habilidades de Raça
+33| Força +2, Constituição +1, Inteligência –1.
+33| Feroz. Você recebe +2 em rolagens de dano com armas corpo a corpo e de arremesso. Quando sofre dano de um inimigo, esse bônus se torna +4 até o fim de seu próximo turno.
+33| Habitante das Cavernas. Você recebe visão no escuro e +2 em testes de Percepção e Sobrevivência realizados no subterrâneo. Entretanto, recebe sensibilidade a luz.
+33| Vigor Brutal. Você recebe +2 em Fortitude e soma sua Força em seu total de pontos de vida.
+33| Longevidade. Normal.
+33| Devotos. Allihanna, Arsenal, Megalokk, Nimb, Tenebra.
+33| Orc Rei
+33| Humanoide (orc) Médio
+33| ND 5
+33| Iniciativa +7, Percepção +4 (+6 em subterrâneo), sensibilidade a luz, visão no escuro
+33| Defesa 25, Fort +15, Ref +11, Von +7, imunidade a atordoado e cansaço
+33| Pontos de Vida 210 Deslocamento 9m (6q)
+33| Corpo a Corpo Lança +18 x2 (2d8+12, x3). Aura de Fúria Outros orcs sob comando do orc rei em um
+33| raio de 30m recebem +2 na Defesa, em testes de perícia e em rolagens de dano. Estocada Atroz Uma criatura atingida por um ataque de lança do rei fica sangrando (Fort CD 20 evita).
+33| For 5, Des 1, Con 4, Int 0, Sab 0, Car 1
+33| Equipamento Couro batido, escudo pesado, lança. Tesouro Dobro.
+33| Orc Mutante
+33| “Aquele maldito disse ser uma missão para caçar orcs! APENAS ORCS!”
+33| — Glammad Hoggarimm, anão caçador
+33| Em meio à horda monstruosa, algo ainda mais monstruoso emerge. Lembra um orc como os demais, mas ainda mais massivo, empunhando um tacape feito com o crânio de alguma grande besta com chifres. Mas a primeira coisa notável sobre ele é que tem duas cabeças!
+33| Orc’Raarr é como são chamados os orcs mutantes.
+33| Por suas numerosas deformidades, muitas vezes não há diferença externa visível entre os sexos dos orcs. Alguns suspeitam que eles nem mesmo se reproduzem como outros humanoides; na verdade

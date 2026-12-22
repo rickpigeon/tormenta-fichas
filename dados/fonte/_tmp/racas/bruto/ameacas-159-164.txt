@@ -1,0 +1,180 @@
+159| Kappa BrigãO
+159| Espírito (kappa) Médio
+159| ND 1
+159| Iniciativa +5, Percepção +0
+159| Defesa 18, Fort +5, Ref +11, Von +0, não pode ser flanqueado
+159| Pontos de Vida 30
+159| Deslocamento 9m (6q), natação 9m (6q)
+159| Corpo a Corpo Ataque desarmado x2 +9 (1d6+4). Agarrar Aprimorado (Livre) Ataque desarmado (teste +9). Carapaça Kappa O kappa brigão recebe cobertura leve
+159| quando está caído ou submerso. Cura das Águas (Padrão) Uma vez por cena, o kappa pode
+159| lançar Curar Ferimentos para curar 2d8+2 PV de uma criatura. Ele não pode usar esta habilidade se a água de sua cabeça estiver derramada. Tigela D’água Quando falha por 5 ou mais em um teste para evitar ser agarrado, derrubado ou empurrado, o kappa derrama a água de sua cabeça. Ele fica enjoado até encher a tigela novamente (o que exige uma fonte de água e uma ação padrão).
+159| For 1, Des 3, Con 2, Int 0, Sab 0, Car –1 Tesouro Nenhum.
+159| Kappa Yokozuna
+159| Espírito (kappa) Médio
+159| Iniciativa +6, Percepção +2 Defesa 23, Fort +9, Ref +15, Von +3, não pode
+159| ser flanqueado Pontos de Vida 105 Deslocamento 9m (6q), natação 9m (6q)
+159| Corpo a Corpo Ataque desarmado x2 +14 (1d6+7).
+159| Agarrar Aprimorado (Livre) Ataque desarmado (teste +16). Quando agarra uma criatura, o kappa yokozuna a derruba automaticamente.
+159| Carapaça Kappa O kappa recebe cobertura leve quando está caído ou submerso.
+159| Cura das Águas (Padrão) Uma vez por cena, o kappa pode lançar Curar Ferimentos para curar 4d8+4 PV de uma criatura. Ele não pode usar esta habilidade se a água de sua cabeça estiver derramada.
+159| Golpe Impactante (Livre) Uma criatura atingida por um ataque desarmado do kappa é empurrada 1,5m para cada 5 pontos de dano que sofrer (Fort CD 17 evita).
+159| Tigela D’água Quando falha por 5 ou mais em um teste para evitar ser agarrado, derrubado ou empurrado, o kappa derrama a água de sua cabeça. Ele fica enjoado até encher a tigela novamente (o que exige uma fonte de água e uma ação padrão).
+159| For 2, Des 3, Con 3, Int 0, Sab 1, Car –1
+159| Tesouro Nenhum.
+159| ND 3
+159| Mashin
+159| “Quanta honra, ser danificado em combate contra inimigos do Império!”
+159| — Makoto Tsume, mashin samurai
+159| À primeira vista, lembra um ser humano esbelto em armadura metálica, ou uma estátua de manufatura sofisticada. A cabeça parece um elmo fechado, sem rosto, com gemas luzindo como olhos. Placas metálicas em formas elegantes deslizam sobre o corpo com precisão impecável, deixando entrever uma musculatura interna de fibras mágicas sedosas, milimetricamente trançadas. Gravuras e ideogramas grafados no metal brilham e lampejam com a energia elemental interior.
+159| Golens vivos não são raros em Arton. O Império de Jade, no entanto, sempre contou com os mais
+159| extraordinários e talentosos artífices, capazes de produzir engenhos mecânicos inimagináveis no Reinado. E, embora grande parte dessa arte tenha se perdido com a destruição de Tamu-ra, ainda existem construtos remanescentes daqueles tempos, bem como novas gerações de inventores buscando recriar as antigas técnicas.
+159| Mashin são golens de origem tamuraniana, tão belos que são considerados obras de arte, tão
+159| sofisticados que igualam os humanos em qualquer tarefa. Todos têm inteligência, von-
+159| tade própria e são reconhecidos como cidadãos no Império de Jade. Servem a clãs da nobreza, ajudam na reconstrução de Tamu-ra ou se aventuram em Arton por razões pessoais.
+159| Mashin foram criados para viver em sociedade. São educados, respeitosos e corteses, mesmo com inimigos. Quase todos são honrados — não por serem feitos assim, mas por influência da cultura tamuraniana. Demonstram senso de dever, dignidade e nobreza. Mas, conforme sua criação e experiências, a mente elemental pode adotar qualquer moral ou ética, não sendo incomum que alguns se tornem trapaceiros, cruéis ou até loucos.
+159| Mashin
+160| Mashin: Habilidades de Raça
+160| Mashins são golens especiais criados com técnicas tamuranianas. Eles são um tipo de chassi para personagens golens (veja a página 134).
+160| Mashin (chassi). +1 em dois atributos a sua escolha. Você se torna treinado em duas perícias a sua escolha e pode substituir uma dessas perícias por uma maravilha mecânica. Entretanto, você é sempre Médio.
+160| Maravilha Mecânica. Se escolher uma maravilha mecânica, você recebe um dos poderes a seguir. Uma vez por patamar, você pode escolher uma maravilha mecânica no lugar de um poder de classe.
+160| • Adaptação Elemental. Quando sofre dano de ácido, eletricidade, fogo, frio, luz ou trevas, você pode gastar 2 PM para receber redução 10 contra esse tipo de dano até o fim da cena.
+160| • Arma Acoplada. Você possui uma arma acoplada ao seu corpo. Ela fica recolhida em um compartimento e não pode ser desarmada, e você conta como se tivesse Saque Rápido para usá-la. Um personagem treinado em Ofício (artesão) pode substituir essa arma com uma hora de trabalho e o gasto de T$ 100.
+160| • Arma Elemental. Você pode gastar uma ação de movimento e 2 PM para fazer uma arma que esteja empunhando causar +1d6 pontos de dano do tipo de sua fonte elemental até o fim da cena. Pré-requisito: Fonte de Energia (elemental).
+160| • Auxílio de Mira. Quando faz um ataque à distância, você pode pagar 1 PM para aumentar em +2 a margem de ameaça desse ataque.
+160| • Caminho da Perfeição. Escolha uma de suas perícias treinadas. Você recebe +2 nessa perícia.
+160| • Canalizar Reparos. Como uma ação completa, você pode gastar pontos de mana para recuperar pontos de vida, à taxa de 5 PV por PM.
+160| • Canhão Energético. Se sua arma acoplada for uma arma de fogo, você pode gastar uma ação de movimento e 1 PM para energizá-la. Até o fim da cena, seu próximo ataque com ela causa +1 dado de dano do mesmo tipo. Múltiplos usos deste poder são cumulativos (limitado por sua Constituição). Pré-requisito: Arma Acoplada.
+160| (Continua…)
+160| Mashin Monge
+160| Construto (golem) Médio
+160| ND 3
+160| Iniciativa +7, Percepção +3, visão no escuro Defesa 22, Fort +4, Ref +15, Von +10, evasão, imunidade a frio Pontos de Vida 135 Deslocamento 12m (8q)
+160| Corpo a Corpo Ataque desarmado x3 +15 (1d6+4). À Distância Adaga +13 (1d4+4, 19). Arma Elemental (Movimento) Até o fim da rodada, o
+160| mashin monge causa +1d6 pontos de dano de frio com seus ataques. Ataque de Chi Os ataques desarmados do monge ignoram 5 pontos de redução de dano.
+160| For 3, Des 4, Con 3, Int 0, Sab 3, Car 0 Perícias Acrobacia +7, Atletismo +6, Cura +6, Religião +6. Equipamento Adaga x3. Tesouro Nenhum.
+160| Mashin Samurai
+160| Construto (golem) Médio
+160| ND 5
+160| Iniciativa +12, Percepção +3, visão no escuro Defesa 25, Fort +17, Ref +7, Von +13, imunidade a fogo Pontos de Vida 221 Deslocamento 6m (4q)
+160| Corpo a Corpo Katana x2 +18 (1d10+10, 19, mais 1d6 fogo) Arma Acoplada A katana do mashin samurai é acoplada ao
+160| seu braço. Ela não pode ser desarmada e ele pode sacá-la como uma ação livre. Kiai Divino Quando faz um ataque, o mashin causa dano máximo, sem a necessidade de rolar dados. Recarga (padrão). Lâmina da Alma em Chamas (Reação) Uma vez por rodada, quando faz um ataque com sua katana, o mashin pode disparar uma esfera flamejante contra uma criatura em alcance médio. O alvo sofre 6d6 pontos de dano de fogo (Ref CD 20 reduz à metade).
+160| For 4, Des 2, Con 3, Int 1, Sab 1, Car 0 Perícias Atletismo +8, Nobreza +5, Religião +5. Equipamento Katana certeira, meia armadura. Tesouro Metade.
+160| Nezumi
+160| “Homens-ratos? Saqueando nas estradas? Mas era o que me faltava!”
+160| — George Ruud, prefeito de Nova Malpetrim
+160| Os recém-chegados podem ser facilmente descritos como pessoas-ratos. Seres de pelagem cinzenta com grandes orelhas, focinhos alongados, olhos vermelhos e garras ameaçadoras. Quase todos têm cicatrizes e pedaços das orelhas e caudas faltando. Embora pequenos, parecem perigosos, prontos a explodir em fúria e arrancar os olhos de seus inimigos.
+160| No passado, o perigoso povo-rato estava entre as maiores ameaças ao Império de Jade. Ambos, humanos e nezumi, acreditavam ser os legítimos donos da ilha.
+161| Viviam em guerra contra os “invasores”, tentavam expulsá-los de todas as formas. Hoje, após sobreviverem aos horrores da Tormenta, os antigos inimigos buscam colocar de lado as diferenças para reconstruir Tamu-ra.
+161| Nezumi tratam outros povos como inimigos, mas sem necessariamente odiá-los. Sob seu estranho ponto de vista, considerar alguém “inimigo” é mostrar respeito, reconhecer sua força. Para os nezumi, inimigos são valiosos, dão significado ao mundo. Uma vida sem adversários é uma vida vazia, é apenas esperar pela temível morte por velhice ou doença. Na cultura nezumi, se você não tem um inimigo, também não tem valor.
+161| Bandos nezumi que desprezam a honra e a paz têm sido vistos abandonando Tamu-ra para se estabelecer no Reinado, tornando-se assaltantes ou mercenários.
+161| Nezumi Capanga
+161| Humanoide (nezumi) Pequeno
+161| ND 1
+161| Iniciativa +4, Percepção +4, faro, visão na penumbra Defesa 15, Fort +10, Ref +5, Von +1, resistência a medo de
+161| criaturas maiores +5 Pontos de Vida 9 Deslocamento 9m (6q)
+161| Corpo a Corpo Dois neko-te +11 (1d4+3, 19) e mordida +11 (1d6+3, 19).
+161| À Distância Azagaia +9 (1d6). Roedor Quando o nezumi capanga faz um acerto crítico com
+161| sua mordida, deixa a armadura da vítima avariada ou, se ela estiver sem armadura, aumenta em +1 o multiplicador desse crítico.
+161| For 0, Des 2, Con 2, Int –1, Sab 0, Car –1
+161| Perícias Atletismo +4 (+6 para escalar), Intimidação +3.
+161| Equipamento Azagaia, neko-te x2. Tesouro Metade.
+161| Nezumi
+161| Mashin: Habilidades de Raça
+161| (Continuação)
+161| • Dínamo de Mana. Escolha uma de suas habilidades com um custo em PM. Você pode gastar uma ação de movimento para canalizar seu mana. Quando faz isso, até o fim do seu turno, o custo do próximo uso da habilidade escolhida é reduzido em –1 PM. Um personagem treinado em Ofício (artesão) pode substituir essa habilidade com uma hora de trabalho e o gasto de T$ 100.
+161| • Pernas Aprimoradas. Você pode gastar 2 PM para receber +6m em seu deslocamento e +5 em Atletismo até o fim da cena.
+161| • Reservatório Alquímico. Você possui um reservatório em seu corpo que pode armazenar até duas doses de preparados alquímicos. Uma vez por rodada, você pode usar um desses preparados ou pode consumi-lo para sua fonte de energia. Carregar seu reservatório exige uma ação completa e o gasto dos itens com os quais você quiser carregá-lo. Pré-requisito: Fonte de Energia (alquímica).
+161| Nezumi Ninja
+161| Humanoide (nezumi) Pequeno
+161| ND 3
+161| Iniciativa +7, Percepção +3, faro, visão na penumbra Defesa 19, Fort +9, Ref +15, Von +3, evasão, resistência a medo
+161| de criaturas maiores +5 Pontos de Vida 74
+161| Deslocamento 9m (6q), escalada 9m (6q)
+161| Corpo a Corpo Duas espadas curtas +12 (1d6+4, 19) e mordida +12 (1d6+4, 19).
+161| À Distância Duas shuriken +12 (1d4+4, 19). Ataque Furtivo +2d6.
+161| Bomba de Fumaça (Padrão) O nezumi ninja prepara e arremessa uma bomba de fumaça em um ponto em alcance curto. A bomba libera uma fumaça espessa em um raio de 6m a partir do impacto; a fumaça obscurece toda visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m
+161| e dura até o fim da cena. Roedor Quando o nezumi faz um acerto crítico com sua
+161| mordida, deixa a armadura da vítima avariada ou, se ela estiver sem armadura, aumenta em +1 o multiplicador desse crítico.
+161| For 0, Des 4, Con 2, Int 1, Sab 0, Car –1
+161| Perícias Acrobacia +7, Furtividade +12, Intimidação +4. Equipamento Bomba de fumaça x3, espada curta x2,
+161| shuriken x6. Tesouro Metade.
+162| Nezumi: Habilidades de Raça
+162| Constituição +2, Destreza +1, Inteligência –1.
+162| Empunhadura Poderosa. Ao usar uma arma feita para uma categoria de tamanho maior que a sua (por exemplo, uma arma aumentada para uma criatura Pequena ou Média), a penalidade que você sofre nos testes de ataque diminui para –2. Caso receba esta habilidade novamente, a penalidade diminui para 0.
+162| Pequeno, Mas Não Metade. Seu tamanho é Pequeno, mas seu deslocamento se mantém 9m e você recebe resistência a medo +5 contra criaturas maiores que você e +2 em Intimidação.
+162| Roedor. Você possui uma arma natural de mordida (dano 1d6, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Além disso, quando faz um acerto crítico com sua mordida, você deixa a armadura da vítima avariada ou, se ela estiver sem armadura, aumenta em +1 o multiplicador desse crítico.
+162| Sentidos Murídeos. Você recebe faro e visão na penumbra.
+162| Longevidade. Normal.
+162| Devotos. Arsenal, Megalokk, Tenebra.
+162| Nezumi Brutamontes
+162| Humanoide (nezumi) Pequeno
+162| ND 4
+162| Iniciativa +5, Percepção +4, faro, visão na penumbra Defesa 23, Fort +16, Ref +10, Von +4, resistência a medo
+162| de criaturas maiores +5 Pontos de Vida 140 Deslocamento 9m (6q)
+162| Corpo a Corpo Marreta +16 (3d8+6) e mordida +16 (1d6+3, 19). Estocada Invertida (Reação) Uma vez por rodada, se acertar
+162| um ataque com sua marreta, o nezumi brutamontes pode fazer um ataque em outra criatura usando a ponta do cabo da arma (ataque +16, dano 2d8+6, impacto). Roedor Quando o nezumi brutamontes faz um acerto crítico com sua mordida, deixa a armadura da vítima avariada ou, se ela estiver sem armadura, aumenta em +1 o multiplicador desse crítico.
+162| For 3, Des 1, Con 3, Int –1, Sab 0, Car –1 Perícias Atletismo +7, Intimidação +5. Equipamento Gibão de peles, marreta aumentada. Tesouro
+162| Metade.
+162| Oni
+162| “Demônio sórdido! Nem seus insultos, nem sua violência podem salvá-lo hoje!”
+162| — Hajirou Nagashi, samurai executor
+162| Os humanoides imensos e abrutalhados são muito parecidos com ogros, mas há diferenças óbvias — sendo a mais marcante sua pele azulada ou avermelhada. Também têm cabelos negros, lisos e compridos, e um par de chifres longos. Vestem armaduras de placas sobrepostas e empunham machados de batalha.
+162| Oni são demônios que assolam Tamu-ra, mas também podem surgir em Arton. Originários de outros mundos, chegam aqui com objetivos variados — mas sempre envolvendo atos malignos. Também existem oni nascidos das maldades cometidas em Arton: quanto pior o crime, mais poderoso o demônio. E, enquanto houver mal no mundo, oni sempre vão ressurgir.
+162| Estes seres maléficos são opostos à honra, praticamente incapazes de realizar um ato digno. Qualquer coisa que digam é insulto, provocação ou mentira. Lutam sujo, fazendo emboscadas, causando distrações, atacando pelas costas.
+162| Oni podem ser invocados praticando atos extremamente malignos ou rituais específicos, mas apenas magias avançadas podem mantê-los sob controle. No passado, em seu desespero, conjuradores tamuranianos chegaram a invocar bandos de oni para lutar contra a Tormenta. Aqueles que não foram destruídos apenas abraçaram a corrupção, juntando-se às forças invasoras.
+162| Oni
+162| Espírito Médio
+162| ND 5
+162| Iniciativa +5, Percepção +3, faro, visão na penumbra Defesa 24, Fort +17, Ref +11, Von +5, imunidade a doenças,
+162| fogo e veneno, redução de dano 5 Pontos de Vida 200 Deslocamento 9m (6q)
+162| Corpo a Corpo Machado de guerra +17 (1d12+16, x3) e chifres +17 (1d6+10 mais doença).
+162| Ataque Pesado (Livre) Quando acerta um ataque de machado de guerra, o oni faz a manobra derrubar ou empurrar contra o alvo (teste +19).
+162| Avesso à Honra Os ataques do oni causam +1d10 pontos de dano de trevas contra devotos de Lin-Wu e personagens que sigam algum código de conduta (como Código de Honra ou Código do Herói).
+162| Doença Uma criatura atingida pelos chifres do oni é exposta à doença calafrio diabólico (veja Tormenta20, p. 318).
+162| For 5, Des 1, Con 3, Int 0, Sab –1, Car –2 Perícias Atletismo +9, Intimidação +7. Equipamento Machado de guerra. Tesouro Padrão.
+163| Aka Oni
+163| Espírito (lefeu) Médio
+163| Iniciativa +9, Percepção +14, faro, visão na penumbra Defesa 35, Fort +21, Ref +16, Von +9, redução de dano 10 Pontos de Vida 360 Deslocamento 9m (6q)
+163| ND 9
+163| Corpo a Corpo Tetsubo +28 (1d12+18, x3 mais 1d6 matéria vermelha), duas pinças +28 (1d4+13) e chifres +28 (1d6+13 mais doença).
+163| Ataque Pesado (Livre) Quando acerta um ataque de tetsubo, o aka oni faz a manobra derrubar ou empurrar contra o alvo (teste +30).
+163| Avesso à Honra Os ataques do oni causam +1d10 pontos de dano de trevas contra devotos de Lin-Wu e personagens que sigam algum código de conduta (como Código de Honra ou Código do Herói).
+163| Doença Uma criatura atingida pelos chifres do oni é exposta à doença
+163| infecção escarlate . Insanidade da Tormenta
+163| 2d6 PM (Von CD 28 evita).
+163| For 7, Des 1, Con 3, Int –1, Sab 1, Car –4 Perícias Atletismo +15, Intimidação +11. Equipamento Gibão de peles, tetsubo aumentado
+163| de matéria vermelha . Tesouro Nenhum.
+163| Tengu
+163| “Como essas coisas-corvos estridentes conseguem lutar tão BEM?”
+163| — Sigmund Egill, humano guerreiro
+163| O vulto humanoide é escuro como a noite, todo coberto
+163| de penas profundamente negras. Tem cabeça de corvo e grandes
+163| asas às costas. Usa armadura tamuraniana tradicional e empunha
+163| Oni
+163| uma bela espada katana. A postura é ereta e confiante, até mesmo digna, em
+163| oposição ao aspecto animalesco.
+163| Este povo alado de homens-corvos é formado por guerreiros habilidosos, orgulhosos de suas técnicas. Eram honrados no passado, mas os horrores da Tormenta talvez tenham sido demasiados para eles. Hoje atuam como bandoleiros, atacando viajantes e vilarejos. No entanto, por preferirem usar as melhores armas e armaduras, seus alvos favoritos são guerreiros e cavaleiros bem equipados, que os tengu enfrentam sem nenhum temor — alguns deles até mesmo buscando novos desafios longe de Tamu-ra. É o chamado Caminho do Céu, parte da cultura tengu: viajar pelos céus de forma nômade em busca de novidades e vivências.
+163| Quase todos os tengu empunham boas espadas, mas alguns lutam desarmados. Derrotar um tengu não é façanha simples; muitos guerreiros sonham em vencer tal duelo, acreditando ser o melhor teste para suas habilidades (e também um meio de conseguir boas armas).
+163| Alguns bandos tengu são liderados por um daitengu, mais poderoso e capaz de conjurar magias.
+164| Tengu
+164| Tengu Bandoleiro
+164| Espírito (tengu) Médio
+164| Iniciativa +9, Percepção +7, visão no escuro Defesa 25, Fort +12, Ref +19, Von +5 Pontos de Vida 51 Deslocamento 9m (6q), voo 12m (8q)
+164| ND 6
+164| Corpo a Corpo Katana x2 +25 (2d10+21, 19). Asas Desorientadoras Se não estiver usando suas asas
+164| para voar, o tengu bandoleiro pode fintar como ação de movimento. Ataque Reflexo (Reação) Uma vez por rodada, o tengu pode fazer um ataque corpo a corpo contra um alvo em seu alcance natural que esteja desprevenido ou que se mova voluntariamente para fora desse alcance.
+164| Tengu: Habilidades de Raça
+164| Destreza +2, Inteligência +1.
+164| Asas Desorientadoras. Quando estão livres, suas asas podem ser usadas para distrair seus oponentes. Se não estiver usando-as para voar, você recebe os benefícios de Finta Aprimorada. Se tiver esse poder, em vez disso o bônus em Enganação para fintar aumenta para +5.
+164| Caminhante do Céu. Você pode pairar a 1,5m do chão com deslocamento 9m. Isso permite que você ignore terreno difícil e o torna imune a dano por queda (a menos que esteja inconsciente). Você pode gastar 1 PM por rodada para voar com deslocamento de 12m. Você precisa de espaço para abrir suas asas; quando paira ou voa, ocupa o espaço de uma criatura de uma categoria de tamanho maior que a sua.
+164| Espírito Corvino. Você é uma criatura do tipo espírito e recebe visão no escuro e +2 em Percepção.
+164| Longevidade. Normal.
+164| Devotos. Arsenal, Khalmyr, Lin-Wu, Tanna-Toh, Valkaria, Wynna.
+164| Imprevisível como o Vento Uma vez por rodada, quando não está voando e faz um ataque ou uma finta, o tengu pode rolar dois dados e usar o melhor resultado.
+164| For 2, Des 4, Con 1, Int 2, Sab 0, Car –1 Perícias Acrobacia +9, Enganação +6, Sobrevivência +5. Equipamento Katana. Tesouro Padrão.
+164| Daitengu
+164| Espírito (tengu) Médio
+164| ND 8
+164| Iniciativa +14, Percepção +11, visão no escuro Defesa 32, Fort +8, Ref +21, Von +15 Pontos de Vida 222 Deslocamento 9m (6q), voo 12m (8q)
+164| Pontos de Magia 64 Corpo a Corpo Duas katanas +26 (2d10+24, 19). Asas Desorientadoras Se não estiver usando suas
+164| asas para voar, o daitengu pode fintar como ação de movimento. Ataque Reflexo (Reação) Uma vez por rodada, o daitengu pode fazer um ataque corpo a corpo contra um alvo em seu alcance natural que esteja desprevenido ou que se mova voluntariamente para fora desse alcance.

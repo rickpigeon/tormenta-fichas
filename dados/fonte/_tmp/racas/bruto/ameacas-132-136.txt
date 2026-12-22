@@ -1,0 +1,88 @@
+132| Golem de Pedra
+132| Construto Grande
+132| ND 12
+132| Iniciativa +4, Percepção +10, visão no escuro Defesa 43, Fort +26, Ref +12, Von +20, imunidade a ator-
+132| doado, redução de dano 20 Pontos de Vida 575 Deslocamento 4,5m (3q)
+132| Corpo a Corpo Duas pancadas +36 (4d10+51). Imobilidade Um golem de pedra pode permanecer comple-
+132| tamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção (CD 40) para perceber que ele é uma criatura e não uma estátua. Imunidade a Magia O golem de pedra é imune a efeitos mágicos, com exceção da magia Despedaçar.
+132| For 9, Des –2, Con 6, Int —, Sab 0, Car –5
+132| Tesouro Nenhum.
+132| Instrumento Divino
+132| “Um golem dos deuses? Nesse caso, não vai nos causar nenhum mal. Certo?”
+132| — Solvarr, lefou bucaneiro
+132| O ser luminoso parece um guerreiro sagrado trajando uma couraça de cristal, sob a qual circula algo que parece luz líquida. Uma auréola cristalina flutua acima da cabeça. Empunha espada e escudo feitos do mesmo material, trazendo o símbolo do Deus da Justiça.
+132| Também conhecidos como “guerreiros da luz”, estes golens são criados para proteger locais sagrados de grande importância, como catedrais ou tumbas de santos — sobretudo devotos de Azgher, Khalmyr, Thyatis e outros deuses benignos.
+132| Estes construtos são poderosos; apesar da aparência vítrea, seu revestimento é forte como o aço. São equipados com espada e escudo fortificados com magia proveniente deles próprios; quando empunhados por outras criaturas, perdem seus poderes.
+132| Instrumentos divinos são soldados fiéis, forjados para seguir os preceitos de um paladino. Por excesso de zelo, podem entrar em conflito com aventureiros que perambulem em áreas sob sua proteção.
+132| Instrumentos divinos lutam com ímpeto e determinação. Costuma ser difícil notar quando um deles adquire consciência, pois tendem a continuar devotados à sua divindade original como paladinos. De fato, alguns especulam que todos estes golens são despertos desde sua criação.
+132| Instrumento Divino
+133| Construto Médio Instrumento Divino ND 7
+133| Iniciativa +8, Percepção +9, visão no escuro Defesa 33, Fort +21, Ref +8, Von +15, redução de trevas 10 Pontos de Vida 266 Deslocamento 6m (4q)
+133| Corpo a Corpo Espada longa +24 (2d8+26, 19, mais 4d8 luz mágica).
+133| Aura de Arrependimento (Movimento) O instrumento divino emite uma aura que afeta todas as criaturas em um raio de 9m. Até o próximo turno do instrumento, quando uma criatura ataca ele ou seus aliados, fica atordoada após o ataque (Von CD 24 evita). Uma criatura só pode ficar atordoada por esta habilidade uma vez por cena.
+133| Fulgor Divino Sempre que o instrumento divino usa a ação agredir, criaturas em alcance curto ficam ofuscadas por 1 rodada.
+133| Quebrar Superior (Livre) Quando o instrumento divino acerta um ataque, pode usar a manobra quebrar contra um objeto visível da vítima (teste +28). Ele ignora 10 pontos da RD de objetos.
+133| For 4, Des 1, Con 3, Int —, Sab 0, Car –5
+133| Perícias Diplomacia +10, Religião +12. Equipamento Escudo pesado de mitral, espada longa certeira,
+133| símbolo sagrado. Tesouro Metade.
+133| Soldado Mecânico
+133| “Essa coisa me lembra a máquina de fazer cerveja que eu costumava usar.”
+133| — Hop, humano arcanista
+133| A criatura é claramente uma máquina. Tem a aparência de um guerreiro humano em roupas de cores vivas, mas com engrenagens e pistões à mostra. Seus movimentos são lentos e, devido ao clangor do metal e chiar do vapor, bastante barulhentos.
+133| A cada dia, os engenhosos goblins de Arton inventam novos dispositivos — a maioria inútil, outros nem tanto. O soldado mecânico pertence ao segundo grupo. Talvez.
+133| Este autômato movido a vapor não chega a ser um golem verdadeiro, não contém nenhuma fagulha elemental. Pouco mais que uma engenhoca, não tem qualquer tipo de inteligência, mas consegue seguir ordens simples como “proteja essa casa contra todos que não forem da família”. Assim, estes autômatos têm sido usados como guardas leais e incorruptíveis — substituindo humanos e despertando ainda mais ressentimento contra os goblins. Em grandes metrópoles como Valkaria, é comum encontrar soldados mecânicos protegendo as propriedades de ricos burgueses.
+133| Casos de soldados mecânicos que adquirem inteligência são raros e misteriosos; tal coisa deveria ser impossível. Quando acontece, a única explicação seria que algum deus decidiu conceder uma bênção. Ou apenas se divertir.
+133| Soldado Mecânico
+133| Construto Médio
+133| ND 3
+133| Iniciativa +2, Percepção +5, visão no escuro Defesa 20, Fort +14, Ref +9, Von +4, imunidade a fogo Pontos de Vida 23 Deslocamento 6m (4q)
+133| Corpo a Corpo Lança x2 +16 (1d8+8). À Distância Besta pesada +11 (1d12+10, 19). Sopro (Padrão) O soldado sopra uma nuvem de vapor
+133| escaldante em um cone de 6m. Criaturas na área sofrem 4d6 pontos de dano de fogo (Ref CD 17 reduz à metade). Recarga (movimento). Movido a Vapor Se o soldado fosse sofrer dano de fogo, em vez disso seu deslocamento aumenta em 3m por 1 rodada. Se ele sofrer dano de frio, fica lento por 1 rodada.
+133| For 4, Des –1, Con 3, Int —, Sab 0, Car –5
+133| Equipamento Besta pesada, lança, virotes x20. Tesouro Pilha de sucata (vale T$ 100 para fabricar engenhocas).
+133| Soldado Mecânico
+134| desGpoelernts os “Compor uma sinfonia? Produzir uma obra de arte? Não, não sou capaz. Você é?”
+134| — Sonniah, golem lutadora
+134| Entre as raças disponíveis para personagens jogadores em Tormenta20, é apresentado o golem em sua versão mais comum — o golem de ferro elemental médio. As habilidades a seguir expandem essas regras e permitem criar outros tipos de golens despertos.
+134| Força +1, Carisma –1 (cumulativo com Chassi e Tamanho).
+134| Chassi. Você leva um dia para vestir ou remover uma armadura (pois precisa acoplar as peças dela a seu chassi). Entretanto, por ser acoplada, sua armadura não conta no limite de itens que você pode usar (mas você só pode usar uma armadura). Além disso, escolha um material para seu chassi entre os abaixo.
+134| • Barro. Constituição +2. Seu deslocamento não é afetado por terreno difícil e você passa automaticamente em testes de Acrobacia para passar por espaços apertados. Se permanecer mais de um dia sem contato com água, você não recupera PM com descanso até voltar para a água.
+134| • Bronze. +1 em dois atributos. Seu deslocamento não é reduzido por armaduras pesadas ou excesso de carga. Sua armadura não é acoplada ao seu corpo; você pode removê-la e colocá-la no tempo normal, mas ela conta em seu limite de itens vestidos.
+134| Golem de Espelhos e Habilidades de Classe
+134| O chassi de espelhos permite que um golem copie habilidades de classe de outras criaturas. Habilidades de classe são explicadas em detalhes em Tormenta20, Capítulo 1. Lembre-se de que cada magia fornecida por uma classe é uma habilidade individual.
+134| É possível também copiar habilidades de ameaças. Qualquer magia fornecida pela habilidade Magias, bem como qualquer habilidade com o mesmo nome de uma habilidade de classe, é considerada uma habilidade de classe.
+134| • Carne. Constituição +2, Força +1, Carisma –1. Seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Você recebe imunidade a metamorfose e trevas, mas não pode escolher elemental (água ou fogo) ou vapor como sua fonte de energia, e dano mágico de fogo e frio o deixa lento por 1d4 rodadas.
+134| • Espelhos. Carisma +2, Sabedoria +1, Constituição –1. Quando uma criatura em alcance curto usa uma habilidade de classe que você possa ver, você pode gastar 1 PM para copiar essa habilidade. Até o fim do seu próximo turno, você pode usá-la como uma habilidade de raça (se ela usar um atributo para algo, use seu Carisma). Se copiar outra habilidade, você perde a anterior.
+134| • Ferro. Força +1 e Constituição +1. Seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Você recebe +2 na Defesa, mas possui penalidade de armadura –2.
+134| • Gelo Eterno. Constituição +2. Seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Você recebe imunidade a frio e redução de fogo 10, mas não pode escolher elemental (fogo) ou vapor como sua fonte de energia (veja Golem de Nor na página 348).
+134| • Pedra. Constituição +2. Você não pode correr e seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Você recebe redução de corte, fogo e perfuração 5.
+134| • Sucata. Força +1 e Constituição +1. Seu deslocamento é 6m, mas não é reduzido por uso de armadura ou excesso de carga. Quando recebe cuidados prolongados com a perícia Ofício (artesão), sua recuperação de PV aumenta em +2 por nível nesse dia (em vez de +1).
+134| Criatura Artificial. Você é uma criatura do tipo construto. Recebe visão no escuro e imunidade a cansaço, efeitos metabólicos e veneno. Além disso, não precisa respirar, alimentar-se ou dormir, mas não se beneficia de cura mundana e de itens da categoria alimentação. Você precisa ficar inerte por 8 horas por
+135| dia para recarregar sua fonte de energia. Se fizer isso, recupera PV e PM por descanso em condições normais (golens não são afetados por condições boas ou ruins de descanso). Por fim, a perícia Cura não funciona em você, mas Ofício (artesão) pode ser usada no lugar dela.
+135| Fonte de energia. Escolha sua fonte de energia da lista abaixo.
+135| • Alquímica. Uma mistura alquímica gera a energia necessária à sua vida. Você pode gastar uma ação padrão para ingerir um item alquímico qualquer; se fizer isso, recupera 1 PM.
+135| • Elemental. Você possui um espírito elemental preso em seu corpo. Escolha entre água (frio), ar (eletricidade), fogo (fogo) e terra (ácido). Você é imune a dano desse tipo. Se fosse sofrer dano mágico deste tipo, em vez disso cura PV em quantidade igual à metade do dano.
+135| • Sagrada. Você foi animado por um texto ou símbolo sagrado depositado em seu corpo. Você pode lançar uma magia divina de 1º círculo a sua escolha (atributo-chave Sabedoria). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. Alguém treinado em Religião pode trocar essa magia com um ritual que demora um dia e exige o gasto de um pergaminho mágico com outra magia de 1° círculo.
+135| • Vapor. Seu corpo é movido por vapor e engrenagens. Você é imune a dano de fogo; se fosse sofrer dano desse tipo, em vez disso seu deslocamento aumenta em 4,5m por 1 rodada. Entretanto, dano de frio deixa-o lento por 1 rodada. Você pode gastar uma ação padrão e PM para soprar um jato de vapor escaldante em um cone de 4,5m. Criaturas na área sofrem 1d6 pontos de dano de fogo por PM gasto e ficam em chamas (Ref CD Con reduz à metade e evita a condição).
+135| Propósito de Criação. Você foi construído “pronto” para um propósito específico e não teve uma infância. Você não tem direito a escolher uma origem, mas recebe um poder geral a sua escolha.
+135| Tamanho. Escolha seu tamanho da lista abaixo.
+135| • Pequeno. Destreza +1.
+135| • Médio. Sem ajustes.
+135| • Grande. Destreza –1.
+135| Longevidade. Indefinida.
+135| Devotos. Qualquer.
+135| Carruagem de Comando, Elemental da Água, Elemental do Ar,
+135| Elemental do Fogo, Elemental da Terra, Engenho de Guerra Goblin*, Goblin Engenhoqueiro*, Golem de Nor, Kishin, Kishinauros, Mashin,
+135| Yidishan.
+136| Coletor de Arsenal
+136| O culto a Arsenal é ainda recente. Muitos de seus clérigos receberam o chamado diretamente em seus corações guerreiros — sequer conheceram ainda outros da mesma fé. Entre os outrora clérigos de Keenn, nem todos abraçaram de pronto o recém-chegado. Ainda assim, grande parte de suas igrejas-fortalezas aceitou a vitória do desafiante, submetendo-se ao sucessor.
+136| Para muitos, o novo Deus da Guerra não é diferente do antigo — o general foi substituído, mas o exército perdura, a batalha continua. Para outros, uma mudança extraordinária aconteceu. Keenn era selvagem, sanguinário, combatia puramente por combater, a guerra em si como objetivo final. Arsenal, pelo contrário, é um planejador metódico e estrategista ardiloso. Sua guerra tem um propósito: tornar Arton forte e bem armado. Para enfrentar o que virá, a qualquer preço.
+136| Sobre aquele — ou aquilo — que virá, nada se sabe. Apesar das homenagens e súplicas, o novo Deus da Guerra nada revelou a seus profetas. Mas existe uma suspeita: quando mortal, Arsenal foi o único sobrevivente de um mundo devastado em um conflito global. Devastado por algo. Por um inimigo.
+136| Os assim chamados coletores de Arsenal são clérigos com a autoimposta missão de localizar e confiscar armas poderosas que não tenham portadores dignos. Sendo que será considerado “indigno” qualquer um que não seja devoto de Arsenal, ou que seja incapaz de se defender.
+136| Na opinião de muitos, estes valentões não passam de uma gangue tentando imitar os antigos crimes de seu mestre, pilhando quaisquer itens mágicos que encontrem. Oprimem e atacam sob o falso pretexto
+136| Coletor de Arsenal
+136| “Campeões do novo Deus da Guerra? Bah! Saqueadores vulgares, se me perguntar!”
+136| — Thallus Rozendus, o Historiador
+136| O bando usa armaduras que de certa forma lembram a célebre couraça de Mestre Arsenal, com as características aletas no elmo fechado. Mesmo que os rostos estejam ocultos, quase se consegue notar sua cobiça quando percebem que vocês têm boas armas.
+136| Muitos devotos de Arsenal consideram as armas mágicas uma dádiva de seu deus para Arton. Logo, tais instrumentos sagrados devem estar em mãos merecedoras — ou seja, em posse dos seguidores do Deus da Guerra.
+136| Coletores de Arsenal

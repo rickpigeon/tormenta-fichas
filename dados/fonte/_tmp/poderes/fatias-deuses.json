@@ -1,0 +1,380 @@
+[
+ {
+  "nome": "Deuses",
+  "livro": "lb",
+  "pagina": 96,
+  "texto": "Em Arton, você pode trabalhar a serviço dos deuses, cumprindo seus desígnios. Um personagem que serve a uma divindade é chamado devoto e, em troca de seguir certas obrigações, recebe poderes. Ser devoto é uma escolha. Por exemplo, você pode ser um cavaleiro normal, sem obrigações, ou um cavaleiro devoto de Khalmyr, com obrigações e poderes.\n\nEscolhendo seu deus\n\nVocê pode se tornar devoto na construção de seu personagem ou sempre que subir de nível. Porém, só pode ter uma devoção e não pode mudá-la (exceto sob critério do mestre). Se você for clérigo, druida ou paladino, automaticamente será um devoto.\n\nPara ser devoto de um deus, sua raça ou sua classe devem estar listadas na seção “Devotos” do deus em questão. Humanos e clérigos são exceção — podem ser devotos de qualquer divindade.\n\nAo se tornar devoto, você recebe um poder concedido a sua escolha da lista do deus e passa a seguir as Obrigações & Restrições dele. Se violá-las, perde todos os seus PM e só pode recuperá-los a partir do próximo dia. Se violá-las de novo na mesma aventura, perde todos os seus PM e não pode recuperá-los até fazer uma penitência (veja a perícia Religião). Poderes concedidos são descritos no Capítulo 2.\n\nMulticlasse. No caso de classes com listas de devoções permitidas, a classe com menos opções determina a que deve ser seguida (isso permite que uma devoção anterior seja mudada). Se não houver devoções compatíveis, a multiclasse não pode ser feita.\n\nCaracterísticas dos deuses\n\nCrenças e Objetivos. Um resumo da doutrina da divindade, aquilo em que os devotos creem.\n\nSímbolo Sagrado. O símbolo do deus, normalmente usado como um medalhão ou na roupa.\n\nCanalizar Energia. O tipo de energia que a divindade canaliza. Devotos de alguns deuses podem escolher o tipo de energia (nesse caso, uma vez feita, a escolha não pode ser mudada).\n\nArma Preferida. A arma típica de devotos do deus, importante para certas habilidades e magias."
+ },
+ {
+  "nome": "Deuses do Panteão",
+  "livro": "lb",
+  "pagina": 96,
+  "texto": ""
+ },
+ {
+  "nome": "Aharadak",
+  "livro": "lb",
+  "pagina": 96,
+  "texto": "Outrora um dos terríveis Lordes da Tormenta, esta aberração monstruosa ambicionava o grande poder divino oferecido pelos devotos de Arton. Após anos liderando seu próprio culto profano, Aharadak matou Tauron, o Deus da Força, e ascendeu como o novo e macabro Deus da Tormenta. Agora ocupando uma posição importante no Panteão, os invasores lefeu avançam mais uma etapa em seus planos para corromper Arton. Apenas os devotos mais depravados ousam cultuar esta divindade de escatologia e sadismo.\n\nCrenças e Objetivos. Reverenciar a Tormenta, apregoar a inevitabilidade de sua chegada ao mundo. Praticar a devassidão e a perversão. Deturpar tudo que é correto, desfigurar tudo que é normal. Abraçar a agonia, crueldade e loucura.\n\nSímbolo Sagrado. Um olho macabro de pupila vertical e cercado de espinhos.\n\nCanalizar Energia. Negativa.\n\nArma Preferida. Corrente de espinhos.\n\nDevotos. Quaisquer. A Tormenta aceita tudo e todos.\n\nPoderes Concedidos. Afinidade com a Tormenta, Êxtase da Loucura, Percepção Temporal, Rejeição Divina.\n\nObrigações & Restrições. Quase todos os cultistas de Aharadak são maníacos insanos, compelidos a praticar os atos mais abomináveis. No entanto, talvez devido à natureza alienígena e incompreensível deste deus, alguns devotos conseguem se resguardar. Preservam sua humanidade, abstendo-se de cometer crimes ou profanações. Ainda assim, o devoto paga um preço. No início de qualquer cena de ação, role 1d6. Com um resultado ímpar, você fica fascinado na primeira rodada, perdido em devaneios sobre a futilidade da vida (mesmo que seja imune a esta condição).\n\nDivindade Aharadak\n\nAllihanna Arsenal Azgher Hyninn\n\nKallyadranoch Khalmyr Lena Lin-Wu Marah Megalokk Nimb Oceano Sszzaas Tanna-Toh\n\nTenebra Thwor Thyatis Valkaria Wynna\n\nEnergia Negativa\n\nPositiva Qualquer Positiva Qualquer\n\nNegativa Positiva Positiva Qualquer Positiva Negativa Qualquer Qualquer Negativa Qualquer\n\nNegativa Qualquer Positiva Positiva Qualquer\n\nTabela 1-20: Deuses\n\nPoderes Concedidos Afinidade com a Tormenta, Êxtase da Loucura, Percepção Temporal, Rejeição Divina Compreender os Ermos, Dedo Verde, Descanso Natural, Voz da Natureza Conjurar Arma, Coragem Total, Fé Guerreira, Sangue de Ferro Espada Solar, Fulgor Solar, Habitante do Deserto, Inimigo de Tenebra Apostar com o Trapaceiro, Farsa do Fingidor, Forma de Macaco, Golpista Divino Aura de Medo, Escamas Dracônicas, Presas Primordiais, Servos do Dragão Coragem Total, Dom da Verdade, Espada Justiceira, Reparar Injustiça Ataque Piedoso, Aura Restauradora, Cura Gentil, Curandeira Perfeita Coragem Total, Kiai Divino, Mente Vazia, Tradição de Lin-Wu Aura de Paz, Dom da Esperança, Palavras de Bondade, Talento Artístico Olhar Amedrontador, Presas Primordiais, Urro Divino, Voz dos Monstros Êxtase da Loucura, Poder Oculto, Sorte dos Loucos, Transmissão da Loucura Anfíbio, Arsenal das Profundezas, Mestre dos Mares, Sopro do Mar Astúcia da Serpente, Familiar Ofídico, Presas Venenosas, Sangue Ofídico Conhecimento Enciclopédico, Mente Analítica, Pesquisa Abençoada, Voz da Civilização Carícia Sombria, Manto da Penumbra, Visão nas Trevas, Zumbificar Almejar o Impossível, Fúria Divina, Olhar Amedrontador, Tropas Duyshidakk Ataque Piedoso, Dom da Imortalidade, Dom da Profecia, Dom da Ressurreição Almejar o Impossível, Armas da Ambição, Coragem Total, Liberdade Divina Bênção do Mana, Centelha Mágica, Escudo Mágico, Teurgista Místico"
+ },
+ {
+  "nome": "Allihanna",
+  "livro": "lb",
+  "pagina": 97,
+  "texto": "A Deusa da Natureza representa a bondade inerente ao mundo natural, a pureza das plantas e animais. Mesmo os animais predadores são considerados puros, inocentes — pois matam apenas para sobreviver, ao contrário dos monstros e seres civilizados. A divindade principal dos druidas, Allihanna também é cultuada por povos bárbaros. Estes veneram faces variadas desta deusa, que pode se manifestar como um majestoso animal (diferente para cada culto) ou uma criatura quimérica de muitas cabeças.\n\nCrenças e Objetivos. Reverenciar os seres da natureza. Proteger a vida selvagem. Promover harmonia entre a natureza e a civilização. Combater monstros, mortos-vivos e outras criaturas que perturbam o equilíbrio natural.\n\nSímbolo Sagrado. Para bárbaros e outros adoradores de animais, o símbolo corresponde ao respectivo animal. Para outros, uma pequena árvore.\n\nCanalizar Energia. Positiva.\n\nArma Preferida. Bordão.\n\nDevotos. Dahllan, elfos, sílfides, bárbaros, caçadores, druidas.\n\nPoderes Concedidos. Compreender os Ermos, Dedo Verde, Descanso Natural, Voz da Natureza.\n\nObrigações & Restrições. Devotos de Allihanna não podem usar armaduras e escudos feitos de metal. Assim, você só pode usar armadura acolchoada, de couro, gibão de peles e escudo leve, ou itens feitos de materiais especiais não metálicos.\n\nDevotos de Allihanna não podem descansar em nenhuma comunidade maior que uma aldeia (não perdem seus poderes, mas também não recuperam pontos de vida ou mana). Por isso, sempre preferem o relento a um quarto de estalagem."
+ },
+ {
+  "nome": "Arsenal",
+  "livro": "lb",
+  "pagina": 98,
+  "texto": "Outrora um infame clérigo guerreiro, o vilão conhecido apenas como Mestre Arsenal se tornou sumo-sacerdote do violento deus Keenn. No entanto, após uma longa campanha que envolveu a conquista da mais poderosa espada mágica de Arton, o clérigo derrotou seu próprio patrono em combate durante um torneio épico, ascendendo ao Panteão como o novo Deus da Guerra. Com o objetivo de tornar Arton mais forte, capaz de confrontar qualquer inimigo, Arsenal e seus devotos seguem deflagrando conflitos por todo o Reinado e além.\n\nCrenças e Objetivos. Promover a guerra e o conflito. Vencer a qualquer custo, pela força ou estratégia. Jamais oferecer ou aceitar rendição. Eliminar as próprias fraquezas. Conhecer o inimigo como a si mesmo. Sempre encontrar condições de vitória; quando não existirem, criá-las.\n\nSímbolo Sagrado. Um martelo de guerra e uma espada longa cruzados sobre um escudo.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Martelo de guerra.\n\nDevotos. Anões, minotauros, bárbaros, cavaleiros, guerreiros, lutadores.\n\nPoderes Concedidos. Conjurar Arma, Coragem Total, Fé Guerreira, Sangue de Ferro.\n\nObrigações & Restrições. Um devoto de Arsenal é proibido de ser derrotado em qualquer tipo de combate ou disputa (como um teste oposto para ver quem é mais forte). Caso seu grupo seja derrotado, isso também constitui uma violação das obrigações."
+ },
+ {
+  "nome": "Azgher",
+  "livro": "lb",
+  "pagina": 98,
+  "texto": "Venerado pelos povos do Deserto da Perdição, o Deus-Sol é também cultuado por viajantes, mercadores honestos e todos aqueles que combatem as trevas. É um deus generoso; sua jornada diária derrama calor e conforto sobre Arton. Azgher é como um pai severo: responsável, provedor, mas que também exige respeito de seus filhos. Como um olho sempre vigilante nos céus, nada acontece à luz do dia sem que Azgher perceba.\n\nCrenças e Objetivos. Praticar a gratidão pela proteção e generosidade do sol. Promover a honestidade, expor embustes e mentiras. Praticar a caridade e o altruísmo. Proteger os necessitados. Oferecer clemência, perdão e redenção. Combater o mal.\n\nSímbolo Sagrado. Um sol dourado.\n\nCanalizar Energia. Positiva.\n\nArma Preferida. Cimitarra.\n\nDevotos. Aggelus, qareen, arcanistas, bárbaros, caçadores, cavaleiros, guerreiros, nobres, paladinos.\n\nPoderes Concedidos. Espada Solar, Fulgor Solar, Habitante do Deserto, Inimigo de Tenebra.\n\nObrigações & Restrições. O devoto de Azgher deve manter o rosto sempre coberto (com uma máscara, capuz ou trapos). Sua face pode ser revelada apenas ao sumo-sacerdote ou em seu funeral. Devotos do Sol também devem doar para a igreja de Azgher 20% de qualquer tesouro obtido. Essa doação deve ser feita em ouro, seja na forma de moedas ou itens."
+ },
+ {
+  "nome": "Hyninn",
+  "livro": "lb",
+  "pagina": 98,
+  "texto": "Capaz de enganar até mesmo outros deuses, o ardiloso Deus da Trapaça é uma divindade favorita de foras da lei — seus clérigos atuam como conselheiros, ou até mesmo líderes, em guildas criminosas ou navios piratas. Também é louvado por regentes e mercadores não muito honestos, orando por vantagens ilícitas. No entanto, mesmo pessoas honradas eventualmente simpatizam com Hyninn por sua esperteza, despreocupação e ousadia.\n\nCrenças e Objetivos. Praticar a astúcia e a esperteza. Demonstrar que honestidade e sinceridade levam ao fracasso. Desafiar a lei e a ordem. Ser vitorioso sem seguir regras. Fazer aos outros antes que façam a você. Levar vantagem em tudo.\n\nSímbolo Sagrado. Uma adaga atravessando uma máscara, ou uma raposa.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Adaga.\n\nDevotos. Hynne, goblins, sílfides, bardos, bucaneiros, ladinos, inventores, nobres.\n\nPoderes Concedidos. Apostar com o Trapaceiro, Farsa do Fingidor, Forma de Macaco, Golpista Divino.\n\nObrigações & Restrições. Um devoto de Hyninn não recusa participação em um golpe, trapaça ou artimanha (o que muitas vezes inclui missões para roubar... hã, resgatar tesouros), exceto quando prejudica seus próprios aliados.\n\nO devoto também deve fazer um ato furtivo, ousado ou proibido por dia (ou por sessão de jogo, o que demorar mais), como oferenda a Hyninn. Roubar uma bolsa, enganar um miliciano, invadir o quarto de um nobre... Em termos de jogo, uma ação exigindo um teste de Enganação ou Ladinagem com CD mínima 15 + metade do seu nível."
+ },
+ {
+  "nome": "Kallyadranoch",
+  "livro": "lb",
+  "pagina": 99,
+  "texto": "Como punição imposta por Khalmyr pelo crime de criar a Tormenta, o Deus dos Dragões estava esquecido até poucos anos atrás, conhecido apenas como “o Terceiro”. Restaurado em tempos recentes durante um combate épico contra os invasores aberrantes, Kallyadranoch agora governa não apenas os dragões, mas todos que cultuam o poder elemental das grandes feras. Além disso, enquanto Wynna representa o lado bondoso e generoso da magia arcana, Kally é cultuado por arcanistas malignos.\n\nCrenças e Objetivos. Praticar a soberania. Demonstrar orgulho, superioridade, majestade. Praticar o acúmulo de riquezas. Proteger suas posses e sua dignidade. Ser implacável com seus inimigos. Reverenciar os dragões e suas crias.\n\nSímbolo Sagrado. Escamas de cinco cores diferentes.\n\nCanalizar Energia. Negativa.\n\nArma Preferida. Lança.\n\nDevotos. Elfos, medusas, sulfure, arcanistas, cavaleiros, guerreiros, lutadores, nobres.\n\nPoderes Concedidos. Aura de Medo, Escamas Dracônicas, Presas Primordiais, Servos do Dragão.\n\nObrigações & Restrições. Para subir de nível, além de acumular XP suficiente, o devoto de Kally deve realizar uma oferenda em tesouro. O valor é igual à 20% da diferença do dinheiro inicial do nível que vai alcançar para o nível atual (por exemplo, T$ 80 para subir para o 4° nível). Sabe-se, também, de devotos malignos que sacrificam vítimas a Kally (não permitido para personagens jogadores)."
+ },
+ {
+  "nome": "Khalmyr",
+  "livro": "lb",
+  "pagina": 99,
+  "texto": "Antigo líder do Panteão, o Deus da Justiça já foi considerado a divindade mais popular no Reinado. Isso mudaria com a vitória dos minotauros nas Guerras Táuricas, bem como a recente ascensão de Valkaria como nova líder dos deuses. Mesmo assim, Khalmyr ainda é louvado por aqueles que lutam pela ordem e justiça. As duas maiores ordens de cavaleiros em Arton foram criadas em sua honra: a Ordem da Luz e a Ordem de Khalmyr. Esta é também uma das divindades principais dos anões, junto de Tenebra — conforme a crença, ambos teriam gerado juntos a raça anã.\n\nCrenças e Objetivos. Praticar a caridade e o altruísmo. Defender a lei, a ordem e os necessitados. Combater a mentira, o crime e o mal. Oferecer clemência, perdão e redenção. Lutar o bom combate.\n\nSímbolo Sagrado. Espada sobreposta a uma balança.\n\nCanalizar Energia. Positiva.\n\nArma Preferida. Espada longa.\n\nDevotos. Aggelus, anões, cavaleiros, guerreiros, nobres, paladinos.\n\nPoderes Concedidos. Coragem Total, Dom da Verdade, Espada Justiceira, Reparar Injustiça.\n\nObrigações & Restrições. Devotos de Khalmyr não podem recusar pedidos de ajuda de pessoas inocentes. Também devem cumprir as ordens de superiores na hierarquia da igreja (devotos do Deus da Justiça de nível maior) e só podem usar itens mágicos permanentes criados por devotos do mesmo deus."
+ },
+ {
+  "nome": "Lena",
+  "livro": "lb",
+  "pagina": 99,
+  "texto": "Mesmo os deuses mais violentos e cruéis são respeitosos com a Deusa Criança, provedora da fertilidade, do sustento, da própria vida. Lena não é venerada apenas por aventureiros necessitados de curas mágicas, mas também por fazendeiros que imploram por colheitas fartas, criadores desejosos de saúde para seus animais e cada grávida prestes a dar à luz. Servida quase exclusivamente por mulheres, a Deusa da Vida oferece os mais poderosos milagres de cura presenciados em Arton.\n\nOs vinte deuses do Panteão de Arton\n\nCrenças e Objetivos. Reverenciar e proteger a vida em todas as suas formas. Reverenciar a fertilidade, a fecundidade, a maternidade e a infância. Praticar a caridade e o altruísmo. Oferecer clemência, perdão e redenção. Aliviar a dor e o sofrimento físico, mental ou espiritual.\n\nSímbolo Sagrado. Lua crescente prateada.\n\nCanalizar Energia. Positiva.\n\nArma Preferida. Não há. Servos desta deusa não podem lançar a magia Arma Espiritual e similares.\n\nDevotos. Dahllan, qareen, nobres, paladinos.\n\nPoderes Concedidos. Ataque Piedoso, Aura Restauradora, Cura Gentil, Curandeira Perfeita.\n\nObrigações & Restrições. Devotos de Lena não podem causar dano letal ou perda de PV a criaturas vivas (fornecer bônus em dano letal também é proibido). Podem causar dano não letal e prejudicar seus inimigos (em termos de jogo, impondo condições), desde que não causem dano letal ou perda de PV. Para um devoto de Lena, é preferível perder a própria vida a tirá-la de outros.\n\nApenas mulheres podem ser devotas de Lena. Uma clériga precisa dar à luz pelo menos uma vez antes de receber seus poderes divinos. A fecundação é um mistério bem guardado pelas sacerdotisas; conta-se que a própria deusa vem semear suas discípulas. Paladinos de Lena podem ser homens (são os únicos devotos masculinos permitidos) ou mulheres."
+ },
+ {
+  "nome": "Lin-Wu",
+  "livro": "lb",
+  "pagina": 100,
+  "texto": "Mesmo com a quase extinção de seu povo pela Tormenta, o honrado Deus Samurai nunca fraquejou, nunca perdeu sua dignidade. Hoje, o Império de Jade está livre da tempestade, seus habitantes retornam para a grande reconstrução. Lin-Wu e seu povo sempre serão gratos aos campeões gaijin, por sua amizade e suporte durante os anos de pesadelo. Talvez por esse motivo, conforme especulam seus servos shugenja, devotos de Lin-Wu atuando longe de Tamu-ra recebem poderes diferentes, mais convenientes para suas missões.\n\nCrenças e Objetivos. Promover a honra acima de tudo. Proteger Tamu-ra e o Reinado de Arton. Praticar honestidade, coragem, cortesia e compaixão. Demonstrar integridade e dignidade. Ser leal a seus companheiros. Buscar redenção após cometer desonra.\n\nSímbolo Sagrado. Placa de metal com a silhueta de um dragão-serpente celestial.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Katana.\n\nDevotos. Anões, cavaleiros, guerreiros, nobres, paladinos.\n\nPoderes Concedidos. Coragem Total, Kiai Divino, Mente Vazia, Tradição de Lin-Wu.\n\nObrigações & Restrições. Antigas proibições quanto a devotos estrangeiros ou do gênero feminino não mais se aplicam. No entanto, devotos de Lin-Wu ainda devem demonstrar comportamento honrado, jamais recorrendo a mentiras e subterfúgios. Em termos de jogo, são proibidos de tentar qualquer ação que exigiria um teste de Enganação, Furtividade ou Ladinagem."
+ },
+ {
+  "nome": "Marah",
+  "livro": "lb",
+  "pagina": 101,
+  "texto": "Neste mundo sempre em guerra, devotos da Deusa da Paz talvez sejam os mais corajosos e perseverantes, buscando inspiração em sua padroeira para proteger Arton sem usar de violência. Marah ensina a suportar qualquer provação, demonstrar que brutalidade nunca é a única resposta. Ainda assim, esta não é apenas uma divindade de placidez e indolência; devotos de Marah costumam ser plenos de bom humor e atitude positiva, sempre prontos para uma nova celebração ou romance...\n\nCrenças e Objetivos. Praticar o amor e a gratidão pela vida e pela bondade. Promover a paz, harmonia e felicidade. Aliviar a dor e o sofrimento,\n\ntrazer conforto aos aflitos. Praticar a caridade e o altruísmo. Oferecer clemência, perdão e redenção.\n\nSímbolo Sagrado. Um coração vermelho.\n\nCanalizar Energia. Positiva.\n\nArma Preferida. Não há. Devotos desta deusa não podem lançar a magia Arma Espiritual e similares.\n\nDevotos. Aggelus, elfos, hynne, qareen, bardos, nobres, paladinos.\n\nPoderes Concedidos. Aura de Paz, Dom da Esperança, Palavras de Bondade, Talento Artístico.\n\nObrigações & Restrições. Devotos de Marah não podem causar dano, perda de PV e condições a criaturas, exceto enfeitiçado, fascinado e pasmo (fornecer bônus em dano também é proibido). Em combate, só podem recorrer a ações como proteger ou curar — ou fugir, render-se ou aceitar a morte. Um devoto de Marah jamais vai causar violência, nem mesmo para se salvar."
+ },
+ {
+  "nome": "Megalokk",
+  "livro": "lb",
+  "pagina": 101,
+  "texto": "O Deus dos Monstros é uma divindade de selvageria e descontrole — quando bárbaros entram em fúria, diz-se que estão apenas canalizando seu rancor primordial. En-\n\nquanto servos de Allihanna promovem harmonia entre a natureza e os povos civilizados, devotos de seu irmão sanguinário buscam apenas o extermínio de seus inimigos. E, para um servo do Deus dos Monstros, quase tudo que se move é um inimigo...\n\nCrenças e Objetivos. Praticar a violência, a soberania do mais forte. Jamais reprimir os próprios instintos e desejos. Jamais ser domado, desafiar qualquer forma de controle. Jamais oferecer perdão ou rendição. Eliminar os fracos. Destruir seus inimigos.\n\nSímbolo Sagrado. A garra de um monstro.\n\nCanalizar Energia. Negativa.\n\nArma Preferida. Maça.\n\nDevotos. Goblins, medusas, minotauros, sulfure, trogs, bárbaros, caçadores, druidas, lutadores.\n\nPoderes Concedidos. Olhar Amedrontador, Presas Primordiais, Urro Divino, Voz dos Monstros.\n\nObrigações & Restrições. Devotos de Megalokk devem rejeitar os modos civilizados e se entregar à ferocidade, descontrole e impaciência. Você é proibido de usar perícias baseadas em Inteligência ou Carisma (exceto Adestramento e Intimidação) e não pode preparar uma ação, escolher 10 ou 20 em testes e sustentar efeitos (pois são ações que exigem foco e paciência)."
+ },
+ {
+  "nome": "Nimb",
+  "livro": "lb",
+  "pagina": 102,
+  "texto": "“Khalmyr tem o tabuleiro, mas quem move as peças é Nimb” — provérbio dos tempos em que o Deus da Justiça governava o Panteão, sua liderança sempre desafiada pelo insano Deus do Caos. Nada é certo sobre esta entidade do acaso, sorte e azar. Teria Nimb cuidadosamente tramado a queda de Khalmyr, enfim derrotando o eterno rival? Seria ele capaz de um plano tão louco e brilhante? Ou não?\n\nNimb é mais temido do que venerado pelos artonianos, cautelosos quanto as suas constantes mudanças de humor. Muitos desejam que ele lhes sorria, mas poucos escolhem ser seus devotos. Ainda assim, há quem abrace sua loucura libertadora.\n\nCrenças e Objetivos. Reverenciar o caos, a aleatoriedade, a sorte e o azar. Praticar a ousadia e a rebeldia, desafiar regras e leis. Rejeitar o bom senso. Tornar o mundo mais interessante. Ou divertido. Ou terrível. Ou não.\n\nSímbolo Sagrado. Um dado de seis faces.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Nenhuma e todas! Ao usar um efeito que dependa de arma preferida, qualquer arma (ou outro objeto!) pode aparecer, de acordo com o mestre.\n\nDevotos. Goblins, qareen, sílfides, arcanistas, bárbaros, bardos, bucaneiros, inventores, ladinos.\n\nPoderes Concedidos. Êxtase da Loucura, Poder Oculto, Sorte dos Loucos, Transmissão da Loucura.\n\nObrigações & Restrições. Por serem incapazes de seguir regras, estes devotos não têm “obrigações” verdadeiras (portanto, nunca perdem PM por descumprirem suas O&R). No entanto, sofrem certas restrições que não podem ignorar.\n\nDevotos de Nimb são loucos (ou agem como se fossem), não conseguindo convencer ninguém de coisa alguma. Você sofre –5 em testes de perícias baseadas em Carisma. Além disso, no início de cada cena de ação, role 1d6. Com um resultado 1, você fica confuso (mesmo que seja imune a esta condição)."
+ },
+ {
+  "nome": "Oceano",
+  "livro": "lb",
+  "pagina": 102,
+  "texto": "Nestes tempos de grande tumulto no plano divino, em meio a deuses caindo e ascendendo, o Deus dos Mares está entre os poucos ainda imutáveis. Sua época de fúria, quando arrasava civilizações inteiras, foi quase esquecida. Hoje o Oceano é sereno, pleno em si mesmo, alienado dos conflitos no Panteão — acha os outros deuses mesquinhos, disputando ninharias, frente à vastidão de seus domínios. Ainda assim, recebe preces de marinheiros, piratas e povos marinhos, orando por sua tranquilidade, rogando que suas tempestades sejam breves.\n\nCrenças e Objetivos. Reverenciar os mares, o oceano e os seres que ali habitam. Promover harmonia entre o oceano e o mundo seco. Proteger os seres marinhos, mas também os seres do mundo seco que se aventuram sobre as ondas. Demandar devido respeito ao mar e seu poder.\n\nSímbolo Sagrado. Uma concha.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Tridente.\n\nDevotos. Dahllan, hynne, minotauros, sereias/ tritões, bárbaros, bucaneiros, caçadores, druidas.\n\nPoderes Concedidos. Anfíbio, Arsenal das Profundezas, Mestre dos Mares, Sopro do Mar.\n\nObrigações & Restrições. As únicas armas permitidas para devotos do Oceano são a azagaia, a lança, o tridente e a rede. Podem usar apenas armaduras leves. O devoto também não pode se manter afastado do oceano por mais de um mês."
+ },
+ {
+  "nome": "Sszzaas",
+  "livro": "lb",
+  "pagina": 103,
+  "texto": "O sibilante Deus da Traição não é apenas o mais inteligente entre os deuses, mas também o mais perigoso. Tão perigoso que, certa vez, tentou reunir os Rubis da Virtude — vinte gemas de poder contendo a essência de todos os deuses. Chegou a ser expulso do Panteão por esse crime, mas sua astúcia não conhecia limites; Sszzaas conseguiu tramar um novo plano para ser aceito de volta. Hoje, mesmo após a quase extinção de seu culto, os sszzaazitas voltam a se espalhar sobre Arton, agindo em nome do Grande Corruptor. Mas será prudente devotar-se a um Deus da Traição? Apenas os mais ousados e astutos acreditam que sim.\n\nCrenças e Objetivos. Praticar a mentira e a trapaça. Buscar sempre a solução mais inteligente. Demonstrar que lealdade e confiança são fraquezas, devem ser eliminadas. Promover competição, rivalidade, desconfiança. Usar os recursos do inimigo para alcançar seus objetivos. Levar outros a se sacrificarem em seu lugar.\n\nSímbolo Sagrado. Uma naja vertendo veneno pelas presas.\n\nCanalizar Energia. Negativa.\n\nArma Preferida. Adaga.\n\nDevotos. Medusas, arcanistas, bardos, bucaneiros, inventores, ladinos, nobres.\n\nPoderes Concedidos. Astúcia da Serpente, Familiar Ofídico, Presas Venenosas, Sangue Ofídico.\n\nObrigações & Restrições. O devoto deve fazer um ato de traição, intriga ou corrupção por dia (ou por sessão de jogo, o que demorar mais) como oferenda a Sszzaas. Pouco importa se o alvo é aliado ou inimigo — uns poucos sszzaazitas usam seus métodos torpes para ajudar colegas aventureiros em suas missões, às vezes sem que eles próprios saibam.\n\nSugerir a alguém que foi traído pelo cônjuge, influenciar um guarda a aceitar suborno, instruir\n\num mercador a roubar nos preços, incriminar alguém por um crime que não cometeu, enganar um guerreiro para que mate um oponente rendido e inofensivo... Em termos de jogo, uma ação exigindo um teste de Enganação com CD mínima 15 + metade do seu nível."
+ },
+ {
+  "nome": "Tanna-Toh",
+  "livro": "lb",
+  "pagina": 103,
+  "texto": "Em uma sociedade medieval típica, apenas membros do clero ou da nobreza teriam acesso a boa educação — camponeses jamais saberiam ler e escrever. Não é assim no Reinado de Arton, graças ao empenho da igreja de Tanna-Toh. Devotos da Deusa do Conhecimento atuam como professores, catequistas e pesquisadores, tomando a missão sagrada de levar educação e cultura para todos. Tanna-Toh é amplamente venerada pelos povos civilizados, amada por aqueles que se devotam aos estudos ou artes. Ainda assim, esta deusa é inimiga de povos bárbaros que escolhem permanecer ignorantes e selvagens.\n\nCrenças e Objetivos. Reverenciar a mente racional, o conhecimento, a civilização, a verdade. Proteger o progresso, o avanço dos povos civilizados. Promover o ensino e a prática das artes e das ciências. Solucionar todos os mistérios, revelar todas as mentiras. Buscar novo conhecimento. Não tolerar a ignorância.\n\nSímbolo Sagrado. Pergaminho e pena.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Bordão.\n\nDevotos. Golens, kliren, arcanistas, bardos, inventores, nobres, paladinos.\n\nPoderes Concedidos. Conhecimento Enciclopédico, Mente Analítica, Pesquisa Abençoada, Voz da Civilização.\n\nObrigações & Restrições. Devotos de Tanna-Toh jamais podem recusar uma missão que envolva a busca por um novo conhecimento ou informação; investigar rumores sobre um livro perdido, procurar uma aldeia lendária, pesquisar os hábitos de uma criatura desconhecida...\n\nAlém disso, o devoto sempre deve dizer a verdade e nunca pode se recusar a responder uma pergunta direta, pouco importando as consequências. É proibido para ele esconder qualquer conhecimento."
+ },
+ {
+  "nome": "Tenebra",
+  "livro": "lb",
+  "pagina": 104,
+  "texto": "Assim como seu inimigo Azgher vigia e protege Arton durante o dia, Tenebra é atenta sob as estrelas; nada acontece na noite sem seu conhecimento. A sedutora e misteriosa Deusa das Trevas é mãe de tudo que anda e rasteja no escuro, dos nobres anões aos sinistros mortos-vivos e trogloditas. Ainda que muitas vezes temida, Tenebra sempre protegeu as criaturas noturnas e subterrâneas, bondosas ou malignas. No entanto, com a recente destruição de Ragnar, antigo Deus da Morte, cada vez mais cultos necromantes começam a oferecer sacrifícios à Mãe Noite.\n\nCrenças e Objetivos. Reverenciar a noite, a escuridão, a lua e as estrelas. Proteger segredos e mistérios, proteger tudo que é oculto e invisível. Reverenciar a não vida e os mortos-vivos, propagar a prática da necromancia. Rejeitar o sol e a luz.\n\nSímbolo Sagrado. Estrela negra de cinco pontas.\n\nCanalizar Energia. Negativa.\n\nArma Preferida. Adaga.\n\nDevotos. Anões, medusas, qareen, osteon, sulfure, trogs, arcanistas, bardos, ladinos.\n\nPoderes Concedidos. Carícia Sombria, Manto da Penumbra, Visão nas Trevas, Zumbificar.\n\nObrigações & Restrições. Tenebra proíbe que seus devotos sejam tocados por Azgher, o odiado rival. O devoto deve se cobrir inteiramente durante o dia, sem expor ao sol nenhum pedaço de pele."
+ },
+ {
+  "nome": "Thwor",
+  "livro": "lb",
+  "pagina": 104,
+  "texto": "A Flecha de Fogo foi disparada, rompendo o coração das trevas. A antiga profecia foi cumprida. No entanto, o que muitos pensavam significar o fim da Aliança Negra dos goblinoides resultou em algo totalmente diferente, totalmente novo. Ao enfrentar e derrotar o próprio Ragnar, antigo Deus da Morte, o imperador bugbear Thwor Khoshkothruk ascendeu ao Panteão como o Deus dos Goblinoides. Agora protegidos e governados por uma poderosa divindade, os povos duyshidakk erguem sua própria ci-\n\nvilização no continente de Lamnor, e o Reinado de Arton deverá lidar com o futuro que surgir disso.\n\nCrenças e Objetivos. Reverenciar a lealdade, a força e a coragem. Promover a união entre goblins, hobgoblins, bugbears, orcs, ogros e outros povos humanoides. Reverenciar o caos, a mutação, a vida sempre em movimento. Proteger a cultura e o modo de vida goblinoide. Destruir os elfos.\n\nSímbolo Sagrado. Um grande punho fechado.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Machado de guerra.\n\nDevotos. Qualquer duyshidakk (veja abaixo).\n\nPoderes Concedidos. Almejar o Impossível, Fúria Divina, Olhar Amedrontador, Tropas Duyshidakk.\n\nObrigações & Restrições. Não importando sua raça, o devoto de Thwor deve ser duyshidakk — ou seja, aceito como membro do povo goblinoide. Também deve se esforçar para que o “Mundo Como Deve Ser” tome o continente (veja a página 386). Deve sempre procurar fazer alianças com goblinoides e só lutar contra eles em último caso."
+ },
+ {
+  "nome": "Thyatis",
+  "livro": "lb",
+  "pagina": 104,
+  "texto": "O generoso Deus da Ressurreição e Profecia representa o perdão, a tolerância, as segundas chances. Seu dom maior é a prevenção ou correção dos erros — através de predições que evitam esses erros ou reversão das mortes que tenham causado. Para Thyatis, ninguém deve ser castigado por errar e todos merecem a chance de aprender com suas falhas, em vez de morrer por elas. Dizem que seus clérigos são contemplados com poderosos dons de profecia e ressurreição, e seus paladinos nunca morrem!\n\nCrenças e Objetivos. Proteger a vida e aqueles necessitados de novas chances. Renegar a morte e a mentira. Ajudar os perdidos a encontrar seus caminhos e alcançar seus destinos. Oferecer clemência, perdão e redenção.\n\nSímbolo Sagrado. Uma ave fênix.\n\nCanalizar Energia. Positiva.\n\nArma Preferida. Espada longa.\n\nDevotos. Aggelus, cavaleiros, guerreiros, inventores, lutadores, paladinos.\n\nPoderes Concedidos. Ataque Piedoso, Dom da Imortalidade, Dom da Profecia, Dom da Ressurreição.\n\nObrigações & Restrições. Devotos de Thyatis são proibidos de matar criaturas inteligentes (Int –3 ou maior). Podem atacar e causar dano, mas jamais levar à morte. Por esse motivo, devotos de Thyatis preferem armas e ataques que apenas incapacitam seus oponentes ou causam dano não letal."
+ },
+ {
+  "nome": "Valkaria",
+  "livro": "lb",
+  "pagina": 105,
+  "texto": "A Deusa da Ambição sempre foi a mais ousada entre os seus. Ajudaria a criar os lefeu, a própria Tormenta. Criaria os seres humanos, povo mais impetuoso e beligerante de todos. Acabaria condenada ao cativeiro, até ser resgatada por seus próprios protegidos, elevando ainda mais sua glória (ou teria assim planejado desde o início?). Mas, quando Mestre Arsenal derrotou Keenn para tomar seu lugar como Deus da Guerra, o maior objetivo de Valkaria foi enfim alcançado: um humano superou um deus. Esse evento, e também a morte do antigo líder Tauron, levou os deuses a reconhecerem Valkaria como a nova liderança do Panteão.\n\nCrenças e Objetivos. Praticar o otimismo, a evolução, a rebeldia. Desafiar limites, almejar o impossível. Combater o mal, a opressão e a tirania. Proteger a liberdade. Aceitar o novo e diferente e adaptar-se a ele. Demonstrar ambição, paixão e coragem. Desfrutar e amar a vida.\n\nSímbolo Sagrado. A Estátua de Valkaria ou seis faixas entrelaçadas.\n\nCanalizar Energia. Positiva.\n\nArma Preferida. Mangual.\n\nDevotos. Aventureiros; membros de todas as classes podem ser devotos de Valkaria.\n\nPoderes Concedidos. Almejar o Impossível, Armas da Ambição, Coragem Total, Liberdade Divina.\n\nObrigações & Restrições. Valkaria odeia o conformismo. Seus devotos são proibidos de fixar moradia em um mesmo lugar, não podendo permanecer mais de 2d10+10 dias na mesma cidade (ou vila, aldeia, povoado...) ou 1d4+2 meses no mesmo reino.\n\nDevotos de Valkaria também são proibidos de se casar ou formar qualquer união estável."
+ },
+ {
+  "nome": "Deuses Menores",
+  "livro": "lb",
+  "pagina": 105,
+  "texto": "Além das vinte divindades maiores do Panteão, Arton é povoado por uma miríade de deuses menores — neste mundo todos podem ascender à divindade, desde que sejam cultuados por um número suficiente de pessoas. Entre os mais conhecidos estão Tibar, o Deus do Comércio; Rhond, o Deus das Armas, e Sckhar, o Deus (e tirano) de Sckharshantallas.\n\nRegras para devotos de deuses menores serão apresentadas em suplementos futuros."
+ },
+ {
+  "nome": "Wynna",
+  "livro": "lb",
+  "pagina": 105,
+  "texto": "Depois de abandonados por Glórienn, a antiga Deusa dos Elfos, muitos membros desta raça estão oferecendo sua devoção à bondosa Wynna. Ela é a exuberante Deusa da Magia, louvada por fadas, qareen, gênios e todos aqueles que empregam poder arcano. Generosa e liberal além dos limites, Wynna concede mágica a todos que pedem, não importando se usada para o bem ou para o mal — pois a magia é mais importante que a vida e nunca deve ser negada a ninguém. Talvez por esse motivo Arton seja um mundo tão intenso em energias mágicas e tão povoado por arcanistas.\n\nCrenças e Objetivos. Reverenciar a magia arcana e seus praticantes. Promover o ensino da magia. Usar a magia para proteger os necessitados e trazer felicidade ao mundo.\n\nSímbolo Sagrado. Um anel metálico.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Adaga.\n\nDevotos. Elfos, golens, qareen, sílfides, arcanistas, bardos.\n\nPoderes Concedidos. Bênção do Mana, Centelha Mágica, Escudo Mágico, Teurgista Místico.\n\nObrigações & Restrições. Assim como a magia jamais deva ser negada para quem a busca, devotos de Wynna devem praticar a bondade e a generosidade de sua deusa, jamais recusando um pedido de ajuda de alguém inocente. Além disso, devotos de Wynna são proibidos de matar seres mágicos (elfos, qareen, sílfides e outros a critério do mestre) e conjuradores arcanos."
+ },
+ {
+  "nome": "outros devotos",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Devotos são todos os personagens, aventureiros ou não, que aceitam venerar uma divindade do Panteão, seguindo suas Obrigações & Restrições. Em troca, passam a ter acesso aos poderes concedidos. Um personagem pode se tornar devoto através de habilidade de classe (clérigo, druida, frade, paladino) ou pertencendo a uma raça ou classe permitida para cada deus.\n\nRaças. Humanos, meios-elfos, meios-orcs, minauros, moreau e finntroll (vistos em Ameaças de Arton) são livres para escolher qualquer divindade. Membros de outras raças podem se tornar devotos de certas divindades quando a raça aparece em sua lista de devotos, não importando a classe.\n\nExceção: suraggel sempre podem ser devotos da divindade relacionada a sua herança planar.\n\nClasses. Clérigos e frades são livres para escolher qualquer divindade como padroeira, não importando sua raça. Druidas e paladinos são restritos a certos deuses, listados em suas habilidades de classe. Membros de outras classes podem se tornar devotos de uma divindade quando a classe aparece em sua lista de devotos, não importando a raça.\n\nExceção: feiticeiros abençoados sempre podem ser devotos do deus de sua herança de linhagem.\n\nA seguir, listas atualizadas de raças e classes permitidas como devotos, incluindo aquelas em Ameaças de Arton e Heróis de Arton."
+ },
+ {
+  "nome": "Aharadak",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças/Classes. Todas."
+ },
+ {
+  "nome": "Allihanna",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Centauro, ceratops, dahllan, duende, eiradaan, elfo, elfo-do-mar, galokk, gnoll, nagah, ogro, orc, pteros, sátiro, sílfide, tabrachi, velocis, voracis.\n\nClasses. Bárbaro, caçador, druida, treinador."
+ },
+ {
+  "nome": "Arsenal",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Anão, bugbear, ceratops, elfo-do-mar, galokk, hobgoblin, kallyanach, kaijin, minotauro, nezumi, ogro, orc, tengu, voracis, yidishan.\n\nClasses. Bárbaro, cavaleiro, guerreiro, lutador."
+ },
+ {
+  "nome": "Azgher",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Aggelus, ceratops, qareen. Classes. Arcanista, bárbaro, caçador, cavaleiro, guerreiro, nobre, paladino."
+ },
+ {
+  "nome": "Hyninn",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Duende, elfo-do-mar, gnoll, goblin, harpia, hynne, kappa, nagah, naidora, sátiro, sílfide.\n\nClasses. Bardo, bucaneiro, ladino, inventor, nobre."
+ },
+ {
+  "nome": "Kallyadranoch",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Elfo, finntroll, kallyanach, kobolds, medusa, nagah, naidora, sulfure.\n\nClasses. Arcanista, cavaleiro, guerreiro, lutador, nobre."
+ },
+ {
+  "nome": "Khalmyr",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Aggelus, anão, kobolds, tengu. Classes. Cavaleiro, guerreiro, nobre, paladino."
+ },
+ {
+  "nome": "Lena",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Ceratops, dahllan, eiradaan, qareen, kappa, kobolds, pteros, velocis.\n\nClasses. Nobre, paladino."
+ },
+ {
+  "nome": "Lin-Wu",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Anão, kaijin, kappa, mashin, tengu. Classes. Cavaleiro, guerreiro, nobre, paladino."
+ },
+ {
+  "nome": "Marah",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Aggelus, elfo, gnoll, hynne, qareen, pteros, sátiro, velocis.\n\nClasses. Bardo, nobre, paladino."
+ },
+ {
+  "nome": "Megalokk",
+  "livro": "deuses",
+  "pagina": 34,
+  "texto": "Raças. Bugbear, centauro, ceratops, elfo-do-mar, finntroll, galokk, gnoll, goblin, harpia, hobgoblin, kallyanach, kobolds, medusa, minotauro, nagah, nezumi, ogro, orc, sulfure, tabrachi, trog, voracis, yidishan.\n\nClasses. Bárbaro, caçador, druida, lutador, treinador."
+ },
+ {
+  "nome": "Nimb",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças. Duende, gnoll, goblin, naidora, orc, qareen, sátiro, sílfide, tabrachi, yidishan.\n\nClasses. Arcanista, bárbaro, bardo, bucaneiro, inventor, ladino, treinador."
+ },
+ {
+  "nome": "Oceano",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças. Dahllan, elfo-do-mar, hynne, kappa, minotauro, sereia/tritão.\n\nClasses. Bárbaro, bucaneiro, caçador, druida, treinador."
+ },
+ {
+  "nome": "Sszzaas",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças. Finntroll, medusa, nagah, tabrachi. Classes. Arcanista, bardo, bucaneiro, inventor, ladino, nobre."
+ },
+ {
+  "nome": "Tanna-Toh",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças. Golem, kliren, mashin, tengu. Classes. Arcanista, bardo, inventor, nobre, paladino."
+ },
+ {
+  "nome": "Tenebra",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças. Anão, bugbear, finntroll, gnoll, harpia, hobgoblin, kobolds, medusa, nagah, nezumi, qareen, ogro, orc, osteon, sulfure, tabrachi, trog.\n\nClasses. Arcanista, bardo, druida, ladino, treinador."
+ },
+ {
+  "nome": "Thwor",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças/Classes. Todas duyshidakk, exceto aquelas com devoção específica que não inclui Thwor."
+ },
+ {
+  "nome": "Thyatis",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças. Aggelus, eiradaan. Classes. Cavaleiro, guerreiro, inventor, lutador, paladino."
+ },
+ {
+  "nome": "Valkaria",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças. Todas. Classes. Todas, exceto aquelas com devoção específica que não inclui Valkaria (como druida)."
+ },
+ {
+  "nome": "Wynna",
+  "livro": "deuses",
+  "pagina": 35,
+  "texto": "Raças. Duende, elfo, eiradaan, golem, kallyanach, mashin, nagah, pteros, qareen, sátiro, sílfide, tengu.\n\nClasses. Arcanista, bardo, treinador.\n\nLin-Wu não liga se você for esquisito, desde que seja honrado"
+ },
+ {
+  "nome": "Classes Divinas",
+  "livro": "deuses",
+  "pagina": 11,
+  "texto": "O livro básico Tormenta20 descreve as classes básicas dedicadas aos deuses (clérigo, druida e paladino) em termos gerais. Aqui você vai encontrar descrições específicas para personagens dessas classes — e também do novo frade — dedicadas para cada divindade.\n\nIndumentária. Vestimenta típica para o devoto. Usar outras vestes não viola as Obrigações & Restrições, mas pode influenciar testes sociais com outros devotos da mesma divindade."
+ },
+ {
+  "nome": "Fundamentalistas",
+  "livro": "deuses",
+  "pagina": 11,
+  "texto": "Enquanto um devoto normal às vezes questiona sua divindade, até mesmo desafiando-a, o fundamentalista é um seguidor extremo de seus ideais, beirando o fanatismo. Ele acredita que outros devotos são infiéis, que sua igreja tem sido liberal e tolerante demais! Não apenas segue as Obrigações & Restrições padrão à risca, mas também adota dogmas muito mais rígidos. A recompensa divina por tamanha lealdade é maior, assim como o castigo por falhar em cumprir essa doutrina severa.\n\nUm fundamentalista recebe um poder concedido adicional, mas, além das Obrigações & Restrições de sua divindade, deve seguir também seus dogmas. Se violar qualquer deles, perde seus pontos de mana e habilidades de classe divina, só podendo recuperá-los a partir do próximo dia (habilidades são recuperadas após um descanso). Se violar obrigações ou dogmas de novo na mesma aventura, só pode recuperar os PM e habilidades após cumprir uma penitência — que deve ser imposta por outro fundamentalista do mesmo deus. Além disso, fundamentalistas usam apenas a arma favorita de sua divindade. Utilizar qualquer outra arma configura violação de seus dogmas.\n\nNote que alguns dogmas fundamentalistas os tornam inviáveis como personagens jogadores, servindo melhor a NPCs."
+ },
+ {
+  "nome": "Outros Fundamentalistas",
+  "livro": "deuses",
+  "pagina": 11,
+  "texto": "Quase todos os fundamentalistas em Arton são clérigos, druidas, frades e paladinos: essas são as classes mais próximas dos deuses. São os “mais devotos dos devotos”, por assim dizer. Por isso, embora existam devotos de outras classes, fundamentalistas são muitíssimo raros — mas não impossíveis. É o proverbial leigo que “ensina o"
+ },
+ {
+  "nome": "Posso servir a mais de uma divindade?",
+  "livro": "deuses",
+  "pagina": 11,
+  "texto": "Sim. Mas sem poderes, espertinho!\n\nSer devoto significa lealdade e devoção totais para com uma divindade. Os poderes concedidos são uma forma de recompensa divina para aqueles que concordam em atuar como servos de um deus. Apenas um.\n\nQualquer personagem pode seguir as Obrigações & Restrições de duas ou mais divindades, simplesmente como demonstração de respeito. No entanto, embora essa atitude tenha alguma chance de atrair simpatia pontual — por parte das próprias divindades ou de seus devotos —, não concede quaisquer poderes concedidos."
+ },
+ {
+  "nome": "Nova Regra: Devoção Ampla",
+  "livro": "deuses",
+  "pagina": 11,
+  "texto": "Clérigos e frades do Panteão, druidas de Arton e paladinos do bem não recebem poderes concedidos. Em compensação, por sua devoção ampla, recebem +2 PM por patamar.\n\nevangelho ao vigário”, considera os clérigos frouxos e tolerantes, acredita saber mais sobre sua religião que o próprio sumo-sacerdote! Quase todos são simples fanfarrões — mas, algumas vezes, os deuses decidem retribuir seu fervor com milagres reais.\n\nUm devoto fundamentalista que não seja clérigo, druida, frade ou paladino pode escolher seu dogma entre essas classes, conforme a afinidade. Por exemplo, um guerreiro devoto fundamentalista de Azgher pode adotar o dogma do clérigo (atacar e destruir devotos de Tenebra) ou do paladino (idem, e também atacar e destruir necromantes e mortos-vivos). O benefício mecânico é o mesmo (um poder concedido a mais), bem como a punição por violações. Dogmas de paladinos tendem a ser mais rigorosos, mas o jogador pode escolhê-los como desafio de interpretação."
+ },
+ {
+  "nome": "Dom da Ressurreição e Frades",
+  "livro": "deuses",
+  "pagina": 41,
+  "texto": "O poder concedido Dom da Ressurreição (Tormenta20, p. 133), originalmente limitado a clérigos, também pode ser escolhido por frades de Thyatis."
+ },
+ {
+  "nome": "Deuses Menores e Paladinos",
+  "livro": "deuses",
+  "pagina": 230,
+  "texto": "Estes campeões divinos são um luxo para deuses menores; abençoá-los com poderes especiais muitas vezes está no limite de suas capacidades. Assim, um deus menor que aceite paladinos entre seus seguidores pode ter apenas um deles por vez. Este guerreiro santo costuma ser responsável pela segurança pessoal do deus, atuando como fiel guarda-costas, mas também pode ser enviado em missões especiais. A ligação entre um deus menor e seu paladino único é sempre muito forte — mais que servo e senhor, muitas vezes são grandes amigos, ou mesmo amantes."
+ },
+ {
+  "nome": "Devotos de Deuses Menores",
+  "livro": "deuses",
+  "pagina": 230,
+  "texto": "Todos os deuses menores podem ter clérigos e frades. Conforme suas naturezas, também podem ter druidas e paladinos, bem como aceitar devotos de outras raças ou classes."
+ },
+ {
+  "nome": "Círculos de Magias",
+  "livro": "deuses",
+  "pagina": 230,
+  "texto": "Devotos de deuses menores em classes conjuradoras divinas (clérigos, druidas, frades...) podem aprender e lançar magias até o círculo máximo que seu deus oferece, mesmo que o nível do devoto permita acesso a círculos superiores. Quando esse limite é atingido, existem três caminhos possíveis para o conjurador: acatar a limitação por lealdade ao deus; abandonar sua devoção e buscar uma divindade mais poderosa, ou ativamente buscar elevar o status de sua divindade, arrebanhando mais devotos e/ou realizando outros feitos que promovam sua causa.\n\nEssa limitação é apenas para os seus devotos. Se você for um conjurador divino (clérigo, druida ou frade), ou por qualquer outro efeito puder lançar magias divinas, e se tornar um deus menor, continua mantendo sua capacidade de lançar qualquer círculo de magias que já pudesse lançar, independente de seu status divino. Por exemplo, se você for um clérigo de 13º nível e um deus menor de status 2, continua podendo lançar magias de 4º círculo."
+ },
+ {
+  "nome": "Poder Concedido",
+  "livro": "deuses",
+  "pagina": 231,
+  "texto": "Cada deus menor oferece um único poder concedido. Para devotos de classes divinas (que normalmente teriam acesso a dois poderes concedidos), em vez de um segundo poder, o devoto recebe uma quantidade de PM adicionais igual a 1 + o status divino do deus, limitada por seu nível."
+ },
+ {
+  "nome": "Deuses Menores de Arton",
+  "livro": "deuses",
+  "pagina": 231,
+  "texto": ""
+ },
+ {
+  "nome": "Gwendolynn, a Deusa da Liberdade",
+  "livro": "deuses",
+  "pagina": 231,
+  "texto": "Mortal ascendida, status divino 3\n\nUma elfa de longas tranças loiras, quase sempre de armadura e carregando um bordão. Exaventureira, participou de várias buscas que pareciam missões simples, mas acabaram mudando o destino de Arton. Gwen libertou o feudo de Adhurian de monstros conjurados a partir da Joia da Alma, um dos artefatos mais antigos da Criação. Envolveu-se com os organizadores da Revolta da Lavoura, sendo uma das principais responsáveis por acabar com o escravagismo no Império de Tauron.\n\nEntão ainda uma clériga de Tanna-Toh, Gwen se mostrou um símbolo de força, esperança e resistência, expondo ao mundo a traição de Glórienn e tornando-se um foco de devoção. Finalmente, ascendeu a divindade menor protegendo a cidade de Tiberus da destruição pela Tormenta.\n\nGwen prega liberdade de todo tipo de escravidão. Isso inclui escravidão física (como era praticada no Império de Tauron) e mental (como a crença na inferioridade dos goblinoides).\n\nCrenças e Objetivos. Libertar escravos. Libertar mentes. Transformar sistemas rígidos e antiquados. Lutar contra qualquer submissão involuntária. Pregar a independência.\n\nSímbolo Sagrado. Um elo de corrente partido ao meio.\n\nCanalizar Energia. Positiva.\n\nArma Preferida. Cajado de batalha (Guia de NPCs, p. 17).\n\nDevotos. Dahllan, duendes, elfos, elfos-do-mar, eiradaan, galokk, goblins, lefou, minotauros, qareen, kliren, sátiros, sílfides, velocis, bardos, bucaneiros, inventores, ladinos, paladino (único).\n\nObrigações & Restrições. Devotos de Gwendolynn jamais podem recusar uma missão que envolva a libertação de escravos, exceto quando isso significa a morte ou a ruína de seus próprios aliados."
+ },
+ {
+  "nome": "Liberdade Irrestrita",
+  "livro": "deuses",
+  "pagina": 231,
+  "texto": "Poder Concedido\n\nVocê recebe +2 em testes de manobra para evitar ser agarrado e de resistência contra efeitos mentais, de medo, de metamorfose e de movimento. Além disso, se falhar num desses testes, pode rolá-lo novamente. Se ainda assim falhar, no início de cada um de seus turnos pode rolar esse teste novamente, como uma ação livre e com um bônus cumulativo de +2, até se libertar."
+ },
+ {
+  "nome": "Mauziell, a Deusa das Avós",
+  "livro": "deuses",
+  "pagina": 231,
+  "texto": "Entidade primordial, status divino 4\n\nUma velhinha enrugada e de aparência frágil, que mora em uma cabana no meio da floresta em Tollon. É impossível chegar a essa cabana por meios mágicos; de fato, existem apenas dois caminhos pela floresta para chegar lá — um longo e iluminado, que não chega a lugar nenhum, e outro estreito e escuro, cercado por olhos na sombra: o verdadeiro caminho. Mauziell afirma que vive ali para que seus netos tenham que vencer perigos para levar-lhe cestas de doces, e sua casa é abarrotada de enfeites e crochês. Mauziell tem idade para ser a avó de qualquer criatura (deuses inclusos) e sempre tem informações e objetos que apenas uma avó teria — o que inclui itens e memórias há muito perdidos ou esquecidos. Todos são netos de Mauziell, e por isso seus devotos são instigados a agir como ela, cuidando dos outros como apenas avós são capazes. Apesar de não parecer, Mauziell teve grande participação na empreitada de Orion Drake para libertar o Império de Jade da Tormenta. Ela ajudou a recrutar vários deuses para o exército do antigo cavaleiro da Luz e, na batalha na área de Tormenta de Tamu-ra, foi quem derrotou Andaluzia, a Bruxa sem Rosto que transportava os exércitos corrompidos de Crânio Negro por toda Arton, devolvendo a ela seu rosto, suas memórias e sua sanidade.\n\nCrenças e Objetivos. Cuidar dos outros como se fossem netos. Guardar coisas para que não se percam. Instigar pessoas a agir de forma adequada. Servir como exemplo.\n\nSímbolo Sagrado. Uma cesta de piquenique.\n\nCanalizar Energia. Positiva.\n\nDeuses menores, mas não menos importantes\n\nArma Preferida. Bengala (conta como uma clava; Tormenta20, p. 147).\n\nDevotos. Anões, centauros, duendes, elfos, gnolls, lefou, qareen, hynne, sátiros, tengu, arcanistas, bardos, caçadores, cavaleiros, guerreiros, nobres, paladino (único).\n\nObrigações & Restrições. Um devoto de Mauziell é, para todos os efeitos, uma avó, e portanto precisa da ajuda de seus “netos” para realizar tarefas, como abrir potes de geleia ou carregar coisas pesadas. O devoto deve pedir a ajuda de uma criatura para realizar alguma tarefa pelo menos uma vez por dia (ou por sessão de jogo, o que demorar mais), como forma de honrar sua divindade. Em termos de jogo, a criatura deve passar em um teste de perícia aplicável ao pedido com CD mínima 15 + metade do seu nível."
+ },
+ {
+  "nome": "Guardei para Você Poder Concedido",
+  "livro": "deuses",
+  "pagina": 233,
+  "texto": "Você pode gastar uma ação de movimento e 1 PM para produzir uma lembrança, na forma de uma memória ou de um objeto, para um aliado em alcance curto. Uma memória fornece +1d4 em um teste de perícia feito até o fim da cena, enquanto um objeto é uma versão mundana e não superior de um item não consumível a sua escolha, que dura até o fim da cena ou até ser largado pelo aliado. Você só pode produzir uma lembrança para cada aliado na mesma cena. e"
+ },
+ {
+  "nome": "Tibar, o Deus do Comércio",
+  "livro": "deuses",
+  "pagina": 233,
+  "texto": "Mortal ascendido, status divino 5\n\nCerca de 400 anos atrás, para facilitar o comércio e regulamentar os valores de cada mercadoria, foi cunhada uma moeda de prata com 1,5cm de diâmetro. A moeda tinha, numa face, o retrato de um rei com uma coroa. Na outra, o mesmo rei, mas sem a coroa.\n\nEssa moeda foi criada por um humano chamado Quindogar Tolliannor, o primeiro conselheiro real de Deheon e grande adepto das artes da barganha e negociação. Tal moeda foi batizada de tibar e ficou tão popular tão rapidamente que seu criador começou a ser chamado pelo mesmo nome. Com o tempo, Quindogar ascendeu a Deus do Comércio, com o nome Tibar. Não se sabe mais como era a aparência original de Tibar, pois a crença dos fiéis foi tanta que hoje sua face é a mesma cunhada nas moedas de prata, cobre e ouro que circulam por todo o Reinado e além. Devotos do Deus do Comércio levam consigo sempre uma moeda de tibar, normalmente usada como um medalhão ao redor do pescoço. Alguns não devotos também costumam carregar uma moeda dessa forma,\n\npois acredita-se que fazê-lo atrai a prosperidade financeira. Embora possa não parecer, Tibar é um deus poderoso. Toda e qualquer troca, seja um escambo, seja uma transação financeira, é domínio de Tibar e portanto uma forma de cultuá-lo.\n\nCrenças e Objetivos. Realizar negócios. Completar transações comerciais. Incentivar a troca de bens e mercadorias. Criar e proteger caravanas comerciais. Vender e comprar itens. Fomentar a prosperidade.\n\nSímbolo Sagrado. Um tibar.\n\nCanalizar Energia. Qualquer.\n\nArma Preferida. Não há. Devotos deste deus não podem usar a magia Arma Espiritual e similares.\n\nDevotos. Anões, elfos, golens, hynne, kallyanach, kliren, minotauros, nagahs, qareen, arcanistas, bardos, bucaneiros, caçadores, guerreiros, inventores, nobres.\n\nObrigações & Restrições. Um devoto de Tibar nunca pode deixar de comercializar! Ele sempre deve barganhar em qualquer transação financeira de que participar e, uma vez a cada semana, deve gastar pelo menos T$ 50 por patamar em itens ou serviços."
+ },
+ {
+  "nome": "Incentivador da Economia",
+  "livro": "deuses",
+  "pagina": 233,
+  "texto": "Poder Concedido\n\nA cada T$ 50 x seu nível que gastar em uma aventura, você recebe +1 PM cumulativo até o fim da aventura."
+ },
+ {
+  "nome": "Jogando como um Deus Menor",
+  "livro": "deuses",
+  "pagina": 233,
+  "texto": "Arton é um mundo de problemas, mas também de oportunidades. Aqui qualquer mortal tem a possibilidade de atingir a divindade (ainda que menor), desde que se dedique a ser o representante de um conceito, valor ou causa importante o suficiente para atrair a fé de outros mortais. Embora o caminho para se tornar um deus menor não seja exclusivo de aventureiros, pela natureza de suas vidas eles estão entre os principais candidatos a alcançar o status divino.\n\nTornando-se Deus Menor\n\nSer um deus parece muito divertido, certo? Ganhar poderes divinos, ser quase imortal, ter um monte de devotos para lhe servir. Bem, se fosse assim tão simples, qualquer ser minimamente poderoso em Arton teria esse status."
+ },
+ {
+  "nome": "Devoções Abertas",
+  "livro": "herois",
+  "pagina": 281,
+  "texto": "Esta variante é simples: um personagem pode ser devoto de qualquer divindade, independente de sua raça ou classe. O Panteão está sempre imerso em conflitos, e faz sentido que um deus aceite qualquer devoto para ganhar poder sobre seus irmãos."
+ }
+]

@@ -1,0 +1,2138 @@
+[
+ {
+  "nome": "Poderes gerais",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Poderes gerais podem ser escolhidos por qualquer personagem, independentemente de sua classe. Eles seguem todas as regras de habilidades. Poderes gerais fornecem mais opções, ao custo de um pouco de complexidade. Usá-los ou não é uma decisão de cada jogador (veja o quadro na página ao lado).\n\nEscolhendo Poderes gerais\n\nAlgumas raças e origens fornecem poderes gerais. Além disso, sempre que você recebe um poder de classe, pode trocá-lo por um poder geral.\n\nGrupos de Poderes\n\nCombate. Poderes que melhoram características relacionadas a combate.\n\nDestino. Poderes que melhoram características não relacionadas a combate.\n\nMagia. Poderes ligados a magias e itens mágicos.\n\nConcedidos. Poderes recebidos por devotos.\n\nTormenta. Poderes ligados à tempestade rubra."
+ },
+ {
+  "nome": "Poderes de Combate",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": ""
+ },
+ {
+  "nome": "Acuidade com Arma",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Quando usa uma arma corpo a corpo leve ou uma arma de arremesso, você pode usar sua Destreza em vez de Força nos testes de ataque e rolagens de dano. Pré-requisito: Des 1."
+ },
+ {
+  "nome": "Arma Secundária grande",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Você pode empunhar duas armas de uma mão com o poder Estilo de Duas Armas. Pré-requisito: Estilo de Duas Armas."
+ },
+ {
+  "nome": "Arremesso Potente",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Quando usa uma arma de arremesso, você pode usar sua Força em vez de Destreza nos testes de ataque. Se você possuir o poder Ataque Poderoso, poderá usá-lo com armas de arremesso. Pré-requisitos: For 1, Estilo de Arremesso."
+ },
+ {
+  "nome": "Arremesso Múltiplo",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Uma vez por rodada, quando faz um ataque com uma arma de arremesso, você pode gastar 1 PM para fazer um ataque adicional contra o mesmo alvo, arremessando outra arma de arremesso. Pré-requisitos: Des 1, Estilo de Arremesso."
+ },
+ {
+  "nome": "Ataque com Escudo",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Uma vez por rodada, se estiver empunhando um escudo e fizer a ação agredir, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com o escudo. Este ataque não faz você perder o bônus do escudo na Defesa. Pré-requisito: Estilo de Arma e Escudo."
+ },
+ {
+  "nome": "Ataque Pesado",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Quando faz um ataque corpo a corpo com uma arma de duas mãos, você pode pagar 1 PM. Se fizer isso e acertar o ataque, além do dano você faz uma manobra derrubar ou empurrar contra o alvo como uma ação livre (use o resultado do ataque como o teste de manobra). Pré-requisito: Estilo de Duas Mãos."
+ },
+ {
+  "nome": "Ataque Poderoso",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Sempre que faz um ataque corpo a corpo, você pode sofrer –2 no teste de ataque para receber +5 na rolagem de dano. Pré-requisito: For 1."
+ },
+ {
+  "nome": "Ataque Preciso",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Se estiver empunhando uma arma corpo a corpo em uma das mãos e nada na outra, você recebe +2 na margem de ameaça e +1 no multiplicador de crítico com ela. Pré-requisito: Estilo de Uma Arma."
+ },
+ {
+  "nome": "Bloqueio com Escudo",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Quando sofre dano, você pode gastar 1 PM para receber redução de dano igual ao bônus na Defesa que seu escudo fornece contra este dano. Você só pode usar este poder se estiver usando um escudo. Pré-requisito: Estilo de Arma e Escudo."
+ },
+ {
+  "nome": "Carga de Cavalaria",
+  "livro": "lb",
+  "pagina": 124,
+  "texto": "Quando faz uma investida montada, você causa +2d8 pontos de dano. Além disso, pode continuar se movendo depois do ataque. Você deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento. Pré-requisito: Ginete."
+ },
+ {
+  "nome": "Combate Defensivo",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Quando usa a ação agredir, você pode usar este poder. Se fizer isso, até seu próximo turno, sofre –2 em todos os testes de ataque, mas recebe +5 na Defesa. Pré-requisito: Int 1."
+ },
+ {
+  "nome": "Derrubar Aprimorado",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Você recebe +2 em testes de ataque para derrubar. Quando derruba uma criatura com essa manobra, pode gastar 1 PM para fazer um ataque extra contra ela. Pré-requisito: Combate Defensivo."
+ },
+ {
+  "nome": "Desarmar Aprimorado",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Você recebe +2 em testes de ataque para desarmar. Quando desarma uma criatura, pode gastar 1 PM para arremessar a arma dela para longe. Para definir onde a arma cai, role 1d8 para a direção (sendo “1” diretamente à sua frente, “2” à frente e à direita e assim por diante) e 1d6 para a distância (medida em quadrados de 1,5m a partir da criatura desarmada). Pré-requisito: Combate Defensivo."
+ },
+ {
+  "nome": "Disparo Preciso",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Você pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque. Pré-requisito: Estilo de Disparo ou Estilo de Arremesso."
+ },
+ {
+  "nome": "Disparo Rápido",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Se estiver empunhando uma arma de disparo que possa recarregar como ação livre e gastar uma ação completa para agredir, pode fazer um ataque adicional com ela. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno. Pré-requisitos: Des 1, Estilo de Disparo."
+ },
+ {
+  "nome": "Empunhadura Poderosa",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Ao usar uma arma feita para uma categoria de tamanho maior que a sua, a penalidade que você sofre nos testes de ataque diminui para –2 (normalmente, usar uma arma de uma categoria de tamanho maior impõe –5 nos testes de ataque). Pré-requisito: For 3."
+ },
+ {
+  "nome": "Encouraçado",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Se estiver usando uma armadura pesada, você recebe +2 na Defesa. Esse bônus aumenta em +2 para cada outro poder que você possua que tenha Encouraçado como pré-requisito. Pré-requisito: proficiência com armaduras pesadas."
+ },
+ {
+  "nome": "Esquiva",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Você recebe +2 na Defesa e Reflexos. Pré-requisito: Des 1."
+ },
+ {
+  "nome": "Poderes Gerais: Usar ou Não?",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Poderes gerais permitem diferenciar ainda mais seu personagem, trazendo novas opções e estratégias. No entanto, seu uso deixa o jogo mais pesado — construir o personagem e subir de nível será mais trabalhoso.\n\nSe você está experimentando suas primeiras aventuras, pode ser melhor evitar poderes gerais. Suas escolhas de raça, classe e origem já oferecem um enorme número de combinações.\n\nNo entanto, se você é um veterano de várias campanhas, talvez queira mais capacidade de personalização. Nesse caso, fique à vontade para ler esta seção e escolher os poderes que preferir — seja para melhor representar o conceito de seu herói, seja para conseguir combinações mais efetivas."
+ },
+ {
+  "nome": "Estilo de Arma e Escudo",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Se você estiver usando um escudo, o bônus na Defesa que ele fornece aumenta em +2. Pré-requisitos: treinado em Luta, proficiência com escudos."
+ },
+ {
+  "nome": "Estilo de Arma Longa",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Você recebe +2 em testes de ataque com armas alongadas e pode atacar alvos adjacentes com essas armas. Pré-requisitos: For 1, treinado em Luta."
+ },
+ {
+  "nome": "Estilo de Arremesso",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Você pode sacar armas de arremesso como uma ação livre e recebe +2 nas rolagens de dano com elas. Se também possuir o poder Saque Rápido, também recebe +2 nos testes de ataque com essas armas. Pré-requisito: treinado em Pontaria."
+ },
+ {
+  "nome": "Estilo de Disparo",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Se estiver usando uma arma de disparo, você soma sua Destreza nas rolagens de dano. Pré-requisito: treinado em Pontaria."
+ },
+ {
+  "nome": "Estilo de Duas Armas",
+  "livro": "lb",
+  "pagina": 125,
+  "texto": "Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação agredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno. Se possuir Ambidestria, em vez disso não sofre penalidade para usá-lo. Pré-requisitos: Des 2, treinado em Luta."
+ },
+ {
+  "nome": "Estilo de Duas Mãos",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Se estiver usando uma arma corpo a corpo com as duas mãos, você recebe +5 nas rolagens de dano. Este poder não pode ser usado com armas leves. Pré-requisitos: For 2, Treinado em Luta."
+ },
+ {
+  "nome": "Estilo de Uma Arma",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Se estiver usando uma arma corpo a corpo em uma das mãos e nada na outra, você recebe +2 na Defesa e nos testes de ataque com essa arma (exceto ataques desarmados). Pré-requisito: treinado em Luta."
+ },
+ {
+  "nome": "Estilo Desarmado",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Seus ataques desarmados causam 1d6 pontos de dano e podem causar dano letal ou não letal (sem penalidades). Pré-requisito: treinado em Luta."
+ },
+ {
+  "nome": "Fanático",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Seu deslocamento não é reduzido por usar armaduras pesadas. Pré-requisitos: 12º nível de personagem, Encouraçado."
+ },
+ {
+  "nome": "Finta Aprimorada",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Você recebe +2 em testes de Enganação para fintar e pode fintar como uma ação de movimento. Pré-requisitos: treinado em Enganação."
+ },
+ {
+  "nome": "Foco em Arma",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Escolha uma arma. Você recebe +2 em testes de ataque com essa arma. Você pode escolher este poder outras vezes para armas diferentes. Pré-requisito: proficiência com a arma."
+ },
+ {
+  "nome": "Ginete",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Você passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano. Além disso, não sofre penalidades para atacar à distância ou lançar magias quando montado. Pré-requisito: treinado em Cavalgar."
+ },
+ {
+  "nome": "Inexpugnável",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Se estiver usando uma armadura pesada, você recebe +2 em todos os testes de resistência. Pré-requisitos: Encouraçado, 6º nível de personagem."
+ },
+ {
+  "nome": "Mira Apurada",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Quando usa a ação mirar, você recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno. Pré-requisitos: Sab 1, Disparo Preciso."
+ },
+ {
+  "nome": "Piqueiro",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Uma vez por rodada, se estiver empunhando uma arma alongada e um inimigo entrar voluntariamente em seu alcance corpo a corpo, você pode gastar 1 PM para fazer um ataque corpo a corpo contra este oponente com esta arma. Se o oponente tiver se aproximado fazendo uma investida, seu ataque causa dois dados de dano extra do mesmo tipo. Pré-requisito: Estilo de Arma Longa."
+ },
+ {
+  "nome": "Presença Aterradora",
+  "livro": "lb",
+  "pagina": 128,
+  "texto": "Você pode gastar uma ação padrão e 1 PM para assustar todas as criaturas a sua escolha em alcance curto. Veja a perícia Intimidação para as regras de assustar. Pré-requisito: treinado em Intimidação."
+ },
+ {
+  "nome": "Proficiência",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": "Escolha uma proficiência: armas marciais, armas de fogo, armaduras pesadas ou escudos (se for proficiente em armas marciais, você também pode escolher armas exóticas). Você recebe essa proficiência. Você pode escolher este poder outras vezes para proficiências diferentes."
+ },
+ {
+  "nome": "Quebrar Aprimorado",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": "Você recebe +2 em testes de ataque para quebrar. Quando reduz os PV de uma arma para 0 ou menos, você pode gastar 1 PM para realizar um ataque extra contra o usuário dela. O ataque adicional usa os mesmos valores de ataque e dano, mas os dados devem ser rolados novamente. Pré-requisito: Ataque Poderoso."
+ },
+ {
+  "nome": "Reflexos de Combate",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": "Você ganha uma ação de movimento extra no seu primeiro turno de cada combate. Pré-requisito: Des 1."
+ },
+ {
+  "nome": "Saque Rápido",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": "Você recebe +2 em Iniciativa e pode sacar ou guardar itens como uma ação livre (em vez de ação de movimento). Além disso, a ação que você gasta para recarregar armas de disparo diminui em uma categoria (ação completa para padrão, padrão para movimento, movimento para livre). Pré-requisito: treinado em Iniciativa."
+ },
+ {
+  "nome": "Trespassar",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": "Quando você faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance. Pré-requisito: Ataque Poderoso."
+ },
+ {
+  "nome": "Vitalidade",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": "Você recebe +1 PV por nível de personagem e +2 em Fortitude. Pré-requisito: Con 1."
+ },
+ {
+  "nome": "Poderes de Destino",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": ""
+ },
+ {
+  "nome": "Acrobático",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": "Você pode usar sua Destreza em vez de Força em testes de Atletismo. Além disso, terreno difícil não reduz seu deslocamento nem o impede de realizar investidas. Pré-requisito: Des 2."
+ },
+ {
+  "nome": "Ao Sabor do Destino",
+  "livro": "lb",
+  "pagina": 129,
+  "texto": "Confiando em suas próprias habilidades (ou em sua própria sorte), você abre mão de usar itens mágicos. Sua autoconfiança fornece diversos benefícios, de acordo com seu nível de personagem e a tabela da página seguinte.\n\nUm Inexpugnável cavaleiro de Khalmyr\n\nNível 6º 7º 8º 9º 11º 12º 13º 14º 16º 17º 18º 19º\n\nBenefício +2 em uma perícia\n\n+1 na Defesa +1 nas rolagens de dano\n\n+1 em um atributo +2 em uma perícia\n\n+2 na Defesa +2 nas rolagens de dano\n\n+1 em um atributo +2 em uma perícia\n\n+3 na Defesa +3 nas rolagens de dano\n\n+1 em um atributo\n\nOs bônus não são cumulativos (os bônus em atributos e perícias devem ser aplicados num atributo ou perícia diferente a cada vez). Se você utilizar voluntariamente qualquer item mágico (exceto poções), perde o benefício deste poder até o fim da aventura. Você ainda pode lançar magias, receber magias benéficas ou beneficiar-se de itens usados por outros — por exemplo, pode “ir de carona” em um tapete voador, mas não pode você mesmo conduzi-lo. Pré-requisito: 6º nível de personagem."
+ },
+ {
+  "nome": "Aparência Inofensiva",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "A primeira criatura inteligente (Int –3 ou maior) que atacar você em uma cena deve fazer um teste de Vontade (CD Car). Se falhar, perderá sua ação. Este poder só funciona uma vez por cena; independentemente de a criatura falhar ou não no teste, poderá atacá-lo nas rodadas seguintes. Pré-requisito: Car 1."
+ },
+ {
+  "nome": "Atlético",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você recebe +2 em Atletismo e +3m em seu deslocamento. Pré-requisito: For 2."
+ },
+ {
+  "nome": "Atraente",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você recebe +2 em testes de perícias baseadas em Carisma contra criaturas que possam se sentir fisicamente atraídas por você. Pré-requisito: Car 1."
+ },
+ {
+  "nome": "Comandar",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você pode gastar uma ação de movimento e 1 PM para gritar ordens para seus aliados em alcance médio. Eles recebem +1 em testes de perícia até o fim da cena. Pré-requisito: Car 1."
+ },
+ {
+  "nome": "Costas Largas",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Seu limite de carga aumenta em 5 espaços e você pode se beneficiar de um item vestido adicional. Pré-requisito: Con 1, For 1."
+ },
+ {
+  "nome": "Foco em Perícia",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Escolha uma perícia. Quando faz um teste dessa perícia, você pode gastar 1 PM para rolar dois dados e usar o melhor resultado. Você pode escolher este poder outras vezes para perícias diferentes. Este poder não pode ser aplicado em Luta e Pontaria (mas veja Foco em Arma). Pré-requisito: treinado na perícia escolhida."
+ },
+ {
+  "nome": "Inventário Organizado",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você soma sua Inteligência no limite de espaços que pode carregar. Para você, itens muito leves ou pequenos, que normalmente ocupam meio espaço, em vez disso ocupam 1/4 de espaço. Pré-requisito: Int 1."
+ },
+ {
+  "nome": "Investigador",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você recebe +2 em Investigação e soma sua Inteligência em Intuição. Pré-requisito: Int 1."
+ },
+ {
+  "nome": "Lobo Solitário",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você recebe +1 em testes de perícia e Defesa se estiver sem nenhum aliado em alcance curto. Você não sofre penalidade por usar Cura em si mesmo."
+ },
+ {
+  "nome": "Medicina",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você pode gastar uma ação completa para fazer um teste de Cura (CD 15) em uma criatura. Se você passar, ela recupera 1d6 PV, mais 1d6 para cada 5 pontos pelos quais o resultado do teste exceder a CD (2d6 com um resultado 20, 3d6 com um resultado 25 e assim por diante). Você só pode usar este poder uma vez por dia numa mesma criatura. Pré-requisitos: Sab 1, treinado em Cura."
+ },
+ {
+  "nome": "Parceiro",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você possui um parceiro animal ou humanoide que o acompanha em aventuras. Escolha os detalhes dele, como nome, aparência e personalidade. Em termos de jogo, é um parceiro iniciante de um tipo a sua escolha (veja a página 260). O parceiro obedece às suas ordens e se arrisca para ajudá-lo, mas, se for maltratado, pode parar de segui-lo (de acordo com o mestre). Se perder seu parceiro, você recebe outro no início da próxima aventura. Pré-requisitos: treinado em Adestramento (parceiro animal) ou Diplomacia (parceiro humanoide), 5º nível de personagem."
+ },
+ {
+  "nome": "Sentidos Aguçados",
+  "livro": "lb",
+  "pagina": 130,
+  "texto": "Você recebe +2 em Percepção, não fica desprevenido contra inimigos que não possa perceber e, sempre que erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha. Pré-requisitos: Sab 1, treinado em Percepção."
+ },
+ {
+  "nome": "Sortudo",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Quando faz um teste, você pode gastar 3 PM para rolá-lo novamente."
+ },
+ {
+  "nome": "Surto Heroico",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Uma vez por rodada, você pode gastar 5 PM para realizar uma ação padrão ou de movimento adicional."
+ },
+ {
+  "nome": "Torcida",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Você recebe +2 em testes de perícia e Defesa quando tem a torcida a seu favor. Entenda-se por “torcida” qualquer número de criaturas inteligentes em alcance médio que não esteja realizando nenhuma ação além de torcer por você. Pré-requisito: Car 1."
+ },
+ {
+  "nome": "Treinamento em Perícia",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Você se torna treinado em uma perícia a sua escolha. Você pode escolher este poder outras vezes para perícias diferentes."
+ },
+ {
+  "nome": "Venefício",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Quando usa um veneno, você não corre risco de se envenenar acidentalmente. Além disso, a CD para resistir aos seus venenos aumenta em +2. Pré-requisito: treinado em Ofício (alquimista)."
+ },
+ {
+  "nome": "Vontade de Ferro",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Você recebe +1 PM para cada dois níveis de personagem e +2 em Vontade. Pré-requisito: Sab 1."
+ },
+ {
+  "nome": "Poderes de Magia",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Todos os poderes deste grupo possuem como pré-requisito lançar magias."
+ },
+ {
+  "nome": "Celebrar Ritual",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Você pode lançar magias como rituais. Isso dobra seu limite de PM, mas muda a execução para 1 hora (ou o dobro, o que for maior) e exige um gasto de T$ 10 por PM gasto (em incensos, oferendas...). Assim, um arcanista de 8º nível pode lançar uma magia de 16 PM gastando T$ 160. Pré-requisitos: treinado em Misticismo ou Religião, 8º nível de personagem. Magias lançadas como rituais não podem ser armazenadas em itens."
+ },
+ {
+  "nome": "Escrever Pergaminho",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Você pode usar a perícia Ofício (escriba) para fabricar pergaminhos com magias que conheça. Veja a página 121 para a regra de fabricar itens e as páginas 333 e 341 para as regras de pergaminhos. De acordo com o mestre, você pode usar objetos similares, como runas, tabuletas de argila etc. Pré-requisitos: habilidade de classe Magias, treinado em Ofício (escriba)."
+ },
+ {
+  "nome": "Poderes de Aprimoramento",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Estes poderes acrescentam melhorias às magias conhecidas pelo conjurador. Eles seguem todas as regras para aprimoramentos (veja o Capítulo 4: Magia). Você pode aplicar quantos aprimoramentos quiser, desde que não ultrapasse seu limite de PM."
+ },
+ {
+  "nome": "Foco em Magia",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Escolha uma magia que possa lançar. Seu custo diminui em –1 PM (cumulativo com outras reduções de custo). Você pode escolher este poder outras vezes para magias diferentes."
+ },
+ {
+  "nome": "Magia Acelerada Aprimoramento",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Muda a execução da magia para ação livre. Você só pode aplicar este aprimoramento em magias com execução de movimento, padrão ou completa e só pode lançar uma magia como ação livre por rodada. Custo: +4 PM. Pré-requisito: lançar magias de 2º círculo."
+ },
+ {
+  "nome": "Magia Ampliada",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Aprimoramento\n\nAumenta o alcance da magia em um passo (de curto para médio, de médio para longo) ou dobra a área de efeito da magia. Por exemplo, uma Bola de Fogo ampliada tem seu alcance aumentado para longo ou sua área aumentada para 12m de raio. Custo: +2 PM."
+ },
+ {
+  "nome": "Magia Discreta",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Aprimoramento\n\nVocê lança a magia sem gesticular e falar, usando apenas concentração. Isso permite lançar magias com as mãos presas, amordaçado etc. Também permite lançar magias arcanas usando armadura sem teste de Misticismo. Outros personagens só percebem que você lançou uma magia se passarem num teste de Misticismo (CD 20). Custo: +2 PM."
+ },
+ {
+  "nome": "Magia Ilimitada",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Você soma seu atributo-chave no limite de PM que pode gastar numa magia. Por exemplo, um arcanista de 5º nível com Int 4 e este poder pode gastar até 9 PM em cada magia."
+ },
+ {
+  "nome": "Preparar Poção",
+  "livro": "lb",
+  "pagina": 131,
+  "texto": "Você pode usar a perícia Ofício (alquimista) para fabricar poções com magias que conheça de 1º e 2º círculos. Veja a página 121 para a regra de fabricar itens e as páginas 333 e 341 para as regras de poções. Pré-requisitos: habilidade de classe Magias, treinado em Ofício (alquimista)."
+ },
+ {
+  "nome": "Poderes Concedidos",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Todos os poderes desta seção possuem como pré-requisito ser devoto de um dos deuses indicados. O atributo-chave desses poderes é Sabedoria."
+ },
+ {
+  "nome": "Afinidade com a Tormenta",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Aharadak\n\nVocê recebe +10 em testes de resistência contra efeitos da Tormenta, de suas criaturas e de devotos de Aharadak. Além disso, seu primeiro poder da Tormenta não conta para perda de Carisma."
+ },
+ {
+  "nome": "Almejar o Impossível",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Thwor, Valkaria\n\nQuando faz um teste de perícia, um resultado de 19 ou mais no dado sempre é um sucesso, não importando o valor a ser alcançado."
+ },
+ {
+  "nome": "Anfíbio",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Oceano\n\nVocê pode respirar embaixo d’água e adquire deslocamento de natação igual a seu deslocamento terrestre."
+ },
+ {
+  "nome": "Apostar com o Trapaceiro",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Hyninn\n\nQuando faz um teste de perícia, você pode gastar 1 PM para apostar com Hyninn. Você e o mestre rolam 1d20, mas o mestre mantém o resultado dele em segredo. Você então escolhe entre usar seu próprio resultado ou o resultado oculto do mestre (neste caso, ele revela o resultado). e"
+ },
+ {
+  "nome": "Armas da ambição",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Valkaria\n\nVocê recebe +1 em testes de ataque e na margem de ameaça com armas nas quais é proficiente."
+ },
+ {
+  "nome": "Arsenal das profundezas Oceano",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Você recebe +2 nas rolagens de dano com azagaias, lanças e tridentes e seu multiplicador de crítico com essas armas aumenta em +1."
+ },
+ {
+  "nome": "Astúcia da Serpente",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Sszzaas\n\nVocê recebe +2 em Enganação, Furtividade e Intuição."
+ },
+ {
+  "nome": "Ataque Piedoso",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Lena, Thyatis\n\nVocê pode usar armas corpo a corpo para causar dano não letal sem sofrer a penalidade de –5 no teste de ataque."
+ },
+ {
+  "nome": "Aura de Medo",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Kallyadranoch\n\nVocê pode gastar 2 PM para gerar uma aura de medo de 9m de raio e duração até o fim da cena. Todos os inimigos que entrem na aura devem fazer um teste de Vontade (CD Car) ou ficam abalados até o fim da cena. Uma criatura que passe no teste de Vontade fica imune a esta habilidade por um dia. e"
+ },
+ {
+  "nome": "Aura de Paz",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Marah\n\nVocê pode gastar 2 PM para gerar uma aura de paz com 9m de raio e duração de uma cena. Qualquer inimigo dentro da aura que tente fazer uma ação hostil contra você deve fazer um teste de Vontade (CD Car). Se falhar, perderá sua ação. Se passar, fica imune a esta habilidade por um dia. e"
+ },
+ {
+  "nome": "Aura Restauradora",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Lena\n\nEfeitos de cura usados por você e seus aliados em um raio de 9m recuperam +1 PV por dado."
+ },
+ {
+  "nome": "Bênção do Mana",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Wynna\n\nVocê recebe +1 PM a cada nível ímpar."
+ },
+ {
+  "nome": "Carícia Sombria",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Tenebra\n\nVocê pode gastar 1 PM e uma ação padrão para cobrir sua mão com energia negativa e tocar uma criatura em alcance corpo a corpo. A criatura sofre 2d6 pontos de dano de trevas (Fortitude CD Sab reduz à metade) e você recupera PV iguais à metade do dano causado. Você pode aprender Toque Vampírico como uma magia divina. Se fizer isso, o custo dela diminui em –1 PM. e"
+ },
+ {
+  "nome": "Centelha Mágica",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Wynna\n\nEscolha uma magia arcana ou divina de 1º círculo. Você aprende e pode lançar essa magia."
+ },
+ {
+  "nome": "Compreender os Ermos",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Allihanna\n\nVocê recebe +2 em Sobrevivência e pode usar Sabedoria para Adestramento (em vez de Carisma)."
+ },
+ {
+  "nome": "Conhecimento Enciclopédico",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Tanna-Toh\n\nVocê se torna treinado em duas perícias baseadas em Inteligência a sua escolha."
+ },
+ {
+  "nome": "Conjurar Arma",
+  "livro": "lb",
+  "pagina": 132,
+  "texto": "Arsenal\n\nVocê pode gastar 1 PM para invocar uma arma corpo a corpo ou de arremesso com a qual seja proficiente. A arma surge em sua mão, fornece +1 em testes de ataque e rolagens de dano, é considerada mágica e dura pela cena. Você não pode criar armas de disparo, mas pode criar 20 munições. e"
+ },
+ {
+  "nome": "Coragem Total",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Arsenal, Khalmyr, Lin-Wu, Valkaria\n\nVocê é imune a efeitos de medo, mágicos ou não. Este poder não elimina fobias raciais (como o medo de altura dos minotauros)."
+ },
+ {
+  "nome": "Cura Gentil",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Lena\n\nVocê soma seu Carisma aos PV restaurados por seus efeitos mágicos de cura."
+ },
+ {
+  "nome": "Curandeira Perfeita",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Lena\n\nVocê sempre pode escolher 10 em testes de Cura. Além disso, não sofre penalidade por usar essa perícia sem uma maleta de medicamentos. Se possuir o item, recebe +2 no teste de Cura (ou +5, se ele for aprimorado)."
+ },
+ {
+  "nome": "Dedo Verde",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Allihanna\n\nVocê aprende e pode lançar Controlar Plantas. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Descanso Natural",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Allihanna\n\nPara você, dormir ao relento conta como condição de descanso confortável."
+ },
+ {
+  "nome": "Dom da Esperança",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Marah\n\nVocê soma sua Sabedoria em seus PV em vez de Constituição, e se torna imune às condições alquebrado, esmorecido e frustrado."
+ },
+ {
+  "nome": "Dom da Imortalidade",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Thyatis\n\nVocê é imortal. Sempre que morre, não importando o motivo, volta à vida após 3d6 dias. Apenas paladinos podem escolher este poder. Um personagem pode ter Dom da Imortalidade ou Dom da Ressurreição, mas não ambos. e"
+ },
+ {
+  "nome": "Dom da Profecia",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Thyatis\n\nVocê pode lançar Augúrio. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. Você também pode gastar 2 PM para receber +2 em um teste. e"
+ },
+ {
+  "nome": "Dom da Ressurreição Thyatis",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Você pode gastar uma ação completa e todos os PM que possui (mínimo 1 PM) para tocar o corpo de uma criatura morta há menos de um ano e ressuscitá-la. A criatura volta à vida com 1 PV e 0 PM, e perde 1 ponto de Constituição permanentemente. Este poder só pode ser usado uma vez em cada\n\ncriatura. Apenas clérigos podem escolher este poder. Um personagem pode ter Dom da Imortalidade ou Dom da Ressurreição, mas não ambos. e"
+ },
+ {
+  "nome": "Dom da Verdade",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Khalmyr\n\nVocê pode pagar 2 PM para receber +5 em testes de Intuição, e em testes de Percepção contra Enganação e Furtividade, até o fim da cena."
+ },
+ {
+  "nome": "Escamas Dracônicas",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Kallyadranoch\n\nVocê recebe +2 na Defesa e em Fortitude."
+ },
+ {
+  "nome": "Escudo Mágico",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Wynna\n\nQuando lança uma magia, você recebe um bônus na Defesa igual ao círculo da magia lançada até o início do seu próximo turno. e"
+ },
+ {
+  "nome": "Espada Justiceira",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Khalmyr\n\nVocê pode gastar 1 PM para encantar sua espada (ou outra arma corpo a corpo de corte que esteja empunhando). Ela tem seu dano aumentado em um passo até o fim da cena. e"
+ },
+ {
+  "nome": "Espada Solar",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Azgher\n\nVocê pode gastar 1 PM para fazer uma arma corpo a corpo de corte que esteja empunhando causar +1d6 de dano por fogo até o fim da cena. e"
+ },
+ {
+  "nome": "Êxtase da Loucura Aharadak, Nimb",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Toda vez que uma ou mais criaturas falham em um teste de Vontade contra uma de suas habilidades mágicas, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena desta forma igual a sua Sabedoria."
+ },
+ {
+  "nome": "Familiar Ofídico",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Sszzaas\n\nVocê recebe um familiar cobra (veja a página 38) que não conta em seu limite de parceiros."
+ },
+ {
+  "nome": "Farsa do Fingidor",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Hyninn\n\nVocê aprende e pode lançar Criar Ilusão. Caso aprenda novamente essa magia, seu custo diminui em –1 PM."
+ },
+ {
+  "nome": "Fé Guerreira",
+  "livro": "lb",
+  "pagina": 133,
+  "texto": "Arsenal\n\nVocê pode usar Sabedoria para Guerra (em vez de Inteligência). Além disso, em combate, quando vai fazer um teste de perícia, você pode gastar 2 PM para substituí-lo por um teste de Guerra (exceto para testes de ataque)."
+ },
+ {
+  "nome": "Forma de Macaco",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Hyninn\n\nVocê pode gastar uma ação completa e 2 PM para se transformar em um macaco. Você adquire tamanho Minúsculo (o que fornece +5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de escalar 9m. Seu equipamento desaparece (e você perde seus benefícios) até você voltar ao normal, mas suas outras estatísticas não são alteradas. A transformação dura indefinidamente, mas termina caso você faça um ataque, lance uma magia ou sofra dano. e"
+ },
+ {
+  "nome": "Fulgor Solar",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Azgher\n\nVocê recebe redução de frio e trevas 5. Além disso, quando é alvo de um ataque você pode gastar 1 PM para emitir um clarão solar que deixa o atacante ofuscado por uma rodada."
+ },
+ {
+  "nome": "Fúria Divina",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Thwor\n\nVocê pode gastar 2 PM para invocar uma fúria selvagem, tornando-se temível em combate. Até o fim da cena, você recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode executar nenhuma ação que exija paciência ou concentração (como usar a perícia Furtividade ou lançar magias). Se usar este poder em conjunto com a habilidade Fúria, ela também dura uma cena (e não termina se você não atacar ou for alvo de uma ação hostil). e"
+ },
+ {
+  "nome": "Golpista Divino",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Hyninn\n\nVocê recebe +2 em Enganação, Jogatina e Ladinagem."
+ },
+ {
+  "nome": "Habitante do Deserto Azgher",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Você recebe redução de fogo 10 e pode pagar 1 PM para criar água pura e potável suficiente para um odre (ou outro recipiente pequeno). e"
+ },
+ {
+  "nome": "Inimigo de Tenebra",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Azgher\n\nSeus ataques e habilidades causam +1d6 pontos de dano contra mortos-vivos. Quando você usa um efeito que gera luz, o alcance da iluminação dobra."
+ },
+ {
+  "nome": "Kiai Divino",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Lin-wu\n\nUma vez por rodada, quando faz um ataque corpo a corpo, você pode pagar 3 PM. Se acertar o ataque, causa dano máximo, sem necessidade de rolar dados."
+ },
+ {
+  "nome": "Liberdade Divina",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Valkaria\n\nVocê pode gastar 2 PM para receber imunidade a efeitos de movimento por uma rodada. e"
+ },
+ {
+  "nome": "Manto da Penumbra",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Tenebra\n\nVocê aprende e pode lançar Escuridão. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Mente Analítica",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Tanna-Toh\n\nVocê recebe +2 em Intuição, Investigação e Vontade."
+ },
+ {
+  "nome": "Mente Vazia",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Lin-Wu\n\nVocê recebe +2 em Iniciativa, Percepção e Vontade."
+ },
+ {
+  "nome": "Mestre dos Mares",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Oceano\n\nVocê pode falar com animais aquáticos (como o efeito da magia Voz Divina) e aprende e pode lançar Acalmar Animal, mas só contra criaturas aquáticas. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Olhar Amedrontador",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Megalokk, Thwor\n\nVocê aprende e pode lançar Amedrontar. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Palavras de Bondade",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Marah\n\nVocê aprende e pode lançar Enfeitiçar. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Percepção Temporal Aharadak",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Você pode gastar 3 PM para somar sua Sabedoria (limitado por seu nível e não cumulativo com efeitos que somam este atributo) a seus ataques, Defesa e testes de Reflexos até o fim da cena."
+ },
+ {
+  "nome": "Pesquisa Abençoada Tanna-Toh",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Se passar uma hora pesquisando seus livros e anotações, você pode rolar novamente um teste de perícia baseada em Inteligência ou Sabedoria que tenha feito desde a última cena. Se tiver acesso a mais livros, você recebe um bônus no teste: +2 para uma coleção particular ou biblioteca pequena e +5 para a biblioteca de um templo ou universidade."
+ },
+ {
+  "nome": "Poder Oculto",
+  "livro": "lb",
+  "pagina": 134,
+  "texto": "Nimb\n\nVocê pode gastar uma ação de movimento e 2 PM para invocar a força, a rapidez ou o vigor dos loucos. Role 1d6 para receber +2 em Força (1 ou 2), Destreza (3 ou 4) ou Constituição (5 ou 6) até o fim da cena. Você pode usar este poder várias vezes, mas bônus no mesmo atributo não são cumulativos. e"
+ },
+ {
+  "nome": "Presas Primordiais Kallyadranoch, Megalokk",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Você pode gastar 1 PM para transformar seus dentes em presas afiadas até o fim da cena. Você recebe uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se já possuir outro ataque natural de mordida, em vez disso, o dano desse ataque aumenta em dois passos. e"
+ },
+ {
+  "nome": "Presas venenosas",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Sszzaas\n\nVocê pode gastar uma ação de movimento e 1 PM para envenenar uma arma corpo a corpo que esteja empunhando. Em caso de acerto, a arma causa perda de 1d12 pontos de vida. A arma permanece envenenada até atingir uma criatura ou até o fim da cena, o que acontecer primeiro."
+ },
+ {
+  "nome": "Rejeição Divina",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Aharadak\n\nVocê recebe resistência a magia divina +5."
+ },
+ {
+  "nome": "Reparar Injustiça",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Khalmyr\n\nUma vez por rodada, quando um oponente em alcance curto acerta um ataque em você ou em um de seus aliados, você pode gastar 2 PM para fazer este oponente repetir o ataque, escolhendo o pior entre os dois resultados."
+ },
+ {
+  "nome": "Sangue de Ferro",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Arsenal\n\nVocê pode pagar 3 PM para receber +2 em rolagens de dano e redução de dano 5 até o fim da cena. e"
+ },
+ {
+  "nome": "Sangue Ofídico",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Sszzaas\n\nVocê recebe resistência a veneno +5 e a CD para resistir aos seus venenos aumenta em +2."
+ },
+ {
+  "nome": "Servos do Dragão Kallyadranoch",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Você pode gastar uma ação completa e 2 PM para invocar 2d4+1 kobolds capangas em espaços desocupados em alcance curto. Você pode gastar uma ação de movimento para fazer os kobolds andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6–1 pontos de dano de perfuração cada). Os kobolds têm For –1, Des 1, Defesa 12, 1 PV e falham automaticamente em qualquer teste de resistência ou oposto. Eles desaparecem quando morrem ou no fim da cena. Os kobolds não agem sem receber uma ordem. Usos criativos para capangas fora de combate ficam a critério do mestre. e"
+ },
+ {
+  "nome": "Sopro do Mar",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Oceano\n\nVocê pode gastar uma ação padrão e 1 PM para soprar vento marinho em um cone de 6m. Criaturas na área sofrem 2d6 pontos de dano de frio (Reflexos CD Sab reduz à metade). Você pode aprender Sopro das Uivantes como uma magia divina. Se fizer isso, o custo dela diminui em –1 PM. e"
+ },
+ {
+  "nome": "Sorte dos loucos",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Nimb\n\nQuando faz um teste, você pode pagar 1 PM para rolá-lo novamente (você pode fazer isso mais de uma vez por teste). Se ainda assim falhar, perde 1d6 PM para cada vez que utilizou este poder neste teste."
+ },
+ {
+  "nome": "Talento Artístico",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Marah\n\nVocê recebe +2 em Acrobacia, Atuação e Diplomacia."
+ },
+ {
+  "nome": "Teurgista Místico",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Wynna\n\nAté uma magia de cada círculo que você aprender poderá ser escolhida entre magias divinas (se você for um conjurador arcano) ou entre magias arcanas (se for um conjurador divino). Pré-requisito: habilidade de classe Magias."
+ },
+ {
+  "nome": "Tradição de Lin-Wu",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Lin-Wu\n\nVocê considera a katana uma arma simples e, se for proficiente em armas marciais, recebe +1 na margem de ameaça com ela."
+ },
+ {
+  "nome": "Transmissão da Loucura Nimb",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Você pode lançar Sussurros Insanos (CD Car). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Tropas Duyshidakk",
+  "livro": "lb",
+  "pagina": 135,
+  "texto": "Thwor\n\nVocê pode gastar uma ação completa e 2 PM para invocar 1d4+1 goblinoides capangas em espaços desocupados em alcance curto. Você pode gastar uma ação de movimento para fazer os goblinoides andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6+1 pontos de dano de corte cada). Os goblinoides têm For 1, Des 1, Defesa 15, 1 PV e falham automaticamente em qualquer teste de resistência ou oposto. Eles desaparecem quando morrem ou no fim da cena. Os goblinoides não agem sem receber uma ordem. Usos criativos para capangas fora de combate ficam a critério do mestre. e"
+ },
+ {
+  "nome": "Urro Divino",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Megalokk\n\nQuando faz um ataque ou lança uma magia, você pode pagar 1 PM para somar sua Constituição (mínimo +1) à rolagem de dano desse ataque ou magia."
+ },
+ {
+  "nome": "Visão nas Trevas",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Tenebra\n\nVocê enxerga perfeitamente no escuro, incluindo em magias de escuridão."
+ },
+ {
+  "nome": "Voz da Civilização",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Tanna-Toh\n\nVocê está sempre sob efeito de Compreensão. e"
+ },
+ {
+  "nome": "Voz da Natureza",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Allihanna\n\nVocê pode falar com animais (como o efeito da magia Voz Divina) e aprende e pode lançar Acalmar Animal, mas só contra animais. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Voz dos Monstros",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Megalokk\n\nVocê conhece os idiomas de todos os monstros inteligentes e pode se comunicar livremente com monstros não inteligentes (Int –4 ou menor), como se estivesse sob efeito da magia Voz Divina. e"
+ },
+ {
+  "nome": "Zumbificar",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Tenebra\n\nVocê pode gastar uma ação completa e 3 PM para reanimar o cadáver de uma criatura Pequena ou Média adjacente por um dia. O cadáver funciona como um parceiro iniciante de um tipo a sua escolha entre combatente, fortão ou guardião. Além disso, quando sofre dano, você pode sacrificar esse parceiro; se fizer isso, você sofre apenas metade do dano, mas o cadáver é destruído. e"
+ },
+ {
+  "nome": "Poderes da Tormenta",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Estes poderes oferecem habilidades ligadas à tempestade rubra. Quando escolhe um poder da Tormenta, você perde 1 de Carisma. Para cada dois outros poderes da Tormenta, você perde mais 1 de Carisma. Essa perda representa deformidades físicas e o desaparecimento gradual de sua própria identidade. Um personagem reduzido a menos que Car –5 torna-se um NPC sob controle do mestre."
+ },
+ {
+  "nome": "Anatomia Insana",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Você tem 25% de chance (resultado “1” em 1d4) de ignorar o dano adicional de um acerto crítico ou ataque furtivo. A chance aumenta em +25% para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "Antenas",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Você recebe +1 em Iniciativa, Percepção e Vontade. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "Armamento Aberrante",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Você pode gastar uma ação de movimento e 1 PM para produzir uma versão orgânica de qualquer arma corpo a corpo ou de arremesso com a qual seja proficiente — ela brota do seu braço, ombro ou costas como uma planta grotesca e então se desprende. O dano da arma aumenta em um passo para cada dois outros poderes da Tormenta que você possui. A arma dura pela cena, então se desfaz numa poça de gosma. Pré-requisito: outro poder da Tormenta."
+ },
+ {
+  "nome": "Articulações Flexíveis",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Você recebe +1 em Acrobacia, Furtividade e Reflexos. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "Asas Insetoides",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Você pode gastar 1 PM para receber deslocamento de voo 9m até o fim do seu turno. O deslocamento aumenta em +1,5m para cada outro poder da Tormenta que você possui. Pré-requisitos: quatro outros poderes da Tormenta."
+ },
+ {
+  "nome": "Carapaça",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Sua pele é recoberta por placas quitinosas. Você recebe +1 na Defesa. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "Corpo Aberrante",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Crostas vermelhas em várias partes de seu corpo tornam seus ataques mais perigosos. Seu dano desarmado aumenta em um passo, mais um passo para cada quatro outros poderes da Tormenta que você possui. Pré-requisito: outro poder da Tormenta."
+ },
+ {
+  "nome": "Cuspir Enxame",
+  "livro": "lb",
+  "pagina": 136,
+  "texto": "Você pode gastar uma ação completa e 2 PM para criar um enxame de insetos rubros em um ponto a sua escolha em alcance curto e com duração sustentada. O enxame tem tamanho Médio e pode passar pelo espaço de outras criaturas. Uma vez por rodada, você pode gastar uma ação de movimento para mover o enxame 9m. No final do seu turno, o enxame causa 2d6 pontos de dano de ácido a qualquer criatura no espaço que ele estiver ocupando. Para cada dois outros poderes da Tormenta que possui, você pode gastar +1 PM quando usa este poder para aumentar o dano do enxame em +1d6. e"
+ },
+ {
+  "nome": "Dentes Afiados",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Você recebe uma arma natural de mordida (dano 1d4, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida."
+ },
+ {
+  "nome": "Desprezar a Realidade",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Você pode gastar 2 PM para ficar no limiar da realidade até o início de seu próximo turno. Nesse estado, você ignora terreno difícil e causa 20% de chance de falha em efeitos usados contra você (não apenas ataques). Para cada dois outros poderes de Tormenta que você possuir, essa chance aumenta em 5% (máximo de 50%). Pré-requisito: quatro outros poderes da Tormenta."
+ },
+ {
+  "nome": "Empunhadura Rubra",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Você pode gastar 1 PM para cobrir suas mãos com uma carapaça rubra. Até o final da cena, você recebe +1 em Luta. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "Fome de Mana",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Quando passa em um teste de resistência para resistir a uma habilidade mágica de um inimigo, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena desta forma igual ao número de poderes da Tormenta que possui."
+ },
+ {
+  "nome": "Larva Explosiva",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Se uma criatura que tenha sofrido dano de sua mordida nesta cena for reduzida a 0 ou menos PV, ela explode em chuva cáustica, morrendo e causando 4d4 pontos de dano de ácido em criaturas adjacentes. Para cada dois outros poderes da Tormenta que você possui, o dano aumenta em +2d4. Você é imune a esse dano. Pré-requisito: Dentes Afiados. e"
+ },
+ {
+  "nome": "Legião Aberrante",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Seu corpo se transforma em uma massa de insetos rubros. Você pode atravessar qualquer espaço por onde seja possível passar uma moeda (mas considera esses espaços como terreno difícil) e recebe +1 em testes contra manobras de combate e de resistência contra efeitos que tenham você como alvo (mas não efeitos de área). Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui. Pré-requisito: Anatomia Insana, três outros poderes da Tormenta."
+ },
+ {
+  "nome": "Mãos Membranosas",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Você recebe +1 em Atletismo, Fortitude e testes de agarrar. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "Membros Estendidos",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Seus braços e armas naturais são grotescamente mais longos que o normal, o que aumenta seu alcance natural para ataques corpo a corpo em +1,5m. Para cada quatro outros poderes da Tormenta que você possui, esse alcance aumenta em +1,5m."
+ },
+ {
+  "nome": "Membros extras",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Você possui duas armas naturais de patas insetoides que saem de suas costas, ombros ou flancos. Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 2 PM para fazer um ataque corpo a corpo extra com cada uma (dano 1d4, crítico x2, corte). Se possuir Ambidestria ou Estilo de Duas Armas, pode empunhar armas leves em suas patas insetoides (mas ainda precisa pagar 2 PM para atacar com elas e sofre a penalidade de –2 em todos os ataques). Pré-requisitos: quatro outros poderes da Tormenta."
+ },
+ {
+  "nome": "Mente Aberrante",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Você recebe resistência a efeitos mentais +1. Além disso, sempre que precisa fazer um teste de Vontade para resistir a uma habilidade, a criatura que usou essa habilidade sofre 1d6 pontos de dano psíquico. Para cada dois outros poderes da Tormenta que você possui o bônus em testes de resistência aumenta em +1 e o dano aumenta em +1d6. e"
+ },
+ {
+  "nome": "Olhos Vermelhos",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Você recebe visão no escuro e +1 em Intimidação. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "Pele Corrompida",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Sua carne foi mesclada à matéria vermelha. Você recebe redução de ácido, eletricidade, fogo, frio, luz e trevas 2. Esta RD aumenta em +2 para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "Sangue Ácido",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Quando você sofre dano por um ataque corpo a corpo, o atacante sofre 1 ponto de dano de ácido por poder da Tormenta que você possui."
+ },
+ {
+  "nome": "Visco Rubro",
+  "livro": "lb",
+  "pagina": 137,
+  "texto": "Você pode gastar 1 PM para expelir um líquido grosso e corrosivo. Até o final da cena, você recebe +1 nas rolagens de dano corpo a corpo. Este bônus aumenta em +1 para cada dois outros poderes da Tormenta que você possui."
+ },
+ {
+  "nome": "NOVOS PODERES GERAIS",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": ""
+ },
+ {
+  "nome": "Poderes de Combate",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": ""
+ },
+ {
+  "nome": "Arremesso Devastador",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Quando faz um ataque à distância com uma arma de arremesso, você pode gastar 1 PM. Se fizer isso e acertar o ataque, além do dano você faz uma manobra derrubar ou empurrar contra o alvo, usando o resultado do ataque como o teste de manobra. Pré-requisito: Arremesso Potente."
+ },
+ {
+  "nome": "Ataque com o cabo",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Uma vez por rodada, quando usa a ação agredir enquanto empunha uma arma alongada, você pode gastar 2 PM. Se fizer isso, pode fazer um ataque extra com o cabo da arma. Você usa as mesmas estatísticas de um ataque normal da arma, mas seu dano básico se torna 1d6 (impacto) e seu crítico se torna x2. Pré-requisito: Estilo de Arma Longa."
+ },
+ {
+  "nome": "Ataque em Arco",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Quando faz um ataque corpo a corpo, você pode gastar 2 PM. Se fizer isso, seu ataque pode acertar até três criaturas adjacentes entre si que estejam em seu alcance (faça um único teste de ataque e compare-o com a Defesa de cada criatura). Se você estiver atacando um bando, em vez disso seu ataque causa 50% a mais de dano. Pré-requisitos: treinado em Luta, 4º nível de personagem."
+ },
+ {
+  "nome": "Bravura Indômita",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Se estiver adjacente a dois ou mais inimigos aptos a atacá-lo, você recebe +2 em testes de ataque e na margem de ameaça. Pré-requisito: treinado em Vontade."
+ },
+ {
+  "nome": "Briga de Rua",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Você sabe chutar áreas sensíveis dos inimigos e usar outros truques sujos. Uma vez por rodada, quando faz uma finta, você pode gastar 1 PM. Se fizer isso e vencer o teste oposto da finta, além dos efeitos de fintar, você pode fazer um ataque desarmado contra o alvo como uma ação livre. Se acertar esse ataque, causa +2d6 pontos de dano. Pré-requisito: Briga ou Estilo Desarmado."
+ },
+ {
+  "nome": "Chuva de Golpes",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Quando ataca com duas armas empunhadas usando o poder Estilo de Duas Armas, você pode fazer um ataque desarmado adicional. Pré-requisitos: Briga ou Estilo Desarmado, Estilo de Duas Armas."
+ },
+ {
+  "nome": "Catafractário",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Antigos guerreiros montados de Lamnor, os catafractários eram famosos por suas táticas defensivas. Embora suas unidades não existam mais, suas técnicas perduraram. Se estiver montado e vestindo armadura pesada, você recebe +1 na Defesa por nível de parceiro de sua montaria. Pré-requisitos: Encouraçado, Ginete."
+ },
+ {
+  "nome": "Contra-Ataque",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Uma vez por rodada, se uma criatura atacá-lo e errar, você pode gastar 2 PM para fazer um ataque corpo a corpo contra essa criatura. Pré-requisito: Combate Defensivo."
+ },
+ {
+  "nome": "Coragem Aguerrida",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Quando estiver com metade ou menos de seus PV totais, você recebe +2 em testes de perícia e na Defesa. Pré-requisito: treinado em Vontade."
+ },
+ {
+  "nome": "Corte Lacerante",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Quando ataca com uma arma corpo a corpo de corte, você pode gastar 2 PM. Se acertar o ataque, você causa +1d10 pontos de dano e o alvo fica sangrando. Pré-requisito: treinado em Luta."
+ },
+ {
+  "nome": "Defesa Armada",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Sua arma é tão grande que funciona como um escudo, protegendo-o dos ataques de seus inimigos! Se estiver usando uma arma corpo a corpo de duas mãos, você recebe +2 na Defesa e em Fortitude. Pré-requisito: Estilo de Duas Mãos."
+ },
+ {
+  "nome": "Encastelado",
+  "livro": "herois",
+  "pagina": 78,
+  "texto": "Se estiver usando uma armadura pesada, você recebe redução de dano 2. Essa RD aumenta em +1 para cada outro poder que você possua que tenha Encouraçado como pré-requisito. Pré-requisitos: Encouraçado, 5º nível de personagem."
+ },
+ {
+  "nome": "Escudo Heroico",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Você pode empunhar e soltar seu escudo como ação livre e, quando ataca com ele, pode tratá-lo como uma arma de arremesso com alcance curto. Sempre que arremessa o escudo, você pode gastar 1 PM. Se fizer isso e acertar o ataque, você pode fazer com que ele retorne à sua mão (pegá-lo é uma reação) ou ricocheteie contra outro alvo; nesse caso, você faz um novo ataque à distância com uma penalidade cumulativa de –5. Você pode continuar atacando novos alvos até recuperar o escudo ou errar um ataque. Pré-requisito: Ataque com Escudo."
+ },
+ {
+  "nome": "Estocada Pungente",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Quando ataca com uma arma corpo a corpo de perfuração, você pode gastar 2 PM. Se acertar, o alvo sofre –5 em rolagens de dano por 1 rodada. Pré-requisito: treinado em Luta."
+ },
+ {
+  "nome": "Estudar o Adversário",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Na primeira vez na rodada em que erra um ataque, você recebe um bônus cumulativo de +2 em testes de ataque contra o mesmo alvo até o fim da cena. Pré-requisito: Int 1."
+ },
+ {
+  "nome": "Firula Inspiradora",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Você pode gastar uma ação de movimento e 1 PM para realizar uma firula qualquer (girar sua arma, fazer uma dancinha…). Faça um teste de Atuação (CD 10). Se passar, você recebe +1 em testes de perícia e na Defesa, +1 adicional para cada 10 pontos pelos quais o resultado do teste exceder a CD, até o início do seu próximo turno."
+ },
+ {
+  "nome": "Matador de Monstros",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Você recebe +1d10 nas rolagens de dano contra criaturas de tamanho Grande ou maior, e essas criaturas não recebem bônus por tamanho em testes de manobras de combate contra você. Pré-requisito: 5º nível de personagem."
+ },
+ {
+  "nome": "Mobilidade",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Quando usa a ação movimentar-se e percorre pelo menos 6m, você recebe +2 em testes de ataque e na Defesa até o início do seu próximo turno. Pré-requisito: Esquiva."
+ },
+ {
+  "nome": "Na Mosca",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Se fizer um ataque à distância, você pode gastar 1 PM. Se acertar o ataque, você causa um dado extra de dano do mesmo tipo (por exemplo, com uma besta pesada, causa +1d12). Pré-requisito: Estilo de Arremesso ou Estilo de Disparo."
+ },
+ {
+  "nome": "Pancada Estonteante",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Quando ataca com uma arma corpo a corpo de impacto, você pode gastar 2 PM. Se você acertar o ataque, o alvo fica desprevenido por uma rodada (ou seja, até o fim do seu próximo turno). Pré-requisito: treinado em Luta."
+ },
+ {
+  "nome": "Precisão Letal",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "A margem de ameaça de seus ataques aumenta em +1. Pré-requisito: 11º nível de personagem."
+ },
+ {
+  "nome": "Sanguinário",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Sempre que você causar 10 ou mais pontos de dano em um ou mais inimigos, recebe um bônus cumulativo de +1 em rolagens de dano até o fim da cena (limitado pela sua Força)."
+ },
+ {
+  "nome": "Sentinela Implacável",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Uma vez por rodada, se você estiver empunhando uma arma de disparo carregada e um inimigo se mover dentro do alcance da arma, você pode gastar 2 PM para fazer um ataque contra essa criatura usando essa arma. Pré-requisitos: Sab 1, treinado em Iniciativa e Percepção, Estilo de Disparo."
+ },
+ {
+  "nome": "Sequência de Golpes",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Você desfere uma tempestade de golpes, usando a força de um movimento para impulsionar o outro, sem dar chance para sua vítima reagir. Quando você acerta um ataque corpo a corpo em uma criatura, recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano contra a mesma criatura nesse turno (limitado pela sua Força)."
+ },
+ {
+  "nome": "Truque da Mão Lesta",
+  "livro": "herois",
+  "pagina": 79,
+  "texto": "Se estiver usando uma arma corpo a corpo em uma mão e nada na outra, você pode trocar a arma de mãos rapidamente para confundir um inimigo adjacente. Esse inimigo fica desprevenido até o fim do seu turno e, se você acertá-lo nesse turno, seu dano com a arma aumenta em dois passos. Você pode usar este poder uma vez por inimigo em cada cena. Pré-requisito: Estilo de Uma Arma."
+ },
+ {
+  "nome": "Poderes de Destino",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": ""
+ },
+ {
+  "nome": "Alma Livre",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Arton tem muitas maravilhas a serem exploradas, muitos caminhos a serem percorridos — e você não é louco de se prender a um só. Escolha uma classe. Você pode escolher um poder dessa classe como se pertencesse a ela (para efeitos de nível na classe desse poder, considere seu nível de personagem −4). Note que você não recebe o poder, apenas o direito de escolhê-lo mais tarde."
+ },
+ {
+  "nome": "Andarilho Urbano",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Nas tavernas mais sujas e nos becos mais escuros... você está em casa. Se estiver em uma cidade, você recebe +2 na Defesa, em Enganação e em Investigação."
+ },
+ {
+  "nome": "Carícias Revigorantes",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Você sabe como aliviar as dores e tristezas de uma pessoa. Você pode gastar 1 minuto e 2 PM para recuperar 2d4 PM de uma criatura adjacente. Uma mesma criatura só pode receber os benefícios deste poder uma vez por dia. Pré-requisitos: Car 2, Sedução Lasciva."
+ },
+ {
+  "nome": "Diligente",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Você pode gastar uma ação de movimento para se concentrar na tarefa à frente. Se fizer isso, recebe +2 em um teste de perícia (exceto testes de ataque) que exija no máximo uma ação completa para ser realizado e que seja realizado até o fim do seu próximo turno."
+ },
+ {
+  "nome": "Foco em Habilidade",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Escolha uma habilidade. A CD para resistir a essa habilidade aumenta em +2. Você pode escolher este poder outras vezes para habilidades diferentes. Este poder não pode ser aplicado a magias (mas veja Foco em Magia e Especialização em Magia)."
+ },
+ {
+  "nome": "Grandão",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Você conta como uma categoria de tamanho maior para propósitos do modificador de Furtividade e manobras, espaço ocupado e alcance natural. Além disso, sua capacidade de carga aumenta em 5 espaços. Pré-requisito: Con 2."
+ },
+ {
+  "nome": "Herói dos Sete Instrumentos",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Você aprendeu de tudo um pouco e um pouco de tudo. Você recebe um bônus de +1 em testes de perícias nas quais não é treinado. No 7º nível esse bônus aumenta para +2 e, no 15º nível, aumenta para +3."
+ },
+ {
+  "nome": "Impostor",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Graças a seu extremo charme e autoconfiança, você consegue convencer outras pessoas — e você mesmo! — de que tem certas habilidades que, na verdade, não possui. Uma vez por cena, você pode gastar 2 PM para substituir um teste de qualquer perícia que exija no máximo uma ação completa para ser realizado por um teste de Enganação. Pré-requisitos: Car 3, Foco em Perícia (Enganação)."
+ },
+ {
+  "nome": "Liderança Inspiradora",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Seu magnetismo pessoal deixa seus seguidores ávidos para ajudá-lo. Você gasta uma ação padrão (em vez de completa) para posicionar seus capangas em combate. Além disso, uma vez por rodada, pode gastar uma ação livre para fazê-los movimentar-se ou atacar (mas continua só podendo fazê-los atacar uma vez por rodada). Pré-requisitos: Car 1."
+ },
+ {
+  "nome": "Meditação Autoafirmativa",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Você pode entrar em um transe hipnótico no qual convence a si mesmo de que possui certas habilidades. Para usar este poder, você deve escolher um benefício da tabela abaixo e meditar por 1 dia. No fim do dia, faça um teste de Carisma (CD conforme o benefício escolhido). Se passar, você adquire esse benefício por uma semana ou até usar este poder novamente.\n\nBenefício\n\nCD\n\n“Eu sei lutar.” +1 em testes de ataque\n\n15\n\n“Eu sei lutar muito bem.” +2 em testes de ataque 20\n\n“Por Anilatir, como eu luto bem!”\n\n25\n\n+3 em testes de ataque\n\n“Ninguém toca em mim.” +2 na Defesa\n\n20\n\n“Nada me afeta.” +5 em testes de resistência\n\n20\n\n“Eu sei fazer isso.”\n\n17\n\nTorna-se treinado em uma perícia\n\n“Eu sou bom demais!” Pode usar um\n\n22\n\npoder cujos pré-requisitos você cumpra\n\nEnquanto medita, você fica fascinado. Você pode meditar por mais de um dia; nesse caso, cada dia fornece um bônus de +1 no teste de Carisma, até um máximo de +7 para uma semana. Mestres malvados podem exigir testes de Fortitude para personagens que passem vários dias sem se alimentar (veja “Fome e Sede”, Tormenta20, p. 319). Pré-requisitos: Sab 1, Car 1, 5º nível de personagem."
+ },
+ {
+  "nome": "Pose Assustadora",
+  "livro": "herois",
+  "pagina": 80,
+  "texto": "Você recebe +2 em Intimidação e pode gastar 1 PM para assustar como uma ação de movimento. Pré-requisitos: Car 1, treinado em Intimidação."
+ },
+ {
+  "nome": "Sedução Lasciva",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Você pode seduzir pessoas com olhares, palavras, dança… Faça um teste de Enganação oposto pelo teste de Vontade de seu alvo. Se você vencer, o alvo fica enfeitiçado por 1 dia (se voce falhar, não pode mais tentar com esse alvo nessa cena). Usar este poder gasta alguns minutos de interação e 3 PM. Pré-requisitos: Car 1, treinado em Enganação."
+ },
+ {
+  "nome": "Ventriloquismo",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Você pode gastar 1 PM para fazer sua voz parecer vir de outro lugar (como de outra criatura, de uma estátua, de trás de uma porta, do fim de um corredor...) por 1 rodada. De acordo com o mestre, se um uso deste poder gerar uma situação muito suspeita, você precisará fazer um teste de Enganação oposto pela Intuição de quem está tentando enganar. Se a criatura vencê-lo, percebe que o som vem de você. Pré-requisitos: treinado em Atuação e Enganação."
+ },
+ {
+  "nome": "Poderes de Magia",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": ""
+ },
+ {
+  "nome": "Barreira Mística",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Você usa a energia residual da conjuração de feitiços para materializar escudos capazes de protegê-lo de ataques físicos. Quando lança uma magia, você pode gastar 1 PM. Se fizer isso, você recebe +4 na Defesa até o início do seu próximo turno. e"
+ },
+ {
+  "nome": "Esoterismo",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Quando lança uma magia, você pode pagar +2 PM para canalizá-la através de dois itens esotéricos diferentes simultaneamente, recebendo os benefícios de ambos. Pré-requisito: lançar magias de 2º círculo."
+ },
+ {
+  "nome": "Estilo Esotérico",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Uma vez por rodada, quando faz a ação agredir em corpo a corpo enquanto empunha um item esotérico, você pode gastar 2 PM para lançar uma magia como uma ação livre. A magia precisa ter execução original de movimento, padrão ou completa. Pré-requisitos: treinado em Luta e Misticismo, 5º nível de personagem."
+ },
+ {
+  "nome": "Encantar Itens Menores",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Você pode encantar itens mágicos menores permanentes. Fazer isso segue as mesmas regras para fabricar esses itens, mas você usa Misticismo (se lança magias arcanas) ou Religião (se lança magias divinas) no lugar de Ofício e precisa já possuir o item base (você não fabrica o item, apenas adiciona os efeitos mágicos a ele). Pré-requisitos: lançar magias de 3º círculo, treinado em Misticismo ou Religião. e"
+ },
+ {
+  "nome": "Encantar Itens Médios",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Como Encantar Itens Menores, mas você pode encantar itens médios. Pré-requisitos: lançar magias de 4º círculo, Encantar Itens Menores. e"
+ },
+ {
+  "nome": "Encantar Itens Maiores",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Como Encantar Itens Menores, mas você pode encantar itens maiores. Pré-requisitos: lançar magias de 5º círculo, Encantar Itens Médios. e"
+ },
+ {
+  "nome": "Especialização em Magia",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Escolha uma magia que possa lançar. A CD para resistir a essa magia aumenta em +2. Pré-requisito: Foco em Magia com a magia escolhida."
+ },
+ {
+  "nome": "Explosão Fulgente Aprimoramento",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Suas chamas mágicas emitem um brilho intenso. Um alvo que falhe no teste de resistência fica cego por 1 rodada (ou ofuscado, se já ficou cego por este aprimoramento nessa cena). Este aprimoramento só pode ser aplicado em magias que causam dano de fogo e permitem testes de resistência. Custo: +1 PM."
+ },
+ {
+  "nome": "Gênese Elemental Aprimoramento",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Além do normal, a magia cria 1d4 (+1 por círculo) capangas elementais Pequenos em espaços desocupados adjacentes ao alvo ou dentro da área de efeito da magia (deslocamento 9m, Defesa 15, dano 1d6+1 do tipo da magia, imunidade a atordoamento, cansaço, dano do seu elemento, dano não letal, efeitos de metabolismo e paralisia). Eles desaparecem quando são reduzidos a 0 PV ou no fim da cena. Custo: +3 PM. Pré-requisito: lançar magias de 2° círculo."
+ },
+ {
+  "nome": "Magia Dividida",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Aprimoramento\n\nA área da magia é dividida em duas, cada uma com metade do tamanho da original, que não podem se sobrepor. Por exemplo, uma Bola de Fogo (raio de 6m) pode ser dividida em duas áreas com 3m de raio. Custo: +2 PM. Pré-requisito: lançar magias de 2° círculo."
+ },
+ {
+  "nome": "Magia Suspensa",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Quando lança uma magia com execução de ação padrão ou de movimento, você pode aumentar sua execução para uma ação completa ou para 2 ou 3 rodadas. Se fizer isso, a CD para resistir à magia aumenta respectivamente em +1, +2 ou +5."
+ },
+ {
+  "nome": "Miasma Tóxico",
+  "livro": "herois",
+  "pagina": 82,
+  "texto": "Aprimoramento\n\nA magia exala vapores nocivos. Um alvo que falhe\n\nno teste de resistência fica enjoado por 1 rodada. Este\n\naprimoramento só pode ser aplicado em magias que\n\ncausam dano de ácido e permitem testes de resistência.\n\nCusto: +1 PM."
+ },
+ {
+  "nome": "Prisão Gélida",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Aprimoramento\n\nA magia cobre os alvos com cristais de gelo. Um alvo que falhe no teste de resistência fica enredado por 1 rodada. Este aprimoramento só pode ser aplicado em magias que causam dano de frio e permitem testes de resistência. Custo: +1 PM."
+ },
+ {
+  "nome": "Trovão Retumbante",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Aprimoramento\n\nA magia emite um estrondo poderoso. Um alvo que falhe no teste de resistência fica caído (apenas uma vez por cena) e surdo. Este aprimoramento só pode ser aplicado em magias que causam dano de eletricidade e permitem testes de resistência. Custo: +1 PM."
+ },
+ {
+  "nome": "Poderes da Tormenta",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": ""
+ },
+ {
+  "nome": "Bolsões Insanos",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Seu corpo possui espaços vazios sob sua pele ou carapaça, possibilitando que você carregue mais itens, em lugares nos quais eles dificilmente serão achados. Seu limite de carga aumenta em 2 espaços, mais 1 espaço para cada outro poder da Tormenta que você possui, e você recebe +5 em testes de Ladinagem para ocultar itens nesses espaços."
+ },
+ {
+  "nome": "Carapaça Corrompida",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "As placas quitinosas que recobrem seu corpo são especialmente grossas, formadas por matéria vermelha que parece repelir os elementos físicos de Arton. Você recebe redução de dano 1. Essa RD aumenta em +1 para cada dois outros poderes da Tormenta que você possui. Pré-requisito: Carapaça."
+ },
+ {
+  "nome": "Repulsivo",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "A presença da Tempestade Rubra em você é tão forte que é difícil olhar em sua direção. O primeiro ataque de cada inimigo contra você em cada cena sofre uma penalidade igual ao total de poderes da Tormenta que você possui (incluindo este). Após o primeiro ataque, os inimigos já se acostumaram com sua aparência atroz e não sofrem mais essa penalidade. Pré-requisito: Car –1 ou menor."
+ },
+ {
+  "nome": "Secreção Cicatrizante",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Você pode gastar uma ação padrão e 2 PM para secretar um fluido rubro e viscoso sobre você mesmo ou uma criatura adjacente. O alvo recupera 2d6+2 PV mas fica enjoado por 1 rodada (Fort CD Con evita). Para cada dois"
+ },
+ {
+  "nome": "Tabela 1-21: Poderes da Tormenta",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Poder Bolsões Insanos\n\nPré-requisitos —\n\nCarapaça Corrompida\n\nCarapaça\n\nRepulsivo\n\nCar –1\n\nSecreção Cicatrizante\n\n—"
+ },
+ {
+  "nome": "Simetria Radial",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Quatro poderes da Tormenta"
+ },
+ {
+  "nome": "Tempo Místico",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Dois poderes da Tormenta\n\noutros poderes da Tormenta que você possui, a cura aumenta em +1d6+1 e a CD aumenta em +1."
+ },
+ {
+  "nome": "Simetria Radial",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Aos poucos, seu físico se rearranjou, abandonando a anatomia artoniana quase que por completo. Seus olhos ficam em lados opostos da cabeça e sua boca fica no topo. Seu tórax adquiriu forma tubular e seus braços e pernas são distribuídos em seu corpo de forma que você não tem mais dois “lados”. Você não pode ser flanqueado ou ficar caído e recebe um bônus de +5 para evitar ser agarrado. Pré-requisito: quatro outros poderes da Tormenta."
+ },
+ {
+  "nome": "Tempo Místico",
+  "livro": "herois",
+  "pagina": 83,
+  "texto": "Você é capaz de acessar uma pequena parte do controle dos lefeu sobre o tempo. Uma vez por rodada, quando você lança uma magia com execução de movimento, padrão ou completa, pode gastar 2 PM e perder 1d6, 1d8 ou 1d12 PV para diminuir o tempo de execução da magia em um, dois ou três passos, respectivamente (até um mínimo de ação livre). Essa perda de vida só pode ser curada com descanso. Pré-requisito: dois outros poderes da Tormenta."
+ },
+ {
+  "nome": "poderes de grupo",
+  "livro": "herois",
+  "pagina": 92,
+  "texto": "P oderes de grupo fornecem bônus maiores que outros poderes; contudo, só funcionam se houver outro personagem com o mesmo poder na cena. Assim, se apenas você comprar um poder de grupo, ele não terá efeito! Muitas vezes, poderes de grupo se tornam mais eficientes de acordo com o número de personagens com o mesmo poder na cena.\n\nO pré-requisito de ter um aliado com o mesmo poder na cena nunca pode ser cumprido por NPCs, parceiros e outros coadjuvantes — apenas por personagens jogadores. Também não pode ser cumprido por efeitos que permitam a um personagem usar um poder sem possuí-lo. Em suma, funcionam apenas se dois ou mais membros do grupo efetivamente tiverem escolhido o poder. Caso um membro do grupo morra e um poder de grupo fique inativo, você pode gastar tempo entre aventuras para treinar e trocar o poder, ou esperar que o jogador em questão faça outro personagem com o mesmo poder de grupo."
+ },
+ {
+  "nome": "Abrir a Guarda",
+  "livro": "herois",
+  "pagina": 92,
+  "texto": "Numa luta individual, as mãos e pés de um combatente agem em conjunto, bloqueando, fintando e golpeando. Seu grupo é como um só corpo: em combate, cada um assume um papel, de forma perfeitamente coordenada. Quando você agarra ou derruba um inimigo, aliados com este poder em alcance curto desse inimigo podem gastar 2 PM para fazer um ataque contra ele. Cada personagem só pode fazer um ataque dessa forma por rodada. Pré-requisito: treinado em Luta ou Pontaria."
+ },
+ {
+  "nome": "Ajuda do Amador",
+  "livro": "herois",
+  "pagina": 92,
+  "texto": "Num bom grupo de aventureiros, nem todos precisam ser combatentes letais. Alguns podem apenas auxiliar em combate, então brilhar em outras áreas. Você pode gastar uma ação padrão e fazer um teste para ajudar, mas para atrapalhar um inimigo em alcance curto, usando qualquer perícia que possa justificar e que seja aprovada pelo mestre. Se fizer isso, seus aliados com este poder aplicam o bônus da ajuda em seus testes de ataque contra esse inimigo por 1 rodada."
+ },
+ {
+  "nome": "Apontar Fraqueza",
+  "livro": "herois",
+  "pagina": 92,
+  "texto": "Alguns membros do grupo são curandeiros, outros são diplomatas, outros são furtivos… E outros sabem bater onde dói. Vocês estão acostumados a seguir o exemplo deles — ainda bem que esses desgraçados estão do seu lado! Quando você faz um acerto crítico, cada aliado com este poder pode gastar 2 PM em seu primeiro ataque contra o mesmo alvo nessa rodada. Se acertar, o ataque é um crítico. Cada personagem só pode fazer um acerto crítico dessa forma por cena."
+ },
+ {
+  "nome": "Barragem de Golpes",
+  "livro": "herois",
+  "pagina": 92,
+  "texto": "Quando um de vocês acerta, o golpe é duro. Quando dois acertam, é ainda mais. E quanto mais membros do grupo acertam, mais cada um castiga o oponente. Quando você causa dano em um inimigo, seus aliados com este poder recebem um bônus de +1 em rolagens de dano contra o mesmo alvo pela cena (limitado, para cada personagem, pelo nível dele). O bônus acaba se nenhum personagem com este poder causar dano ao inimigo em uma rodada."
+ },
+ {
+  "nome": "Bode Expiatório",
+  "livro": "herois",
+  "pagina": 93,
+  "texto": "Você e seu grupo estão sempre dispostos a assumir a culpa uns pelos outros, mesmo que precisem “forçar os limites da verdade” para isso. Sempre que a categoria de atitude de um NPC piorar em relação a um personagem com este poder, você pode automaticamente assumir a culpa por qualquer evento ou interação que tenha causado isso. A categoria de atitude do NPC piora para você, permanecendo a mesma para seu aliado."
+ },
+ {
+  "nome": "Bote Coletivo",
+  "livro": "herois",
+  "pagina": 93,
+  "texto": "Seu grupo é especialista em saltar para a ação como um só, surpreendendo os inimigos com uma saraivada de ataques antes que eles consigam se preparar. Você recebe um bônus igual ao número de aliados com este poder em testes de Iniciativa e, na primeira rodada de cada combate, em testes de perícia e na CD de suas habilidades. Pré-requisito: treinado em Iniciativa."
+ },
+ {
+  "nome": "Conforto Familiar",
+  "livro": "herois",
+  "pagina": 93,
+  "texto": "Sabendo que podem contar uns com os outros, você e seu grupo conseguem relaxar e descansar melhor quando estão juntos. Independente das\n\ncondições de descanso, sempre que você dorme perto de aliados com este poder (na mesma estalagem, no mesmo acampamento, na mesma ala do castelo...), para cada um desses aliados com este poder, você começa o dia seguinte com 3 PV e 1 PM temporários por patamar. Por exemplo, se você e outros dois personagens com este poder em patamar veterano dormirem juntos, os três começarão o dia seguinte com 18 PV e 6 PM temporários."
+ },
+ {
+  "nome": "Conselhos Salvadores",
+  "livro": "herois",
+  "pagina": 93,
+  "texto": "Você e seu grupo sabem reconhecer as forças e fraquezas uns dos outros, e ouvem os especialistas quando suas vidas estão em jogo. Você pode gastar 2 PM para fazer um teste de resistência usando o valor de perícia de um aliado em alcance curto que tenha este poder."
+ },
+ {
+  "nome": "Tabela 1-23: Poderes de Grupo",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "Poder Abrir a Guarda\n\nPré-requisitos Luta ou Pontaria\n\nAjuda do Amador\n\n–\n\nApontar Fraqueza\n\n–\n\nBarragem de Golpes\n\n–\n\nBode Expiatório\n\n–\n\nBote Coletivo\n\nIniciativa\n\nConforto Familiar\n\n–\n\nConselhos Salvadores –"
+ },
+ {
+  "nome": "Corrente de Corpos",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "–"
+ },
+ {
+  "nome": "Defesa do Mártir",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "–\n\nDinheiro Atrai Dinheiro –"
+ },
+ {
+  "nome": "Escudo Vivo",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "–"
+ },
+ {
+  "nome": "Espírito de União",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "Exército de Um Grupo Só, outro poder de grupo\n\nExército de Um Grupo Só Guerra"
+ },
+ {
+  "nome": "Magia Comunitária",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "–"
+ },
+ {
+  "nome": "Mão Amiga",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "–"
+ },
+ {
+  "nome": "Parede de Escudos",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "–"
+ },
+ {
+  "nome": "Presença Luminosa",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "–"
+ },
+ {
+  "nome": "Saúde Coletiva",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "–\n\nUma Mão Lava a Outra Mão Amiga"
+ },
+ {
+  "nome": "Corrente de Corpos",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "No campo de batalha, entregar rapidamente itens como preparados alquímicos, poções e até armas pode ser a diferença entre a vida e a morte. Uma vez por rodada, você pode entregar um item que esteja empunhando a qualquer aliado com este poder como uma ação livre. Para isso, vocês devem estar em alcance curto um do outro ou deve haver outros aliados com este poder entre os dois."
+ },
+ {
+  "nome": "Defesa do Mártir",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "Lutando juntos há muito tempo, você e seu grupo aprenderam a defender uns aos outros em momentos de necessidade. Uma vez por rodada, quando um aliado em alcance curto que também tenha este poder sofrer dano, você pode gastar 2 PM para sofrer esse dano no lugar dele."
+ },
+ {
+  "nome": "Dinheiro Atrai Dinheiro",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "Cada um de vocês, sozinho, poderia fazer trabalhos lucrativos... Mas juntos vocês são uma mina de ouro! Cada personagem com este poder adiciona 5% ao resultado das tabelas em todas as rolagens de tesouro do grupo. Esse benefício só vale para tesouro rolado (não recompensas fixas) e só para tesouro encontrado por todo o grupo (não para algo que tenha surgido num momento em que só um personagem está presente)."
+ },
+ {
+  "nome": "Escudo Vivo",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "Você e seu grupo são mais do que companheiros de aventuras — são amigos leais, que dariam a vida um pelo outro. Quando mais de um personagem com este poder for afetado por dano em área, você pode gastar 2 PM para sofrer o dano no lugar desses aliados que estejam em alcance curto. Cada um faz um teste de resistência normalmente. Você sofre todo o dano que seus aliados sofreriam de acordo com seus testes de resistência. Suas próprias imunidades e RD se aplicam normalmente."
+ },
+ {
+  "nome": "Espírito de União",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "Seu grupo luta junto até o fim! Este poder é diferente de outros poderes de grupo — ele só funciona se todos os membros do grupo o tiverem escolhido, independente de quantos sejam. Cada personagem com este poder pode gastar 2 PM. Se fizerem isso, até o fim da cena, em vez de pontos de vida individuais, esses personagens compartilham de um total de PV igual à soma dos PV de cada um. Dano, recuperação e perda de vida são todos aplicados"
+ },
+ {
+  "nome": "O Dilema do Jogador Ausente",
+  "livro": "herois",
+  "pagina": 94,
+  "texto": "Poderes de grupo são feitos para incentivar a integração e o pensamento tático entre os jogadores. Por isso só funcionam para heróis: não estariam “incentivando a integração” se um só jogador pudesse cumprir os requisitos sozinho.\n\nContudo, isso leva a uma questão: o que fazer com personagens cujos jogadores faltaram à\n\nsessão? Se eles estiverem sendo tratados como NPCs, continuam contando para cumprir os pré-requisitos?\n\nIsso é uma decisão do grupo como um todo, mas aconselhamos a seguinte regra: se o personagem está em risco na sessão (ou seja, se pode morrer ou sofrer consequências negativas, mesmo com o jogador ausente), então deve contar para o pré-requisito. Caso contrário, não.\n\na esse total (após aplicar quaisquer habilidades, como RD do alvo original do efeito). Entretanto, se o total de PV acabar, todos os personagens sofrem os efeitos de serem reduzidos a 0 PV ou menos (cada um ainda morre no seu limite individual de pontos de vida). No fim da cena, divida os PV restantes igualmente entre os personagens. Pré-requisitos: Exército de Um Grupo Só, outro poder de grupo."
+ },
+ {
+  "nome": "Exército de Um Grupo Só",
+  "livro": "herois",
+  "pagina": 95,
+  "texto": "Você e seu grupo são mais que um bando de aventureiros — com disciplina inquebrável, estratégias coordenadas e planejamento meticuloso, são soldados e generais de seu próprio exército. Juntos, lutam como uma tropa organizada. Você pode gastar uma ação padrão e 2 PM para formar um bando com seus aliados com este poder, desde que cada um gaste uma ação padrão e 2 PM na mesma rodada. Enquanto estiverem formando um bando com você, os aliados não podem executar ações (exceto reações), mas cada um fornece +2 em seus testes de ataque. Quando você ataca, causa metade do dano mesmo que erre e, se acertar por 10 ou mais, seus aliados podem rolar o dano de um único ataque que poderiam fazer com uma ação padrão e somar ao dano do seu ataque (esse dano não é multiplicado em caso de acerto crítico). O bando se mantém até um personagem desfazer a formação (uma ação livre) ou ficar inconsciente, ou até o fim da cena. Pré-requisito: treinado em Guerra."
+ },
+ {
+  "nome": "Magia Comunitária",
+  "livro": "herois",
+  "pagina": 95,
+  "texto": "Você e seu grupo são tão íntimos que sua magia trata seus companheiros como se fossem você mesmo. Uma vez por rodada, quando você lança uma magia com alvo você ou 1 criatura, para cada aliado em alcance curto com este poder você pode pagar o custo da magia novamente para que ele também se beneficie do efeito. Se o efeito tiver duração sustentada, cada personagem afetado precisa pagar seu custo individualmente."
+ },
+ {
+  "nome": "Mão Amiga",
+  "livro": "herois",
+  "pagina": 95,
+  "texto": "Você e seu grupo de aventureiros sabem assumir o papel de ajudantes uns para os outros, facilitando tarefas longas e maçantes. Sempre que você fizer uma ação que demora mais de uma semana, seus aliados com este poder podem ajudá-lo. Cada aliado que gastar uma semana ao mesmo tempo que você adiciona uma semana ao tempo de sua ação. Por exemplo, se você quiser fabricar um item superior (uma tarefa que exige um mês), três aliados com este poder podem gastar cada um uma semana, ao mesmo tempo que você. Assim, a fabricação demora apenas uma semana (pois quatro semanas equivalem a um mês)."
+ },
+ {
+  "nome": "Parede de Escudos",
+  "livro": "herois",
+  "pagina": 95,
+  "texto": "Você e seu grupo treinaram em uma das táticas mais consagradas e eficientes da história militar artoniana, sendo capazes de proteger uns aos outros e formar uma muralha intransponível contra os inimigos. Se você estiver usando um escudo, pode gastar uma ação de movimento para formar uma parede de escudos com um ou mais aliados adjacentes com este poder que também estejam usando escudos. Enquanto permanecerem adjacentes, os participantes da parede recebem +5 na Defesa e RD 5."
+ },
+ {
+  "nome": "Presença Luminosa",
+  "livro": "herois",
+  "pagina": 95,
+  "texto": "Todo grupo de aventureiros pode ter um druida que não toma banho, um ladino que não sabe a hora de calar a boca, um paladino rígido demais... Mas os heróis carismáticos compensam por esses chatos. Todos os personagens com este poder podem gastar 2 PM. Se fizerem isso, até o fim da cena, cada personagem pode usar o maior valor de cada perícia baseada em Carisma de cada personagem com este poder em suas rolagens."
+ },
+ {
+  "nome": "Saúde Coletiva",
+  "livro": "herois",
+  "pagina": 95,
+  "texto": "Os sacerdotes e curandeiros de seu grupo conhecem muito bem seus pacientes, seu histórico e seu organismo, sendo capazes de curá-los melhor do que qualquer curandeiro desconhecido. Sempre que você curar outro membro do grupo que também possui este poder, os PV recuperados aumentam em +2 por dado de cura."
+ },
+ {
+  "nome": "Uma Mão Lava a Outra",
+  "livro": "herois",
+  "pagina": 95,
+  "texto": "É sempre mais fácil encarar desafios cercado de companheiros. Mesmo quando tudo parece perdido, basta uma olhada para seus amigos para saber que tudo ficará bem. Quando faz um teste de perícia, você pode gastar 1 PM para rolar novamente esse teste. Você pode usar este poder um número de vezes por cena igual ao total de membros do grupo com este poder. Este poder não funciona em cenas de combate. Pré-requisito: Mão Amiga."
+ },
+ {
+  "nome": "Novos Poderes Concedidos",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": ""
+ },
+ {
+  "nome": "Abraço da Fênix",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Thyatis\n\nVocê se torna imune a fogo. Se fosse sofrer dano\n\nmágico de fogo, em vez disso cura PV em quantidade\n\nigual à metade desse dano (se já faz isso por outro\n\nefeito, cura a quantidade completa)."
+ },
+ {
+  "nome": "Adaga Noturna",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Tenebra\n\nVocê pode gastar 1 PM para fazer uma arma de\n\nperfuração que esteja usando causar +1d6 pontos de\n\ndano de frio até o fim da cena. e"
+ },
+ {
+  "nome": "A Ferramenta Certa",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Hyninn\n\nVocê pode gastar 1 PM para fazer uma ferramenta\n\nou um equipamento de aventura de até T$ 400 aparecer\n\nna sua mão ou em um espaço adjacente. O item dura\n\naté o fim da cena, ou até deixar sua posse. e"
+ },
+ {
+  "nome": "Alimentar-se do Pavor Kallyadranoch, Megalokk",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Quando uma criatura em alcance curto sob efeito de uma condição de medo morre, você recebe pontos de vida temporários iguais ao dobro do seu ND, que duram até o fim da cena."
+ },
+ {
+  "nome": "Alma de Mudança Thwor, Valkaria",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "No início de cada aventura, você pode trocar uma quantidade de poderes (limitada por sua Sabedoria) por poderes diferentes cujos pré-requisitos cumpra. Você não pode trocar este poder."
+ },
+ {
+  "nome": "Andarilho Carregado Valkaria",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Sua mochila de aventureiro não conta no seu limite de itens vestidos e, se estiver vestindo uma dessas mochilas, você pode usar Sabedoria para estabelecer seu limite de carga (em vez de Força). A critério do mestre, este poder pode ser aplicado a outro item equivalente (como uma mochila de carga)."
+ },
+ {
+  "nome": "Armadilha Divina",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Hyninn\n\nVocê recebe um poder de Armadilha do caçador\n\n(Tormenta20, p. 50) a sua escolha. Por ser criada a partir\n\nde energia divina, essa armadilha pode ser preparada\n\nem locais sem os materiais propícios. e"
+ },
+ {
+  "nome": "Armadura de Ossos",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Tenebra\n\nVocê pode gastar uma ação de movimento e 2 PM\n\npara receber +2 na Defesa e em Intimidação, e redução\n\nde corte, frio e trevas 5 até o fim da cena. e"
+ },
+ {
+  "nome": "Armas da Destruição Arsenal",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Você recebe +1 nas rolagens de dano e no multiplicador de crítico com armas nas quais é proficiente."
+ },
+ {
+  "nome": "Armas da Selvageria Megalokk",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Para você, armas naturais são armas favoritas de Megalokk. Você recebe +2 em rolagens de dano com elas, pode usar Abençoar Arma (Tormenta20, p. 57) nelas e, quando usa esse poder ou a magia Armamento da Natureza, pode aplicar seus benefícios a todas as suas armas naturais (sem custo adicional)."
+ },
+ {
+  "nome": "Aventureiro Inquieto Valkaria",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Uma vez por busca (Tormenta20, p. 278), você pode rolar novamente um teste recém-realizado (mas deve aceitar o novo resultado) e, quando recebe uma recompensa ou um castigo aleatório por uma busca (incluindo rolagens na Tabela 8-1; Tormenta20, p. 328), rola dois dados e escolhe entre os dois resultados."
+ },
+ {
+  "nome": "Baforada Dracônica",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Kallyadranoch\n\nEscolha um elemento entre ácido, eletricidade,\n\nfogo, frio, luz ou trevas (uma vez feita, essa escolha\n\nnão pode ser mudada). Uma vez por rodada, você\n\npode gastar PM (limitados por sua Constituição)\n\npara desferir um sopro elemental em uma criatura em\n\nalcance curto. Para cada PM que você gastar, o alvo\n\nsofre 1d10 pontos de dano do tipo escolhido (Reflexos\n\nCD Con reduz à metade). Recarga (movimento)."
+ },
+ {
+  "nome": "Barreira de Coral",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Oceano\n\nVocê pode gastar uma ação de movimento e 3 PM\n\npara cobrir seu corpo de coral. Até o fim da cena, você\n\nrecebe +5 na Defesa e, sempre que sofrer um ataque\n\ncorpo a corpo, o atacante sofre dano de perfuração\n\nigual a 1d6 + sua Constituição. Para cada patamar\n\nacima de iniciante, esse dano aumenta em +1d6. e"
+ },
+ {
+  "nome": "Belo Presente",
+  "livro": "deuses",
+  "pagina": 42,
+  "texto": "Wynna\n\nUma vez por cena, você pode pedir a Wynna o\n\nconhecimento de uma magia que tenha visto sendo\n\nlançada nessa aventura e que seja de um círculo a que\n\nvocê tenha acesso. Gaste uma ação padrão e faça um\n\nteste de Religião (CD 15 + custo em PM da magia).\n\nSe passar, você pode lançar essa magia até o fim do\n\nseu próximo turno (pagando seus custos normais)."
+ },
+ {
+  "nome": "Divindade Aharadak Allihanna Arsenal Azgher Hyninn Kallyadranoch Khalmyr Lena Lin-Wu Marah Megalokk Nimb Oceano Sszzaas Tanna-Toh Tenebra Thwor Thyatis Valkaria Wynna",
+  "livro": "deuses",
+  "pagina": 43,
+  "texto": "Tabela 1-2: Novos Poderes Concedidos\n\nPoderes Concedidos Corromper Equipamento, Espalhar a Corrupção, Júbilo na Dor, Mediador da Tempestade Companheiro Silvestre, Espírito Animal, Estouro da Trobada, O Sol que nos Aquece, Trilha Desimpedida Armas da Destruição, Expurgar a Derrota, Ferramentas da Guerra, Vitória a Qualquer Custo Imolação Sagrada, O Sol que nos Aquece, Proeminência Solar, Resplendor Divino A Ferramenta Certa, Armadilha Divina, Dom da Furtividade, O Dobro ou Nada Alimentar-se do Pavor, Baforada Dracônica, Poder sem Limites, Temor Arcano, Terror Profundo Dom da Vontade, Jurista Divino, Pilar de Heredrimm, Quebrar Encanto Companheiro Celeste, Curar o Espírito, Magia Piedosa, Transbordar Cura Cerimonialista Divino, Exaltar Honra, Jurista Divino, Mestre de Si, Saque Celestial Cancioneiro da Esperança, Companheiro Celeste, Discurso Conciliador, Remorso do Belicista Alimentar-se do Pavor, Armas da Selvageria, Chamado Monstruoso, Terror Profundo Magia Caótica, Nimb, O Dobro ou Nada, Só os Loucos Sabem Barreira de Coral, Égide dos Mares, Golpe Tempestuoso, Mar Revolto, Navegador Sagrado Dom dos Segredos, Magia Venenosa, Manto Ardiloso, Mordida de Víbora Biblioteca Divina, Espírito do Conhecimento, Golpe Semântico, Palavra de Poder, Perceber Farsas Adaga Noturna, Armadura de Ossos, Passo Sombrio, Toque de Não Vida Alma de Mudança, O Futuro que Vier Disso, Terror Profundo, Ushultt Abraço da Fênix, Imolação Sagrada, Magia Piedosa, Redirecionar Destino Alma de Mudança, Andarilho Carregado, Aventureiro Inquieto, Convicção Ambiciosa Belo Presente, Familiar Elemental, Poder do Vínculo, Sorvo de Mana"
+ },
+ {
+  "nome": "Biblioteca Divina",
+  "livro": "deuses",
+  "pagina": 43,
+  "texto": "Tanna-Toh\n\nVocê recebe uma perícia treinada. A cada patamar\n\nde jogo (Tormenta20, p. 35) acima de iniciante, recebe\n\nmais uma perícia treinada."
+ },
+ {
+  "nome": "Cancioneiro da Esperança",
+  "livro": "deuses",
+  "pagina": 43,
+  "texto": "Marah\n\nVocê pode gastar uma ação padrão e 2 PM para\n\nentoar uma canção de superação e paz. Criaturas\n\nescolhidas (limitadas por seu Carisma) em alcance\n\ncurto recebem +2 em testes (exceto testes de ataque)\n\ne +3m de deslocamento até o fim da cena. Se uma\n\ncriatura afetada for executar uma ação hostil, perde\n\nesses bônus."
+ },
+ {
+  "nome": "Cerimonialista Divino Lin-Wu",
+  "livro": "deuses",
+  "pagina": 43,
+  "texto": "Uma vez por dia, você pode gastar 1 hora para executar uma cerimônia tradicional que afeta até 1 + seu Carisma criaturas por 1 dia. Faça um teste de Religião com um bônus igual ao seu Carisma. Para cada 10 pontos do resultado, cada criatura afetada recebe um dado de auxílio. Quando faz um teste de atributo ou perícia (exceto Enganação, Furtividade e Ladinagem),\n\na criatura pode gastar um deles para receber +1d6 de bônus no teste. Para criaturas que gastarem T$ 25 em oferendas no ritual, esse bônus muda para +1d8."
+ },
+ {
+  "nome": "Chamado Monstruoso Megalokk",
+  "livro": "deuses",
+  "pagina": 43,
+  "texto": "Você aprende e pode lançar Conjurar Monstro e pode lançar e sustentar essa magia sem violar suas Obrigações & Restrições. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Companheiro CelesteLena, Marah",
+  "livro": "deuses",
+  "pagina": 43,
+  "texto": "Você possui um luminar (veja p. 277) que o acompanha como um parceiro iniciante. Se perder esse luminar, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas."
+ },
+ {
+  "nome": "Companheiro Silvestre Allihanna",
+  "livro": "deuses",
+  "pagina": 43,
+  "texto": "Você possui um espírito da natureza que o acompanha como um parceiro perseguidor iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um bogum inciante (p. 190). Se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas."
+ },
+ {
+  "nome": "Convicção Ambiciosa Valkaria",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Quando luta em desvantagem (um encontro contra o dobro de inimigos que seu grupo, ou com ND maior que o do grupo), você recebe +2 em testes de perícia até o fim da cena. Além disso, se houver um ou mais inimigos de ND igual ou maior que seu nível, você recebe uma ação padrão extra em seu primeiro turno de combate."
+ },
+ {
+  "nome": "Corromper Equipamento",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Aharadak\n\nVocê pode gastar 2 PM para cobrir uma arma, um escudo ou um esotérico que esteja empunhando com carapaça quitinosa. Até o fim da cena, o item recebe os benefícios de matéria vermelha (Tormenta20, p. 167), cumulativo com outros materiais especiais. Se usar este poder em uma arma produzida com Armamento Aberrante, seu custo é reduzido em –1 PM."
+ },
+ {
+  "nome": "Curar o Espírito",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Lena\n\nVocê pode gastar uma ação completa para inspirar esperança em uma criatura que possa tocar. Faça um teste de Carisma (CD 10). Se você passar, a criatura recupera 1d4+1 PM. Você só pode usar este poder uma vez por dia numa mesma criatura."
+ },
+ {
+  "nome": "Discurso Conciliador Marah",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Quando faz um teste de Diplomacia para mudar atitude, você pode rolar dois dados e usar o melhor resultado ou ambos (como se tivesse usado mudar atitude duas vezes). Se passar em ambos, as mudanças de atitude são cumulativas."
+ },
+ {
+  "nome": "Dom da Furtividade",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Hyninn\n\nVocê soma sua Sabedoria em Furtividade e, para\n\nvocê, lançar magias é um ato pouco chamativo, o que\n\nreduz a penalidade para se esconder após conjurar\n\npara –10 (mas você ainda precisa de gestos e palavras)."
+ },
+ {
+  "nome": "Dom da Vontade",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Khalmyr\n\nVocê recebe +2 em Vontade e, uma vez por cena,\n\nquando passa em um teste de Vontade contra um\n\nefeito de um inimigo ou de um perigo apresentado\n\npelo mestre, recebe 1d4 PM temporários."
+ },
+ {
+  "nome": "Dom dos Segredos",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Sszzaas\n\nVocê pode gastar uma ação padrão e 2 PM para suplicar a Sszzaas por um segredo místico. Faça um teste de Carisma (CD 10, +2 para cada vez que usou este poder no mesmo dia). Se passar, você aprende e pode lançar uma magia de 1º círculo até o fim da cena (atributo-chave Car ou o seu atributo de conjuração, se houver)."
+ },
+ {
+  "nome": "Égide dos Mares",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Oceano\n\nVocê possui um espírito das águas que o acompanha como um parceiro guardião iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um escudeiro inciante (p. 191). Em ambos os casos, se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas."
+ },
+ {
+  "nome": "Espalhar a Corrupção Aharadak",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Quando chega em uma comunidade, você pode gastar um dia e fazer um teste de Religião (CD 20). Se passar, você planta a semente da corrupção no coração das pessoas em uma área equivalente a uma aldeia, um castelo ou um bairro de uma cidade grande. Por uma semana, ou até você partir do lugar, a categoria de atitude dessas pessoas em relação umas às outras piora em um passo, à medida que o senso moral delas se deteriora e seus piores desejos vêm à tona. Isso pode ser útil para gerar conflitos entre elas, embora caiba a você descobrir exatamente como se aproveitar deles."
+ },
+ {
+  "nome": "Espírito Animal",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Allihanna\n\nVocê pode gastar uma ação de movimento e 2 PM para conjurar um espírito animal que o envolve e luta com você. Até o fim da cena, você não pode ser flanqueado e recebe 10 PV temporários e uma arma natural (dano 1d6, crítico x2, tipo a sua escolha entre corte, impacto ou perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com essa arma. Quando usa este poder, você pode gastar PM adicionais (custo total limitado por sua Sabedoria). Para cada PM adicional, os PV temporários aumentam em +5. e"
+ },
+ {
+  "nome": "Espírito do Conhecimento",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Tanna-Toh\n\nVocê pode gastar uma ação padrão e 2 PM para invocar uma manifestação do saber em um espaço desocupado em alcance curto. Ela é um espírito Minúsculo que tem deslocamento de voo 6m, Força nula, Defesa 15, 1 PV, visão no escuro e falha em qualquer teste oposto. No início de seus turnos, ela pode usar a ação movimentar-se uma vez. Você pode perceber tudo que a manifestação for capaz de perceber e pode lançar magias a partir dela (exceto magias de alcance pessoal com alvo você). A manifestação desaparece quando morre ou no fim da cena. e"
+ },
+ {
+  "nome": "Estouro da Trobada Allihanna",
+  "livro": "deuses",
+  "pagina": 44,
+  "texto": "Você pode gastar uma ação completa e 2 PM para convocar uma manada de trobos (ou outro animal da\n\nregião) em um ponto desocupado a sua escolha em alcance curto com duração sustentada. A manada é Enorme e pode passar pelo espaço de outras criaturas. Você pode gastar uma ação de movimento para mover a manada 12m em linha reta. Criaturas pelas quais ela passar sofrem 3d6 pontos de dano de impacto e ficam caídas (Fort CD Sab reduz à metade e evita a condição)."
+ },
+ {
+  "nome": "Exaltar Honra",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Lin-Wu\n\nVocê pode gastar 2 PM para gerar uma aura de honradez de 9m de raio que dura até o fim da cena. Dentro dessa área, devotos de Lin-Wu e personagens que sigam algum código de conduta (como Código de Honra ou Código do Herói) recebem +5 em Diplomacia e Nobreza, e todas as criaturas na área sofrem –5 em perícias desonradas (Enganação, Furtividade e Ladinagem). Apenas personagens com a habilidade Abençoado ou Devoto Fiel podem escolher este poder."
+ },
+ {
+  "nome": "Expurgar a Derrota Arsenal",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Se estiver com 0 PM, você pode gastar seus pontos de vida (exceto PV temporários) no lugar de mana, à taxa de 3 PV por 1 PM. Você não pode reduzir seus PV a 0 ou menos dessa forma e não pode usar este poder se estiver sob efeito de ter descumprido suas Obrigações & Restrições. Pontos de vida gastos dessa forma só podem ser recuperados com descanso."
+ },
+ {
+  "nome": "Familiar Elemental",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Wynna\n\nVocê possui um espírito arcano que o acompanha como um familiar com as habilidades de um adepto iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um familiar elemental inciante, escolhido entre aquin'ne, t'peel, pakk ou terrier (p. 88). Em ambos os casos, se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas."
+ },
+ {
+  "nome": "Ferramentas da Guerra Arsenal",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Uma vez por dia, você pode gastar 1 hora e T$ 10 por item para abençoar uma quantidade de itens limitada por sua Sabedoria. Armas abençoadas dessa forma fornecem +2 em rolagens de dano, e armaduras e escudos fornecem RD 2. Se o usuário de um item abençoado for derrotado em combate, o item é destruído. Os efeitos da bênção duram 1 dia. e"
+ },
+ {
+  "nome": "Golpe Semântico",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Tanna-Toh\n\nVocê pode substituir testes de Diplomacia e Intimidação por Conhecimento."
+ },
+ {
+  "nome": "Golpe Tempestuoso",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Oceano\n\nQuando acerta um ataque corpo a corpo, você pode gastar 2 PM. Se fizer isso, a criatura é empurrada 3m em uma direção a sua escolha e fica desprevenida por 1 rodada."
+ },
+ {
+  "nome": "Imolação Sagrada Azgher, Thyatis",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Você pode gastar uma ação padrão e 1 PM para cobrir seus braços com chamas com duração sustentada. Nesse estado, seus ataques corpo a corpo causam +1d6 pontos de dano de fogo. e"
+ },
+ {
+  "nome": "Júbilo na Dor",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Aharadak\n\nQuando causa ou sofre dano, você recebe redução de dano 1. Esse efeito é cumulativo e limitado por sua Sabedoria e termina se você passar 1 rodada sem causar ou sofrer dano."
+ },
+ {
+  "nome": "Jurista Divino",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Lin-Wu, Khalmyr\n\nVocê pode usar Sabedoria para Nobreza (em vez de Inteligência) e pode usar essa perícia no lugar de Diplomacia e Intimidação."
+ },
+ {
+  "nome": "Magia Caótica",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Nimb\n\nQuando lança uma magia, você pode gastar +2 PM. Se fizer isso, a CD para resistir a essa magia é calculada com 1d20 + seus modificadores, em vez de 10 + seus modificadores."
+ },
+ {
+  "nome": "Magia Piedosa",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Lena, Thyatis\n\nQuando lança uma magia que causa dano, você pode fazer com que ela cause dano não letal."
+ },
+ {
+  "nome": "Magia Venenosa",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Sszzaas\n\nSuas magias com resistência Fortitude recebem o seguinte aprimoramento. +1 PM: além do normal, criaturas que falharem perdem 1d12 PV por veneno, ou 1d6 se passarem na resistência."
+ },
+ {
+  "nome": "Manto Ardiloso",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Sszzaas\n\nVocê aprende a magia Disfarce Ilusório (CD Car). Na primeira vez que interage com alguém enquanto está sob efeito dessa magia, você recebe +10 no teste de Diplomacia para mudar a atitude dela. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Mar Revolto",
+  "livro": "deuses",
+  "pagina": 45,
+  "texto": "Oceano\n\nVocê pode gastar 1 PM para gerar uma aura de 6m de raio com duração sustentada. No início de seus turnos, criaturas a sua escolha na área devem passar em um teste de Acrobacia (CD Sab, +5 se a criatura estiver dentro da água) para não cair. e"
+ },
+ {
+  "nome": "Mediador da Tempestade",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Aharadak\n\nVocê pode se comunicar com lefeu inteligentes (Int –3 ou maior) livremente e recebe +5 em testes de Diplomacia e Intuição com criaturas da Tormenta e devotos de Aharadak."
+ },
+ {
+  "nome": "Mestre de Si",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Lin-Wu\n\nVocê passa automaticamente no primeiro teste de Vontade contra um efeito de um inimigo que fizer a cada cena."
+ },
+ {
+  "nome": "Mordida de Víbora",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Sszzaas\n\nVocê recebe uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Suas presas são retráteis e podem armazenar até 2 doses de veneno de contato. Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se acertar, pode inocular uma das doses de veneno no alvo."
+ },
+ {
+  "nome": "Navegador Sagrado Oceano",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Você pode usar Sabedoria para Pilotagem (em vez de Destreza) e, enquanto estiver em uma embarcação aquática, suas magias divinas custam –2 PM."
+ },
+ {
+  "nome": "Nimb",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Nimb\n\nVocê é Nimb. Ou um filho ou filha dele. Ou\n\numa casca de banana na qual ele escorregou certa\n\nvez. Você pode gastar uma ação padrão e 2 PM para\n\ngerar uma habilidade única. Para isso, role 1d6 em\n\ncada coluna abaixo. e\n\n1d6 Área/Alvo\n\nEfeito\n\nCriaturas em\n\nFicam verdes por 1 dia;\n\n1 um cone de 6m. sofrem –2 em testes\n\nbaseados em Carisma.\n\n2 Até 1d3 criaturas em alcance médio.\n\nCuram 3d6 PV.\n\nCriaturas em\n\nEm seu próximo teste,\n\n3 um raio de 9m. rolam 2 dados e você\n\nescolhe o resultado.\n\nCriaturas em uma 4 esfera com 6m de raio em alcance curto.\n\nPerdem 3d6+3 pontos de vida.\n\n5 Criaturas em 1d3 linhas de 15m.\n\nRecebem 1d4 PM temporários que duram 1 rodada.\n\nCriaturas escolhidas\n\nPodem usar Poder\n\n6 em alcance curto. Oculto (Tormenta20, p.\n\n134) até o fim da cena."
+ },
+ {
+  "nome": "O dobro ou nada",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Hyninn, Nimb\n\nQuando usa uma habilidade com custo em PM, você pode pagar o dobro desse custo (após aplicar efeitos que alterem o custo) para aumentar a CD da habilidade em +5. Se pelo menos um alvo passar no teste de resistência, você fica alquebrado. Este poder não pode ser usado em magias, incluindo simuladas."
+ },
+ {
+  "nome": "O Futuro que vier disso Thwor",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Quando faz um teste, você pode rolar um dado a sua escolha (d4 a d20) e somar o resultado a esse teste. Quando você faz isso, o mestre recebe um dado do mesmo tipo, que pode gastar para aplicar como penalidade em um de seus testes até o fim da próxima sessão. Você não pode usar este poder novamente na mesma sessão até que o mestre use o dado que recebeu."
+ },
+ {
+  "nome": "O Sol que nos Aquece",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Allihanna, Azgher\n\nVocê pode gastar uma ação padrão e 2 PM para projetar uma aura de luz solar em um raio de 6m. Nessa área, habilidades mágicas de fogo ou luz e relacionadas a plantas (como Controlar Plantas) custam –1 PM (cumulativo com outras reduções) e criaturas com sensibilidade a luz e mortos-vivos ficam vulneráveis. e"
+ },
+ {
+  "nome": "Palavra de Poder",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Tanna-Toh\n\nVocê aprende e pode lançar Comando. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e"
+ },
+ {
+  "nome": "Passo Sombrio",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Tenebra\n\nUma vez por rodada, você pode gastar 2 PM para se teleportar para um espaço desocupado em alcance curto. Se tanto você quanto esse espaço estiverem sob escuridão, o custo deste poder diminui em –1 PM. Você não pode usar este poder se estiver imóvel. e"
+ },
+ {
+  "nome": "Perceber Farsas",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Tanna-Toh\n\nVocê recebe +5 em Intuição e se torna imune a efeitos de ilusão."
+ },
+ {
+  "nome": "Pilar de Heredrimm",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Khalmyr\n\nVocê pode gastar 2 PM para receber +2 na Defesa e redução de dano 5 até o fim da cena ou até encerrar este poder (uma ação livre). Enquanto esse efeito estiver ativo, seu deslocamento é reduzido à metade."
+ },
+ {
+  "nome": "Poder do Vínculo",
+  "livro": "deuses",
+  "pagina": 46,
+  "texto": "Wynna\n\nVocê pode gastar uma ação de movimento e uma quantidade de PM (limitada ao círculo de magias a que tem acesso) para tocar em uma criatura capaz de lançar magias. O custo em PM da próxima magia que ela lançar diminui em um valor igual aos PM que você gastou."
+ },
+ {
+  "nome": "Poder Sem Limites Kallyadranoch",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "A CD e os limites de PM de suas habilidades (exceto magias e habilidades que as simulem) aumentam em um valor igual ao seu patamar."
+ },
+ {
+  "nome": "Proeminência Solar Azgher",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Suas magias que causam dano de fogo e que têm um teste de resistência recebem o seguinte aprimoramento: +1 PM: criaturas que falhem na resistência ficam em chamas e lentas até apagarem as chamas."
+ },
+ {
+  "nome": "Quebrar Encanto",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Khalmyr\n\nVocê recebe +2 em testes de ataque para quebrar. Quando usa essa manobra, você pode gastar 2 PM. Se você acertar o ataque, o item e seu portador sofrem o efeito de Dissipar Magia, usando o resultado do teste de quebrar como teste de Misticismo e CD para resistir. e"
+ },
+ {
+  "nome": "Redirecionar Destino Thyatis",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "No início de cada dia, role um d20 e anote seu valor. Uma vez por rodada, quando uma criatura em alcance curto faz um teste, você pode gastar 3 PM para substituir o resultado do d20 desse teste pelo último valor anotado para este poder. O resultado do d20 substituído se torna seu novo valor anotado. e"
+ },
+ {
+  "nome": "Remorso do Belicista Marah",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Uma vez por rodada, quando sofre dano de um inimigo, você pode gastar 1 PM. Se fizer isso, ele sofre uma penalidade cumulativa de –2 em testes de ataque e rolagens de dano até o fim da cena. Mental."
+ },
+ {
+  "nome": "Resplendor Divino",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Azgher\n\nVocê pode gastar 2 PM para gerar uma aura de luz solar com 9m de raio que dura até o fim da cena. Além de sofrer os efeitos de exposição à luz, criaturas dentro da aura perdem toda camuflagem por escuridão e efeitos semelhantes (como da cobertura de sombras do aprimoramento da magia Escuridão). e"
+ },
+ {
+  "nome": "Saque Celestial",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Lin-Wu\n\nVocê pode gastar 1 PM para sacar ou guardar uma arma como uma ação livre. Se sacar sua arma e fizer um ataque corpo a corpo no mesmo turno, você recebe +2 nesse teste de ataque e seu dano aumenta em dois passos (apenas uma vez contra cada criatura por cena)."
+ },
+ {
+  "nome": "Só os Loucos Sabem",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Nimb\n\nRole duas perícias na Tabela 6-6 (Tormenta20, p. 279). Você se torna treinado nelas (se já for, recebe +3 nessa perícia). No começo de cada dia, você pode gastar 3 PM para rolar novas perícias."
+ },
+ {
+  "nome": "Sorvo de Mana",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Wynna\n\nSempre que falhar no teste de resistência contra uma magia de um inimigo, você recupera uma quantidade de PM igual ao círculo dela."
+ },
+ {
+  "nome": "Temor Arcano",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Kallyadranoch\n\nQuando um inimigo em alcance médio sob efeito de uma condição de medo falha em um teste de resistência contra uma de suas magias, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível, e eles desaparecem no fim da cena."
+ },
+ {
+  "nome": "Terror Profundo",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Kallyadranoch, Megalokk, Thwor\n\nVocê recebe +2 em Intimidação e na CD de seus efeitos de medo."
+ },
+ {
+  "nome": "Toque de Não Vida",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Tenebra\n\nVocê pode gastar uma ação de movimento e 2 PM para fornecer a si mesmo ou a uma criatura adjacente 2d12 PV temporários (que são sempre os primeiros a serem perdidos) e, enquanto os PV temporários durarem, camuflagem leve. e"
+ },
+ {
+  "nome": "Transbordar Cura",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Lena\n\nQuando você usa um efeito de cura, quaisquer pontos de vida excedentes desse efeito se tornam pontos de vida temporários, até um valor máximo igual ao dobro do nível do alvo."
+ },
+ {
+  "nome": "Trilha Desimpedida Allihanna",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Você aprende e pode lançar a magia Caminhos da Natureza. Se aprender essa magia, o custo dela diminui em –1 PM. e"
+ },
+ {
+  "nome": "Ushultt",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Thwor\n\nEscolha um de seus aliados como seu ushultt. Enquanto estiverem em alcance curto um do outro, vocês recebem +2 em testes de ataque e rolagens de dano (esse bônus aumenta para +3 se o ushultt também for duyshidakk). Você pode trocar seu ushultt uma vez por aventura."
+ },
+ {
+  "nome": "Vitória a qualquer custo",
+  "livro": "deuses",
+  "pagina": 47,
+  "texto": "Arsenal\n\nQuando faz um teste de ataque, de resistência ou de Guerra, você pode gastar 2 PM para rolar novamente esse teste. Você pode fazer isso várias vezes no mesmo teste, mas cada novo uso aumenta o custo em +1 PM."
+ },
+ {
+  "nome": "Novos Poderes de Montarias",
+  "livro": "ameacas",
+  "pagina": 223,
+  "texto": ""
+ },
+ {
+  "nome": "Adestrar Montaria",
+  "livro": "ameacas",
+  "pagina": 223,
+  "texto": "Adestrar Montaria (Destino)\n\nVocê recebe +2 em Adestramento. Além disso, escolha um dos efeitos a seguir. Sua montaria se torna veterana ou recebe a habilidade de um outro tipo de parceiro iniciante, entre ajudante, assassino, besta de carga (veja a página 416), combatente, fortão, guardião ou vigilante. No caso do ajudante, o mestre deve aprovar as perícias escolhidas. Você só pode ter uma montaria treinada desta forma por vez e, se perdê-la, pode aplicar um treinamento a outra com uma semana de trabalho. Pré-requisitos: treinado em Adestramento, 7º nível de personagem."
+ },
+ {
+  "nome": "Combate Montado",
+  "livro": "ameacas",
+  "pagina": 223,
+  "texto": "Combate Montado (Combate)\n\nEnquanto estiver montado, você recebe +2 em testes de ataque e rolagens de dano com armas. Pré-requisito: Ginete."
+ },
+ {
+  "nome": "Dois Como Um",
+  "livro": "ameacas",
+  "pagina": 223,
+  "texto": "Dois Como Um (Destino)\n\nQuando faz um teste de Atletismo, Cavalgar, Iniciativa, Luta, Percepção, Pontaria ou Reflexos enquanto montado, você pode gastar 2 PM para rolar dois dados e usar o melhor resultado. Pré-requisito: Ginete."
+ },
+ {
+  "nome": "Resistência Montada",
+  "livro": "ameacas",
+  "pagina": 223,
+  "texto": "Resistência Montada (Combate)\n\nEnquanto estiver montado, sempre que precisar fazer um teste de resistência, você pode gastar 2 PM para usar Cavalgar no lugar da perícia exigida. Se o teste for contra um efeito que permite um teste para reduzir o dano à metade, você não sofre dano algum se passar. Você ainda sofre dano normal se falhar no teste. Pré-requisito: Combate Montado."
+ },
+ {
+  "nome": "Coração de Dragão",
+  "livro": "ameacas",
+  "pagina": 67,
+  "texto": "Você recebe +2 PV e +2 PM. Além disso, para você, um dragão jovem conta como um único parceiro para seu limite de parceiros. Pré-requisitos: Car 2, 3º nível de personagem."
+ },
+ {
+  "nome": "Presente de Wynlla",
+  "livro": "atlas",
+  "pagina": 111,
+  "texto": "Presente de Wynlla (Poder de Magia)\n\nEscolha uma magia arcana de 1º círculo que você saiba lançar. Quando lança esta magia, o custo total de seus aprimoramentos é reduzido em –1 PM. Quanto está em Wynlla, em vez disso o custo em PM total dos aprimoramentos de suas magias arcanas é reduzido em um valor igual ao seu atributo-chave para magias arcanas. Estes efeitos são cumulativos com reduções no custo básico da magia. Pré-requisito: lançar magia arcana.\n\nPara nativos de Wynlla, este poder é parte da lista de poderes das seguintes origens: Acólito, Aristocrata, Artesão, Artista, Assistente de Laboratório, Curandeiro, Estudioso, Guarda, Marujo, Membro de Guilda, Mercador, Minerador, Soldado, Trabalhador."
+ },
+ {
+  "nome": "Mahou-Jutsu",
+  "livro": "cdr",
+  "pagina": 80,
+  "texto": "Mahou-Jutsu (Poder de Combate)\n\nVocê soma seu bônus de Força ou Sabedoria (o que for maior) nos seus PM. Quando aprimora uma magia de toque para lançá-la com um ataque desarmado, recebe +2 no teste de ataque. Pré-requisitos: Briga ou Estilo Desarmado, lançar magias arcanas.\n\nSe o grupo possuir o livro Império de Jade, o mestre pode permitir que o personagem aprenda jutsus com as palavras “toque” ou “golpe” no nome no lugar de magias."
+ },
+ {
+  "nome": "Novos Poderes",
+  "livro": "herois",
+  "pagina": 309,
+  "texto": "A seguir estão dois novos poderes gerais para uso com as regras de Culinária Avançada."
+ },
+ {
+  "nome": "Ás da Cozinha",
+  "livro": "herois",
+  "pagina": 309,
+  "texto": "Você aprende três novas receitas. Quando atinge o patamar campeão, e novamente quando atinge o patamar lendário, aprende mais três novas receitas. Além disso, quando prepara um prato especial, você pode acumular os benefícios de dois pratos (bônus iguais não se acumulam). Por exemplo, pode preparar um sashimi com salada élfica que fornece +1 em testes de ataque à distância e +2 em rolagens de dano. A CD do teste de Ofício (cozinheiro) é igual à CD do prato mais difícil +5 e você deve gastar os ingredientes de ambos os pratos. Pré-requisitos: treinado em Ofício (cozinheiro), 5º nível de personagem."
+ },
+ {
+  "nome": "Bom de Garfo",
+  "livro": "herois",
+  "pagina": 309,
+  "texto": "Você recebe +3 PV por patamar e pode comer até dois pratos especiais por dia, recebendo os benefícios de ambos (bônus iguais não se acumulam). Pré-requisito: Con 1."
+ }
+]

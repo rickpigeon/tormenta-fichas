@@ -1,0 +1,298 @@
+## bacharel p47 | desc [1p] Para que a justiça de Khalmyr seja cumprida, os in ... s poderosa que a espada, estão falando sobre você.
+   B: Você é treinado em Conhecimento, Diplomacia e Nobreza. Além disso, uma vez por cena pode usar Diplomacia para mudar atitude como uma ação livre.
+   I: Tabardo com o símbolo de Khalmyr, uma coleção de livros a sua escolha.
+## boticario p47 | desc [1p] Você foi aprendiz de um especialista em ervas, poç ... nto? Seus atuais colegas aventureiros sabem disso?
+   B: Você é treinado em Cura e Ofício (alquimista). Além disso, pode fabricar poções de duas fórmulas de 1º círculo a sua escolha, como se tivesse o poder Alquimista Iniciado (Tormenta20, p. 68).
+   I: Bálsamo restaurador, instrumentos de Ofício (alquimista), maleta de medicamentos.
+## cacador-de-ratos p47 | desc [1p] Quando o porão da taverna está infestado de ratos, ... nenhum rato crescido levaria a melhor, nem pensar!
+   B: Você é treinado em Furtividade, Investigação e Sobrevivência, e recebe +2 em testes de perícias contra criaturas de duas categorias de tamanho menor que a sua (mínimo Minúsculas).
+   I: Clava, um gato (um parceiro perseguidor iniciante), T$ 50 (recompensa por sua última caçada).
+## cao-de-briga p48 | desc [1p] Nem todas as lutas com plateia e apostas envolvem  ... essa vida, juntando-se a um grupo de aventureiros?
+   B: Na primeira vez a cada cena em que você faz a ação agredir, pode fazer um ataque extra.
+   I: Manoplas ou uma arma marcial.
+## carcereiro p48 | desc [1p] Em Arton, cuidar de calabouços e prisões não é tar ... e monstros, que seja com um grupo de aventureiros!
+   B: Você recebe +2 em testes contra efeitos mentais, Enganação, Furtividade e Intimidação.
+   I: Algemas, lampião, uma arma de até T$ 500 a sua escolha, que você pode ou não ter obtido de um detento.
+## carpinteiro-de-guilda p48 | desc [1p] Você foi treinado em uma guilda especializada. Mai ...  aventureiros. Até decidir se envolver ainda mais.
+   B: Você é treinado em Ofício (artesão). Além disso, recebe redução de corte 2 e, em suas mãos, armas de corte ignoram 5 pontos de redução de dano.
+   I: Instrumentos de Ofício (carpinteiro), uma arma de corte a sua escolha.
+## catador-da-catastrofe p48 | desc [1p] A queda da Flecha de Fogo. As Guerras Táuricas. A  ... hado alguma coisa útil para um futuro aventureiro!
+   B: Você é treinado em Fortitude e Percepção. No início de cada aventura, pode fazer um teste de Percepção (CD 15 + metade do seu nível). Se passar, encontra um tesouro correspondente a seu próprio ND, escolhido pelo mestre ou rolado nas colunas Dinheiro e Itens da Tabela 8-1: Tesouro por Nível de Desafio (Tormenta20, p. 328).
+   I: Dois equipamentos de aventura de até T$ 150 cada a sua escolha.
+## chef-hynne p48 | desc [1p] Você cozinhava em algum castelo, taverna, navio ou ... . Heróis... sim, você também poderia ser um deles!
+   B: Você é treinado em Ofício (cozinheiro). Quando prepara um prato especial, seu benefício dura mais 1 dia (se for um benefício com um uso diário, ele pode ser usado novamente nesse dia).
+   I: Cutelo (mesmas estatísticas de uma foice), instrumentos de cozinheiro aprimorados.
+## cirurgiao-barbeiro p49 | desc [1p] Atuando em algum vilarejo, porto ou navio, além de ... os! Tudo se resolve cortando fora a parte que dói!
+   B: Você é treinado em Cura e Ofício (barbeiro). Além disso, pode gastar uma ação completa e 2 PM para remover uma das seguintes condições de uma criatura adjacente: abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enjoado, envenenado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, ofuscado, paralisado, pasmo e surdo. Contudo, a criatura também perde 1d6 pontos de vida.
+   I: Dente falso, instrumentos de barbeiro, maleta de medicamentos.
+## citadino-abastado p49 | desc [1p] Você nasceu em uma família rica de comerciantes ou ... aram, para uma pessoa importante ou para si mesmo.
+   B: Você é treinado em Nobreza e em um Ofício a sua escolha. Se estiver em uma cidade grande (a critério do mestre), pode gastar tibares para aprender algum conhecimento local útil. O custo é T$ 10 x seu nível. Se fizer isso, escolha um poder de combate, de destino ou de uma de suas classes cujos pré-requisitos você cumpra (o mestre determina se um poder está disponível na cidade). Até o fim da aventura, ou até usar esta habilidade novamente, você pode usar o poder escolhido por uma cena.
+   I: Uma arma, armadura, ferramenta ou vestuário no valor de até T$ 500.
+## cocheiro p49 | desc [1p] Você costumava conduzir e manter carroças, carruag ... ndo de esquisitos até a entrada de uma masmorra...
+   B: Você é treinado em Adestramento e Pilotagem e, quando está conduzindo um veículo, você e o veículo recebem +2 na Defesa e em testes de resistência.
+   I: Cavalo ou trobo, carroça.
+## construtor p49 | desc [1p] Nem tudo construído em Arton foi obra de algum inv ... elo? Como você acabou em um grupo de aventureiros?
+   B: Você é treinado em Fortitude e Ofício (pedreiro). Além disso, sabe encontrar pontos fracos em construções e estruturas. Pode pagar 2 PM para que você ou um aliado em alcance curto ignore 5 pontos da redução de dano de uma criatura ou objeto em alcance curto por uma cena.
+   I: Instrumentos de pedreiro ou uma ferramenta pesada (mesmas estatísticas de uma maça ou lança, a sua escolha).
+## contrabandista p50 | desc [1p] Itens mágicos malditos. Relíquias roubadas. Armas  ... s lucrativa, mas desta vez abençoada pelos deuses.
+   B: Você é treinado em Enganação e Ladinagem, e recebe +5 em testes de Ladinagem para ocultar itens em si mesmo ou em veículos. Além disso, sua capacidade de carga aumenta em 2 espaços.
+   I: Uma arma de fogo, ou 10 doses de venenos, com preço total de até T$ 500.
+## coureiro p50 | desc [1p] Você era um artesão especializado no tratamento e  ... armadura, foi desafiador. E também interessante...
+   B: Você é treinado em Fortitude e Ofício (coureiro). Além disso, pode gastar 10 minutos e T$ 10 para trabalhar em uma armadura de couro (incluindo couro batido, gibão de peles e brunea), aumentar a Defesa dela em +1 e reduzir sua penalidade de armadura em –2 por um dia.
+   I: Faca de corte (como uma adaga, mas com dano de corte), instrumentos de coureiro, T$ 100 em itens alquímicos.
+## escriba p50 | desc [1p] Seu antigo trabalho era copiar documentos para pre ... iu ser protagonista em vez de apenas um figurante.
+   B: Você é treinado em Conhecimento e Ofício (escriba) e recebe o poder de bardo Lendas e Histórias (Tormenta20, p. 45). Se receber esse poder novamente, em seu lugar recebe um bônus de +5 ao rolar novamente um teste usando seu efeito.
+   I: Instrumentos de escriba, organizador de pergaminhos, uma coleção de livros a sua escolha.
+## espiao p50 | desc [1p] No passado, sua lealdade pertencia secretamente a  ... os amigos leais. Mas eles sabem sobre seu passado?
+   B: Você é treinado em Enganação e Ladinagem. Além disso, escolha uma de suas perícias (exceto Luta ou Pontaria). Você pode usar Carisma como atributo-chave dessa perícia (em vez do atributo original).
+   I: Estojo de disfarces, gazua, luneta, três doses de cosmético.
+## ferreiro-guerreiro p51 | desc [1p] Você participou de uma das guerras na história rec ... ipamentos. Até que, um dia, decidiu acompanhá-los.
+   B: Você é treinado em Ofício (armeiro). Além disso, recebe +2 em rolagens de dano com martelos e marretas de qualquer tipo.
+   I: Instrumentos de armeiro, martelo leve.
+## freira p51 | desc [1p] Mesmo sem os milagres dos clérigos e frades, você  ... unir a aventureiros e se tornar uma campeã do bem.
+   B: Você é treinada em Cura. Quando faz um teste para ajudar, você pode gastar 1 PM para aumentar o bônus da ajuda em +1d4 e, quando usa um efeito de cura, pode gastar 1 PM para aumentar esse efeito em +1 dado do mesmo tipo.
+   I: Maleta de medicamentos, manto eclesiástico, símbolo sagrado.
+## goradista p51 | desc [1p] Você tinha talento para preparar e decorar bolos e ... ocê tenha ficado tentado a lhes servir mais vezes…
+   B: Você é treinado em Ofício (cozinheiro) e, quando prepara um prato especial, pode gastar T$ 10 a mais para adicionar cobertura de gorad a ele. Além de seus benefícios normais, um prato especial com cobertura de gorad fornece 2 PM temporários por patamar do comensal.
+   I: Instrumentos de cozinheiro, T$ 36 em ingredientes para produzir gorad quente.
+## insciente p51 | desc [1p] Você nasceu em Wynlla, mas sem nenhuma capacidade  ... ? Ou superou essa limitação e agora sabe conjurar?
+   B: Você é treinado em Sobrevivência e recebe resistência a magia +5.
+   I: Uma arma simples ou ferramenta a sua escolha de até T$ 100.
+## interrogador p51 | desc [1p] Na verdade, você foi algo bem pior — e fez coisas  ... ste mundo. Mas, pensando bem, existem os osteon...
+   B: Você é treinado em Intimidação e Investigação, e recebe +1 na margem de ameaça contra criaturas feridas (PV abaixo do total), pois aprendeu a bater onde mais dói.
+   I: Um ou mais itens somando T$ 100 que pertenciam a antigas vítim... ahem, interrogados.
+## ladrao-de-tumulos p52 | desc [1p] Não a mais digna das profissões, mas se tornaria e ... ê nunca ter sido assombrado ou amaldiçoado. Ainda.
+   B: Você é treinado em Ladinagem e Sobrevivência, e recebe +2 na Defesa e em testes de perícia contra mortos-vivos. Além disso, recebe redução de trevas 5 (ou, se for um morto-vivo, recupera +1 PV por dado de dano de trevas).
+   I: Pá (mesmas estatísticas de uma lança), pé de cabra.
+## menestrel p52 | desc [1p] Nem todo aquele disposto a cantar e dedilhar instr ... . Brandir aquele machado não parece tão difícil...
+   B: Você é treinado em Atuação e recebe um poder de Música de bardo, escolhido entre Balada Fascinante, Canção Assustadora e Melodia Curativa.
+   I: Um instrumento musical de até T$ 35 a sua escolha.
+## mensageiro p52 | desc [1p] Sempre que meios mágicos não estavam disponíveis,  ... sso não é muito diferente de ser um aventureiro...
+   B: Você recebe +3m em seu deslocamento e +2 em testes de resistência.
+   I: Cavalo com sela, mochila de aventureiro, traje de viajante.
+## naufrago p52 | desc [1p] Você foi passageiro, tripulante ou capitão a bordo ... dades que aprendeu, você também poderia ser um...?
+   B: Você recebe +5 PV e +2 PM. Além disso, uma vez por cena pode gastar 2 PM para receber um dos seguintes benefícios até o fim da cena: treinamento em uma perícia; proficiência com uma arma, armadura ou escudo; usar uma ferramenta no lugar de outra.
+   I: Arco curto, 20 flechas, uma bola (ou outro objeto simples) com uma cara pintada e nome de gente.
+## padeiro p52 | desc [1p] Você começava sua jornada ainda antes do amanhecer ... por isso que acabou fugindo e virando aventureiro!
+   B: Você é treinado em Ofício (cozinheiro). Além disso, sua profissão fortificou seus braços! Você recebe +1 em rolagens de dano com armas de impacto e pode substituir testes de Atletismo por testes de Ofício (cozinheiro).
+   I: Instrumentos de Ofício (cozinheiro), rolo de massa (mesmas estatísticas de uma clava).
+## pedinte p53 | desc [1p] Você sobrevivia às margens da sociedade, perambula ...  vida, levando a sua transformação em aventureiro.
+   B: Você é muito discreto, recebendo +2 em Enganação e Furtividade. Além disso, aprendeu a aproveitar o máximo de cada recurso e a partilhar do pouco que tinha com seus companheiros em dificuldades. Quando você usa um alimento, preparado alquímico ou poção, pode rolar seu efeito duas vezes e usar o melhor resultado (se o efeito for aleatório), ou pode dividir o item com um aliado adjacente (ele também gasta a ação para consumi-lo e recebe o benefício normal, mas você gasta apenas um item).
+   I: Andrajos, esmolas que guardou (1 bálsamo restaurador e 1 essência de mana).
+## pescador p53 | desc [1p] Ofício muito comum nas áreas costeiras de Arton, b ... destruíram sua aldeia. Chega, para tudo há limite!
+   B: Você é treinado em Ofício (pescador) e Sobrevivência. Além disso, você sabe aguardar o instante exato de puxar o anzol. Recebe +2 em Iniciativa e, sempre que prepara uma ação (Tormenta20, p. 234), recebe +2 em testes para executá-la.
+   I: Bolsa cheia de minhocas, instrumentos de pescador.
+## servo p53 | desc [1p] Você foi um servo em algum castelo ou palácio nas  ... nsam que são muito fortes? Hora de mostrar a eles!
+   B: Você é treinado em Diplomacia e Ofício (serviçal). Além disso, recebe +2 em testes de Diplomacia e Enganação contra alvos que tenham status ou posição superior à sua (ou que acreditam ter), e pode substituir testes de Nobreza por testes de Ofício (serviçal).
+   I: Balde e vassoura (mesmas estatísticas de um bordão), tabardo de seu patrono.
+## suporte-de-tropas p53 | desc [1p] Exércitos em marcha não são formados apenas por co ... se cansar de seguir e resolver se juntar ao grupo.
+   B: Sempre que você faz um teste para ajudar, o bônus que fornece aumenta em +2. Além disso, quando flanqueia um inimigo, o bônus que você e seus aliados recebem em testes de ataque aumenta para +4.
+   I: Equipamento de viagem, instrumentos de ofício, maleta de medicamentos.
+## agricultor-sambur p470 [Repúblicas Livres de Sambúrdia | cab: Sambúrdia] | desc [1p] Você trabalhou nos campos férteis das Repúblicas L ... to sobre os animais, a natureza e o trabalho duro.
+   B: Você é treinado em Adestramento e Sobrevivência e, uma vez por cena, pode gastar 1 PM para receber +1d6 em um teste de perícia.
+   I: Ferramenta agrícola (mesmas estatísticas de uma lança), T$ 100 (um presente de despedida da sua família).
+## amazona-de-hippion p470 [Deheon, Namalkah | cab: Deheon, Namalkah] | desc [1p] Você é uma das orgulhosas amazonas de Hippion, um  ... s de Hippion, um dos povos nativos de Arton Norte.
+   B: Você é treinada em Cavalgar e, se não estiver usando armadura pesada, soma seu Carisma nos PM, limitado pelo seu nível (apenas após um dia).
+   I: Arma simples ou marcial, cavalo de guerra.
+## amoque-purpura p470 [Ermos Púrpuras | cab: Ermos Púrpuras] | desc [1p] Raiva compele os golpes de guerreiros por todo o m ...  Você cresceu entre esses lutadores imprevisíveis.
+   B: Você é treinado em Intimidação e, quando está sob efeito de Fúria, Fúria Divina ou Poder Oculto, recebe +2 em rolagens de dano.
+   I: Arma simples, estandarte da sua tribo.
+## anao-de-armas p470 [Doherimm | cab: Doherimm] | desc [1p] Você foi treinado pela Guilda dos Armeiros, tendo  ...  tendo aprendido a fabricar — e usar — armas anãs.
+   B: Você é treinado em Ofício (armeiro) e recebe +2 em rolagens de dano com armas tradicionais anãs (machados, martelos, marretas e picaretas).
+   I: Arma marcial tradicional anã, instrumentos de Ofício (armeiro).
+## andarilho-ubaneri p470 [Ubani | cab: Ubani] | desc [1p] Sonhando um dia ser membro da Patrulha da Fronteir ... e escudo e já conquistou a amizade de um alikunhá.
+   B: Você recebe um alikunhá, um parceiro iniciante que não conta em seu limite de parceiros (veja o quadro na página 471), e proficiência com escudos. Caso já tenha essa proficiência, o bônus na Defesa que seu escudo fornece aumenta em +1.
+   I: Escudo pesado, lança.
+   Q: Alikunhá p471: Os elementais que acompanham os ubaneri são conhecidos como alikunhá. Cada um desses espíritos é lig...ou vigilante; trevas: assassino, magivocador ou perseguidor.
+## aprendiz-de-dragoeiro p470 [Sckharshantallas | cab: Sckharshantallas] | desc [1p] Você aprendeu técnicas para enfrentar dragões tolo ...  — o que certamente será útil contra outras feras.
+   B: Você recebe +2 na Defesa contra criaturas maiores que você e +2 em Reflexos. Além disso, se passar em um teste de Reflexos, seus ataques contra a fonte do efeito causam +1d8 pontos de dano até o final da cena.
+   I: Arma simples ou marcial à sua escolha, troféu de caça, treckod.
+## aprendiz-de-drogadora p470 [Galrasia | cab: Galrasia] | desc [1p] Você era discípula de uma voracis drogadora e estu ...  drogadora e estudou as artes de cura em Galrasia.
+   B: Você é treinada em Cura e Ofício (alquimista). Como usa partes de seu corpo para fabricar preparados alquímicos e poções, você gasta apenas 1/4 do preço dos itens em matérias-primas.
+   I: Bálsamo restaurador x2, poção de curar ferimentos x2, maleta de medicamentos.
+## aristocrata-dai-zenshi p471 [Tamu-ra | cab: Tamu-ra] | desc [1p] Você faz parte da nobreza tamuraniana, como descen ... rai. Assim, é visto como um exemplo a ser seguido.
+   B: Você é treinado em Nobreza. Além disso, ao completar um descanso, caso não tenha feito nenhum teste de Enganação, Furtividade ou Ladinagem desde seu último descanso, você recebe +1 PM temporário para cada dois níveis.
+   I: Traje da corte, katana superior com uma melhoria (exceto material especial).
+## armeiro-armado p471 [Zakharov | cab: Zakharov] | desc [1p] Você aprendeu o ofício mais tradicional e respeita ... apenas instrumentos de combate, mas obras de arte.
+   B: Você é treinado em Ofício (armeiro) e pode fabricar armas com uma melhoria. Se aprender a fabricar armas superiores por outra habilidade, gasta apenas 1/4 do preço das melhorias que aplica em armas.
+   I: Arma marcial, instrumentos de Ofício (armeiro).
+## aspirante-a-heroi p471 [Deheon | cab: Deheon] | desc [1p] Você nasceu para ser herói, com potencial para se  ... tornar protagonista das canções épicas dos bardos.
+   B: Você recebe +1 em um atributo à sua escolha.
+   I: Essência de mana, mochila de aventureiro.
+## assistente-forense p471 [Salistick | cab: Salistick] | desc [1p] Você cresceu em Salistick, onde teve contato com o ... ução e análise se tornaram profundamente aguçadas.
+   B: Você é treinado em Investigação e pode usar esta perícia para necropsia, identificar itens alquímicos e rastrear (veja as perícias Cura, Ofício e Sobrevivência, em Tormenta20). Além disso, pode identificar criaturas em uma cena de crime ou equivalente mesmo que elas não estejam mais presentes. Isso funciona como um teste de identificar criatura, com uma penalidade de –1 para cada dia decorrido. Se passar, além do normal, você identifica a raça da criatura.
+   I: Lupa (conta como uma ferramenta que fornece +1 em Investigação).
+## bandoleiro-da-fortaleza p471 [Khalifor | cab: Khalifor] | desc [1p] Você cresceu se esgueirando pelos becos de Khalifo ... do o pior que humanos e duyshidakk têm a oferecer.
+   B: Você é treinado em Furtividade e Intimidação, e recebe resistência a medo +5.
+   I: Adaga, gazua, manto camuflado (urbano).
+## barao-arruinado p471 [Feudos de Trebuck | cab: Trebuck] | desc [1p] Você estava destinado a se tornar o senhor de um f ... nos isso o ensinou a lidar com os reveses da vida.
+   B: Você é treinado em Nobreza. Sempre que falha em um teste de perícia e a falha acarreta uma consequência negativa (gastar uma ação, perder PV, sofrer um efeito etc.), você recebe +2 em testes da mesma perícia até o final da cena.
+   I: Anel com símbolo da família (T$ 200), títulos de terras expirados (+2 em Diplomacia com nobres e burocratas), traje da corte.
+## catador-da-cidade-velha p471 [Nova Malpetrim | cab: Nova Malpetrim] | desc [1p] As ruínas inundadas da Velha Malpetrim guardam riq ... as profundezas em busca do almoço do dia seguinte.
+   B: Você é treinado em Fortitude e Percepção e pode gastar 1 PM para receber deslocamento de natação igual ao seu deslocamento básico (se já tiver deslocamento de natação, em vez disso ele aumenta em +3m) por uma cena. Esse deslocamento não permite respirar debaixo d’água automaticamente, mas dobra o limite de tempo em que você pode segurar sua respiração.
+   I: Luneta, luvas de pelica, tranqueiras resgatadas do mar (2 espaços, valor de venda T$ 100).
+## cativo-das-fadas p472 [Pondsmânia | cab: Pondsmânia] | desc [1p] Quando era um bebê, você foi levado para a Pondsmâ ... ermeada de brincadeiras bizarras e jogos feéricos.
+   B: Você recebe resistência a espíritos e magia +2 e +1 PV por nível de personagem.
+   I: Corda, ração de viagem x10, essência de mana.
+## competidor-do-circuito p472 [Feudos de Trebuck | cab: Trebuck] | desc [1p] Você percorreu o grande Circuito de Torneios de Tr ... to isso você usa o que aprendeu em suas aventuras.
+   B: Você recebe o poder Torcida. Enquanto está sob efeito desse poder, sempre que reduz um inimigo a 0 PV com um ataque corpo a corpo, você recupera 1 PM.
+   I: Arma marcial, T$ 100 (suas economias para comprar equipamentos de torneio).
+## cosmopolita p472 [Valkaria | cab: Valkaria] | desc [1p] Tendo crescido na maior cidade de Arton, você já v ... á viu de tudo e está preparado para a maior parte.
+   B: Escolha um poder geral ou de uma classe na qual você tenha pelo menos dois níveis, e cujos requisitos você cumpra (exceto poderes concedidos ou da Tormenta). Você recebe esse poder. Uma vez por aventura, após concluir um descanso (oito horas de sono), pode trocar esse poder por outro.
+   I: Equipamento de viagem, traje de viajante, um item artístico de origem cultural indefinida (½ espaço, T$ 100).
+## cria-da-favela p472 [Valkaria | cab: Valkaria] | desc [1p] A Favela dos Goblins é um lugar empobrecido e inju ...  Essa comunidade o tornou resistente e incansável.
+   B: Você recebe +1 em Constituição e, por piores que sejam as condições de descanso, sua recuperação é sempre pelo menos normal.
+   I: Andrajos de aldeão, corda, vara de madeira.
+## criado-pelas-voracis p472 [Galrasia | cab: Galrasia] | desc [1p] Ainda jovem, você foi encontrado por um grupo de v ...  o criaram de acordo com suas tradições e valores.
+   B: Você recebe +2 na Defesa e Sobrevivência e +3m em seu deslocamento.
+   I: Arma simples, armadura leve, lança.
+## de-outro-mundo p472 [Éter Divino | cab: Éter Divino] | desc [1p] Você veio de outro mundo através do Éter Divino. C ... tora ou por qualquer outra forma mágica ou maluca.
+   B: Você possui uma habilidade ou tecnologia especial de seu mundo de origem. Para representar esse efeito, escolha uma magia de 1º círculo e um atributo-chave para ela. Se for uma habilidade, você pode lançar essa magia. Se for uma tecnologia, você recebe um item Minúsculo (RD 10, PV iguais à metade dos seus) que ocupa 1 espaço e deve ser empunhado para lançar a magia, mas seu limite de PM para ela aumenta em +2. Por fim, escolha se o efeito será mágico ou mundano (nesse caso, não contará como uma magia, exceto para fins de acúmulo). O mestre tem a palavra final sobre qualquer efeito e combinação.
+   I: Trajes exóticos, um item qualquer de até T$ 100 do seu mundo natal.
+## descendente-colleniano p473 [Ahlen | cab: Ahlen] | desc [1p] Você descende do povo de Collen, um antigo reino i ...  mágicos ligados à visão. Você é um desses poucos.
+   B: Você recebe +2 em Percepção e pode lançar a magia Visão Mística. Caso aprenda essa magia novamente, seu custo diminui em –1 PM. e
+   I: Arma simples, estojo de disfarces, ração de viagem x5.
+## desertor-da-supremacia p473 [Supremacia Purista | cab: Supremacia] | desc [1p] Você passou pelo treinamento padrão dos batalhões  ... iu que não podia ficar neutro frente à Supremacia.
+   B: Você é treinado em Guerra e recebe proficiência com espadas bastardas e escudos. Se estiver empunhando uma espada bastarda e um escudo pesado, recebe +2 em testes de ataque.
+   I: Brunea com símbolo purista raspado, escudo pesado, espada bastarda, ração de viagem x10.
+   Q: Personagens Puristas p472: É possível jogar com um purista? A resposta para essa pergunta é simples:
+
+Não!
+
+Puristas não são um...escolher a origem Desertor da Supremacia, descrita a seguir.
+## duplo-feerico p474 [Pondsmânia | cab: Pondsmânia] | desc [1p] Em algum lugar de Arton, há alguém igual a você. C ... rimeiro. Você é apenas a cópia feita por uma fada.
+   B: Escolha uma habilidade de classe de 1º nível de uma classe que não seja a sua. Você recebe essa habilidade e pode usá-la como se tivesse 1 nível naquela classe (se escolher a habilidade Magias, você aprende uma única magia e recebe +1 ponto de mana, mas não soma o atributo-chave da habilidade em seu total de PM).
+   I: Essência de mana, marca no corpo ou característica física não possuída pela sua versão original.
+   Q: Encontrando-se Consigo Mesmo p474: Quando um duplo encontra sua versão original, tem extrema dificuldade em lidar com o fato de ser uma...ara o bem ou para o mal, perdeu uma parte de si para sempre.
+## duyshidakk-infiltrado p474 [Ruínas de Tyrondir | cab: Tyrondir] | desc [1p] Você viveu entre o povo do Reinado por muito tempo ... amente devotado a construir O Mundo Como Deve Ser.
+   B: Você recebe +2 em Furtividade e Vontade e pode usar Sabedoria como atributo-chave de Enganação (em vez de Carisma).
+   I: Arma marcial, peças sobressalentes (T$ 100 para vender ou construir engenhocas).
+## emissario-ubaneri p474 [Ubani | cab: Ubani] | desc [1p] Você foi preparado para percorrer as terras distan ... anhado de um alikunhá, um pequeno pedaço de Ubani.
+   B: Você recebe um alikunhá, um parceiro iniciante que não conta em seu limite de parceiros (veja o quadro na página 471) e pode usar Sabedoria como atributo-chave de Misticismo (em vez de Inteligência).
+   I: Essência de mana, mochila de aventureiro.
+   Q: Alikunhá p471: Os elementais que acompanham os ubaneri são conhecidos como alikunhá. Cada um desses espíritos é lig...ou vigilante; trevas: assassino, magivocador ou perseguidor.
+## escudeiro-da-luz p474 [Bielefeld | cab: Bielefeld] | desc [1p] Você não serviu a um cavaleiro errante qualquer, m ...  ofício, além dos valores da nobreza e da justiça.
+   B: Você é treinado em Nobreza. Além disso, recebe +2 na Defesa e +3 PM.
+   I: Cota de malha ou escudo pesado, enfeite de elmo com o símbolo da Ordem da Luz.
+## escudeiro-solitario p474 [Bielefeld | cab: Bielefeld] | desc [1p] Ninguém sabe, mas você foi escudeiro de um cavalei ... triga e traição para ajudar os verdadeiros heróis.
+   B: Você é treinado em Enganação e Ladinagem e recebe +10 em testes de Enganação para se disfarçar como cavaleiro da Luz. Além disso, se tiver Código de Honra (ou outro semelhante), atacar pelas costas não faz com que você o viole.
+   I: Cota de malha, escudo pesado, enfeite de elmo.
+## estandarte-vivo p474 [Ermos Púrpuras | cab: Ermos Púrpuras] | desc [1p] Muitas tribos dos Ermos Púrpuras acabaram extintas ... ce, uma prova viva de que um dia seu povo existiu.
+   B: Você recebe +2 em Sobrevivência e um poder de combate ou da Tormenta à sua escolha.
+   I: Arma simples ou marcial, gibão de peles, fragmento do estandarte do seu povo (se vestido, fornece +1 em testes de Vontade).
+## estudante-da-academia p474 [Academia Arcana | cab: Academia Arcana] | desc [1p] Você frequentou a Academia Arcana. Pode ou não ter ... mas com certeza aprendeu algo sobre lançar magias.
+   B: Você aprende e pode lançar uma magia arcana de 1º círculo a sua escolha (atributo-chave Inteligência). Além disso, pode fazer testes de Misticismo mesmo sem ser treinado nessa perícia. Se for treinado, recebe +2 em testes dela.
+   I: Coleção de livros (uma qualquer), essência de mana x2.
+## estudante-do-colegio-real p475 [Salistick | cab: Salistick] | desc [1p] Você teve a oportunidade de estudar no ilustríssim ... m dos deuses e o aproximam da compreensão da vida.
+   B: Você é treinado em Cura. Além disso, seus efeitos de cura recuperam +2 PV por dado. Você perde esse benefício caso se torne um devoto de qualquer tipo.
+   I: Bálsamo restaurador x3, maleta de medicamentos.
+## explorador-de-ruinas p475 [Ruínas de Tyrondir | cab: Tyrondir] | desc [1p] A destruição de Tyrondir atraiu exploradores em bu ... ssa atividade, você aprendeu alguns truques úteis.
+   B: Você recebe +2 em Ladinagem, Percepção e Reflexos e +3m em seu deslocamento.
+   I: Mochila de aventureiro, tocha, vara de madeira (3m).
+## filhote-da-revoada p475 [Lamnor | cab: Lamnor] | desc [1p] Você passou grande parte de sua juventude entre a  ... lo, mas aprendeu duras lições entre voos e quedas.
+   B: Você é treinado em Acrobacia e Pilotagem. Quando faz um teste de uma dessas perícias, pode gastar 1 PM para rolar um dado adicional e usar o melhor resultado.
+   I: Instrumentos de Ofício (artesão), T$ 100 (que você está juntando para fabricar seu primeiro veículo aéreo).
+## futura-lenda p475 [Nova Malpetrim | cab: Nova Malpetrim] | desc [1p] Você nasceu ouvindo histórias sobre heróis, talvez ... fazer a única coisa que tinha sentido: superá-los!
+   B: Escolha um dos poderes de sua classe, normalmente disponíveis a partir do 2º nível. Você recebe esse poder.
+   I: Arma simples ou marcial com nome pomposo (e nenhuma melhoria), essência de mana x2.
+## ginete-de-tumarkhan p475 [Khubar | cab: Khubar] | desc [1p] O povo de Khubar usa o lagarto tumarkhân como mont ...  desses animais, que o acompanha em suas jornadas.
+   B: Você é treinado em Cavalgar e possui um parceiro tumarkhân iniciante, com quem recebe +2 em testes de Adestramento e Cavalgar. Se receber outra montaria especial (como pelos poderes Montaria ou Montaria Sagrada), você pode usar seu tumarkhân como essa montaria, acumulando o bônus em perícias com os benefícios da montaria especial.
+   I: Bálsamo restaurador, sela.
+## grumete-pirata p475 [Três Mares | cab: Três Mares] | desc [1p] Por paixão, sede de liberdade ou pura necessidade, ... necessidade, você serviu em uma embarcação pirata.
+   B: Você é treinado em Acrobacia, Atletismo e Reflexos e, se estiver se equilibrando, escalando ou nadando, só cai ou afunda se falhar no teste de perícia por 10 ou mais (em vez de 5 ou mais).
+   I: Adaga, corda, tatuagem de sua antiga tripulação (+1 em Intimidação).
+## guardiao-glacial p475 [Montanhas Uivantes | cab: Uivantes] | desc [1p] As Uivantes são inclementes, mas também precisam d ... u com eles e aprendeu como afugentar intrometidos.
+   B: Você recebe redução de frio 5 e proficiência em arco longo e machado de batalha. Caso já possua proficiência com essas armas, você recebe +2 em rolagens de dano com elas.
+   I: Casaco longo, cavalo glacial.
+## iniciado-dos-caca-monstros p475 [Montanhas Sanguinárias | cab: Sanguinárias] | desc [1p] Você foi iniciado na Guilda dos Caça-Monstros. Mes ... as as criaturas, consegue ao menos identificá-las!
+   B: Você pode fazer testes para identificar criaturas com uma ação de movimento e, quando acerta um ataque em uma criatura não humanoide, pode gastar 1 PM para causar +1d8 pontos de dano.
+   I: Arma simples ou marcial, gibão de peles.
+## insurgente-tapistano p475 [Império de Tauron | cab: Império de Tauron] | desc [1p] O Império de Tauron está ruindo. O Deus da Força e ... os antigos generais e escravagistas forem punidos.
+   B: Você recebe +1 em Fortitude, Reflexos e Vontade. Além disso, recebe +3 pontos de vida no 1º nível e +1 PV por nível seguinte.
+   I: Amuleto com um símbolo da resistência reconhecível por outros rebeldes, arma simples.
+## irmao-sem-esporas p476 [Namalkah | cab: Namalkah] | desc [1p] Você possui um cavalo que o acompanha desde a infâ ...  cresceram juntos, tornando-se verdadeiros irmãos.
+   B: Você possui um irmão cavalo, um cavalo de guerra parceiro iniciante que fornece +1 em testes de ataque e Reflexos. Se receber outra montaria especial (como aquela concedida pelos poderes Montaria ou Montaria Sagrada), você pode usar seu irmão cavalo como essa montaria, acumulando o bônus em perícias com os benefícios da montaria especial.
+   I: Bálsamo restaurador, sela.
+## legionario p476 [Império de Tauron | cab: Império de Tauron] | desc [1p] Você serviu nas legiões do Império de Tauron, onde ... cnicas aprendidas para dar um novo rumo a Tapista.
+   B: Você é treinado em Guerra e recebe proficiência com gládios (veja Ameaças de Arton) e escudos. Se estiver empunhando um gládio e um escudo pesado, recebe +1 na margem de ameaça e +1 na Defesa.
+   I: Brunea com símbolo de sua legião, escudo pesado, gládio, ração de viagem x10.
+## lenhador-de-tollon p476 [Floresta de Tollon | cab: Tollon] | desc [1p] Você foi criado entre as imponentes árvores da Flo ... ram tanto como casa quanto como fonte de sustento.
+   B: Você é treinado em Ofício (artesão) e recebe +5 em testes de perícias (exceto testes de ataque) relacionados a madeira. Além disso, você recebe proficiência com machadinhas e machados de batalha; caso já possua proficiência com essas armas, recebe +2 em rolagens de dano com elas.
+   I: Item superior de madeira Tollon.
+## liricista-de-lenorienn p476 [Lamnor | cab: Lamnor] | desc [1p] Mesmo não tendo vivido o auge do Reino dos Elfos,  ... as, você aprendeu a transformar sua magia em arte.
+   B: Você é treinado em Atuação e recebe +2 nessa perícia. Além disso, pode usar Carisma como atributo-chave de Misticismo (no lugar de Inteligência).
+   I: Alaúde élfico, réplica de uma peça artística élfica (1 espaço, T$ 50).
+## membro-do-principado p476 [Repúblicas Livres de Sambúrdia | cab: Sambúrdia] | desc [1p] Você faz parte do Principado Mercante, uma das org ... o os Príncipes Mercantes começaram em algum lugar.
+   B: Você é treinado em Diplomacia e Intuição. Quando chega em uma cidade pela primeira vez em cada aventura, pode fazer um teste de Diplomacia (CD 20). Se passar, recebe 10% de desconto em todos os itens que comprar neste lugar (cumulativo com barganha).
+   I: Carroça, mercadorias sortidas (8 espaços, T$ 400).
+## nitamuraniano p476 [Valkaria | cab: Valkaria] | desc [1p] Você foi criado na maior comunidade tamuraniana fo ... exas e distintas tradições deheoni e tamuranianas.
+   B: Você recebe proficiência em katana e arco longo. Caso receba proficiência nessas armas novamente, recebe +2 em rolagens de dano com elas. Além disso, quando falha em um teste de perícia originalmente baseada em Sabedoria, você pode gastar 2 PM para refazer esse teste (apenas uma vez por teste).
+   I: Arco longo ou katana, camisa bufante ou traje de seda.
+## nobre-zakharoviano p476 [Zakharov | cab: Zakharov] | desc [1p] Você descende de uma das tradicionais famílias de  ... ome, ostenta com orgulho uma de suas obras-primas.
+   B: Você é treinado em Ofício (armeiro) e recebe uma arma superior com uma melhoria (exceto material especial). Se estiver de posse dessa arma, recebe +2 PM por patamar (apenas após um dia).
+   I: Traje da corte.
+## nomade-sar-allan p476 [Halak-Tûr | cab: Halak-Tûr] | desc [1p] Você cresceu entre os sar-allan, aprendendo a resi ... istir aos rigores — e aos predadores — do deserto.
+   B: Você recebe +2 em Fortitude e Sobrevivência e nas rolagens de dano com alfanges, arcos curtos e cimitarras.
+   I: Arma simples ou marcial, corcel do deserto ou dromedário (veja Ameaças de Arton), manto camuflado (deserto).
+## pescador-parrudo p477 [Khubar | cab: Khubar] | desc [1p] Desde criança, você pesca nas águas profundas de K ... Tal atividade deixou seu corpo forte e resistente.
+   B: Você recebe +2 em Atletismo, Fortitude e Sobrevivência e +3 PV. Além disso, quando faz um teste de Atletismo para nadar você avança seu deslocamento (em vez de apenas a metade).
+   I: Vara de pesca (pode usar Sobrevivência para sustento), peixes raros salgados para revenda (1 espaço, T$ 50).
+## plebeu-arcano p477 [Wynlla | cab: Wynlla] | desc [1p] Crescer em Wynlla é estar próximo da magia. Esse c ... ou mais acostumado aos aspectos místicos de Arton.
+   B: Você recebe +2 PM. Além disso, uma vez por rodada, quando falha em um teste de resistência contra um efeito mágico, você pode gastar 1 PM para rolar novamente esse teste.
+   I: Bandoleira de poções, gorro de ervas, poção arcana de 1º círculo.
+## prisioneiro-das-catacumbas p477 [Catacumbas de Leverick | cab: Leverick] | desc [1p] Você vivia uma vida comum e sem grandes emoções, a ... acaso que você escapou das Catacumbas de Leverick.
+   B: Você é treinado em Percepção e Reflexos e recebe resistência a armadilhas e efeitos de movimento +5.
+   I: Arma marcial encontrada no corpo de alguém que não sobreviveu às Catacumbas.
+## procurado-vivo-ou-morto p477 [Smokestone | cab: Smokestone] | desc [1p] Você é um pistoleiro infame nas cercanias de Smoke ... z jus a esse renome, mas sua cabeça está a prêmio!
+   B: Você recebe proficiência com armas de fogo. Além disso, recebe +5 em testes de Intimidação e –5 em testes de Diplomacia contra qualquer um que, a critério do mestre, o reconheça e saiba de sua fama.
+   I: Pistola, balas cruéis (20).
+   Q: Por um Punhado de Tibares p477: Personagens com a origem Procurado: Vivo ou Morto são caçados por pistoleiros e todo tipo de mercená... caçadores tendem a atacar nos momentos mais inconvenientes…
+## profeta-do-akzath p477 [Lamnor | cab: Lamnor] | desc [1p] Você conhece a verdade sobre o tempo e o destino,  ... th. Quem sabe será você a encontrar o novo Ayrrak?
+   B: Você é treinado em Religião e pode lançar magias mesmo sob o efeito de Fúria Divina.
+   I: Arma simples ou marcial, bordão, pergaminho com diagrama do Akzath.
+## querido-filho p477 [Aslothia | cab: Aslothia] | desc [1p] Você passou parte de sua juventude em Aslothia. Lá ... imposição do destino, abraçou a dádiva das trevas.
+   B: Você redução de frio e trevas 5 e visão no escuro. Se já possuir visão no escuro, em vez disso recebe +2 em Percepção.
+   I: Essência de sombra, manto camuflado (urbano).
+## rebelde-agitador p477 [Sckharshantallas | cab: Sckharshantallas] | desc [1p] Sua terra natal, Sckharshantallas, está sob o jugo ...  se tornar forte para, um dia, depor o Dragão-Rei.
+   B: Você é treinado em Iniciativa e, uma vez por aventura, pode gastar um dia para convencer pessoas comuns a ajudá-lo. Faça um teste de Diplomacia (CD 10). Se passar, você convence uma pessoa, mais uma para cada 10 pontos acima da CD (duas pessoas com resultado 20, três com resultado 30 e assim por diante). Cada pessoa pode ser usada como um parceiro iniciante de um tipo à sua escolha por uma cena. As pessoas não contam em seu limite de parceiros e ficam com você até serem usadas ou até o fim da aventura.
+   I: Arma simples ou marcial, panfleto revolucionário, T$ 6d12 (impostos que você deixou de pagar).
+## receptador-das-nuvens p478 [Vectora | cab: Vectora] | desc [1p] Você cresceu em Vectora, o fabuloso Mercado nas Nu ... s e becos da cidade, conheceu diversos mercadores.
+   B: Você possui contatos em Vectora que lhe dão acesso a mercadorias. Se estiver em uma cidade ou outro lugar em que, a critério do mestre, possa acessar seus contatos, você pode gastar 1 dia para obter um aparato mágico: um item de 1 espaço que você (e apenas você) pode empunhar para lançar uma magia de 1º círculo (atributo-chave Inteligência), escolhida ao obter o aparato. Você pode ter até 2 aparatos ao mesmo tempo. Os aparatos não têm valor comercial.
+   I: Mercadorias raras e variadas (2 espaços, T$ 300).
+## recruta-arcano p478 [Wynlla | cab: Wynlla] | desc [1p] Você serviu entre os Magos de Batalha de Wynlla. A ... as, está pronto para seguir sua vida de aventuras.
+   B: A CD para resistir a suas magias arcanas aumenta em +1 e elas causam +1 ponto de dano.
+   I: Essência de mana x2, varinha arcana.
+## recruta-da-fenix p478 [Triunphus | cab: Triunphus] | desc [1p] Você começou o treinamento para combater a Horda M ... idade antes de completar o treinamento… ou morrer!
+   B: Você recebe +1 PV por nível e redução de fogo 5, e é treinado em Cavalgar.
+   I: Arma marcial, brunea, grifo iniciante.
+## sabio-matematico p478 [Halak-Tûr | cab: Halak-Tûr] | desc [1p] Você estudou as complexas equações que os sar-alla ... er da matemática para resolver diversos problemas.
+   B: Você é treinado em Conhecimento. Além disso, aprende e pode lançar Concentração de Combate e Orientação. Estes efeitos não contam como magias (exceto para fins de acúmulo) e não são mágicos — eles provêm de sua habilidade de calcular resultados a partir de uma mistura de geometria, análise de probabilidades e outros campos da matemática.
+   I: Coleção de livros, luneta.
+## selvagem-sanguinario p478 [Montanhas Sanguinárias | cab: sanguinárias] | desc [1p] Você nasceu ou foi criado nas Montanhas Sanguinári ... sobreviver com base na determinação e força bruta.
+   B: Você é treinado em Sobrevivência e, se não estiver usando armadura pesada, recebe +1 em rolagens de dano com armas e redução de dano 1.
+   I: Arma marcial, gibão de peles.
+## sucateiro-de-batalhas p478 [Conflagração do Aço | cab: Conflagração do Aço] | desc [1p] Muitos dizem que a Guerra Artoniana acabou. Não on ...  e outros itens abandonados nos campos de batalha.
+   B: Você é treinado em Guerra e Investigação. Além disso, quando rola na Tabela 8-1: Tesouro por Nível de Desafio (Tormenta20, p. 328), para cada tipo de tesouro (dinheiro ou item) você pode rolar novamente o resultado.
+   I: Arma simples ou marcial, bálsamo restaurador, escudo leve ou pesado, essência de mana, ração de viagem x5, T$ 4d6.
+## tamalu p478 [Khubar | cab: Khubar] | desc [1p] Você nasceu entre os tamalus, a casta política de  ... meçando, você já conquistou sua primeira tatuagem.
+   B: Você é treinado em Diplomacia e Nobreza e recebe uma tatuagem mística à sua escolha.
+   I: Traje da corte.
+   Q: Tatuagem Mística p479: Os tatuadores tamalus de Khubar podem criar tatuagens especiais com Ofício (tatuador). Essas tatuage...$ 1.000, a segunda custa T$ 2.000 e assim progressivamente).
+## tocado-pela-dama-altiva p478 [Moreania | cab: Moreania] | desc [1p] Nascido em Moreania, você foi agraciado pela própr ...  e pode invocar o auxílio dos filhos de Allihanna.
+   B: Você é treinado em Adestramento e pode gastar 1 minuto e 1 PM para convocar um animal Minúsculo a sua escolha, como um falcão ou gato, em seu auxílio. A criatura convocada fornece +2 nos seus testes de uma perícia específica, adequada às suas capacidades, e permanece auxiliando-o até o fim da cena, quando então retorna para os ermos. Você pode ter um número de criaturas convocadas simultâneas igual à sua Sabedoria (mínimo de 1). O mestre tem a palavra final sobre quais criaturas estão disponíveis e em quais perícias elas podem prestar auxílio.
+   I: Bordão, ração de viagem x5.
+## tocado-pelo-indomavel p479 [Moreania | cab: Moreania] | desc [1p] A face oposta da Dama Altiva, o Indomável é uma di ... em se adequar às normas e restrições da sociedade.
+   B: Você é treinado em Atletismo e recebe +2 em rolagens de dano com armas naturais e ataques desarmados.
+   I: Trapos surrados, carcaça de couro de algum animal caçado por você (conta como um gibão de peles).
+## tradicionalista-svalano p479 [Svalas | cab: Svalas] | desc [1p] Svalas é díspar, honrado e livre. Após todos os re ... a pela oralidade. Você é o fruto dessas histórias.
+   B: Você pode usar Sabedoria como atributo-chave de Conhecimento e Nobreza e pode fazer testes dessas perícias mesmo sem treinamento. Além disso, recebe +1 em Fortitude e Vontade.
+   I: Arma simples ou marcial, corda, mochila de aventureiro, vara de madeira (3 m).
+## trapaceiro-ahleniense p479 [Ahlen | cab: Ahlen] | desc [1p] Há um ditado em Ahlen: todo dia saem de casa um ma ... cê definitivamente aprendeu como não ser o otário.
+   B: Você recebe +2 em Enganação e Furtividade e pode usar Carisma como atributo-chave de Ladinagem (em vez de Destreza).
+   I: Essência de sombra, gazua, estojo de disfarces.
+## turista-da-academia p479 [Academia Arcana | cab: Academia Arcana] | desc [1p] Você assistiu a algumas aulas na Academia Arcana.  ... deu a lidar com magias e enjambrar alguns truques!
+   B: Você recebe resistência a magia +2 e pode ativar pergaminhos de todas as magias arcanas de 1º círculo como se as conhecesse.
+   I: Três pergaminhos de magias arcanas de 1º círculo à sua escolha.
+## um-com-os-kami p479 [Tamu-ra | cab: Tamu-ra] | desc [1p] Desde muito novo, você vê e ouve seres que não pod ... ercebidos por você e por isso o tratam como amigo.
+   B: Você pode usar Sabedoria como atributo-chave de Misticismo (em vez de Inteligência). Além disso, é acompanhado por um kami incorpóreo e invisível. Ele é um parceiro especial, que permite que você veja criaturas incorpóreas invisíveis e afete criaturas com seus ataques e habilidades como se fossem mágicos, e não conta em seu limite de parceiros. Além disso, uma vez por rodada você pode gastar 1 PM para executar o equivalente a uma ação de movimento que só pode ser usada para manipular um objeto solto em alcance curto. O kami não pode se afastar além de alcance curto de você. Se for destruído por qualquer efeito, o kami desaparece, retornando no início da próxima cena.
+   I: Bálsamo restaurador, essência de mana.

@@ -1,0 +1,167 @@
+264| POVOS-TROVÃO
+264| Também denominados como “antropossauros” no meio acadêmico, povos-trovão é como são conhecidas várias raças que descendem dos gigantescos lagartos-trovão do passado. Eles chamam a si mesmos de thera-psidah, ou apenas thera.
+264| Apesar de sua ancestralidade, estes seres são mais humanoides que sauroides: diferentes dos trogs, thera são criaturas de sangue quente, sem qualquer vulnerabilidade especial ao frio. Alguns têm couro liso e macio, outros são encouraçados.
+264| Todos os povos-trovão são adaptados à vida em terrenos inclementes. Usam instrumentos rudimentares de pedra, osso e madeira — de fato, são muito hábeis na fabricação de armas e armaduras com partes de monstros, em especial os insetos gigantes com quem dividem o habitat. Vivem em áreas selvagens, como Galrasia e as Sanguinárias, ou nas vastidões da Grande Savana, sendo esperado que viajantes e aventureiros cruzando essas regiões os confrontem.
+264| Embora costumem ser agressivos e territoriais, nem todo contato com os povos-trovão precisa ser hostil. Quase todas as tribos já viram um ou mais grupos de aventureiros, sendo possível abordá-las com diplomacia e cautela. Alguns até chegam a abandonar suas comunidades para viver entre os povos mais urbanizados, ou como aventureiros.
+264| Ceratops
+264| “Hah! Pois uma vez enfrentei um desses numa arena, só com os meus punhos! Adivinhem quem venceu?”
+264| — Murro, humano lutador
+264| Alta e forte como um ogro, a criatura exibe uma cabeçorra de formato incomum, ostentando um escudo de osso e vários longos chifres. Tem couro rosa-alaranjado, coberto de pinturas de rituais. A cauda é longa, musculosa e também com chifres. Veste um manto orgulhoso feito com a pele de algum grande felino, além de joias cravejadas com gemas locais.
+264| Ceratops são os maiores e mais fortes entre os thera. Descendem de enormes quadrúpedes com cabeças blindadas e repletas de chifres. São guerreiros truculentos, orgulhosos e agressivos; na maior parte dos casos, sua simples aparência basta para desencorajar qualquer agressor.
+264| Ceratops são caçadores-coletores, saindo em expedições para colher vegetais e caçar — embora herbívoros, abatem animais por seu couro, ossos e outras matérias-primas. Sua sociedade é separada em chefes e família. Chefes são aqueles que lideram, lutam e caçam; família são aqueles que coletam, fabricam e consertam. Ainda que o papel de chefe seja muitas vezes reservado aos homens (particularmente em Galrasia), não é assim em todas as comunidades; algumas são matriarcais, enquanto outras dividem as funções igualmente entre os gêneros.
+264| Suas aldeias são construídas em clareiras ou praias, perto de florestas. Têm casas de alvenaria, redondas, com telhados de palha. A proximidade de um rio ou lago também é desejada.
+264| Como outros thera, ceratops nascem quadrúpedes e atarracados, como pequenos rinocerontes. Começam a caminhar nas pernas traseiras aos 10 anos e atingem a maturidade perto dos 14, quando os chifres estão crescidos. Filhotes são criados e educados pela família, tratando todos os adultos como “mãe” e “pai”.
+264| Como a maioria dos animais de pasto, seus ancestrais nunca se afastaram do chão durante toda a vida; seu mundo não tem noções como “acima”, “abaixo”, “subir” ou “descer”. Por isso, de forma similar aos minotauros, ceratops temem altura.
+264| Ceratops Guerreiro
+264| Humanoide (ceratops) Grande
+264| ND 3
+264| Iniciativa +0, Percepção +3 Defesa 21, Fort +14, Ref +4, Von +9, redução de dano 2 Pontos de Vida 33 Deslocamento 9m (6q)
+264| Corpo a Corpo Tacape +14 (1d12+6) e chifres +14 (1d8+6). Atropelamento (Completa) O ceratops guerreiro percorre até o
+264| dobro de seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atropeladas desta forma sofrem 4d8+4 pontos de dano de impacto e ficam caídas (Ref CD 17 reduz à metade e evita a condição). Recarga (movimento). Medo de Altura Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o ceratops fica abalado.
+264| For 5, Des –1, Con 4, Int –1, Sab 0, Car 0
+264| Perícias Atletismo +8, Intimidação +8, Sobrevivência +3. Equipamento Tacape aumentado. Tesouro Metade.
+265| Ceratops Chefe da Tribo
+265| Humanoide (ceratops) Grande
+265| ND 7
+265| Iniciativa +7, Percepção +9 Defesa 32, Fort +21, Ref +7, Von +14, redução de dano 5 Pontos de Vida 280 Deslocamento 9m (6q)
+265| Corpo a Corpo Tacape +24 (3d8+22) e chifres +24 (1d8+22). Atropelamento (Completa) O ceratops chefe da tribo percorre
+265| até o dobro de seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atropeladas desta forma sofrem 12d8+12 pontos de dano de impacto e ficam caídas (Ref CD 24 reduz à metade e evita a condição). Recarga (movimento). Determinação Primal (Reação) Quando o ceratops é reduzido a 80 PV ou menos, seus instintos de proteção da família despertam. Todas as condições e efeitos negativos afetando o ceratops se encerram e ele recebe resistência a magia +5 até o fim da cena. Medo de Altura Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o ceratops fica abalado.
+265| For 6, Des 0, Con 6, Int –1, Sab 2, Car 0
+265| Perícias Atletismo +13, Diplomacia +7, Intimidação +13, Sobrevivência +9.
+265| EquipamentoTacapeaumentado, gibão de peles. Tesouro Padrão.
+265| Pteros
+265| “Ele acha que é bom só porque voa! Deixa só eu mostrar um pouco da minha magia!”
+265| — Lassiantre, elfa maga
+265| A criatura de um metro e meio parece magra, mirrada, mas de musculatura rija. Os braços abertos revelam ser asas membranosas, com mãos rústicas, atrofiadas. A cabeça apresenta olhos de águia, focinho longo e uma crista colorida de cartilagem. A pele é lisa, coberta com uma fina penugem cinza-esverdeada. Tem cauda longa e fina, com ponta em forma de folha. As garras nos pés parecem bem perigosas.
+265| Ceratops: Habilidades de Raça
+265| Constituição +2, Força +1, Destreza –1, Inteligência –1. Chifres. Você possui uma arma natural de chifres (dano 1d8, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com os chifres. Papel Tribal. Você é treinado em uma perícia a sua escolha entre Cura, Intimidação, Ofício ou Sobrevivência. Paquidérmico. Seu tamanho é Grande. Você recebe +1 na Defesa e pode usar Força como atributo-chave de Intimidação (em vez de Carisma). Medo de Altura. Se estiver adjacente a uma queda de 3m ou mais (como um buraco
+265| ou penhasco), você fica abalado. Longevidade. Normal. Devoção. Allihanna, Arsenal,
+265| Azgher, Lena, Megalokk.
+265| Ceratops
+266| Pteros, ou “voadores”, são os únicos thera capazes
+266| de voar. Talvez por possuírem mãos subdesenvolvidas,
+266| são também os menos avançados
+266| tecnologicamente. Quase não
+266| usam qualquer arma ou ins-
+266| trumento — exceto pedras para quebrar conchas duras,
+266| Pteros
+266| e ninhos de galhos e algas ma-
+266| rinhas. Também dispensam
+266| vestimentas, porque as asas
+266| dificultam seu uso. Quando
+266| necessário, recorrem a
+266| pequenas perfurações nas
+266| membranas das asas para
+266| a passagem de
+266| cintos, alças e
+266| cordões.
+266| Pteros formam grandes bandos, mas com organização social muito simples: não formam tribos, não adotam líderes, não dividem tarefas. Só vivem juntos porque são os únicos capazes de atingir os rochedos, penhascos e grandes árvores que escolhem para construir ninhos. Cada casal se ocupa com a própria sobrevivência e com sua prole. Apenas grandes emergências — como um predador perigoso na região — podem unir o bando contra uma ameaça comum.
+266| Pteros são monogâmicos, muito ligados a seus parceiros. O casal permanece unido por toda a vida; um voador pode se sacrificar para proteger o(a) companheiro(a). Quando um morre, o outro também pode morrer de tristeza. Aqueles que sobrevivem à perda, não raras vezes, tornam-se aventureiros.
+266| Apesar de sua reclusão, não é impossível negociar com pteros. Por seu acesso aos pontos mais remotos da região onde vivem, eles conhecem muitos segredos e podem ser convencidos a conduzir expedições. Como pagamento, estão sempre interessados em itens mágicos que consigam usar.
+266| Pteros Ceifador
+266| Humanoide (pteros) Médio
+266| ND 2
+266| Iniciativa +6, Percepção +9, visão na penumbra Defesa 16, Fort +4, Ref +9, Von +14, evasão Pontos de Vida 21 Deslocamento 9m (6q), voo 12m (8q)
+266| Corpo a Corpo Duas garras +12 (1d6+5). Companheiros de Voo Pteros ceifadores caçam
+266| em pares com seus companheiros. Se estiver flanqueando um inimigo com seu companheiro, o pteros recebe +2 em testes de ataque, em rolagens de dano e na Defesa contra esse inimigo. Quando um dos pteros morre, o choque deixa seu companheiro atordoado por 1 rodada e então esmorecido. Rasante (Completa) O pteros faz uma investida e ataca com suas duas garras. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo. Após o ataque, o pteros ceifador pode continuar seu movimento, até o limite de seu deslocamento.
+266| For 1, Des 3, Con 0, Int –1, Sab 4, Car 0
+266| Perícias Atletismo +6, Sobrevivência +7.
+266| Tesouro Nenhum.
+266| Pteros do Céu Infinito
+266| Humanoide (pteros) Médio
+266| ND 5
+266| Iniciativa +7, Percepção +11, visão na penumbra
+266| Defesa 20, Fort +5, Ref +11, Von +17 Pontos de Vida 140 Deslocamento 9m (6q), voo 12m (8q)
+266| Pontos de Mana 33 Corpo a Corpo Duas garras +15 (1d6+3). Bênção de Anikka Por ser um devoto de
+266| Anikka do Céu Infinito (um aspecto de Wynna), o pteros do céu infinito lança magias arcanas como se fossem divinas. Além disso, quando lança uma magia, ele recebe +2 na Defesa por 1 rodada. Magias Como um clérigo de Wynna de 5º nível (CD 22). • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Fort evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Toque Chocante (Padrão, 5 PM) O pteros dispara raios que atingem todas as criaturas em uma esfera de 6m ao seu redor, causando 4d8+4 pontos de dano de eletricidade (Fort reduz à metade).
+267| • Tempestade Divina (Padrão, 4 PM, sustentada) Só pode ser lançada em ambientes abertos. Um vendaval (veja Tormenta20, p. 208) preenche um cilindro de 15m de raio e 15m de altura. Uma vez por rodada, o pteros pode gastar uma ação padrão para causar 3d8 pontos de dano de eletricidade em uma criatura na área (Ref reduz à metade).
+267| For 0, Des 3, Con 0, Int –1, Sab 5, Car 0
+267| Perícias Atletismo +5, Cura +9, Religião +9, Sobrevivência +9.
+267| Equipamento Pó azul x2, ramo verdejante x1d3, símbolo sagrado de Anikka (Wynna). Tesouro Padrão.
+267| Velocis
+267| “Você chama de covardia. Eu chamo de presente de Allihanna a eles, para evitar derrota e morte.”
+267| — Lisandra de Allihanna, sumo-sacerdotisa
+267| Ele é alto e esguio, de pele azul-acinzentada, com manchas de negro profundo nas pernas, antebraços, pescoço e ao redor dos olhos. Tem um par de pequenos chifres voltados para trás, uma crina curta atrás do pescoço e outra na cauda delgada. Veste uma tanga simples. Empunha uma lança e um escudo grande, mas de aspecto leve.
+267| Parecidos com antílopes, os membros do povo-trovão chamados velocis são verdadeiras máquinas de correr e saltar. Alguns os descrevem como as criaturas terrestres mais rápidas de Arton.
+267| Estes thera nômades vivem em campo aberto, especialmente na Grande Savana, colhendo o que precisam por onde passam. Erguem acampamentos temporários em épocas de clima rigoroso, mas nunca ficam muito tempo no mesmo lugar; sua sobrevivência depende da fuga rápida. Comem quase qualquer matéria vegetal (até madeira), mas também caçam para abastecer a tribo de ossos, peles e ingredientes para magia. Uma grande tribo velocis é como uma manifestação de Allihanna: utiliza cada parte de suas dádivas, deixando para trás apenas vegetação rasteira e galhos nus.
+267| Velocis nascem quadrúpedes, como pequenas gazelas. São transportados pelas mães nas costas, em mochilas simples; uma ou duas semanas mais tarde, conseguem trotar e acompanhar o bando. Seus chifres crescem aos 9 anos, quando adotam a postura humanoide dos adultos e atingem a maturidade.
+267| Bastante espirituais, estes thera são os únicos que escolhem devotos divinos como líderes — tradicionalmente uma clériga de Marah, que eles chamam Sarana. Algumas tribos convivem com os ceratops, beneficiando-se de sua força guerreira e intimidação contra predadores — enquanto estes, por sua vez, são alertados contra perigos pelos incríveis sentidos aguçados dos velocis.
+267| Pteros: Habilidades de Raça
+267| Sabedoria +2, Destreza +1, Inteligência –1.
+267| Ligação Natural. Você possui uma ligação mental com uma criatura inteligente (Int –3 ou mais). Vocês podem se comunicar mentalmente em alcance longo e sempre sabem em que direção e distância podem encontrar o outro. Você pode trocar a criatura com a qual mantém o vínculo no início de cada aventura.
+267| Mãos Rudimentares. Suas mãos não permitem que você empunhe itens, a menos que sejam mágicos ou especialmente adaptados para você (o que demora um dia e custa 50% do preço do item, sem contar melhorias). Seus itens iniciais, e aqueles recebidos por sua origem ou habilidades, são adaptados para você.
+267| Pés Rapinantes. Seus pés são duas armas naturais de garras (dano 1d6 cada, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com uma arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com uma das garras, desde que ela esteja livre e não tenha sido usada para atacar neste turno. Como alternativa, se tiver habilidades que exijam uma arma secundária (como Estilo de Duas Armas), você pode usá-las com suas garras.
+267| Senhor dos Céus. Você pode pairar a 1,5m do chão com deslocamento 9m. Isso permite que você ignore terreno difícil e o torna imune a dano por queda (a menos que esteja inconsciente). Se não estiver usando armadura pesada, você pode gastar 1 PM por rodada para voar com deslocamento de 12m. Quando abre suas asas para pairar ou voar, você ocupa o espaço de uma criatura de uma categoria de tamanho maior que a sua.
+267| Sentidos Rapinantes. Você recebe visão na penumbra e +2 em Percepção e Sobrevivência.
+267| Longevidade. Normal.
+267| Devoção. Allihanna, Lena, Marah, Wynna.
+268| Velocis não são apenas covardes, são orgulhosamente covardes. Nenhuma honra ou amor próprio impedem que violem promessas, abandonem companheiros ou recorram a golpes baixos. Ainda assim, são mestres em sobrevivência — não enfrentam perigos, mas sabem evitá-los, sendo valiosos como batedores, rastreadores ou curandeiros.
+268| Velocis Caçador
+268| Humanoide (velocis) Médio
+268| ND 4
+268| Iniciativa +7, Percepção +8, faro, visão na penumbra Defesa 21 (23 contra ataques à distância), Fort +6, Ref +15,
+268| Von +9, redução a corte e perfuração 2 Pontos de Vida 25
+268| Velocis: Habilidades de Raça
+268| Destreza +2, Sabedoria +1, Inteligência –1.
+268| Através de Espinheiros. Você recebe redução de corte e perfuração 2 e não sofre redução em seu deslocamento por terreno difícil natural.
+268| Sentidos Selvagens. Você recebe +2 em Sobrevivência, visão na penumbra e faro (contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha).
+268| Velocista da Planície. Seu deslocamento é 12m. Você pode usar Destreza como atributo-chave de Atletismo (em vez de Força) e, quando faz testes de Atletismo para correr ou saltar, pode rolar dois dados e usar o melhor resultado.
+268| Longevidade. Normal.
+268| Devoção. Allihanna, Lena, Marah.
+268| Deslocamento 12m (8q), sem redução por terreno difícil natural
+268| Corpo a Corpo Lança +17 (1d6+9 mais veneno). À Distância Azagaia +17 (1d6+11 mais veneno). Ataque em Movimento O velocis caçador pode se mover antes
+268| e depois de executar a ação agredir, desde que a distância total percorrida não seja maior que seu deslocamento. Covardia Defensiva (Reação) Uma vez por rodada, quando sofre dano de um ataque corpo a corpo, o velocis se move até metade de seu deslocamento em direção contrária ao atacante e recebe +2 na Defesa por 1 rodada. Estilo de Arremesso O velocis saca armas de arremesso como uma ação livre. Velocista da Planície Quando faz testes de Atletismo para correr ou saltar, o velocis rola dois dados e usa o melhor resultado. Veneno Peçonha concentrada (perde 1d12 pontos de vida durante 3 rodadas, Fort CD 18 reduz a duração para 1 rodada).
+268| For 1, Des 3, Con 1, Int –1, Sab 2, Car 0
+268| Perícias Atletismo +7, Furtividade +6, Sobrevivência +8. Equipamento Azagaia x3, escudo de couro , lança, peçonha
+268| concentrada x4. Tesouro Metade.
+268| Xamã de Sarana
+268| Humanoide (velocis) Médio
+268| ND 6
+268| Iniciativa +7, Percepção +9, faro, visão na penumbra Defesa 25, Fort +6, Ref +12, Von +18, imunidade a alquebra-
+268| do, esmorecido e frustrado, redução a corte e perfuração 2 Pontos de Vida 168 Deslocamento 12m (8q), sem redução por terreno difícil
+268| natural
+269| Pontos de Mana 34 Aura de Paz (Livre, 2 PM) A xamã de Sarana gera uma aura
+269| de paz com um raio de 9m e duração cena. Qualquer inimigo dentro da aura que tente fazer uma ação hostil contra ela deve passar em um teste de Vontade (CD 24) ou perde a ação. Se passar, fica imune a esta habilidade por um dia. e Magia em Movimento Quando se move e lança uma magia na mesma rodada, a xamã pode se mover antes e depois da magia, desde que a distância total percorrida não seja maior que seu deslocamento. Velocista da Planície Quando faz testes de Atletismo para correr ou saltar, a xamã rola dois dados e usa o melhor resultado. Magias Como uma clériga de Marah de 6º nível (CD 24). • Caminhos da Natureza (Padrão, 3 PM) Criaturas escolhidas em alcance curto recebem deslocamento +3m e ignoram penalidades por terreno difícil em terrenos naturais. • Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+8 PV. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno. • Purificação (Padrão, 3 PM) Remove uma condição entre abalado, apavorado, alquebrado, atordoado, cego, confuso, debilitado, enjoado, envenenado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, ofuscado, paralisado, pasmo ou surdo de uma criatura adjacente. • Tranquilidade (Padrão, 2 PM) Até o fim da cena, uma criatura em alcance curto tem sua atitude mudada para indiferente e não pode atacar ou realizar qualquer ação hostil (Von reduz para penalidade de –2 em testes de ataque). Ações hostis contra o alvo dissipam a magia.
+269| For –1, Des 2, Con 0, Int –1, Sab 4, Car 3
+269| Perícias Atletismo +7, Cura +9, Diplomacia +13, Sobrevivência +11, Religião +9.
+269| Equipamento Bálsamo restaurador x3, ramo verdejante x4, símbolo sagrado de Sarana (Marah). Tesouro Padrão.
+269| Voracis
+269| “Espreitei-o muitas vezes. Era ainda fraco, perdido. Deixei-o livre para crescer. Tornar-se forte, digno. Sonhei com este futuro.”
+269| — Ghanna dos Voracis
+269| Embora pareça uma mulher baixa e esguia, sua postura lembra mais uma pantera. A cabeça é feral, de focinho alongado. Tem pele marrom-avermelhada, olhos amarelos de leoa, uma cauda fina e escamada, e uma crista de cores vivas. Veste uma tanga leve e adornos feitos de ossos, garras e dentes. Uma mão empunha uma adaga serrilhada enquanto a outra exibe garras negras.
+269| Também conhecidas como “caçadoras”, voracis estão entre os humanoides mais agressivos de Arton, temidas até pelos outros thera. São as rainhas de seus territórios, o topo da cadeia alimentar — aquelas
+269| que caçam todos, sem serem caçadas por ninguém. Arrogância, orgulho e confiança encarnados, voracis são quase incapazes de acreditar na própria derrota: atacam qualquer inimigo sem medir consequências. Como demonstração de sua supremacia, capturam e conservam membros de outras raças como “mascotes”, por assim dizer.
+269| A sociedade voracis é rígida e matriarcal. As mulheres caçam, lutam e lideram. Os machos da espécie são raros, quase nunca vistos; suas vidas são consideradas valiosas, sendo incomum que abandonem a segurança da aldeia. Alguns acabam se tornando druidas. Outros, rebeldes, escapam de suas “protetoras” em busca de aventura — ou pelo menos um pouco de liberdade até que sejam recapturados.
+269| Voracis habitam vilas nas copas das árvores, em grandes tablados de madeira com cabanas semi-esféricas, feitas de ossos e decoradas com troféus de caça. Elevadores de cordas com roldanas de pedra (um dos mais espantosos avanços técnicos vistos entre os povos thera) conectam a vila ao solo; uma vez que as próprias caçadoras são exímias em escaladas, os elevadores são usados apenas para transportar cargas e prisioneiros.
+269| Voracis escolhem sua líder em combate, não raras vezes até a morte. Desafios pela liderança são comuns (chega a ser raro que uma líder mantenha seu posto por mais que algumas semanas). Seguem uma hierarquia baseada em força e intimidação — as mais fortes humilham as mais fracas para demarcar seu status.
+269| Voracis Caçadora
+269| Humanoide (voracis) Médio
+269| ND 8
+269| Iniciativa +15, Percepção +8, faro, visão na penumbra Defesa 30, Fort +16, Ref +20, Von +8 Pontos de Vida 64 Deslocamento 9m (6q), escalada 9m (6q)
+269| Corpo a Corpo Espada vespa +27 (2d4+22, 18) e garra +27 (1d6+22, x3).
+269| À Distância Azagaia +24 (1d6+22, 19) ou rede +24 (enredar). Corta-Passos (Livre) Uma vez por rodada, quando faz um
+269| ataque corpo a corpo, a voracis caçadora pode sofrer uma penalidade de –2 nesse teste de ataque. Se fizer isso e acertar o ataque, o alvo fica lento (Fort CD 26 evita). Marca da Presa (Movimento) A caçadora analisa uma criatura em alcance médio. Até o fim da cena, ela recebe +2d12 em rolagens de dano contra essa criatura.
+269| For 3, Des 5, Con 3, Int –1, Sab 0, Car 0
+269| Perícias Atletismo +13, Acrobacia +13, Intimidação +8, Sobrevivência +10.
+269| Equipamento Armadura de couro, azagaia x3, espada vespa
+269| atroz , garra feroz maciça , rede. Tesouro Metade.
+270| Voracis: Habilidades de Raça
+270| Destreza +2, Constituição +1, Inteligência –1.
+270| Garras. Suas mãos são duas armas naturais de garras (dano 1d6 cada, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com uma arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com uma das garras, desde que ela esteja livre e não tenha sido usada para atacar neste turno. Como alternativa, se tiver habilidades que exijam uma arma secundária (como Estilo de Duas Armas), você pode usá-las com suas garras.
+270| Rainha da Selva. Você recebe deslocamento de escalada 9m, +2 em Atletismo e recupera +1 PV por nível quando descansa.
+270| Sentidos Selvagens. Você recebe +2 em Sobrevivência, visão na penumbra e faro
+270| (contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha).
+270| Longevidade. Normal.
+270| Devoção. Allihanna, Arsenal, Megalokk.
+270| Voracis Rainha
+270| Humanoide (voracis) Médio
+270| ND 11
+270| Iniciativa +16, Percepção +11, faro, visão na penumbra Defesa 41, Fort +18, Ref +24, Von +11, evasão, imunidade
+270| a medo, redução de dano 5 Pontos de Vida 530 Deslocamento 9m (6q), escalada 9m (6q)
+270| Corpo a Corpo Presa de serpente x2 +30 (1d8+27, 17) e garra +30 (1d6+27, x3).
+270| À Distância Azagaia +28 (1d6+25) ou rede +28 (enredar). Caça em Bando (Movimento) Uma vez por cena, a voracis
+270| rainha invoca 1d6+2 voracis em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada da rainha, têm deslocamento 9m (normal e escalada) e podem gastar uma ação padrão para causar 2d4+4 pontos de dano de corte em uma criatura adjacente. As voracis têm For 1, Des 4, Defesa 26 e 1 PV e falham automaticamente em qualquer teste oposto ou de resistência. Eviscerar Quando acerta um ataque de garra, a rainha rasga a carne da vítima, que fica desprevenida e sangrando (Fort CD 31 evita). Essas condições persistem até que a vítima receba cura mágica ou primeiros socorros (veja a perícia Cura). Criaturas imunes a acertos críticos e/ou sangramentos ou usando armaduras pesadas são imunes a esta habilidade. Metabolismo. Fúria Primeva (Livre) A rainha entra em um estado de frenesi. Ela ganha 50 PV temporários e todas as criaturas em alcance médio ficam abaladas (Von CD 31 evita). Além disso, enquanto esta habilidade estiver ativa, a rainha recebe +4 em testes de ataque e rolagens de dano, mas não pode realizar ações que exigem calma e concentração. A fúria termina se, ao fim da rodada, a rainha não tiver atacado nem for alvo de um efeito hostil. Recarga (matar
+270| uma criatura).
+270| For 3, Des 7, Con 3, Int –1, Sab 2, Car 1
+270| Perícias Atletismo +12, Furtividade +16, Intimidação +10, Sobrevivência+13. Equipamento Azagaia x3, bálsamo da drogadora x2, garra feroz maciça
+270| , presa de serpente , rede. Tesouro Dobro.

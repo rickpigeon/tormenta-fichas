@@ -1,0 +1,179 @@
+330| Veneno Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 22 reduz para 1 rodada).
+330| For 0, Des 4, Con 1, Int 1, Sab 2, Car 3
+330| Perícias Enganação +13, Furtividade +14. Equipamento Arco longo certeiro, espada curta, flechas x20.
+330| Tesouro Padrão mais 1d4 doses de peçonha concentrada.
+330| Górgona Matriarca
+330| Monstro (medusa) Médio
+330| ND 14
+330| Iniciativa +22, Percepção +19, visão no escuro Defesa 43, Fort +14, Ref +25, Von +25, imunidade às
+330| condições atordoada e enfeitiçada, resistência a magia +2, resistência a veneno +5 Pontos de Vida 498 Deslocamento 9m (6q)
+330| Pontos de Mana 89
+330| Corpo a Corpo Espada curta +36 (1d6+20, 19, mais veneno).
+330| Magia Acelerada (Livre, +4 PM) Uma vez por rodada, quando
+330| lança uma magia com execução de ação completa ou menor,
+330| a górgona matriarca muda a execução dela para livre.
+330| Olhar Petrificante Como a górgona (veja acima), mas
+330| com CD 38.
+330| Magias Como uma clériga de Sszzaas de de 14º nível (CD 38).
+330| • Miasma Mefítico (Padrão, 9 PM) Criaturas em um raio de 6m
+330| em alcance médio sofrem 8d6 pontos de dano de
+330| ácido e ficam enjoadas por 1 rodada (Fort reduz
+330| o dano à metade e evita a condição).
+330| • Rogar Maldição (Padrão, 10 PM) A matriar-
+330| ca amaldiçoa uma criatura em alcance
+330| curto. O alvo fica esmorecido e não
+330| pode se comunicar ou lançar magias
+330| permanentemente (Fort reduz para
+330| 1 rodada).
+330| • Toque Vampírico (Padrão, 13 PM)
+330| A matriarca faz um ataque
+330| corpo a corpo. Se acertar,
+330| além do dano normal, causa
+330| 14d6 pontos de dano de trevas
+330| e recupera pontos de vida iguais
+330| à metade desse dano de trevas.
+330| Górgona
+330| • Visão da Verdade (Padrão, 9 PM) Até o fim da cena, a
+330| matriarca pode ver através de camuflagem e escuridão
+330| (normais e mágicas) e de efeitos de ilusão e transmuta-
+330| ção (enxergando a verdade como formas translúcidas
+330| ou sobrepostas) e recebe +10 em testes de Intuição e
+330| Percepção.
+330| Veneno Beladona (paralisado por 3 rodadas, Fort CD 43
+330| reduz para lento por 3 rodadas).
+330| For 0, Des 4, Con 3, Int 2, Sab 6, Car 4
+330| Perícias Enganação +20, Furtividade +20, Intuição +19, Misticismo +15, Religião +19.
+330| Equipamento Espada curta certeira. Tesouro Padrão mais 1d4 doses de beladona.
+330| Nagah Arcanista
+330| “Ah, uma alma gêmea da magia arcana! Tão bela, tão instigante! Permita que me apresente…”
+330| — Hori, qareen feiticeiro
+330| O gigante furioso avança para esmagá-los. Quando vocês entram em combate, no entanto, percebem sua figura imensa se desvanecer e sumir. Entendem ter sido uma ilusão. Sua autora, uma sinistra mulher-serpente em posição segura, já gesticula outra conjuração.
+330| Seres de torso humanoide e corpo de serpente, nagahs foram outrora consideradas uma raça de devotos de Allihanna. Infelizmente, tudo não passou de um elaborado e duradouro disfarce, mantido enquanto Sszzaas estava afastado, tramando seu retorno. Hoje, quase todos os grupos sszzaazitas incluem nagahs. Em sua sociedade, os homens quase sempre são guerreiros, enquanto as mulheres são clérigas ou arcanistas, exercendo a liderança.
+330| Nagahs arcanistas são um grupo formado apenas por magas mulheres, protetoras extremamente ciumentas de tal posição. Embora sua magia seja arcana, elas acreditam que seus poderes também provêm do Grande Corruptor — pois sua inteligência é absoluta
+330| entre os deuses, e inteligência é o atributo principal dos magos. Consideram mágica arcana uma dádiva de Sszzaas. As-
+330| sim, membros de outras raças ou gêneros que ousem conjurar essa mágica são seus alvos preferidos.
+330| Embora reclusas em seu próprio grupo, nagahs
+330| arcanistas podem eventualmente se aliar a outros sszzaazitas na execução de seus planos — que invariavelmente in-
+330| cluem trapacear ou matar os aliados na melhor oportunidade, para aprazer seu deus.
+330| Nagahs arcanistas são exímias na execução de rituais que ampliam seus poderes, quase sempre por meio de sacrifícios e assassinatos. Suas vítimas preferidas, claro, são conjuradores arcanos.
+331| Nagah Mística
+331| Humanoide (nagah) Médio
+331| ND 6
+331| Iniciativa +8, Percepção +6, visão na penumbra Defesa 20, Fort +6, Ref +12, Von +18, resistência a veneno +5 Pontos de Vida 160 Deslocamento 9m (6q)
+331| Pontos de Mana 35 Corpo a Corpo Adaga +18 (1d6+6, 19) e cauda +18 (1d6+6). Falso Amigo Adepta veterana. Magia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-
+331| do lança uma magia com execução de ação completa ou menor, a nagah mística muda a execução dela para livre. Magias Como uma maga de 8º nível (CD 24). • Imagem Espelhada (Padrão, 5 PM) Cinco cópias ilusórias da nagah surgem ao seu redor, concedendo +10 na Defesa. Cada vez que um ataque erra a nagah, uma das cópias desaparece e o bônus na Defesa diminui em 2. • Relâmpago (Padrão, 5 PM) A nagah causa 8d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade). • Velocidade (Padrão, 3 PM, sustentada) A nagah pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias.
+331| For 1, Des 3, Con 2, Int 4, Sab 2, Car 2
+331| Perícias Conhecimento +10, Enganação +9, Furtividade +10, Intuição +9, Misticismo +10.
+331| Equipamento Adaga, essência de mana. Tesouro Padrão.
+331| Nagah Encantadora
+331| Humanoide (nagah) Médio
+331| ND 7
+331| Iniciativa +10, Percepção +10, visão na penumbra Defesa 29, Fort +9, Ref +15, Von +20, resistência a veneno +5 Pontos de Vida 197 Deslocamento 9m (6q)
+331| Pontos de Mana 59 Corpo a Corpo Adaga +22 (1d6+4, 19) e cauda +22 (1d6+4). Falso Amigo Adepta veterana. Linhagem Feérica A CD para resistir às magias de encanta-
+331| mento* e ilusão* da nagah encantadora aumenta em +2 e essas magias custam –1 PM (já contabilizado). Magia Acelerada (Livre, +4 PM) Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, a nagah muda a execução dela para livre. Magias Como uma feiticeira de 9º nível (CD 26, 28 para encantamento* e ilusão*, limite de PM 9).
+331| • Adaga Mental* (Padrão, 8 PM) Uma criatura em alcance curto sofre 6d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.
+331| • Desespero Esmagador* (Padrão, 8 PM) A nagah projeta uma onda de desespero em um cone de 6m. Criaturas na área ficam fracas e frustradas até o fim da cena e pasmas por 1 rodada (Von evita a condição pasmo e reduz a duração das outras condições para 1 rodada). Uma criatura só pode ser pasmada por esta magia uma vez por cena.
+331| Habilidades de Nagahs
+331| Todas as nagahs partilham das seguintes habilidades.
+331| Inocência Dissimulada. Uma vez por cena, a nagah pode substituir um teste de perícia por um teste de Enganação.
+331| Fraquezas Ofídicas. A nagah sofre 1 ponto de dano adicional para cada dado de dano de frio e –5 em testes de resistência contra Músicas de bardo.
+331| • Enfeitiçar* (Padrão, 5 PM) Cada humanoide em alcance curto fica enfeitiçado pela nagah até o fim da cena, ou até a nagah ou um de seus aliados tomar uma ação hostil contra a criatura.
+331| • Ilusão Lacerante* (Padrão, 8 PM, sustentada) A nagah cria uma ilusão que ocupa um cubo de 9m. Quando a magia é lançada, cada criatura na área deve fazer um teste de Vontade; se falhar, acredita que a ilusão é real e sofre 5d6 pontos de dano psíquico não letal. Cada criatura que começar seu turno dentro da área e acreditar na ilusão deve repetir o teste de Vontade.
+331| • Imagem Espelhada* (Padrão, 8 PM) Seis cópias ilusórias da nagah surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra a nagah, uma das cópias desaparece e o bônus na Defesa diminui em 2, mas a criatura atacante fica ofuscada por 1 rodada.
+331| • Invisibilidade* (Padrão, 4 PM) A nagah fica invisível até o fim da cena ou até realizar uma ação hostil. Ela recebe camuflagem total e +10 em testes de Furtividade contra ouvir, e criaturas que não possam vê-la ficam desprevenidas contra seus ataques.
+331| For 0, Des 3, Con 2, Int 3, Sab 1, Car 5
+331| Perícias Conhecimento +11, Enganação +16, Furtividade +10, Intuição +10, Misticismo +12.
+331| Equipamento Adaga, essência de mana. Tesouro Padrão.
+331| Nagah Dormente
+331| “Pessoal, esse é meu primo Finjo. Nunca o conheci, mas confio plenamente!”
+331| — Findo, hynne guerreiro
+331| Os cultistas estão encurralados, não há como escaparem. Um deles se adianta e sibila uma palavra desconhecida. Súbito, a companheira caçadora que esteve viajando com vocês nestes últimos meses se volta para atacá-los.
+331| Nagahs dormentes se comportam como aventureiras de grande nobreza, acompanhando heróis, combatendo o mal no mundo. Mas na verdade são sszzaazitas, enfeitiçadas pelo próprio Sszzaas para acreditar serem pessoas diferentes. A um comando secreto de outro membro da seita (que pode ser enviado à distância, por meios mágicos), a nagah “desperta” com todas as suas lembranças, incluindo tudo que ocorreu enquanto estava dormente. Ela então executará as ordens secretas de seus mestres.
+332| A própria existência das nagahs dormentes levanta ainda mais suspeita sobre membros desta raça, até mesmo aventureiras com longas carreiras de combate ao mal. Qualquer delas pode, sem saber, estar a serviço dos sszzaazitas. São capazes de mudar para seu lado maligno a qualquer momento, matar todos os seus amigos durante o sono, para deter sua missão ou roubar suas riquezas.
+332| Nenhum meio mágico conhecido pode revelar uma nagah dormente. Pior ainda, nem todas são nagahs; apenas as mentiras espalhadas pelos próprios sszzaazitas levam a crer que sim!
+332| Nagah Dormente
+332| Humanoide (nagah) Médio
+332| ND 3
+332| Iniciativa +7, Percepção +6, visão na penumbra Defesa 22, Fort +6, Ref +12, Von +9, resistência a veneno +5 Pontos de Vida 27 Deslocamento 9m (6q)
+332| Corpo a Corpo Espada curta +14 (1d6+4, 19) e cauda +14 (1d6+4).
+332| À Distância Arco curto +14 (1d6+8, x3). Falso Amigo Parceiro perseguidor. Marca da Traição (Movimento) A nagah analisa um alvo
+332| em alcance curto. Até o fim da cena ela recebe +1d8 em rolagens de dano contra essa criatura. Se o alvo for alguém com quem ela passou pelo menos uma cena como aliada, esse bônus é dobrado. Ela só pode ter um oponente marcado por vez.
+332| For 0, Des 4, Con 1, Int 0, Sab 3, Car 1
+332| Perícias Enganação +8, Furtividade +9, Sobrevivência +9. Equipamento Arco curto, armadura de couro, espada curta,
+332| flechas x20. Tesouro Metade.
+332| Hynne Dormente
+332| Humanoide (hynne) Pequeno
+332| Iniciativa +14, Percepção +6 Defesa 22, Fort +6, Ref +16, Von +11 Pontos de Vida 99 Deslocamento 6m (4q)
+332| ND 5
+332| Corpo a Corpo Adaga +15 (1d4+11, 19, mais veneno). À Distância Adaga +15 (1d6+11, 19, mais veneno). Ataque Furtivo +4d6. Falso Amigo Assassino veterano. Pirueta Escapatória (Reação) Uma vez por rodada, quando
+332| é atingido por um ataque, o hynne pode fazer um teste de Acrobacia e reduzir o resultado deste teste do dano sofrido. Reviravolta O alvo do primeiro ataque do hynne na cena é considerado desprevenido. Sorte Salvadora (Reação) Uma vez por rodada, o hynne pode rolar novamente um teste de resistência. Veneno Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 20 reduz a duração para 1 rodada).
+332| For –1, Des 3, Con 1, Int 3, Sab 0, Car 2
+332| Perícias Acrobacia +9, Atletismo +7, Enganação +10, Furtividade +11, Ladinagem +7.
+332| Equipamento Adaga certeira, gazua. Tesouro Metade.
+332| Nagah Defensor
+332| “Belas cimitarras. Vejamos se sabe usá-las tão bem quanto uso as minhas!”
+332| — Orib, o Dançarino de Sangue
+332| O templo secreto de Sszzaas parece enfim desprotegido, seus poucos cultistas restantes correm para salvar suas peles. Ou não? Como tudo ligado a esse deus, isto também é uma armadilha. Vocês se percebem cercados por poderosos homens-serpente empunhando cimitarras reluzentes.
+332| Na sociedade nagah, enquanto as mulheres são clérigas ou arcanistas que lideram, os homens quase sempre são guerreiros. Nagahs defensores atuam como soldados e guarda-costas para sszzaazitas. Muitos estão plenamente cientes de sua situação, procurando se manter úteis para evitar serem descartados. Outros, tolos e ingênuos, de fato acreditam ser recompensados por sua lealdade.
+332| Nagah Defensor
+332| Humanoide (nagah) Médio
+332| ND 7
+332| Iniciativa +12, Percepção +10, visão na penumbra Defesa 31, Fort +10, Ref +17, Von +14, redução de dano 5,
+332| resistência a veneno +5 Pontos de Vida 82 Deslocamento 9m (6q)
+332| Corpo a Corpo Alfange x2 +26 (4d4+15, 18) e cauda +26 (1d6+10).
+332| Escudo Vivo (Reação) Uma vez por rodada, quando um aliado adjacente ao nagah defensor sofre dano, ele pode proteger esse aliado. Se fizer isso, o dano é reduzido à metade e é causado ao nagah, em vez de ao aliado.
+332| Falso Amigo Fortão veterano.
+332| For 5, Des 3, Con 3, Int 0, Sab 1, Car 0
+332| Perícias Atletismo +12, Enganação +5. Equipamento Alfange, couraça. Tesouro Padrão.
+332| Nagah Retalhador
+332| “Por que ELE pode ter quatro braços e eu não? Onde está a justiça neste mundo?”
+332| — Sylmara, lefou bárbara
+332| O que parecia ser um pequeno bando de monstros, agora visto de perto, na verdade é um só. Humanoide, mas muito grande. Lembra um centauro, mas, em vez de cavalo, tem o corpo de uma enorme serpente. A ilusão de ser muitos foi causada pelos vários braços que se movem em harmonia impecável, cada um empunhando uma arma de alta qualidade.
+333| Como que para reforçar seu papel marcial, entre os nagahs masculinos ocasionalmente surge uma mutação, um atributo capaz de torná-lo ainda mais poderoso em combate. Alguns gladiadores veteranos até sugerem ser a qualidade principal do guerreiro perfeito, o auge evolutivo entre os combatentes armados: quatro braços.
+333| Um nagah retalhador não apenas tem dois pares de mãos destras e hábeis, mas também a coordenação necessária para brandir armas com todas elas! Em batalha, é uma verdadeira barreira de lâminas. Esses nagahs acabam assim se tornando os maiores guerreiros deste povo, muitas vezes atuando como guarda-costas de elite para nagahs sacerdotisas ou sszzaazitas celebrantes.
+333| Nagah Retalhador
+333| Humanoide (nagah) Médio
+333| ND 12
+333| Iniciativa +20, Percepção +14, visão na penumbra Defesa 43, Fort +20, Ref +26, Von +12, resistência a veneno +5 Pontos de Vida 600 Deslocamento 12m (8q)
+333| Corpo a Corpo Quatro cimitarras +36 (1d8+12, 15/x3, mais
+333| veneno) e cauda +36 (1d6+12).
+333| Agarrar Aprimorado (Livre) Cauda (teste
+333| +38).
+333| Barreira de Lâminas (Reação) Duas
+333| vezes por rodada, quando é alvo de
+333| um ataque corpo a corpo, o nagah
+333| retalhador pode fazer um teste de
+333| ataque oposto ao resultado desse
+333| ataque. Se vencer, evita o dano
+333| Nagah
+333| e pode fazer um ataque corpo a
+333| Sacerdotisa
+333| corpo contra o atacante.
+333| e Nagah
+333| Constrição (Livre) No início de cada
+333| Retalhador
+333| um de seus turnos, o retalhador
+333| causa 2d6+12 pontos de dano de
+333| impacto na criatura que estiver
+333| agarrando com sua cauda.
+333| Retalhar Para cada dois ataques de
+333| cimitarra que o retalhador acertar
+333| em uma mesma criatura na mesma
+333| rodada, ele causa mais 2d8+12 pontos
+333| de dano.
+333| Veneno Peçonha potente (perde 2d12
+333| pontos de vida por rodada
+333| durante 3 rodadas, Fort CD
+333| 33 reduz a duração para 1
+333| rodada).
+333| For 6, Des 5, Con 4, Int 0, Sab 2, Car 1
+333| Perícias Enganação +15, Furtividade +17, Intimidação +13.
+333| Equipamento Cimitarra de mitral x4. Tesouro Metade.
+333| Nagah: Habilidades de Raça
+333| For +1, Des +1, Con +1 (macho); Int +1, Sab +1, Car +1 (fêmea).
+333| Cauda. Você possui uma arma natural de cauda (dano 1d6, crítico x2, impacto). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a cauda.
+333| Inocência Dissimulada. Você recebe +2 em Enganação e pode gastar 2 PM para substituir um teste de perícia originalmente baseada em Inteligência, Sabedoria ou Carisma por Enganação.
+333| Presentes de Sszzaas. Você recebe visão na penumbra, +1 na Defesa e resistência a veneno +5.
+333| Fraquezas Ofídicas. Você sofre 1 ponto de dano adicional para cada dado de dano de frio e –5 em testes de resistência contra Músicas de bardo.
+333| Longevidade. Normal.
+333| Devotos. Allihanna, Hyninn, Kally, Megalokk, Sszzaas, Tenebra, Wynna.

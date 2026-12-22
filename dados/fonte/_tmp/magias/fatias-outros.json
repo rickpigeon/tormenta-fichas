@@ -1,0 +1,308 @@
+[
+ {
+  "nome": "Armadura ELEMENTAL",
+  "livro": "herois",
+  "pagina": 252,
+  "texto": "Arcana 1 (Evocação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nEscolha um tipo de energia entre ácido, eletricidade, fogo ou frio. Uma aura faiscante dessa energia emana de seu corpo — sempre que uma criatura adjacente acertar um ataque corpo a corpo em você, ela sofre 2d6 pontos de dano do tipo escolhido.\n\n+2 PM: muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.\n\n+2 PM: aumenta o dano em +1d6 (total de dados limitado pelo círculo máximo de magia que você pode lançar). Requer 3º círculo.\n\n+3 PM: muda a energia para essência. Requer 2º círculo."
+ },
+ {
+  "nome": "Assobio Perigoso",
+  "livro": "herois",
+  "pagina": 252,
+  "texto": "Arcana 1 (Conjuração)\n\nExecução: padrão; Alcance: pessoal; Efeito: grupo de criaturas conjuradas; Duração: especial.\n\nEsta estranha magia conjura um grupo de criaturas agressivas que imediatamente atacam quem está por perto… Inclusive o conjurador e seus aliados!\n\nAs criaturas são feitas de energia e representam um encontro, preparado pelo mestre, de ND igual ao nível do conjurador. Elas surgem em alcance curto e agem imediatamente após o turno do conjurador, atacando quem estiver por perto (decida aleatoriamente). As criaturas lutam até a morte ou até 1 minuto, quando então desaparecem, e não deixam corpos nem tesouro.\n\nA função original da magia é incerta. Estudiosos acreditam ser fruto de um experimento falho, ou uma tentativa de conjurar alguma criatura específica. De qualquer forma, hoje é utilizada para treinar aventureiros ou causar distrações em situações específicas.\n\nComponente Material: miniaturas em metal de criaturas (T$ 25 por nível do conjurador)."
+ },
+ {
+  "nome": "Aura de Morte",
+  "livro": "herois",
+  "pagina": 252,
+  "texto": "Arcana 2 (Necromancia)\n\nExecução: padrão; Alcance: pessoal; Área: esfera com 6m de raio; Duração: cena.\n\nUma aura de frio necrótico emana a partir do seu corpo, alimentando-se de sua própria força vital. Quando você lança a magia, e no início de cada um dos seus turnos, você perde 1d6 pontos de vida e cada outra criatura na área perde 2d8 pontos de vida.\n\n+1 PM: aumenta a perda de vida para outras criaturas em +1d8 (número de dados de perda de vida máximos limitados pelo círculo máximo de magia que você pode lançar). Requer 3º círculo.\n\n+3 PM: adiciona resistência (Fortitude parcial). Além do normal, outras criaturas que percam pontos de vida pela magia devem fazer um teste de Fortitude. Se falharem, não podem recuperar PV por 1 rodada. Requer 3º círculo."
+ },
+ {
+  "nome": "Conjurar Armadilha",
+  "livro": "herois",
+  "pagina": 252,
+  "texto": "Arcana 2 (Transmutação)\n\nExecução: completa; Alcance: curto; Efeito: 1 armadilha conjurada; Duração: permanente.\n\nEsta magia modifica o terreno e/ou a arquitetura de um ponto no alcance, transformando-o em uma armadilha de caçador (Tormenta20, p. 50) a sua escolha. A armadilha criada segue as mesmas regras de armadilhas, mas a CD dos testes para encontrá-la e resistir a ela é a da magia.\n\nEmbora seja produzida por magia, a armadilha ainda pode ser superada por meios mundanos normais. Depois de ativada, seja bem-sucedida ou não, a armadilha não volta a se reativar: fica inerte e inofensiva, devendo ser conjurada outra vez.\n\n+1 PM: seus poderes que afetam armadilhas também afetam a armadilha criada pela magia.\n\n+3 PM: quando lança a magia, você pode escolher qualquer número de criaturas no alcance para não serem afetadas pela armadilha. Requer 2° círculo.\n\n+5 PM: muda a execução para padrão. A armadilha pode ser conjurada diretamente em uma área ocupada por uma criatura, o que a aciona imediatamente. Requer 3º círculo.\n\n+1 PM(Apenas Armadilheiros Mestres e Caçadores): reduz o tempo de execução para movimento.\n\n+4 PM (Apenas Armadilheiross Mestres): em vez do normal, você pode conjurar uma das suas armadilhas de armadilheiro mestre."
+ },
+ {
+  "nome": "Coração Imortal",
+  "livro": "herois",
+  "pagina": 252,
+  "texto": "Universal 3 (Necromancia)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nManipulando energias necromânticas, você concentra sua força vital em uma parte específica do seu corpo. Você recebe fortificação 100% e imunidade a sangramento.\n\n+2 PM: muda a duração para 1 dia.\n\n+2 PM: aumenta a cura do aprimoramento abaixo para +10 PV.\n\n+4 PM: adiciona componente material (um coração de pedra no valor de T$ 100). Além do normal, quando seus pontos de vida são reduzidos a 0 ou menos, você cura 30 PV e a magia se encerra. Você só pode ser curado por este aprimoramento uma vez por dia."
+ },
+ {
+  "nome": "Desafio Corajoso",
+  "livro": "herois",
+  "pagina": 252,
+  "texto": "Arcana 2 (Encantamento)\n\nExecução: padrão; Alcance: curto; Alvo: 1 criatura voluntária; Duração: sustentada; Resistência: Vontade anula.\n\nEsta magia cria uma aura de influência de 9m ao redor do alvo. Outras criaturas que iniciarem seus turnos dentro da aura devem fazer um teste\n\nde Vontade. Se falharem, quaisquer ações hostis nesse turno devem ser feitas contra o alvo.\n\n+2 PM: muda a aura para 18m.\n\n+3 PM: muda o alvo para 1 criatura ou objeto. Requer 4° círculo."
+ },
+ {
+  "nome": "Descobrir Fraqueza",
+  "livro": "herois",
+  "pagina": 253,
+  "texto": "Arcana 1 (Adivinhação)\n\nExecução: movimento; Alcance: curto; Alvo: 1 criatura; Duração: instantânea; Resistência: Vontade evita.\n\nVocê analisa uma criatura em busca de pontos fracos e outras características. Para isso, como parte do efeito da magia, você faz um teste de Misticismo para identificar criatura contra o alvo (independente do tipo dele) com um bônus de +10.\n\n+1 PM: aumenta o bônus no teste em +5.\n\n+1 PM: além do normal, sua próxima rolagem de dano contra a criatura nessa cena ignora 10 pontos da redução de dano dela. Requer 2° círculo.\n\n+2 PM: além do normal, você recebe +2 em testes contra a criatura até o fim da cena. Requer 2° círculo."
+ },
+ {
+  "nome": "Desfazer Engenhoca",
+  "livro": "herois",
+  "pagina": 253,
+  "texto": "Universal 2 (Abjuração)\n\nExecução: padrão; Alcance: médio; Área ou Alvo: esfera com 3m de raio ou 1 criatura ou engenhoca; Duração: instantânea.\n\nVocê desfaz os efeitos ativos de engenhocas, como se sua duração tivesse acabado (efeitos instantâneos não podem ser dissipados). Se lançar esta magia em uma criatura ou área, faça um teste de Misticismo; você dissipa os efeitos ativos de engenhocas com CD igual ou menor que o resultado do teste. Lançada diretamente contra uma engenhoca, aumenta a CD para ativá-la em +10 até o fim da cena. Lançada contra um construto, o teste é oposto à Vontade do alvo. Se você vencer, o construto fica fraco e vulnerável. A critério do mestre, esta magia pode afetar outras habilidades e itens similares a engenhocas.\n\nDizem que Desfazer Engenhoca foi ofertada aos mortais pela própria Wynna, ressentida em relação a inventos mundanos que imitam seus milagres má-\n\ngicos. Por outro lado, alguns isentam a deusa, atribuindo sua criação a algum arcanista extremamente incomodado com esses inventores do diacho!\n\n+2 PM: além do normal, você recebe +5 no seu teste de Misticismo para dissipar uma engenhoca para cada vez que a viu ser usada na cena.\n\n+5 PM: além do normal, a magia ignora qualquer efeito ativo gerado por engenhocas (por exemplo, um Campo Antimagia).\n\n+12 PM: muda a área para esfera com 9m de raio. Em vez do normal, cria um efeito de disjunção. Todos os efeitos de engenhocas na área são automaticamente dissipados e todas as engenhocas na área, exceto aquelas que você estiver carregando, enguiçam por uma cena (o usuário de engenhocas carregadas tem direito a um teste de Vontade para evitar isso; engenhocas soltas são itens mundanos e por isso não têm direito a testes, como normal). Requer 5º círculo."
+ },
+ {
+  "nome": "Discrição",
+  "livro": "herois",
+  "pagina": 253,
+  "texto": "Universal 1 (Encantamento)\n\nExecução: padrão; Alcance: pessoal ou toque; Alvo: você ou 1 objeto; Duração: cena; Resistência: Vontade anula.\n\nEsta magia torna a aparência do alvo desinteressante, como se ele fosse parte da paisagem, algo perdido na bagunça ou mais um na multidão. O alvo não se torna invisível, ainda é percebido como uma criatura ou objeto; o encantamento apenas desvia a atenção dos observadores para outras pessoas ou elementos ao redor. Testes de Investigação e Percepção contra o alvo sofrem uma penalidade de –10.\n\nEm combate, enquanto Discrição estiver ativa, todos os inimigos que iniciarem seus turnos a até 9m do alvo devem fazer um teste de Vontade. Se falharem, qualquer ação hostil que realizarem ignora a criatura. Esta magia se dissipa se você causar dano a qualquer criatura.\n\n+1 PM: muda o alvo para 1 criatura. Requer 2º círculo.\n\n+2 PM: aumenta a penalidade em testes para –15. Requer 2º círculo.\n\n+3 PM: além do normal, o alvo não pode ser detectado por magias de adivinhação. Requer 4° círculo."
+ },
+ {
+  "nome": "Distração Fugaz",
+  "livro": "herois",
+  "pagina": 253,
+  "texto": "Arcana 1 (Ilusão)\n\nExecução: padrão; Alcance: curto; Alvo: 1 humanoide; Duração: instantânea; Resistência: Vontade anula.\n\nEsta magia busca algo de grande interesse pessoal (uma pessoa, um item, uma lembrança...) na memória do alvo e produz uma breve ilusão disso, visível a todos os presentes. Não é necessário que você conheça o interesse do alvo, a própria magia faz essa revelação. A magia, entretanto, não é capaz de revelar detalhes minuciosos (como o nome de uma pessoa ou item desejado), produzindo uma versão “genérica” do objeto de interesse.\n\nNão importando a natureza da distração, se falhar em seu teste de Vontade, o alvo fica desprevenido durante 1 rodada.\n\n+1 PM: além do normal, se falhar no teste de Vontade o alvo também sofre –5 em testes de Diplomacia e Intimidação até o fim da cena.\n\n+1 PM: muda o alvo para 1 criatura. Requer 2º círculo.\n\n+2 PM: em vez de desprevenido, o alvo fica atordoado (apenas uma vez por cena).\n\n+2 PM: afeta todos os alvos válidos a sua escolha dentro do alcance. Requer 2º círculo."
+ },
+ {
+  "nome": "Emular Magia",
+  "livro": "herois",
+  "pagina": 253,
+  "texto": "Universal 2 (Evocação)\n\nExecução: movimento; Alcance: pessoal; Alvo: você; Duração: cena.\n\nPela duração de Emular Magia, você pode lançar uma magia que tenha visto ser lançada em alcance curto desde sua última rodada. A magia deve ser de um tipo (arcana ou divina) e de um círculo a que você tenha acesso.\n\n+1 PM: a magia emulada pode ser de qualquer tipo, arcana ou divina."
+ },
+ {
+  "nome": "Espírito Balístico",
+  "livro": "herois",
+  "pagina": 253,
+  "texto": "Arcana 1 (Convocação)\n\nExecução: padrão; Alcance: curto; Efeito: 1 criatura conjurada; Duração: sustentada.\n\nEsta magia invoca um pequeno espírito feito de energia com aparência a sua escolha em um espaço desocupado. O espírito é fixo, permanecendo no lugar onde foi invocado. No come-\n\nço dos seus turnos, o espírito dispara um projétil mágico contra o inimigo mais próximo em alcance médio, causando 1d6+1 pontos de dano de perfuração. O espírito não realiza outras ações e dispara projéteis a cada rodada, até que a magia termine, não existam mais inimigos no alcance ou o espírito seja destruído.\n\nO espírito tem Defesa igual à sua e 20 pontos de vida. Ele é imune a efeitos que pedem um teste de Fortitude ou Vontade e falha automaticamente em testes de Reflexos.\n\n+2 PM: aumenta o dano em um dado do mesmo tipo (total de dados limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM: muda o número de espíritos para dois. Requer 2º círculo\n\n+5 PM: muda o número de espíritos para três. Requer 3º círculo.\n\n+3 PM (Apenas Golem [energia elemental], Qareen ou Kallyanach): muda o dado de dano para d8 e o tipo de dano para o o tipo escolhido para sua habilidade racial elemental."
+ },
+ {
+  "nome": "Farejar Fortuna",
+  "livro": "herois",
+  "pagina": 254,
+  "texto": "Arcana 1 (Adivinhação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nAo lançar esta magia, você descobre se existe algum tesouro em alcance longo. Para este efeito, “tesouro” é qualquer acúmulo de itens valiosos (acima do dinheiro inicial de um personagem do seu nível) que não estejam sendo carregados ou vestidos por uma criatura inteligente.\n\nVocê sabe se há tesouros na área, mas não recebe nenhuma outra informação a respeito, como a direção ou localização do tesouro, seu valor exato, obstáculos no caminho... nada disso é informado pela magia.\n\n+1 PM: muda o alcance para toque, o alvo para um item recém-encontrado e a duração para instantânea. Em vez do normal, você recebe +5 em testes de perícia para identificar o item.\n\n+2 PM: além do normal, você recebe +5 em testes de perícia para localizar o tesouro.\n\n+2 PM: em vez do normal, quando você rola qualquer dado para definir um tesouro, pode rolar dois dados e escolher qual resultado usar."
+ },
+ {
+  "nome": "Maaais Klunc",
+  "livro": "herois",
+  "pagina": 254,
+  "texto": "Arcana 1 (Transmutação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nEsta magia surgiu com o objetivo de invocar a força estupenda e estapafúrdia de certo bárbaro lendário, capaz de alcançar dimensões colossais. Infelizmente (ou talvez felizmente) seus efeitos reais são muito mais brandos, pouco se aproximando do poder descomunal e descabido do bruto em questão. Melhor assim.\n\nAo lançar a magia, você adquire uma fantástica Força +10. Um relevante efeito colateral, contudo, é que sua Inteligência cai para acachapantes –3. Não, não uma penalidade de –3; um valor –3! Penalidades no atributo são aplicadas após isso.\n\nPela duração de Maaais Klunc, você não pode lançar magias, nem é capaz de interromper esta magia de forma voluntária — nem mesmo soletrar essa palavra. O mestre pode (vai) exigir testes de Inteligência mesmo para as tarefas mentais mais simplórias, como achar a saída de um aposento vazio, diferenciar aliados de inimigos ou determinar qual extremidade da arma vai na direção do adversário.\n\n+2 PM: muda o alcance para toque e o alvo para 1 criatura voluntária (por que alguém seria voluntário?). Requer 2º círculo.\n\n+5 PM: muda o alcance para curto e o alvo para 1 criatura involuntária (Vontade evita). Requer 3º círculo. Espera, o quê!?"
+ },
+ {
+  "nome": "Máquina de Combate",
+  "livro": "herois",
+  "pagina": 254,
+  "texto": "Arcana 2 (Transmutação)\n\nExecução: padrão; Alcance: toque; Alvo: 1 construto; Duração: cena.\n\nEsta magia energiza a fonte de energia de um golem ou outro construto, sobrecarregando-a temporariamente. O alvo recebe +5 em Atletismo e Luta, mas perde 1d4 pontos de vida no fim de cada turno em que executar uma ação padrão.\n\n+2 PM: além do normal, os ataques corpo a corpo do alvo causam +1d6 pontos de dano.\n\n+2 PM: além do normal, o alvo recebe +2 na Defesa.\n\n+2 PM: aumenta o bônus na Defesa em +1."
+ },
+ {
+  "nome": "Ossos de Adamante",
+  "livro": "herois",
+  "pagina": 254,
+  "texto": "Arcana 1 (Transmutação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nEsta magia confere resistência extraordinária ao esqueleto, evitando ataques que causam fraturas graves. O alvo recebe redução de impacto 5 e fortificação 25%.\n\nDevido à rigidez do esqueleto, o corpo do alvo se torna incapaz de mudar de forma (como usar ou encerrar a habilidade Forma Selvagem). Se sofrer um efeito de metamorfose, em vez de mudar de forma o alvo perde 1d6 PV por PM gasto no efeito e fica lento. Essa condição não pode ser re-\n\nmovida enquanto Ossos de Adamante estiver em efeito. Esta magia não afeta construtos.\n\n+2 PM: muda a redução de impacto para RD 5 e a fortificação para 50%. Requer 2º círculo.\n\n+2 PM: muda o alcance para toque e o alvo para 1 criatura viva."
+ },
+ {
+  "nome": "Poção Explosiva",
+  "livro": "herois",
+  "pagina": 255,
+  "texto": "Arcana 2 (Transmutação)\n\nExecução: padrão; Alcance: curto; Alvo: 1 poção; Duração: cena.\n\nEsta magia transforma o conteúdo de uma poção em uma substância volátil e altamente explosiva. Quando usada, em vez de seu efeito normal, a poção causa 2d6 pontos de dano de essência por círculo da magia que ela continha.\n\nSe esta magia for lançada sobre uma poção carregada por uma criatura involuntária, a criatura tem direito a um teste de Reflexos para evitar o efeito. Reconhecer uma poção adulterada dessa forma exige um teste de Misticismo ou Ofício (alquimista) com CD 20. Se for ingerida, a poção causa dano máximo à criatura que a ingeriu, sem direito a teste de resistência.\n\n+5 PM: você pode determinar uma palavra-chave que, pronunciada por qualquer pessoa em alcance curto, faz a poção explodir. Requer 3° círculo.\n\n+7 PM: muda o alcance para pessoal e o alvo para área (esfera com 9m de raio). A magia afeta mesmo poções na área que estejam sendo carregadas. Requer 4° círculo."
+ },
+ {
+  "nome": "Piscar",
+  "livro": "herois",
+  "pagina": 255,
+  "texto": "Arcana 2 (Transmutação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nPela duração da magia, você fica “piscando” entre o Plano material e o etéreo. Para quem o observa, é como se você ficasse visível e invisível várias vezes por segundo.\n\nQuaisquer ataques e habilidades (incluindo efeitos benéficos) de outras criaturas têm 50% de chance de não afetá-lo. Você recebe +2 em testes de ataque, pois é difícil ver de onde você está atacando. Contudo, seus próprios ataques e habilidades têm 25% de chance de não afetar outras cria-\n\nturas, pois você não tem controle total sobre quando está em qual Plano.\n\nVocê pode interagir com criaturas etéreas, com as mesmas chances de falha.\n\n+2 PM: muda o alcance para toque e o alvo para 1 criatura voluntária. Requer 3º círculo."
+ },
+ {
+  "nome": "Punho de Mitral",
+  "livro": "herois",
+  "pagina": 255,
+  "texto": "Arcana 1 (Transmutação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nEsta magia transforma uma de suas mãos em mitral, tornando-a prateada como esse metal. A mão continua capaz de realizar movimentos normais e segurar objetos — mas também pode golpear ou esmagar. Se não estiver segurando nada com essa mão, você recebe +1 em testes de ataque e na margem de ameaça com ataques desarmados, e pode causar dano letal ou não letal com eles. Por fim, você pode manipular venenos com essa mão sem chance de se envenenar acidentalmente.\n\n+2 PM: muda o bônus em testes de ataque e na margem de ameaça para +2.\n\n+2 PM: muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.\n\n+5 PM: além do normal, se você estiver empunhando uma arma ou um item esotérico com essa mão, ele recebe os benefícios do material especial mitral (mesmo que já possua outro material especial). Requer 2° círculo."
+ },
+ {
+  "nome": "Toque do Horizonte",
+  "livro": "herois",
+  "pagina": 255,
+  "texto": "Arcana 1 (Transmutação)\n\nExecução: padrão; Alcance: toque; Alvo: 1 arma de ataque à distância; Duração: cena.\n\nA magia melhora a precisão da arma, aumentando seu alcance em um passo (de curto para médio e de médio para longo). Se o alcance da arma já é longo, ele é dobrado. Os efeitos desta magia contam como um bônus de encanto.\n\n+1 PM: a arma ignora camuflagem leve e penalidades por cobertura leve.\n\n+1 PM: além do normal, a arma fornece +1 em testes de ataque e rolagens de dano feitos dentro do seu alcance original.\n\n+2 PM: aumenta o bônus do aprimoramento acima em +1 (bônus máximo limitado pelo círculo máximo de\n\nmagia que você pode lançar).\n\n+2 PM: a margem de ameaça da arma aumenta em +1. Requer 2° círculo.\n\n+5 PM: muda o alvo para uma arma de arremesso e a duração para sustentada. Em vez do normal, a arma recebe o benefício do encanto dançarina. Requer 3° círculo."
+ },
+ {
+  "nome": "Transposição",
+  "livro": "herois",
+  "pagina": 255,
+  "texto": "Arcana 2 (Convocação)\n\nExecução: padrão; Alcance: curto; Alvo: 2 criaturas voluntárias; Duração: instantânea.\n\nEsta magia teletransporta duas criaturas, incluindo seu equipamento, fazendo com que troquem de lugar imediatamente.\n\n+2 PM: aumenta o número de alvos em +2. Você determina com quais criaturas cada alvo troca de lugar.\n\n+5 PM: a troca não exige linha de efeito, mas os alvos ainda devem estar dentro do alcance. Requer 3º círculo.\n\n+5 PM: muda o alvo para 2 criaturas do tipo lacaio e adiciona resistência (Vontade anula). Requer 4º círculo."
+ },
+ {
+  "nome": "Viagem Onírica",
+  "livro": "herois",
+  "pagina": 255,
+  "texto": "Arcana 2 (Adivinhação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nLançar esta magia faz você adormecer e abandonar seu corpo físico. Você se torna um espírito incorpóreo com deslocamento de voo 18m. Você pode ver e ouvir, mas não falar ou emitir qualquer som — nem realizar ataques, lançar magias ou interagir de qualquer forma com criaturas e objetos materiais. Você ainda pode ser visto, em forma translúcida, e pode ser afetado por qualquer efeito que afete criaturas incorpóreas.\n\nQuando a magia acaba, você retorna imediatamente para seu corpo e desperta. A magia também é cancelada caso seu corpo físico seja perturbado de qualquer forma. Você sofre uma penalidade de –10 em testes de Percepção para notar ruídos próximos de seu corpo adormecido.\n\n+2 PM: você pode falar em sua forma incorpórea. Requer 3º círculo.\n\n+5 PM: você pode lançar magias em sua forma incorpórea. Requer 4º círculo."
+ },
+ {
+  "nome": "Arma de Jade",
+  "livro": "deuses",
+  "pagina": 60,
+  "texto": "Divina 1 (Transmutação)\n\nExecução: padrão; Alcance: toque; Alvo: 1 arma; Duração: cena.\n\nEsta magia ofertada por Lin-Wu transfere temporariamente para uma arma as qualdades místicas do jade, um raro material de Tamu-ra. A arma é considerada mágica, pode ser sacada e guardada como ação livre e fornece +1 nos testes de ataque e rolagens de dano (isso conta como um bônus de encanto). Contra espíritos, os bônus fornecidos pela magia são dobrados.\n\n+1 PM: a arma causa +1d4 de dano de eletricidade.\n\n+2 PM: aumenta o bônus de ataque e dano em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM (Apenas Devotos de LinWu): muda o bônus de dano do aprimoramento acima para +2d4."
+ },
+ {
+  "nome": "Arsenal de Allihanna",
+  "livro": "deuses",
+  "pagina": 60,
+  "texto": "Divina 1 (Transmutação)\n\nExecução: padrão; Alcance: pessoal; Efeito: arma criada em sua mão; Duração: cena.\n\nOutrora chamada Armamento de Allihanna, esta magia recentemente recebeu um novo nome — com implicações curiosas. Utilizada pela primeira vez por Lisandra de Galrasia, diz-se que a verdadeira origem da magia estaria relacionada a seu pai, Arsenal, então mortal.\n\nVocê invoca uma arma a sua escolha, em uma versão de madeira mágica que fornece +1 nos testes de ataque e rolagens de dano (isso conta como um bônus de encanto) e conta como uma arma primitiva para efeitos como a magia Armamento da Natureza. Se for uma arma de disparo, ela produz sua própria munição (mas você pode usar munição normal, se quiser). Arsenal de Allihanna não cria armas complexas\n\n(como bestas ou armas de fogo) e seus efeitos só funcionam em suas mãos.\n\n+2 PM: aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM: a arma, ou sua munição, é recoberta de espinhos. Ela causa +1d6 pontos de dano e o alvo do ataque fica sangrando.\n\n+3 PM (Apenas Devotos de Allihanna ou Dahllan): muda o alvo para uma planta e o alcance para toque. A planta manifesta uma arma corpo a corpo simples de madeira Tollon e uma armadura de couro batido reforçada. Se você tiver o suplemento Ameaças de Arton, ela pode manifestar uma espada espinhenta ou um fruto da espada-mãe (p. 245). Se estiver apto, você empunha/veste os itens como ação livre e eles desaparecem quando a magia acaba. Requer 2º círculo."
+ },
+ {
+  "nome": "Bofetada de Nimb",
+  "livro": "deuses",
+  "pagina": 60,
+  "texto": "Divina 1 (Evocação)\n\nExecução: padrão; Alcance: curto; Alvo: 1 humanoide; Duração: instantânea; Resistência: Vontade parcial.\n\nUma mão mágica surge diante do alvo e o esbofeteia na face, ou em outra parte vulnerável, desaparecendo em seguida. O golpe não causa dano, mas é bastante humilhante. Se o alvo falhar na resistência, fica desprevenido por 1 rodada e vulnerável; se passar, fica apenas vulnerável por 1 rodada.\n\n+1 PM: alvos que falhem na resistência ficam vulneráveis pela cena.\n\n+2 PM: muda o alvo para 1 criatura.\n\n+2 PM: em vez do normal, a mão dá leves tapinhas que acalmam os alvos e anulam uma condição entre abalado, alquebrado, apavorado e frustrado. Requer 2° círculo.\n\n+3 PM: alvos que falhem na resistência ficam desprevenidos por 1d4+1 rodadas, em vez de apenas 1.\n\n+5 PM (Apenas Devotos de Nimb): afeta todos os alvos válidos a sua escolha dentro do alcance."
+ },
+ {
+  "nome": "Couraça de Allihanna",
+  "livro": "deuses",
+  "pagina": 60,
+  "texto": "Divina 2 (Abjuração)\n\nExecução: padrão; Alcance: toque; Alvo: 1 armadura ou vestuário; Duração: cena.\n\nLisandra de Galrasia foi a primeira a manifestar uma armadura fibrosa, mas hoje outros podem fazer o mesmo. Esta magia transforma o alvo em uma couraça arbórea. Se for uma armadura, seu bônus na Defesa aumenta em +2 e se for um vestuário, passa a fornecer +2 na Defesa (não cumulativo com armadura). Os efeitos desta magia contam como um bônus de encanto e ela só pode ser lançada em terrenos naturais. Dahllan recebem 1 PM para usar em aprimoramentos ao lançá-la.\n\n+1 PM: aumenta a Defesa em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM: além do normal, suas magias de evocação e transmutação custam –1 PM.\n\n+2 PM: o alvo é recoberto por folhas e galhos. Você recebe +5 em testes de Furtividade e pode se esconder mesmo sem camuflagem ou cobertura disponível.\n\n+2 PM: além do normal, o alvo fornece o mesmo bônus em testes de resistência. Requer 3° círculo.\n\n+3 PM: além do normal, o alvo é recoberto esporos de cogumelo. Quando uma criatura faz um ataque corpo a corpo contra você, ela deve fazer um teste de Fortitude (CD da magia). Se falhar, fica paralisada por 1 rodada (apenas uma vez por cena) e lenta. Se passar, fica lenta por 1 rodada. Requer 3° círculo."
+ },
+ {
+  "nome": "Escapatória de Hyninn",
+  "livro": "deuses",
+  "pagina": 61,
+  "texto": "Divina 1 (Abjuração)\n\nExecução: reação; Alcance: pessoal; Alvo: você; Duração: instantânea.\n\nPor um breve instante, você adquire uma agilidade espantosa para se esquivar de algum perigo súbito. Você recebe +5 em um teste de Ladinagem para desarmar armadilhas ou de Reflexos.\n\n+2 PM: muda o alcance para curto e o alvo para 1 criatura. Requer 2º círculo.\n\n+5 PM: muda a execução para padrão e a duração para cena. Em vez do normal, o bônus se aplica a todos os testes destas perícias pela duração. Requer 3º círculo.\n\n+3 PM (Apenas Devotos de Hyninn): além do normal, o alvo pode usar Evasão (Tormenta20, p. 73).\n\n+7 PM (Apenas Devotos de Hyninn): além do normal, o alvo pode usar Evasão Aprimorada (Tormenta20, p. 75). Requer 4° círculo."
+ },
+ {
+  "nome": "Euforia de Valkaria",
+  "livro": "deuses",
+  "pagina": 61,
+  "texto": "Divina 1 (Encantamento)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nEsta magia enche o alvo de disposição, apagando o medo (e bom senso) em seu coração e impedindo-o de ser intimidado por desafios árduos.\n\nO alvo se torna imune a medo e recebe +1 em testes de ataque quando luta em desvantagem (um encontro contra o dobro de inimigos que seu grupo, ou com ND maior que o do grupo).\n\n+2 PM: aumenta o bônus em testes de ataque em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM: muda a execução para reação e a duração para 1 rodada. Em vez do normal, o alvo recebe imunidade a medo e +5 em Vontade. Requer 2° círculo.\n\n+2 PM: muda o alvo para área de esfera com 3m de raio. Você e todos os aliados na área são afetados pela magia. Requer 2º círculo.\n\n+1 PM (Apenas Devotos de Valkaria): muda o alcance para toque e o alvo para 1 criatura."
+ },
+ {
+  "nome": "Execução de Thwor",
+  "livro": "deuses",
+  "pagina": 61,
+  "texto": "Divina 1 (Necromancia)\n\nExecução: movimento; Alcance: curto; Alvo: 1 humanoide sob efeito de uma condição de medo; Duração: 1 rodada; Resistência: Vontade anula.\n\nSe acertar seu próximo ataque no alvo, ele se torna um acerto crítico. Se for um crítico naturalmente, em vez disso seu multiplicador aumenta em +1.\n\n+2 PM: muda o alvo para 1 criatura. Requer 2º círculo.\n\n+5 PM: em vez do normal, a magia afeta 1 alvo sob efeito de uma condição mental. Requer 3º círculo.\n\n+7 PM (Apenas Devotos de Thwor): se o ataque for um acerto crítico naturalmente, em vez do normal ele causa o efeito de um golpe de misericórdia (Tormenta20, p. 235). Requer 5º círculo."
+ },
+ {
+  "nome": "Flecha de Luz",
+  "livro": "deuses",
+  "pagina": 61,
+  "texto": "Universal 1 (Evocação)\n\nExecução: padrão; Alcance: médio; Alvo: 1 criatura; Duração: instantânea; Resistência: Reflexos parcial.\n\nEsta magia lança uma flecha luminosa contra o alvo, que sofre 2d8+2 pontos de dano de luz e fica ofuscado por 1 rodada. Passar no teste de resistência reduz o dano à metade e evita a condição.\n\n+1 PM: muda o alvo para uma criatura que tenha causado dano a você ou a seus aliados na última rodada e os dados de dano da magia para d10.\n\n+2 PM: aumenta o dano em +1d8+1.\n\n+2 PM: aumenta o número de alvos em +1 (número de alvos adicionais limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM (Apenas Arcanos): alvos que falhem na resistência ficam cegos por 1 rodada e então ofuscados. Requer 2º círculo.\n\n+3 PM (Apenas Arqueiros de Lenórienn): muda o alcance para pessoal, o alvo para seu arco arcano, a duração para sustentada e a resistência para nenhuma. Em vez do normal, o alvo emite luz como uma tocha e causa +2d8+2 pontos de dano de luz. Criaturas que sofram dano do arco ficam ofuscadas (veja Arqueiro de Lenórienn em Heróis de Arton).\n\n+1 PM (Apenas Elfos): muda o alvo para 1 duyshidakk ou 1 devoto de Aharadak, Tauron ou Thwor. Muda os dados de dano para d10.\n\n+2 PM (Apenas Divinos): além do normal, para cada alvo que falhar na resistência, o próximo aliado que causar dano a ele recebe uma quantidade de PV temporários igual à metade do dano causado pela magia. Requer 2º círculo."
+ },
+ {
+  "nome": "Frescor de Lena",
+  "livro": "deuses",
+  "pagina": 61,
+  "texto": "Divina 1 (Abjuração)\n\nExecução: padrão; Alcance: pessoal; Área: raio de 9m; Duração: instantânea.\n\nVocê emana uma aura refrescante, que envolve você e aliados na área. A aura purifica o ar ao redor, eliminando todo tipo de fumaça, poeira, gás nocivo, nuvem ácida ou veneno de inalação, exceto se forem gerados por magias de 2º círculo ou maior.\n\n+2 PM: aumenta em 1 o círculo de magia afetado (limitado pelo círculo máximo de magia que você pode lançar).\n\n+2 PM: muda o alcance para toque, a área para alvo (1 criatura) e a duração para 1 dia. Em vez do normal, suprime uma doença do alvo. Requer 2° círculo.\n\n+3 PM (Apenas Devotos de Lena): como acima, mas quando faz o teste da doença nesse dia, o alvo recebe um bônus de +5. Requer 3° círculo.\n\n+9 PM (Apenas Devotos de Lena): muda o alcance para toque, a área para alvo (1 criatura) e adiciona componente material (ervas no valor de T$ 1.000). O alvo recupera 1 ponto de atributo perdido por uma doença. Requer 4° círculo."
+ },
+ {
+  "nome": "Fúria dos Antepassados",
+  "livro": "deuses",
+  "pagina": 61,
+  "texto": "Divina 1 (Evocação)\n\nExecução: padrão; Alcance: curto; Alvo: 1 humanoide; Duração: instantânea; Resistência: Vontade parcial.\n\nPara aqueles devotados a Lin-Wu, respeito aos ancestrais é algo levado muito a sério — pois no além-vida, eles podem julgar suas ações e trazer fortuna ou desgraça. Esta ma-\n\ngia invoca a alma de um antepassado da vítima para acusá-la de erros passados e trazer punição. O alvo sofre 1d6 pontos de dano psíquico e 1d6 pontos de dano de luz e fica pasmo por 1 rodada (apenas na primeira vez que é alvo desta magia na cena). Se passar no teste de resistência, sofre apenas metade do dano e evita a condição.\n\n+2 PM: aumenta o número de alvos em +1. Requer 2° círculo.\n\n+4 PM: aumenta o dano psíquico e de luz em +1d6 cada.\n\n+0 PM(Apenas Devotos de LinWu): muda o alvo para 1 criatura inteligente (Int –3 ou maior)."
+ },
+ {
+  "nome": "Futuro Melhor",
+  "livro": "deuses",
+  "pagina": 62,
+  "texto": "Divina 1 (Adivinhação)\n\nExecução: reação; Alcance: pessoal; Alvo: você; Duração: instantânea.\n\nEsta magia permite enxergar todas as possibilidades e consequências de um evento muito recente, ainda a tempo de escolher o melhor caminho. O alvo recebe +2 em um teste cujo dado já rolou, mas cujo resultado o mestre ainda não tenha declarado.\n\n+2 PM: muda o alcance para curto e o alvo para 1 criatura. Requer 2º círculo.\n\n+2 PM (Apenas Devotos de Thyatis): muda o bônus para 1d4+2."
+ },
+ {
+  "nome": "Infortúnio de Sszzaas",
+  "livro": "deuses",
+  "pagina": 62,
+  "texto": "Divina 1 (Necromancia)\n\nExecução: padrão; Alcance: curto; Alvo: 1 criatura; Duração: cena; Resistência: Vontade anula.\n\nEsta maldição menor reduz a resiliência da vítima, tornando-a mais suscetível a efeitos nocivos. O alvo sofre –2 em testes de sua resistência originalmente mais baixa.\n\n+1 PM: além do normal, a vítima perde imunidade a venenos até o fim da próxima rodada. Requer 2° círculo.\n\n+2 PM: aumenta a penalidade em –1 (penalidade máxima limitada pelo círculo máximo de magia que você pode lançar).\n\n+3 PM (Apenas Devotos de Sszzaas): além do normal, quando o alvo morre, deixa para trás um pequeno cristal com memórias e segredos. Ao resolver uma busca (Tormenta20, p. 278), um personagem pode quebrar um desses cristais para receber +2 em um teste de perícia. Requer 3° círculo."
+ },
+ {
+  "nome": "Instante Estoico",
+  "livro": "deuses",
+  "pagina": 62,
+  "texto": "Divina 1 (Abjuração)\n\nExecução: reação; Alcance: pessoal; Alvo: você; Duração: instantânea.\n\nInvocando a proteção de Khalmyr, você resiste a agressões potencialmente perigosas. Quando sofre dano não mágico, você recebe RD 10 contra esse dano.\n\n+1 PM: muda a RD para 20. Requer 2° círculo.\n\n+2 PM: além do normal, para cada 10 pontos de dano que a magia reduzir em um turno, sua próxima rolagem de dano feita até a próxima rodada causa +1d6 pontos de dano de essência.\n\n+1 PM (Apenas Devotos de Khalmyr): muda a execução para padrão e a duração para cena, até ser descarregada. Em vez do normal, quando sofre dano não mágico, você pode receber RD 10 contra esse dano. A magia é descarregada após você usar este efeito pela terceira vez. Requer 3º círculo.\n\n+2 PM (Apenas Devotos de Khalmyr): muda o alcance para toque e o alvo para 1 criatura."
+ },
+ {
+  "nome": "Magia Dadivosa",
+  "livro": "deuses",
+  "pagina": 62,
+  "texto": "Divina 1 (Transmutação)\n\nExecução: movimento; Alcance: pessoal; Alvo: você; Duração: cena, até ser descarregada.\n\nNão é comum descrever uma divindade maior do Panteão como “maluquinha”. Contudo, há ocasiões em que Wynna faz por merecer — como quando oferece estas dádivas caóticas. No início de seu turno, role 1d4. Em um resultado 4, você recebe 1 PM temporário que só pode ser gasto em aprimoramentos de magias. A magia é descarregada quando você recebe um total de 4 PM temporários. Você só pode lançar esta magia uma vez por cena.\n\n+1 PM: muda o alcance para curto e o alvo para 1 criatura. Requer 3° círculo.\n\n+0 PM (Apenas Devotos de Wynna): muda a execução para padrão, o ganho para +2 PM temporários e o limite para descarregar para +8 PM."
+ },
+ {
+  "nome": "Orbe do Oceano",
+  "livro": "deuses",
+  "pagina": 62,
+  "texto": "Divina 1 (Abjuração)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: sustentada.\n\nO suposto desaparecimento do Oceano se mostra particularmente misterioso pelo fato de que seus devotos ainda podem lançar magias. Você cria um globo protetor de água salgada que ocupa 1 quadrado e o acompanha, fornecendo a você camuflagem leve e cobertura leve.\n\n+4 PM: muda a duração para cena. Requer 3º círculo.\n\n+2 PM (Apenas Devotos de Oceano): além do normal, você é considerado submerso. Isso exige que você prenda a respiração (a menos que possa respirar debaixo d’água), mas faz com que sofra apenas a metade do dano de armas de corte e impacto que não sejam armas naturais e é considerado submerso para benefícios de suas habilidades que dependam dessa situação."
+ },
+ {
+  "nome": "Paixão de Marah",
+  "livro": "deuses",
+  "pagina": 62,
+  "texto": "Divina 1 (Encantamento)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nVocê é cercado por uma aura de magnetismo pessoal que o torna mais interessante e atraente aos olhos dos demais. Você recebe +2 em perícias originalmente baseadas em Carisma (exceto Intimidação).\n\n+2 PM: muda o alcance para curto e o alvo para 1 criatura.\n\n+1 PM (Apenas Devotos de Marah): além do normal, o alvo recebe +1 em Carisma. Esse aumento não oferece PV ou PM adicionais.\n\n+3 PM (Apenas Devotos de Marah): muda a duração para 1 dia. Requer 2º círculo."
+ },
+ {
+  "nome": "Percepção Rubra",
+  "livro": "deuses",
+  "pagina": 63,
+  "texto": "Universal 1 (Adivinhação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nEsta magia faz o conjurador adquirir, por algum tempo, a estranha percepção de tempo dos lefeu — que permite ver alguns momentos no futuro. O alvo recebe +1 em testes de ataque, em Reflexos e na Defesa.\n\n+1 PM: muda o alcance para curto e o alvo para 1 criatura.\n\n+2 PM (Apenas Devotos de Aharadak): aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar)."
+ },
+ {
+  "nome": "Perturbação Sombria",
+  "livro": "deuses",
+  "pagina": 63,
+  "texto": "Divina 1 (Ilusão)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nCom a proteção de Tenebra, você emana uma aura de sombras com 6m de raio. As sombras se movem de formas estranhas, com rangidos e gemidos sem explicação, vultos fugidios nas janelas e faces macabras urrando para sumir no instante seguinte. As demais criaturas na área sofrem –5 em testes de Percepção. Medo.\n\n+2 PM: muda o efeito para aura de 9m.\n\n+5 PM: muda o alcance para toque e o alvo para 1 criatura ou objeto. O alvo emana a aura.\n\n+5 PM: você pode escolher quais criaturas são afetadas pela aura. Requer 2º círculo.\n\n+9 PM: muda o alcance para curto, o alvo para área (esfera de 6m de raio), a execução para 1 hora, a duração para permanente e adiciona componente material (incenso e óleos no valor de T$ 1.000). Requer 5° círculo.\n\n+2 PM (Apenas Devotos de Tenebra): adiciona resistência (Vontade parcial). Além do normal, criaturas que comecem seu turno dentro da área ficam abaladas. Passar no teste de resistência evita a condição e impede que a criatura seja abalada por esta magia até o fim da cena. Requer 2° círculo."
+ },
+ {
+  "nome": "Poder de Kallyadranoch",
+  "livro": "deuses",
+  "pagina": 63,
+  "texto": "Divina 1 (Evocação)\n\nExecução: movimento; Alcance: pessoal; Alvo: você; Duração: 1 turno.\n\nPor um breve momento, você manifesta uma pequena parte da força e majestade das grandes feras dracônicas: a capacidade de criar elementos em sua forma mais pura. Até o fim do seu turno, a CD para resistir às suas habilidades mágicas que causam dano de ácido, eletricidade, fogo ou frio aumenta em +2.\n\n+2 PM: aumenta a CD em +1 (bônus máximo limitado pelo círculo máximo de magias que você pode lançar). Requer 3° círculo.\n\n+1 PM (Apenas Devotos de Kallyadranoch): além do normal, criaturas que falhem nos testes de resistência contra suas habilidades mágicas sofrem uma condição baseada no tipo de dano. Ácido: vulnerável até o fim da cena. Eletricidade: atordoado por 1 rodada (apenas uma vez por cena). Fogo: em chamas e vulnerável enquanto estiver em chamas. Frio: lento até o fim da cena. Requer 2° círculo."
+ },
+ {
+  "nome": "Posse de Arsenal",
+  "livro": "deuses",
+  "pagina": 63,
+  "texto": "Divina 1 (Convocação)\n\nExecução: padrão; Alcance: pessoal; Alvo: 1 item empunhado; Duração: 1 dia.\n\nEsta magia cria um vínculo poderoso entre você e seus pertences, dificultando sua perda ou roubo. Você recebe +5 em testes contra as manobras desarmar e quebrar, e de Percepção contra punga (veja Ladinagem) para roubá-lo. Além disso, se tiver o item tirado de você involuntariamente e ele estiver em alcance curto, você pode invocá-lo às suas mãos com uma ação livre.\n\n+2 PM (Apenas Devotos de Arsenal): além do normal, você também pode convocar uma arma à sua mão mesmo se ela tiver sido arremessada voluntariamente."
+ },
+ {
+  "nome": "Proteção de Tauron",
+  "livro": "deuses",
+  "pagina": 63,
+  "texto": "Divina 1 (Abjuração)\n\nExecução: movimento; Alcance: curto; Alvo: 1 criatura que não você; Duração: cena.\n\nEsta antiga magia ofertada pelo Deus da Força ainda pode ser lançada mesmo após sua morte, preservada por divindades simpatizantes em honra a seu aspecto como protetor dos fracos. Quando a magia é lançada, luz sagrada envolve o alvo, que se torna um “protegido”; ele recebe +2 na Defesa e, quando se move em sua direção, o deslocamento dele é dobrado. Além disso, você sabe a direção e distância do alvo, e também se ele está ferido ou afetado por qualquer condição, independentemente da distância. Você não pode lançar esta magia enquanto for o “protegido” de outra criatura.\n\n+2 PM: além do normal, você pode usar habilidades mágicas com alcance de toque no alvo como se elas tivessem alcance curto.\n\n+2 PM: aumenta o bônus na Defesa em +2 (bônus máximo limitado ao dobro do círculo máximo de magia que você pode lançar). Requer 2º círculo.\n\n+2 PM (Apenas Minotauros): além do normal, uma vez por rodada, quando uma criatura faz uma ação hostil contra o protegido, você pode gastar 1 PM para fazer um ataque corpo a corpo contra ela, desde que ela esteja em seu alcance pessoal."
+ },
+ {
+  "nome": "Punição do Profano",
+  "livro": "deuses",
+  "pagina": 63,
+  "texto": "Divina 2 (Evocação)\n\nExecução: padrão; Alcance: curto; Alvo: 1 humanoide; Duração: instantânea; Resistência: Vontade reduz à metade.\n\nPor meio de um brado poderoso, entoando um dogma de sua religião, você inflige dano a devotos de divindades adversárias.\n\nEsta magia causa 6d8 pontos de dano de impacto a devotos de deuses que canalizam energia oposta a seu deus. Assim, se sua divindade canaliza energia positiva, a magia afeta devotos de deuses que canalizem energia negativa, e vice-versa. Devotos de deuses\n\n“Mas é outro deus!”\n\nGrande parte das magias neste capítulo trazem o nome de um deus no título. Isso significa que a magia é tipicamente ofertada (ou foi criada) por aquela divindade. Mas então, sendo devoto de outra fé, ainda posso aprendê-la e lançá-la?\n\nA resposta é sim. Embora existam rivalidades e inimizades, deuses maiores ainda formam um Panteão, são irmãos unidos sob uma mesma liderança. Poderes divinos são exclusivos, mas magias não (exceto quando sua descrição diz o contrário). Além disso, apesar de suas naturezas\n\ndíspares, deuses são orgulhosos e vaidosos. Ficam satisfeitos quando devotos de outros entoam seu nome, recorrem a seus milagres. A divindade padroeira, contudo, talvez se aborreça um pouquinho...\n\nComo regra opcional, quando você lança uma magia com o nome de um deus inimigo ou rival, o mestre pode estabelecer que essa transgressão cobra um pequeno preço. Se falhar em um teste de Religião (CD 20) para conseguir perdão adequado, você sofre –2 em seu próximo teste de perícia e recebe uma breve visão de sua divindade, levemente desapontada...\n\nque canalizam qualquer energia ou criaturas que não sejam devotas sofrem apenas metade do dano.\n\nA magia afeta celestiais e abissais como se fossem devotos, respectivamente, de deuses de energia positiva e negativa, enquanto suraggel são afetados conforme sua herança. Nesses casos, a natureza planar se sobrepõe à devoção (um aggelus devoto de Tenebra ainda é considerado de energia positiva).\n\n+1 PM: muda o alvo para 1 espírito ou morto-vivo.\n\n+2 PM: aumenta o dano em +2d8.\n\n+2 PM: muda o alvo para 1 criatura.\n\n+3 PM: muda o alvo para criaturas escolhidas. Requer 3° círculo."
+ },
+ {
+  "nome": "Sigilo de Sszzaas",
+  "livro": "deuses",
+  "pagina": 64,
+  "texto": "Divina 1 (Abjuração)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: 1 dia.\n\nOfertada pelo Deus dos Segredos, esta magia é utilizada por todos que buscam preservar a própria privacidade. Pela duração da magia, quaisquer criaturas que fizerem testes de perícia para obter alguma informação a seu respeito sofrem –5 nesses testes. Isso inclui testes de Percepção para notá-lo, Conhecimento e Investigação para descobrir algo sobre você, Intuição para discernir suas mentiras e disfarces, e assim por diante.\n\n+2 PM: muda o alcance para toque e o alvo para 1 criatura. Requer 2º círculo.\n\n+2 PM: adiciona resistência (Vontade\n\nevita). Além do normal, criaturas que usem habilidades mágicas de detecção, como a magia Vidência, devem fazer um teste de Vontade. Se falharem, a habilidade não funciona e, pela duração da magia, novas tentativas de usar a mesma habilidade feitas pela mesma criatura falham automaticamente. Requer 2º círculo.\n\n+2 PM (Apenas Devotos de Sszzaas): muda a penalidade para –10."
+ },
+ {
+  "nome": "Siroco de Azgher",
+  "livro": "deuses",
+  "pagina": 64,
+  "texto": "Divina 1 (Evocação)\n\nExecução: padrão; Alcance: curto; Alvo: 1 criatura; Duração: instantânea; Resistência: Reflexos reduz à metade.\n\nInvocando a fúria do Deus-Sol, você cria uma breve e focada tempestade de areia, capaz de esfolar a carne dos ossos! Criaturas afetadas sofrem dano de corte conforme seu grau de proteção: 3d6 se estiverem sem armadura, 2d6 se estiverem com armadura leve e 1d6 se estiveren com armadura pesada.\n\n+1 PM: aumenta o dano em +1d6.\n\n+1 PM: muda o tipo de dano para luz.\n\n+1 PM: muda o alcance para pessoal e o alvo para área (cone de 9m). Requer 2° círculo.\n\n+1 PM (Apenas Devotos de Azgher): além do normal, criaturas que falhem na resistência ficam em chamas e sangrando."
+ },
+ {
+  "nome": "Sorriso da Fortuna",
+  "livro": "deuses",
+  "pagina": 64,
+  "texto": "Divina 1 (Evocação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: 1 dia, até ser descarregada.\n\nVariantes desta magia, com diferentes nomes, são concedidas por Nimb, Hyninn, Sszzaas, Valkaria e até Thyatis. O objetivo, contudo, é sempre o mesmo: trapacear em jogos. Sorriso da Fortuna permite manipular os resultados de um jogo de azar. Quando fizer um teste de Jogatina (ou relacionado a algum jogo, a critério do mestre) você pode rolar dois dados e usar o melhor resultado. A magia é descarregada após você usar esse efeito três vezes.\n\nEsta magia afeta apenas jogos e itens mundanos, não mágicos. Além disso, embora funcione bem em pequenas tavernas, grandes cassinos empregam vigilantes atentos ao uso desta magia e suas variações.\n\n+2 PM: aumenta em +1 o total de usos antes de a magia ser descarregada.\n\n+2 PM: muda a execução para reação, o alcance para curto e o alvo para 1 criatura. Além disso, você lança a magia usando apenas concentração (Tormenta20, p. 170). Em vez do normal, a magia confunde um dos jogadores presentes, que rola seu teste de Jogatina com dois dados e usa o pior resultado.\n\n+3 PM: além do normal, você pode escolher um “número da sorte”. Se o número da sorte for rolado em qualquer um dos dados, o resultado conta como um 20 natural. Requer 2° círculo.\n\n+1 PM (Apenas Devotos de Hyninn): muda a execução para reação e a duração para instantânea. Em vez do normal, quando faz seu primeiro teste de uma perícia em uma cena, você pode rolar dois dados e usar o melhor resultado."
+ },
+ {
+  "nome": "Toque de Megalokk",
+  "livro": "deuses",
+  "pagina": 65,
+  "texto": "Divina 1 (Transmutação)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nCriaturas de Allihanna seguem leis naturais. Monstros existem para violar essas leis. Após deformações horrendas, você se transforma em uma criatura do tipo monstro. Nessa forma, você recebe +5 em Intimidação, mas sofre –5 nas demais perícias baseadas em Carisma. Além disso, recebe uma arma natural de um tipo a sua escolha entre chifre, ferrão e mordida (dano 1d6, crí-\n\ntico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com essa arma natural.\n\n+1 PM: a margem de ameaça de suas armas naturais aumenta em +1.\n\n+2 PM: o dano de suas armas naturais aumenta em um passo. Requer 3° círculo.\n\n+5 PM (Apenas Devotos de Megalokk): além do normal, você recebe redução de dano 5.Requer 2º círculo."
+ },
+ {
+  "nome": "Traição da Lâmina",
+  "livro": "deuses",
+  "pagina": 65,
+  "texto": "Divina 2 (Abjuração)\n\nExecução: padrão; Alcance: curto; Alvo: 1 arma em posse de uma criatura; Duração: cena, até ser descarregada; Resistência: Vontade (veja texto).\n\nProvavelmente ofertada por Sszzaas, esta magia amaldiçoa uma arma contra seu usuário. Quando faz um ataque com a arma, o usuário deve passar em um teste de Vontade. Se falhar, a arma se retorce como uma serpente, ou muda sua trajetória em pleno\n\nvoo; o agressor se torna o alvo do próprio ataque! Após esse ataque, bem-sucedido ou não, a magia descarrega e a arma volta ao normal.\n\n+1 PM: em vez do usuário, a arma se volta para outra criatura em alcance curto que você possa perceber, a sua escolha.\n\n+1 PM: muda o alvo para 1 arma e a duração para 1 dia, até ser descarregada. Requer 3° círculo.\n\n+2 PM: aumenta o número de alvos em +1.\n\n+2 PM: adiciona componente material (uma dose de veneno). Além do normal, o ataque envenena o usuário com o veneno utilizado como componente (a CD desse veneno é a CD da própria magia)."
+ },
+ {
+  "nome": "Traição Mágica",
+  "livro": "deuses",
+  "pagina": 65,
+  "texto": "Universal 2 (ABJURAÇÃO)\n\nExecução: padrão; Alcance: curto; Alvo: 1 criatura; Duração: instantânea; Resistência: Vontade reduz à metade.\n\nEsta magia desestabiliza outras magias ativas no alvo, fazendo com que elas causem uma súbita descarga de energia mística. Para cada círculo das magias afetando o alvo, ele sofre 1d8 pontos de dano de essência. Um alvo sob efeito de Velocidade e Voo (2º e 3º círculos) sofre 5d8 pontos de dano.\n\n+3 PM: muda o alvo para criaturas escolhidas. Requer 3º círculo.\n\n+3 PM: muda a resistência para nenhuma. Requer 3º círculo."
+ },
+ {
+  "nome": "Voz da Razão",
+  "livro": "deuses",
+  "pagina": 65,
+  "texto": "Divina 1 (Encantamento)\n\nExecução: padrão; Alcance: pessoal; Alvo: você; Duração: cena.\n\nIluminada por Tanna-Toh, sua mente transborda de argumentos e informações. Você recebe +5 em Conhecimento, Diplomacia e Intimidação.\n\n+2 PM: muda o bônus para +10. Requer 2º círculo.\n\n+2 PM (Apenas Devotos de Tanna-Toh): além do normal, você recebe +5 em Intuição e em testes de Investigação para interrogar."
+ }
+]

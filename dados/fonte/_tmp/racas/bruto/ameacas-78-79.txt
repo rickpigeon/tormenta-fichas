@@ -1,0 +1,54 @@
+78| duyshidakk
+78| Thwor Khoshkothruk. O rei bárbaro, o general, o Ayrrak, o imperador, tornou-se deus. Sua maior conquista enquanto mortal, a Aliança Negra — união impossível entre as tribos goblinoides de Lamnor —, está fragmentada. Hordas rondam o continente, competem por supremacia, lutam por ser o modo de vida que conhecem. Ainda assim, todos são unidos em sua devoção ao Deus dos Goblinoides. Unidos em sua busca por um ideal: O Mundo Como Deve Ser. Unidos por um nome: duyshidakk.
+78| Aqueles dispostos a aprender sobre a história e a cultura duyshidakk podem acabar simpatizando com esse povo combativo. De fato, é o que vêm fazendo cada vez mais membros de outras raças, até sendo aceitos como duyshidakk ou devotos de Thwor. Mas nem sempre a recíproca é verdadeira. O ideal goblinoide passa pela destruição das instituições ditas “civilizadas”.
+78| Bugbear
+78| Muitos também querem desforra pelas injustiças que sofreram no passado, nas mãos de opressores humanos e invasores elfos.
+78| Percorrer o Continente Bestial sem confrontos contra duyshidakk é impossível. Mas isso não significa que o próprio Reinado esteja livre de sua ira. Quando não atravessam a Ossada de Ragnar, grupos goblinoides surgem espontaneamente em toda Arton, por influência e vontade de Thwor. Infestam masmorras, atacam povoados, erguem templos ao Deus dos
+78| Goblinoides. Buscam vingança. Buscam matança. Buscam O Mundo Como Deve Ser.
+78| Bugbear
+78| “Cuidado! Esse monstrengo feioso é muito mais perigoso do que parece!”
+78| — Amorphir Thamior, elfo ladino
+78| Os seres enormes e abrutalhados parecem desatentos, quase adormecidos, os corpos imensos quase desabando sobre
+78| as pernas curtas. Não parecem capazes de oferecer um grande desafio.
+78| Ainda que o próprio Thwor tenha se tornado lenda, bugbears estão entre os adversários mais subestimados por aventureiros — o que é um grande erro. Seus corpos imensos parecem desajeitados, mal sustentados pelas pernas desproporcionalmente curtas. Essa imagem é enganosa: os goblins gigantes são mais rápidos do que parecem, mais ágeis que um humano médio. Mas seus movimentos trôpegos, enganadores, fazem crer o contrário. Até a expressão bestial é falsa, escondendo uma argúcia superior à humana.
+78| Entre as forças duyshidakk, bugbears são carrascos e guard a-costas eficazes.
+78| Quando amedrontam suas vítimas, os bugbears sorvem esse medo, deleitando-se
+78| e nutrindo-se com ele. Por isso, muitos são deliberadamente cruéis.
+79| Bugbear Sentinela
+79| Humanoide (bugbear) Médio
+79| ND 2
+79| Iniciativa +6, Percepção +5, faro, visão no escuro Defesa 17, Fort +8, Ref +10, Von +3, resistência a medo +2 Pontos de Vida 18 Deslocamento 9m (6q)
+79| Corpo a Corpo Machado de guerra +14 (3d6+10, x3). Êxtase no Medo O bugbear sentinela sofre metade do dano
+79| de criaturas sob algum efeito de medo.
+79| For 5, Des 3, Con 2, Int –1, Sab 0, Car –2
+79| Perícias Atletismo +8, Furtividade +6, Intimidação +8. Equipamento Apito, gibão de peles, machado de guerra
+79| aumentado. Tesouro Metade.
+79| Humanoide (bugbear) Médio Bugbear Guarda-Costas ND 6
+79| Iniciativa +8, Percepção +5, faro, visão no escuro Defesa 26, Fort +14, Ref +15, Von +7, resistência a medo +2 Pontos de Vida 48 Deslocamento 9m (6q)
+79| Corpo a Corpo Machado de guerra x2 +24 (3d6+20, x3). Êxtase no Medo O bugbear guarda-costas sofre metade do
+79| dano de criaturas sob algum efeito de medo. Quebrar Armas (Livre) Uma vez por rodada, quando acerta
+79| um ataque corpo a corpo, o guarda-costas pode usar a manobra quebrar (teste +26).
+79| For 6, Des 3, Con 3, Int 1, Sab 0, Car –2
+79| Perícias Atletismo +11, Furtividade +8, Intimidação +11. Equipamento Gibão de peles, machado de guerra aumentado
+79| cruel. Tesouro Metade.
+79| Bruxa Goblin
+79| “Acham que é ‘apenas uma goblin’? Parvos ignorantes! Como acham que EU acabei assim?”
+79| — Lyanenn, osteon arcanista
+79| A gargalhada macabra vem antes que vocês vejam a criatura pequena e horrenda, o enorme chapéu pontudo e o manto esfarrapado não conseguindo esconder sua feiura. Ela cavalga uma velha vassoura enquanto a mão verruguenta segura o que parece ser um coração humano ainda sangrando.
+79| É certo que goblins são pequenos, mas podem ser assustadores. Ainda assim, nenhum goblin na face de Arton é mais assustador que uma bruxa.
+79| Estas horrendas arcanistas são coisa de pesadelo. Até os outros goblins as evitam, embora alguns infelizes muitas vezes acabem como seus guardas ou ajudantes. Voando em vassouras, pilões, caldeirões e outros instrumentos, as bruxas goblins cruzam os céus sozinhas ou em pequenas cabalas, para rogar maldições sobre os povoados ou tropas humanas.
+79| Bugbear: Habilidades de Raça
+79| Força +2, Destreza +1, Carisma –1.
+79| Empunhadura Poderosa. Ao usar uma arma feita para uma categoria de tamanho maior que a sua (por exemplo, uma arma aumentada para uma criatura Pequena ou Média), a penalidade que você sofre nos testes de ataque diminui para –2. Caso receba esta habilidade novamente, a penalidade diminui para 0 e você pode também usar armas de até duas categorias de tamanho maiores que a sua com uma penalidade de –5 nos testes de ataque.
+79| Saborear Pavor. Você pode usar Força como atributo-chave de Intimidação (em vez de Carisma). Além disso, se estiver em alcance curto de outra criatura abalada ou apavorada, você recebe um bônus em testes de ataque igual à penalidade causada pela condição.
+79| Sentidos de Predador. Você recebe faro e visão no escuro.
+79| Longevidade. Normal.
+79| Devotos. Arsenal, Megalokk, Tenebra.
+79| A lógica caótica dos goblins também se estende ao modo como conjuram magia — suas fórmulas, métodos e rituais são totalmente diferentes de outros arcanistas. Diz-se que fazem pactos profanos com espíritos e outras entidades extraplanares, mas poucos sabem quem seriam esses seres.
+79| De onde quer que sua magia venha, ela parece fortificada quando as bruxas adicionam ingredientes exóticos à conjuração, desde pequenos animais vivos até partes de corpos.
+79| Bruxa Goblin
+79| Humanoide (goblin) Pequeno
+79| ND 11
+79| Iniciativa +11, Percepção +11, visão no escuro Defesa 37, Fort +12, Ref +17, Von +24, resistência a magia +2 Pontos de Vida 370 Deslocamento 9m (6q), escalada 9m (6q), voo 18m (12q)
+79| Pontos de Mana 98 Autofagia (Completa) A bruxa lança uma magia divina
+79| qualquer de encantamento ou necromancia de até 3º círculo pagando um custo em PV igual ao custo em PM da magia. Raio Conspurcado (Padrão, 1 PM) A bruxa dispara um raio em uma criatura em alcance médio. A vítima sofre 4d12 pontos de dano de trevas e fica abalada (Von CD 33 reduz à metade e evita a condição). e

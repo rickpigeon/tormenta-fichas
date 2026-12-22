@@ -1,0 +1,160 @@
+36| Sapo Atroz
+36| Monstro Grande
+36| ND 2
+36| Iniciativa +6, Percepção +3, visão na penumbra Defesa 16, Fort +15, Ref +7, Von +0 Pontos de Vida 95 Deslocamento 12m (8q), natação 9m (6q)
+36| Corpo a Corpo Língua +12 (1d6+6 impacto mais veneno, alcance 3m).
+36| Agarrar Aprimorado (Livre) Língua (teste +16). Boca de Sapo (Livre) No início de cada um de seus turnos, o
+36| sapo atroz causa 2d6+8 pontos de dano de impacto, mais veneno, na criatura que estiver agarrando com sua língua. Salto Esmagador (Padrão) O sapo pula e cai sobre um oponente menor que ele em alcance curto. O alvo fica caído e sofre 2d6+12 pontos de dano de impacto (Ref CD 17 reduz à metade e evita a condição). Veneno Perde 1d12 PV e fica paralisado por 1 rodada, Fort CD 18 evita a paralisia e reduz a perda de vida para 1d6.
+36| For 6, Des 1, Con 3, Int –4, Sab 1, Car –2
+36| Perícias Atletismo +10 (+20 para saltar), Furtividade +7.
+36| Tesouro 1d4 doses de veneno batráquio (CD 17 para
+36| extrair) e pedaço de língua (CD 17 para extrair). Parceiro O sapo atroz é um parceiro montaria (Gran-
+36| de) que fornece os benefícios a seguir. Iniciante: seu deslocamento muda para 9m (normal e de natação) e você recebe uma ação de movimento extra por turno (apenas para se deslocar) e +5 em testes de Atletismo para saltar. Veterano: você recebe +2 em testes para derrubar e desarmar. Mestre: muda o bônus de Atletismo para +10 e, uma vez por rodada, você pode gastar 1 PM para fazer uma manobra desarmar ou derrubar contra um alvo a até 3m.
+36| Tabrachi
+36| “Tenham cuidado. Soube que um povo-sapo maldito ronda por estes pântanos.”
+36| — Hyakunen, o Imortal (emboscado)
+36| Embora humanoide, a criatura tem o aspecto de um grande sapo. Veste uma armadura rústica de couro e empunha uma lança. Da boca larga e rasgada pende uma língua grossa, mas ligeira, que lambe um dos olhos grandes e salientes.
+36| Os tabrachi, mais conhecidos como “homens-sapos”, são encontrados em pequenos bandos, sempre à procura de vítimas, para roubar seus pertences e oferecê-las como sacrifício a Inghlblhphollstgt, o Grande Deus Sapo. Embora sejam mais numerosos no infame Pântano dos Juncos, entre Deheon e Wynlla, podem ser encontrados por todo o Reinado. Sua tática favorita é manter-se à espreita sob as águas do pântano ou nas copas das árvores, usando sua furtividade para atacar transeuntes de surpresa.
+36| Tabrachi Campeão e Sapo Atroz
+37| Tabrachi: Habilidades de Raça
+37| Constituição +2, Força +1, Carisma –1.
+37| Batráquio. Você recebe visão na penumbra e deslocamento de natação igual ao seu deslocamento terrestre.
+37| Linguarudo. Sua língua é uma arma natural que pode atacar inimigos a até 3m (dano 1d4, crítico x2, impacto). Ela é uma arma versátil, fornecendo +2 em testes para desarmar e derrubar. Uma vez por rodada, quando usa a ação agredir com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a língua.
+37| Saltador. Você recebe +10 em testes de Atletismo para saltar.
+37| Longevidade. Normal.
+37| Devotos. Allihanna, Megalokk, Nimb, Sszzaas, Tenebra.
+37| Muitos grupos tabrachi são acompanhados por um ou mais campeões, os guerreiros de elite de seu povo. Entre estes, alguns cavalgam sapos atrozes; estes anfíbios monstruosos também podem estar protegendo seus locais sagrados.
+37| Tabrachi Soldado
+37| Humanoide (tabrachi) Médio
+37| ND 1
+37| Iniciativa +5, Percepção +2, visão na penumbra Defesa 16, Fort +5, Ref +10, Von +1 Pontos de Vida 12 Deslocamento 9m (6q), natação 9m (6q)
+37| Corpo a Corpo Lança +11 (1d6+5) e língua +11 (1d4+5 impacto, alcance 3m).
+37| À Distância Azagaia +7 (1d6+5). Linguarudo O tabrachi soldado recebe +2 em testes para
+37| desarmar ou derrubar com a língua.
+37| For 2, Des 2, Con 3, Int –1, Sab –1, Car –2
+37| Perícias Atletismo +8 (+18 para saltar), Furtividade +4. Equipamento Azagaia x2, couro batido, escudo leve, lança.
+37| Tesouro Nenhum.
+37| Tabrachi Campeão
+37| Humanoide (tabrachi) Médio
+37| ND 3
+37| Iniciativa +7, Percepção +4, visão na penumbra Defesa 21, Fort +9, Ref +15, Von +3 Pontos de Vida 105 Deslocamento 9m (6q), natação 9m (6q)
+37| Corpo a Corpo Lança +14 (1d6+3 mais veneno) e língua +14 (1d4+3 impacto mais veneno, alcance 3m).
+37| À Distância Azagaia +11 (1d6+3 mais veneno). Linguarudo O tabrachi campeão recebe +2 em testes para
+37| desarmar ou derrubar com a língua. Veneno Peçonha comum (perde 1d12 PV, Fort CD 16 evita).
+37| For 3, Des 2, Con 4, Int –1, Sab –1, Car –2
+37| Perícias Atletismo +13 (+23 para saltar), Cavalgar +5, Furtividade +6.
+37| Equipamento Azagaia x2, escudo pesado, gibão de peles, lança, 1d4 doses de peçonha comum. Tesouro Padrão.
+37| Trog
+37| “Pelo amor de todos os deuses, bicho pestilento, NÃO faça isso em minha taverna!”
+37| — Jaufweet Marauder, dono da Taverna dos Marotos
+37| O humanoide reptiliano é coberto de escamas verdes, com cabeça de lagarto e uma crista que começa na testa e continua até a base do pescoço. Seus olhos são amarelos, com pupilas verticais negras e profundas.
+37| Trogloditas, ou trogs, são uma raça de ferozes homens-lagartos. Carnívoros, alimentam-se de qualquer criatura que consigam apanhar, mas preferem carne humanoide. Como répteis, têm sangue frio e se reproduzem através de ovos. Atingem a idade adulta rapidamente, aos 10 anos. Quanto à sua longevidade, há controvérsias — alguns sábios atribuem a eles o mesmo tempo de vida dos humanos, outros acham ser bem menos. O fato é que, por seu modo de vida violento, quase nenhum morre por causas naturais.
+37| Trogs são violentos, rancorosos e mal-humorados, e suas faces de couro demonstram pouco além de rigidez zangada. Dizem que os trogloditas foram criados por Tenebra a partir de uma comunidade de anões. Isso explicaria muito sobre sua natureza, bem como seu ódio ancestral pelo povo anão. Trogs gostam de viver no subterrâneo, em grandes complexos de túneis. Também gostam de cerveja e sabem produzi-la. Entretanto, diferem radicalmente dos anões por sua falta de aptidão para forjar metais. Por isso valorizam tanto armas e outros objetos de aço — é sinal de status entre os trogs portar itens metálicos, vistos como joias.
+37| Seria natural que os trogs vivessem em regiões isoladas, mas a verdade é bem diferente: a maior parte dos clãs vive em áreas montanhosas próximas a estradas e povoados de outras raças — que atacam com frequência, matando viajantes, comerciantes e aldeões para roubar armas, ferramentas e outras peças de metal. Trogs são combatentes ferozes: sua estratégia preferida é usar seu poder camaleônico, armar uma emboscada e atacar à distância, com azagaias. Os sobreviventes são enfraquecidos pelo óleo fedorento que os trogs secretam, e então enfrentados corpo a corpo.
+38| A liderança da comunidade é exercida pelo mais forte. Trogs costumam duelar pelo comando dos clãs, mas alguns chefes abandonam seus postos por se cansarem da responsabilidade. Outros apenas esquecem que deveriam liderar, após alguns dias de bebedeira…
+38| Trogs não abandonam seu bando, caso tenham escolha. Mas eventualmente surgem indivíduos que não se mostram cruéis ou caóticos o bastante, ou que por quaisquer outros motivos são diferentes. Estes partem ou são banidos. Com sorte, evitam ser mortos por aldeões furiosos ou aventureiros impetuosos. Com mais sorte ainda, acabam eles mesmos tornando-se aventureiros.
+38| Trog Combatente
+38| Monstro (trog) Médio
+38| Iniciativa +3, Percepção +0, visão no escuro Defesa 16, Fort +10, Ref +5, Von +1 Pontos de Vida 11 Deslocamento 9m (6q)
+38| ND 1
+38| Corpo a Corpo Lança +11 (1d6+5) e mordida +11 (1d6+5).
+38| À Distância Azagaia +9 (1d6+5). Mau Cheiro (Padrão) Fortitude
+38| CD 15 evita.
+38| For 3, Des 1, Con 3, Int –2, Sab 0, Car –1
+38| Perícias Furtividade +7. Equipamento Azagaias x2, lança.
+38| Tesouro Metade.
+38| Trog Caçador
+38| Monstro (trog) Médio
+38| Iniciativa +6, Percepção +5, visão no escuro Defesa 18, Fort +7, Ref +12, Von +3 Pontos de Vida 14 Deslocamento 9m (6q)
+38| ND 2
+38| Corpo a Corpo Mordida +11 (1d6+7). À Distância Arco longo +14 (1d8+12, x3). Marca da Presa (Movimento) O trog caçador analisa uma
+38| criatura em alcance curto. Até o fim da cena, ele recebe +1d8 em rolagens de dano contra essa criatura. Mau Cheiro (Padrão) Fortitude CD 16 evita.
+38| For 2, Des 3, Con 3, Int –1, Sab 2, Car –1
+38| Perícias Furtividade +13, Sobrevivência +7. Equipamento Arco longo, flechas x20. Tesouro Metade.
+38| Trog Rei dos Túneis
+38| Monstro (trog) Grande
+38| Iniciativa +5, Percepção +4, visão no escuro Defesa 25, Fort +17, Ref +11, Von +4 Pontos de Vida 226 Deslocamento 9m (6q), escavação 6m (4q)
+38| ND 5
+38| Corpo a Corpo Duas garras +17 (1d8+6) e mordida +17 (1d8+6). Dilacerar Se o trog rei dos túneis acerta os dois ataques de
+38| garra em uma mesma criatura no mesmo turno, causa mais 2d8+6 pontos de dano.
+38| Trog e Trog Anão
+39| Gosto por Tripas O rei recebe +2 em rolagens de dano contra criaturas em que já tenha causado dano nesta cena.
+39| Mau Cheiro (Padrão) Fortitude CD 20 evita. Terror dos Túneis Uma criatura que comece seu turno em
+39| alcance curto do rei dos túneis fica apavorada por 1 rodada e então abalada (Von CD 20 muda para abalada por 1 rodada e a criatura não pode mais ser afetada por esta habilidade até o fim da cena).
+39| For 5, Des 1, Con 5, Int –2, Sab 0, Car –1
+39| Perícias Furtividade +7, Intimidação +7. Tesouro Metade.
+39| Trog Anão
+39| “Me chamou de nanico? ME CHAMOU DE NANICO??” — Tork, trog anão
+39| A criatura parece uma estranha combinação entre um anão e um homem-lagarto. Tem a estatura atarracada do primeiro, a face reptiliana escamada do segundo e a rabugice somada de ambos! Usa armadura metálica e empunha um machado, parecendo muito disposto a enterrá-lo nas tripas de quem chegar perto.
+39| Trogloditas temem os deuses mais do que os respeitam ou veneram. Para eles, sua criadora Tenebra é uma terrível Rainha das Trevas, pronta a puni-los por qualquer pequeno deslize. Desesperados por agradá-la, realizam cerimônias tribais que muitas vezes envolvem oferendas e sacrifícios.
+39| Trogs consideram sua ligação com os anões uma maldição. Pensam neles como os filhos que a deusa realmente ama. Assim, o ocasional nascimento de um trog anão é visto com grande ressentimento — um sinal agourento de que a deusa está mostrando aos trogs como eles foram um dia, ou como “deveriam ser”. Esses anões são logo mortos ou, por temor de desagradar ainda mais a deusa, expulsos de suas cavernas.
+39| Sem uma tribo e com escassas chances de aceitação nas cidades humanas, o trog anão pode acabar isolado como um monstro qualquer nas profundezas de alguma masmorra. Alguns, contudo, conseguem se tornar aventureiros e integrar equipes.
+39| Trog Anão Bruto
+39| Monstro (trog) Médio
+39| Iniciativa +1, Percepção +5, visão no escuro Defesa 19, Fort +11, Ref +0, Von +5 Pontos de Vida 35 Deslocamento 6m (4q)
+39| ND 1
+39| Corpo a Corpo Machado de guerra +9 (1d12+3, x3) e mordida +9 (1d6+3).
+39| Mau Cheiro (Padrão) Fortitude CD 14 evita.
+39| Habilidades de Trogs
+39| Todos os trogs possuem as seguintes habilidades.
+39| Mau Cheiro (Padrão). O trog expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fortitude evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno.
+39| Sangue Frio. O trog sofre 1 ponto de dano adicional por dado de dano de frio.
+39| Raça Variante: Trog Anão
+39| Trog anão é uma variante da raça trog. Para criar um personagem desta raça, use as habilidades de trog, mas reduza a Destreza em –1 e substitua Reptiliano pela seguinte habilidade.
+39| Quase Anão. Você é uma criatura do tipo monstro e recebe visão no escuro e +1 PV por nível. Além disso, seu deslocamento é 6m (em vez de 9m), mas não é reduzido por uso de armadura ou excesso de carga.
+39| Sobrevivente Quando faz um teste de resistência, o trog anão bruto rola dois dados e usa o melhor resultado.
+39| For 3, Des 0, Con 4, Int –2, Sab 0, Car –1
+39| Perícias Sobrevivência +7. Equipamento Loriga segmentada, machado de guerra. Tesouro
+39| Metade.
+39| Trog Anão Eremita
+39| Monstro (trog) Médio
+39| ND 8
+39| Iniciativa +7, Percepção +18, visão no escuro Defesa 33, Fort +22, Ref +6, Von +16 Pontos de Vida 330 Deslocamento 6m (4q)
+39| Corpo a Corpo Machado de guerra +26 (3d6+20, x3) e mordida +26 (2d6+18).
+39| Armadura Fúngica (Reação) Quando o trog anão eremita sofre dano, todas as criaturas adjacentes perdem 2d12 pontos de vida. Veneno.
+39| Gosto por Tripas O trog recebe +2 em rolagens de dano contra criaturas em que já tenha causado dano na cena.
+39| Mau Cheiro (Padrão) Fortitude CD 26 evita. Sobrevivente Quando faz um teste de resistência, o trog rola
+39| dois dados e usa o melhor resultado.
+39| For 7, Des –1, Con 6, Int 0, Sab 2, Car –2
+39| Perícias Sobrevivência +20. Equipamento Machado de guerra atroz. Tesouro Metade.
+40| Og ro “Eles são fortes como touros e quase tão espertos. Ah, você
+40| já ouviu essa…”
+40| — Horatikk, bardo goblin
+40| Quando ouvia que algo é “grande como um ogro”, talvez você não soubesse o significado exato da comparação — mas agora sabe. Aquilo que se aproxima a passadas pesadas é alto e robusto como um antigo carvalho, uma montanha de músculos em forma humanoide, encimada por uma cabeça diminuta. Tão feio quanto forte, coberto de pelos desgrenhados, verrugas e manchas. Veste peles e couro de animais que matou, e empunha uma clava grande como uma tora.
+40| Ogro: Habilidades de Raça
+40| Força +3, Constituição +2, Inteligência –1, Carisma –1.
+40| Quanto Maior o Tamanho… Você é um humanoide do subtipo gigante; seu tamanho é Grande e você recebe visão na penumbra.
+40| …Maior a Porrada! Quando acerta um ataque corpo a corpo, você pode gastar 1 PM para causar +1d8 pontos de dano do mesmo tipo.
+40| Camada de Ingenuidade. Você sofre –5 em Intuição e Vontade.
+40| Longevidade. Normal.
+40| Devotos. Allihanna, Arsenal, Megalokk, Tenebra.
+41| Grandes e fortes como touros (e quase tão espertos), estes gigantes primitivos são também solitários e mal-humorados, quase nunca encontrados em bandos. No entanto, por sua estupidez, são frequentemente convencidos a acompanhar bandidos e gnolls, em troca de diversão ou guloseimas. Também é comum encontrá-los servindo a bruxos ou cultistas. Enganar um ogro não é tarefa difícil, sendo muito mais recomendado que tentar vencê-lo pela força bruta. Mesmo quando enfurecidos, ogros podem cair em provocações e ser levados a cometer erros.
+41| Ogros são combatentes brutais, mas rústicos. Normalmente usam apenas tacapes, embora causem grande dano com essas armas improvisadas. Sua estratégia é simples: bater com força, matar e devorar os restos da vítima enquanto ainda quentes…
+41| Ogros não desenvolvem tecnologia; vivem de saque, roubo e pilhagem. Carnívoros, alimentam-se de praticamente qualquer criatura — incluindo humanos, elfos, anões e hynne (pelos quais têm certa predileção). Sua única outra forma de conseguir comida e equipamento é recebendo-os de algum vilão que os recrute; por sua combinação de força e inépcia, ogros são muito utilizados como guardas, soldados e capangas. Estes recebem armas e armaduras melhores, tornando-se uma ameaça ainda maior que seus primos mais selvagens.
+41| Contam-se histórias sobre ogros que teriam se reunido a grupos de aventureiros. Essa ocorrência é muito rara, mas não impossível; o gigante bruto contribui com sua enorme força e resistência, embora também cause problemas de muitas maneiras.
+41| Armadilhas Kobolds, Enxame Kobold*, Enxame Larval, Gangue Goblin, Gnoll Caçador de Cabeças, Gnoll Capanga, Gnoll Líder de Alcateia, Gnoll Vuul’rak, Gnoll Xamã, Goblin Salteador*, Kobold, Kobold Bruto, Kobold Explosivo, Kobold-Mãe, Kobold Xamã, Matrona Gnoll, Minotauro da Manada, Mycotann, Ogro Furioso, Slark, Vagalhão Kobold.
+41| Ogro
+41| Humanoide (gigante) Grande
+41| Iniciativa +3, Percepção +1, visão na penumbra Defesa 23, Fort +16, Ref +10, Von +0 Pontos de Vida 130 Deslocamento 9m (6q)
+41| ND 4
+41| Corpo a Corpo Tacape +16 (1d12+18). Burro Demais… O ogro sofre –5 em testes de Intuição e Vontade
+41| (já contabilizados). …Para Morrer! Todo o dano de corte, impacto e perfuração
+41| que o ogro sofre é reduzido à metade.
+41| For 7, Des 0, Con 4, Int –3, Sab –2, Car –2
+41| Perícias Atletismo +12, Intuição –5. Equipamento Tacape aumentado. Tesouro Padrão.
+41| Ogro Caçador
+41| Humanoide (gigante) Grande
+41| Iniciativa +7, Percepção +2, visão na penumbra Defesa 29, Fort +20, Ref +14, Von +4 Pontos de Vida 265 Deslocamento 9m (6q)
+41| ND 7
+41| Corpo a Corpo Tacape x2 +24 (3d6+21). Grande Demais… Todo dano de corte, impacto e perfuração
+41| que o ogro caçador sofre é reduzido à metade e ele pode se deslocar normalmente ao agarrar (e arrastar) um alvo. …Para se Importar! O ogro sofre –5 em Intuição e Vontade ( já contabilizados). Porém, efeitos negativos não permanentes que ele sofra que durem mais que 2 rodadas têm a duração reduzida para 2 rodadas.
+41| For 9, Des 0, Con 5, Int –3, Sab –1, Car –2
+41| Perícias Atletismo +16, Intuição –3. Equipamento Tacape aumentado. Tesouro Metade.
+41| Ogro Capanga
+41| Humanoide (gigante) Grande
+41| ND 11
+41| Iniciativa +9, Percepção +4, visão na penumbra Defesa 36, Fort +23, Ref +18, Von +8, imunidade a enfeitiçado Pontos de Vida 111 Deslocamento 9m (6q)
+41| Corpo a Corpo Marreta x2 +36 (3d6+49). Cruel Demais… Cada ataque de marreta do ogro capanga
+41| atinge todas as criaturas ao seu redor. Para cada ataque, ele faz um único teste e compara seu resultado com a Defesa de cada criatura em seu alcance. …Para Sentir! O ogro sofre –5 em Intuição e Vontade (já contabilizados). Porém, efeitos negativos não permanentes que ele sofra que durem mais que 2 rodadas têm a duração reduzida para 2 rodadas e as penalidades numéricas de quaisquer condições que ele sofra são reduzidas à metade.
+41| For 11, Des 0, Con 6, Int –3, Sab –1, Car –2
+41| Perícias Atletismo +20, Intuição +4. Equipamento Marreta aumentada cruel. Tesouro Metade.

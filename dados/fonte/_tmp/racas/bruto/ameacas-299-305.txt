@@ -1,0 +1,157 @@
+299| Otyugh
+299| “Sim, eu protejo a natureza, protejo a obra de Allihanna. Como? Matando monstros, é claro!”
+299| — Ray Sfortza, meio-elfo caçador É difícil descrever a criatura. Seu bulboso e pustulento corpo central é sustentado por três patas dispostas de forma estranha. Dois longos tentáculos terminam em formações espinhosas, usadas para golpear vítimas, enquanto um terceiro tentáculo contém órgãos sensoriais. Uma bocarra infecta, que parece grande demais para o próprio corpo, completa a ameaça. Embora também exista em Arton, na Ilha Nobre os otyughs nascem da pestilência darash no Reino das Torres, onde existem em grande número e chega a formar hordas abomináveis. Mas também podem ser encontrados nos Reinos, espreitando em masmorras, pântanos e esgotos. Otyughs chafurdam na sujeira, alimentando-se de detritos, mas também emboscando criaturas menores. Aguardam imersos em escombros, com o tentáculo sensorial emerso, esperando pela chegada de vítimas. Apesar da baixa inteligência, sabem falar e formular estratégias de combate — por exemplo, preferem
+299| lutar imersos em lama ou sujeira, enquanto alcançam as vítimas com os tentáculos.
+299| Otyugh
+299| Otyugh
+299| Monstro Grande
+299| ND 5
+299| Iniciativa +3, Percepção +10, visão no escuro Defesa 24, Fort +17, Ref +11, Von +5, imunidade a doenças
+299| e veneno, redução de dano 5 Pontos de Vida 213 Deslocamento 6m (4q)
+299| Corpo a Corpo Dois tentáculos +17 (1d8+9, alcance 4,5m) e mordida +17 (1d6+9 mais doença).
+299| Agarrar Aprimorado (Livre) Tentáculo (teste +19). Constrição (Livre) No início de cada um de seus turnos, o
+299| otyugh causa 1d8+9 pontos de dano de impacto em cada criatura que esteja agarrando. Doença Uma criatura mordida por um otyugh é exposta à doença infecção do esgoto (veja Tormenta20, p. 318).
+299| For 5, Des –1, Con 4, Int –2, Sab 1, Car –2
+299| Perícias Furtividade +3 (+13 em seu refúgio). Tesouro Padrão.
+299| Horda de Otyughs
+299| Monstro Colossal
+299| ND 16
+299| Iniciativa +10, Percepção +14, visão no escuro Defesa 53, Fort +30, Ref +24, Von +16, imunidade a doenças
+299| e veneno, redução de dano 20 Pontos de Vida 800 Deslocamento 12m (8q)
+299| Corpo a Corpo [Bando] Dois tentáculos +44 (4d8+18, alcance 4,5m) e mordida +44 (4d6+18 mais doença).
+299| Agarrar Aprimorado (Livre) Tentáculo (teste +54). A horda pode manter até cinco criaturas Grandes ou menores agarradas sem ocupar seus tentáculos.
+299| Chuva de Tentáculos (Completa) A horda faz um ataque de tentáculo contra cada criatura em seu alcance.
+299| Constrição (Livre) No início de cada um de seus turnos, a horda causa 2d8+18 pontos de dano de impacto em cada criatura que esteja agarrando.
+299| Doença Uma criatura mordida pela horda, ou que comece seu turno adjacente a ela, é exposta à doença infecção do esgoto (veja Tormenta20, p. 318). Devido à virulência da horda, a CD para resistir a essa doença é 42. Mar de Tentáculos Criaturas a até 4,5m da horda ficam enredadas.
+299| For 6, Des –1, Con 4, Int –2, Sab 1, Car –3
+299| Tesouro Padrão.
+299| Yidishan
+299| “Misericordiosa Valkaria, vamos acabar logo com o sofrimento dessa coisa!”
+299| — Lothar Algherulff, humano paladino
+299| O monstro cambaleante parece ser um bugbear, mas algo está errado, muito errado! Partes de seu corpo são feitas de maquinário, dolorosamente enterrado na carne. Tem um braço metálico no lugar de seu braço
+300| direito normal e várias placas de aço enxertadas no dorso. A criatura parece enlouquecida de dor e agonia, avançando feroz para que talvez vocês coloquem fim a seu sofrimento.
+300| Tentando sobreviver à própria pestilência e prolongar sua longevidade, os darash desenvolveram formas de substituir seus órgãos naturais por partes mecânicas. O resultado final, os yidishan, foi um sucesso parcial. Os meios-golens são realmente imunes a doenças, envelhecimento, fome ou sede — mas são também insanos e malignos, enlouquecidos pela dor da transformação.
+300| Meios-golens são seres bizarros, com peças de metal presas à carne com grampos, cravos e arames, de formas muito dolorosas. Suas partes mecânicas oferecem grande força e resistência, mas a agonia constante sufoca qualquer pensamento racional. A maior parte deles vaga pelo Reino das Torres em bandos, muitos a serviço do vilão Bunkman Berenwocket, aquele que criou a maior parte destes monstros.
+300| Yidishan Bugbear
+300| Construto (yidishan) Médio
+300| Iniciativa +3, Percepção +0, faro, visão no escuro Defesa 21, Fort +13, Ref +9, Von +2 Pontos de Vida 70 Deslocamento 9m (6q)
+300| ND 2
+300| Corpo a Corpo Pancada +10 (2d6+6, x3).
+300| Espasmo Final (Reação) Quando é reduzido a 0 PV ou menos, o yidishan bugbear faz um ataque de pancada contra uma criatura adjacente (geralmente, aquela que causou dano a ele por último).
+300| Saborear Pavor Enquanto estiver em alcance curto de uma criatura abalada ou apavorada, o yidishan recebe um bônus em testes de ataque e rolagens de dano igual à penalidade causada pela condição.
+300| Yidishan
+300| Yidishan: Habilidades de Raça
+300| +1 em três atributos diferentes (exceto Carisma), Carisma –2.
+300| Híbrido Mecânico. Você é uma criatura do tipo construto. Recebe visão no escuro e imunidade a cansaço, efeitos metabólicos e veneno. Além disso, não precisa respirar, alimentar-se ou dormir, mas não se beneficia de itens da categoria alimentação e efeitos de cura mundana são reduzidos pela metade em você. Você precisa ficar inerte por 8 horas por dia para recarregar suas forças. Se fizer isso, recupera PV e PM por descanso em condições normais (yidishan não são afetados por condições boas ou ruins de descanso).
+300| Natureza Orgânica. Você se torna treinado em uma perícia (que não precisa ser da sua classe) ou recebe um poder geral a sua escolha. Como alternativa, você pode ser um yidishan de outra raça humanoide além de humano. Neste caso, você ganha uma
+300| habilidade dessa raça a sua escolha. Se a raça era de tamanho diferente de Médio, você também possui sua categoria de tamanho.
+300| Peças Metálicas. As partes mecânicas que complementam seu corpo fornecem +2 na Defesa, mas impõem uma
+300| penalidade de armadura de –2.
+300| Longevidade x5.
+300| Devotos. Arsenal, Megalokk, Nimb.
+300| Soco Pneumático (Padrão) O yidishan faz um ataque
+300| de pancada. Se acertar, causa +2d6 pontos de dano e a vítima fica enjoada por um turno e caída (Fort CD 16 evita a condição enjoada). Recarga (movimento).
+300| For 6, Des 2, Con 3, Int –2, Sab –1, Car –4
+300| Perícias Furtividade +3, Intimidação +9. Tesouro Metade.
+301| “Você não tá esperando que eu faça ‘miau’, né?” — Jayle, herdeira da raposa
+301| É um bando curioso, para dizer o mínimo. Uma atrevida mulher-raposa em trajes coloridos de bucaneira, um robusto homem-búfalo em armadura pesada e um homem-coruja que poderia ser um druida. Poderia ser um bando de aventureiros. Ou bandidos dispostos a saquear.
+301| De acordo com sua própria mitologia, esta raça teria se originado de Doze Animais míticos, não existindo moreau de outras espécies. Exceto pela aparência incomum, os moreau são totalmente humanos em cultura e comportamento — e seus aventureiros adotam as mesmas carreiras. Uma diferença é que quase todos os moreau demonstram grande amor ou respeito à natureza; até os mais urbanos ficam à vontade na presença de animais. Em sua terra, é comum conviver com animais diversos no ambiente familiar, mesmo entre membros da nobreza. O típico moreau se considera civilizado, sofisticado, mas mesmo assim não vê grande distância entre sua raça e os animais de que vieram.
+301| Muitos moreau têm aparência quase humana. Trazem apenas traços bestiais mínimos, como orelhas levemente pontiagudas, dentes caninos salientes, unhas um pouco escuras, manchas leves sobre a pele, olhos ou cabelos de cores incomuns… Detalhes perceptíveis apenas com um exame atento. Apenas aqueles conhecidos como Herdeiros possuem atributos ferais mais acentuados.
+301| Entre os moreau encontrados no continente, os mais comuns são druidas, bucaneiros e cavaleiros, por refletirem as culturas de suas três maiores cidades na terra natal. Grupos moreau podem se opor a aventureiros do Reinado pelas mesmas razões que levariam humanos a fazê-lo — afinal, eles receberam dos Irmãos Selvagens a capacidade de escolher entre o bem e o mal.
+301| Raposa Bucaneira
+301| Humanoide (moreau) Médio
+301| ND 2
+301| Iniciativa +7, Percepção +3, faro, visão na penumbra Defesa 18, Fort +7, Ref +14, Von +1, evasão Pontos de Vida 46 Deslocamento 12m (8q)
+301| Corpo a Corpo Pistola-punhal +12 (1d6+4, 19). À Distância Pistola-punhal +10 (2d6+6, 19/x3).
+301| Audácia Uma vez por rodada, a bucaneira soma seu Carisma em um teste de perícia (exceto em ataque).
+301| Cobrir de Pólvora (Movimento) A bucaneira joga um punhado de pólvora
+301| em um alvo em alcance curto. Até o fim da cena, o próximo ataque contra esse alvo causa +1d6 pontos de dano de fogo e o deixa em chamas. Estampido Ensurdecedor Quando a bucaneira dispara com sua pistola-punhal (à distância ou em corpo a corpo), todas as criaturas adjacentes a ela ficam abaladas e surdas (Fort CD 18 reduz a duração para 1 rodada).
+302| Pistola-Punhal Quando ataca em corpo a corpo com sua pistola-punhal, a raposa bucaneira pode disparar sua bala para causar +2d6 pontos de dano de perfuração.
+302| Pistoleira Veloz A bucaneira não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode recarregar sua pistola-punhal como uma ação de movimento.
+302| For 0, Des 4, Con 2, Int 2, Sab –1, Car 3
+302| Perícias Acrobacia +7, Atletismo +3, Enganação +9, Intimidação +6, Nobreza +7.
+302| Equipamento Balas x20, capa esvoaçante, pistola-punhal . Tesouro Padrão.
+302| Búfalo Paladino de Bullton
+302| Humanoide (moreau) Médio
+302| Iniciativa +3, Percepção +4, faro Defesa 28, Fort +16, Ref +6, Von +14 Pontos de Vida 250 Deslocamento 6m (4q)
+302| ND 6
+302| Corpo a Corpo Montante +18 (3d6+15, 19) e chifres +18 (1d6+10).
+302| Búfalo de Batalha O búfalo paladino de Bullton cavalga um leal búfalo-de-guerra (parceiro montaria veterano, veja p. 297). Enquanto o paladino estiver montado, seu deslocamento se torna 12m, ele ignora terreno difícil e recebe +1d8 em uma rolagem de dano em investida.
+302| Fúria Sagrada (Livre) O paladino recebe +4 em testes de ataque e rolagens de dano e RD 5. Esse efeito se encerra se o paladino terminar 1 rodada e não tiver atacado nem sido alvo de um efeito hostil. Recarga (movimento).
+302| Grandes Chifres Quando faz uma investida montada, o paladino pode fazer todos os seus ataques corpo a corpo contra um único alvo.
+302| Marrada Impressionante O paladino recebe +2 em ataques em investida e em testes para empurrar.
+302| For 5, Des 0, Con 3, Int 0, Sab 1, Car 3
+302| Perícias Atletismo +10, Cavalgar +7, Intimidação +10, Nobreza +5, Religião +6.
+302| Equipamento Alforje, armadura completa, montante aumentada. Tesouro Padrão.
+302| Coruja Druida
+302| Humanoide (Moreau) Médio
+302| ND 10
+302| Iniciativa +12, Percepção +16, visão no escuro Defesa 33, Fort +12, Ref +14, Von +24 Pontos de Vida 284 Deslocamento 9m (6q)
+302| Pontos de Mana 55 Corpo a Corpo Bordão x2 +25 (1d8+16). Chamado da Dama Altiva (Padrão) Uma vez
+302| por cena, o moreau da coruja druida invoca 2d4 animais em espaços desocupados em alcance curto, que agem a partir da próxima rodada do druida. Eles têm deslocamento 9m (normal e de escalada) e podem gastar uma ação padrão para causar 2d4 pontos de dano de perfuração em uma criatura adjacente. Os animais têm For –1, Des 2, Defesa 13 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena. e. Magias Como um druida de Allihanna de 10º nível (CD 32). • Comunhão com a Natureza (Completa, 6 PM) O druida recebe 6d4 dados de auxílio que duram pelo dia ou até serem gastos. Sempre que faz um teste de perícia na natureza, ele pode gastar dois desses dados para receber +2d4 no teste. • Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, o druida rola dois dados e usa o melhor resultado, e quando um oponente ataca o druida, rola dois dados e usa o pior resultado. • Ilusão Lacerante (Padrão, 9 PM, sustentada) Uma ilusão de um perigo mortal surge em um cubo de 9m em alcance médio. Criaturas dentro da área ou que iniciem seus
+302| turnos dentro dela sofrem 5d6 pontos de dano psíquico não letal (Von anula). • Silêncio (Padrão, 3 PM, sustentada) O druida cria uma esfera de 6m em um ponto em alcance médio. Criaturas nessa área ficam surdas e por isso não podem lançar magias. • Vidência (Completa, 6 PM, sustentada) O druida pode ver e ouvir uma criatura a sua escolha e seus arredores em alcance ilimitado (Von evita). O teste de resistência é
+302| modificado de acordo com a familiaridade do druida com o alvo da magia (veja Tormenta20, p. 211).
+302| For 1, Des 3, Con 3, Int 2, Sab 5, Car 1
+302| Perícias Adestramento +12, Misticismo +11, Religião +14, Sobrevivência +16. Equipamento Bandoleira de poções, bordão, essência de mana x3, farrapos de ermitão, símbolo sagrado de Allihanna. Tesouro Metade.
+302| Afogado, Bandido, Bugbear, Capanga, Devorador de Medos*, Dragão Feral, Esqueleto, Esqueletos*, Enxame Goblin, Glop, Glooop, Goblin Salteador*, Golem de Bronze, Golem de Ferro, Golem de Pedra, Harpia, Hobgoblin Soldado*,
+302| Pirata, Sahuagin, Soldado Mecânico, Zumbis*.
+303| Habilidades de raça
+303| “As crianças da Dama, atemorizadas, pediram para nunca mais sofrer tanto. Esses somos nós.” — Alvorrrais Hvanholdt, herdeiro do coelho bucaneiro
+303| Herança. Escolha uma das heranças descritas a seguir. Ela representa sua ascendência e determina suas demais habilidades de raça. Além disso, você é considerado também um humano para quaisquer fins.
+303| Longevidade. Normal. Devotos. Qualquer.
+304| Herança da Coruja
+304| Sabedoria +1, +1 em dois atributos.
+304| Espreitador. Você recebe visão no escuro e +2 em Percepção e Vontade.
+304| Garras. Você tem duas armas naturais de garra (dano 1d6, crítico x2, corte), uma em cada mão. Uma vez por rodada, quando usa a ação agredir para atacar com uma arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com uma das garras, desde que ela esteja livre e não tenha sido usada para atacar neste turno. Como alternativa, se tiver habilidades que exijam uma arma secundária (como Estilo de Duas Armas), você pode usá-las com suas garras.
+304| Sapiência. Você pode lançar uma magia de 1º círculo de adivinhação a sua escolha (atributo-chave Sabedoria). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e
+304| Herança da Hiena
+304| Sabedoria +1, +1 em dois atributos.
+304| Destemor. Você recebe +2 em rolagens de dano e em testes de resistência contra criaturas maiores que você.
+304| Faro. Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha.
+304| Mordida. Você possui uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida.
+304| Herança da Raposa
+304| Inteligência +1, +1 em dois atributos.
+304| Agarra-me Se Puderes. Seu deslocamento é 12m (em vez de 9m) e você tem visão na penumbra.
+304| Esperteza Vulpina. Você recebe +2 em duas perícias originalmente baseadas em Inteligência ou Carisma, a sua escolha.
+304| Faro. Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha.
+304| Herança da Serpente
+304| Inteligência +1, +1 em dois atributos.
+304| Arborícola. Você recebe deslocamento de escalada 6m e +2 em Furtividade.
+304| Constritor. Você recebe +2 em testes para agarrar e em rolagens de dano contra criaturas que estiver agarrando.
+304| Instintos Traiçoeiros. Você recebe visão no escuro e +2 em Diplomacia e na CD de seus efeitos mentais.
+304| Herança do Búfalo
+304| Força +1, +1 em dois atributos.
+304| Chifres. Você possui uma arma natural de chifres (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com os chifres.
+304| Faro. Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha.
+304| Marrada Impressionante. Você recebe +2 em ataques em investida e em testes para empurrar, e pode usar Força como atributo-chave de Intimidação (em vez de Carisma).
+304| Herança do Coelho
+304| Destreza +1, +1 em dois atributos.
+304| Patas Ligeiras. Seu deslocamento é 12m e, quando faz uma investida ou um teste de Atletismo para correr, você não precisa percorrer uma linha reta.
+304| Pé de Coelho. Quando faz um teste de uma perícia baseada em Destreza (exceto testes de ataque), você pode gastar 1 PM para rolar dois dados e usar o melhor resultado.
+304| Senso de Preservação. Você recebe visão na penumbra e +2 em Percepção e Reflexos.
+304| Herança do Crocodilo
+304| Constituição +1, +1 em dois atributos.
+304| Mordida Poderosa. Você possui uma arma natural de mordida (dano 1d6, crítico x2, perfuração), com a qual recebe +2 em testes de agarrar. Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida.
+304| Predador Aquático. Você tem deslocamento de natação 6m e recebe +1 na Defesa e +2 em Furtividade.
+304| Surto Reptiliano. Uma vez por cena, você pode gastar 1 PM para realizar uma ação de movimento adicional em seu turno.
+305| Herança do Gato
+305| Carisma +1, +1 em dois atributos.
+305| As Muitas Vidas de um Gato. Você soma seu Carisma em testes de Constituição para estabilizar sangramento e em Acrobacia e, se estiver consciente em uma queda, reduz o dano dela em 3d6.
+305| Garras. Você tem duas armas naturais de garra (dano 1d6, crítico x2, corte), uma em cada mão. Uma vez por rodada, quando usa a ação agredir para atacar com uma arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com uma das garras, desde que ela esteja livre e não tenha sido usada para atacar neste turno. Como alternativa, se tiver habilidades que exijam uma arma secundária (como Estilo de Duas Armas), você pode usá-las com suas garras.
+305| Sentidos Felinos. Você recebe visão na penumbra e +2 em Furtividade e Percepção.
+305| Herança do Leão
+305| Força +1, +1 em dois atributos.
+305| Mordida. Você possui uma arma natural de mordida (dano 1d8, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida.
+305| Rugido Imponente. Você pode gastar uma ação de movimento e 1 PM para emitir um rugido assustador. Todos os inimigos em alcance curto sofrem -2 em rolagens de dano por 1 rodada. Medo.
+305| Sentidos da Realeza. Você recebe visão na penumbra e +2 em Intimidação e Percepção.
+305| Herança do Lobo
+305| Carisma +1, +1 em dois atributos.
+305| Faro. Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha.
+305| Mordida. Você possui uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida.
+305| Táticas de Matilha. Você recebe +2 nas rolagens de dano e na margem de ameaça em ataques contra oponentes que esteja flanqueando.
+305| Herança do Morcego
+305| Destreza +1, +1 em dois atributos. Asas. Você pode pairar a 1,5m do chão com deslocamento 9m. Isso permite que você ignore terreno difícil e o torna imune a dano por queda (a menos que esteja inconsciente). Se não estiver usando armadura pesada, você pode gastar 1 PM por rodada para voar com deslocamento de 12m. Você precisa de espaço para abrir suas asas; quando paira ou voa, ocupa o espaço de uma criatura de uma categoria de tamanho maior que a sua. Criatura da Noite. Você recebe visão no escuro e +2 em Furtividade e Percepção. Ecolocalização. Você pode gastar 1 PM para receber percepção às cegas em alcance médio por 1 rodada.
+305| Herança do Urso
+305| Constituição +1, +1 em dois atributos. Abraço de Urso. Você é Grande e pode usar Constituição como atributo-chave de Intimidação (em vez de Carisma). Faro. Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha. Mordida. Você possui uma arma natural de mordida (dano 1d8, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida.
+305| Mais Humanos que Humanos
+305| Nem todos os moreau são herdeiros completos. Alguns lembram humanos artonianos mais comuns, com traços físicos de animais que não concedem nenhuma habilidade. Para representar isso, ao criar um personagem humano de Moreania, você pode definir que ele possui traços cosméticos de algum animal, como escamas em alguns pontos do corpo, orelhas de gato e outros. Em termos de características de raça, entretanto, ele será um humano.

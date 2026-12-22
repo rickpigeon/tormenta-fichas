@@ -1,0 +1,647 @@
+
+===== Deuses p. 40 (PDF 42) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+Tabela 1-1: O Frade
+
+Nível
+
+Habilidades de Classe
+
+1º Devoto fiel, erudição, magias (1º círculo)
+
+2º Poder de frade, versiculário
+
+3º Poder de frade
+
+4º Poder de frade
+
+5º Dádiva da fé, magias (2º círculo), poder de frade
+
+6º Poder de frade
+
+7º Poder de frade
+
+8º Poder de frade
+
+9º Magias (3º círculo), poder de frade
+
+10º Poder de frade
+
+11º Poder de frade
+
+12º Poder de frade
+
+13º Magias (4º círculo), poder de frade
+
+14º Poder de frade
+
+15º Poder de frade
+
+16º Poder de frade
+
+17º Magias (5º círculo), poder de frade
+
+18º Poder de frade
+
+19º Poder de frade
+
+20º Poder de frade, solo santificado
+
+• Bênção Fortalecedora. Quando você lança Bênção, os aliados abençoados recebem uma quantidade de PV temporários igual a 5 vezes o bônus em testes de ataque fornecido pela magia. Esses PV temporários duram enquanto a magia durar. Pré-requisito: Bênção.
+• Canto Monástico. Você pode gastar uma ação padrão e 1 PM para entoar um cântico religioso. Faça um teste de Atuação para ajudar (Tormenta20, p. 221). Seus aliados em alcance curto recebem um bônus igual ao bônus de ajuda em um teste de perícia feito até o fim da cena ou na CD para resistir a uma de suas habilidades usada até o fim da cena. Pré-requisito: treinado em Atuação.
+• Comunhão Vital. Quando lança uma magia que cure uma criatura, você pode pagar +2 PM para que outra criatura em alcance curto (incluindo você
+
+mesmo) recupere uma quantidade de pontos de vida igual à metade dos PV da cura original. e
+• Copista. Você pode criar pergaminhos, como se tivesse o poder Escrever Pergaminho. Se tiver ambos, pode fabricar o dobro de pergaminhos ao mesmo tempo (pagando o custo de matéria-prima de ambos). Pré-requisito: treinado em Ofício (escriba).
+• Conhecimento Mágico. Você aprende duas magias de qualquer círculo que possa lançar. Você pode escolher este poder quantas vezes quiser.
+• Cozinheiro da Abadia. Quando prepara um prato especial, você pode combinar os efeitos de dois pratos. Você faz apenas um teste de Ofício, mas paga o custo de ambos. Pré-requisito: treinado em Ofício (cozinheiro).
+• Estudante Diligente. No começo do dia você pode escolher uma perícia em que não seja treinado. Se fizer isso, até o fim do dia você sofre uma penalidade de –2 PM, mas pode fazer testes da perícia escolhida como se fosse treinado nela.
+• Fé e Razão. Quando usa uma habilidade de frade, você pode gastar uma quantidade de PM limitada por sua Inteligência. Se fizer isso, a CD dessa habilidade aumenta em +1 por PM gasto.
+• Mago Branco. Suas magias de cura de luz custam –1 PM e curam +1 PV por dado de cura. Pré-requisito: 3º nível de frade.
+• Memorizar Liturgia. Uma vez por dia, você pode gastar 1 hora de estudo e um número de pergaminhos que contenham magias divinas igual ou menor que sua Inteligência. Até o fim do dia, você pode lançar as magias contidas nesses pergaminhos como se as conhecesse ou, se já conhecia a magia, você soma sua Inteligência no limite de PM para lançá-la. Pré-requisitos: Copista, 8º nível de frade.
+• Ofício do Mosteiro. Você pode fabricar itens de vestuário com Ofício (artesão) e pode usar essa perícia para fabricar itens com uma melhoria. Pré-requisito: treinado em Ofício (artesão).
+• Psicografia. Seus textos recebem inspiração divina. Você pode fabricar pergaminhos de qualquer magia divina (mesmo uma que não conheça) de quaisquer círculos a que tenha acesso. A CD para fabricar um desses pergaminhos aumenta em +5. Pré-requisitos: Copista, 5º nível de frade.
+• Sacrário da Erudição. Quando lançam magias a partir de pergaminhos, você e seus aliados dentro do sacrário recebem +1 PM para gastar em aprimoramentos (mesmo que não conheçam a magia). e
+• Sacrário da Misericórdia. No início dos seus turnos, cada criatura a sua escolha dentro do sacrário
+
+40 Capítulo 1
+
+===== Deuses p. 41 (PDF 43) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+recupera uma quantidade de PV igual a 5 + sua Sabedoria. Este sacrário tem duração sustentada. Pré-requisito: 5º nível de frade. e
+• Sacrário da Resiliência. Você e seus aliados dentro do sacrário recebem +2 em testes de resistência e na Defesa. Quando cria este sacrário, você pode gastar mais PM para fortalecer seu efeito; para cada 2 PM adicionais gastos, o bônus concedido pelo sacrário aumenta em +1 (bônus máximo limitado pelo círculo máximo de magias que você pode lançar). Pré-requisito: 5º nível de frade. e
+• Sacrário da Solenidade. Criaturas dentro da área ficam sob condição terrível para lançar magias e sofrem –2 na Defesa. Quando cria este sacrário você pode gastar mais PM para fortalecer seu efeito; para cada 2 PM adicionais gastos, a penalidade causada pelo sacrário aumenta em 1 (penalidade máxima limitada pelo círculo máximo de magias que você pode lançar). e
+• Sacrário da Verdade. Sempre que uma criatura na área passa em um teste de Acrobacia, Enganação, Furtividade ou Ladinagem, ou acerta um ataque contra uma criatura sob efeito de uma ou mais condições, ela sofre 2d6 pontos de dano psíquico por círculo de magia a que você tem acesso. e
+• Sacrário das Sombras. A área do sacrário é coberta por sombras; criaturas dentro dela recebem camuflagem leve e, se forem mortos-vivos, também recebem +2 na Defesa e em testes de perícia. e
+• Sacrário do Compartilhamento. Este sacrário tem duração sustentada. Quando lança uma magia de 1º ou 2º círculo que tenha apenas você como alvo, se estiver em alcance curto deste sacrário você pode gastar 2 PM para que um aliado dentro dele receba o efeito básico dessa magia. Pré-requisito: 7º nível de frade.
+• Sacrário do Ocaso. Este sacrário é criado com 60 pontos de ocaso. No início de seus turnos, o sacrário perde 1d10 pontos de ocaso, e cada criatura dentro dele perde esse valor em PV. A perda de PV aumenta em +1d10 para cada círculo de magia que você possa lançar além do 1º. Quando cria o sacrário, você pode gastar mais PM para fortalecer seu efeito; para cada PM adicional gasto, o sacrário é criado com +20 pontos de ocaso. O sacrário desaparece quando seus pontos de ocaso terminam. e
+• Sermão da Celeridade. Uma vez por rodada, você pode gastar 5 PM para fazer um aliado em alcance curto ganhar uma ação padrão adicional no próximo turno dele. Você só pode usar esta habilidade uma vez por cena em cada aliado. Pré-requisito: 8º nível de frade. e
+
+Dom da Ressurreição e Frades
+O poder concedido Dom da Ressurreição (Tormenta20, p. 133), originalmente limitado a clérigos, também pode ser escolhido por frades de Thyatis.
+• Sermão da Égide. Você pode gastar uma ação padrão e 3 PM para orar por proteção para uma criatura em alcance curto. Até o seu próximo turno, quando essa criatura sofrer dano, ela pode gastar essa proteção para reduzir esse dano à metade. e
+• Teologia Aplicada. Escolha duas perícias. Quando faz um teste de uma dessas perícias (exceto testes de ataque), você pode gastar 1 PM para rolar novamente esse teste, usando Religião. Você pode escolher este poder outras vezes para perícias diferentes.
+• Transferir Sacrário. Você pode gastar uma ação de movimento e 1 PM para transferir um de seus sacrários no alcance em que você pode criá-lo para outro ponto no mesmo alcance.
+• Zelador dos Vinhedos. Você pode usar Ofício (cozinheiro) para preparar poções de magias que você conheça e cujo alvo seja 1 criatura. As poções tomam a forma de bebidas e seguem as regras desses itens (Heróis de Arton, Capítulo 3), exceto que ingeri-las é uma ação padrão. A bebida pode ser comum ou especial. No segundo caso, a CD para fabricá-la aumenta em +5 e o custo aumenta conforme a bebida especial, mas consumi-la gera ambos os efeitos (da poção e da bebida especial). Pré-requisito: treinado em Ofício (cozinheiro).
+Dádiva da Fé. No 5º nível, você recebe Proteção Sagrada (se sua divindade canaliza energia positiva) ou Cólera Divina (se canaliza energia negativa).
+• Proteção Sagrada. Você pode gastar uma ação de movimento e até 2 PM por círculo de magia a que tem acesso para energizar seu símbolo sagrado até o fim da cena. Enquanto você estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Criaturas a sua escolha dentro dessa aura recebem redução de dano igual à metade do total de PM gastos.
+• Cólera Divina. Você pode gastar uma ação de movimento e até 2 PM por círculo de magia a que tem acesso para energizar seu símbolo sagrado até o fim da cena. Enquanto você estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Criaturas a sua escolha dentro dessa aura recebem um bônus em suas rolagens de dano igual à metade do total de PM gastos.
+Solo Santificado. No 20º nível, o raio de sua Dádiva da Fé muda para 30m e criaturas afetadas por ela também somam o bônus concedido pela habilidade na CD de suas próprias habilidades.
+
+Campeões dos Deuses 41
+
+===== Deuses p. 42 (PDF 44) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+Novos Poderes Concedidos
+
+Abraço da Fênix
+
+Thyatis
+
+Você se torna imune a fogo. Se fosse sofrer dano
+
+mágico de fogo, em vez disso cura PV em quantidade
+
+igual à metade desse dano (se já faz isso por outro
+
+efeito, cura a quantidade completa).
+
+Adaga Noturna
+
+Tenebra
+
+Você pode gastar 1 PM para fazer uma arma de
+
+perfuração que esteja usando causar +1d6 pontos de
+
+dano de frio até o fim da cena. e
+
+A Ferramenta Certa
+
+Hyninn
+
+Você pode gastar 1 PM para fazer uma ferramenta
+
+ou um equipamento de aventura de até T$ 400 aparecer
+
+na sua mão ou em um espaço adjacente. O item dura
+
+até o fim da cena, ou até deixar sua posse. e
+
+Alimentar-se do Pavor Kallyadranoch, Megalokk
+Quando uma criatura em alcance curto sob efeito de uma condição de medo morre, você recebe pontos de vida temporários iguais ao dobro do seu ND, que duram até o fim da cena.
+
+Alma de Mudança Thwor, Valkaria
+No início de cada aventura, você pode trocar uma quantidade de poderes (limitada por sua Sabedoria) por poderes diferentes cujos pré-requisitos cumpra. Você não pode trocar este poder.
+
+Andarilho Carregado Valkaria
+Sua mochila de aventureiro não conta no seu limite de itens vestidos e, se estiver vestindo uma dessas mochilas, você pode usar Sabedoria para estabelecer seu limite de carga (em vez de Força). A critério do mestre, este poder pode ser aplicado a outro item equivalente (como uma mochila de carga).
+
+Armadilha Divina
+
+Hyninn
+
+Você recebe um poder de Armadilha do caçador
+
+(Tormenta20, p. 50) a sua escolha. Por ser criada a partir
+
+de energia divina, essa armadilha pode ser preparada
+
+em locais sem os materiais propícios. e
+
+Armadura de Ossos
+
+Tenebra
+
+Você pode gastar uma ação de movimento e 2 PM
+
+para receber +2 na Defesa e em Intimidação, e redução
+
+de corte, frio e trevas 5 até o fim da cena. e
+
+Armas da Destruição Arsenal
+Você recebe +1 nas rolagens de dano e no multiplicador de crítico com armas nas quais é proficiente.
+Armas da Selvageria Megalokk
+Para você, armas naturais são armas favoritas de Megalokk. Você recebe +2 em rolagens de dano com elas, pode usar Abençoar Arma (Tormenta20, p. 57) nelas e, quando usa esse poder ou a magia Armamento da Natureza, pode aplicar seus benefícios a todas as suas armas naturais (sem custo adicional).
+Aventureiro Inquieto Valkaria
+Uma vez por busca (Tormenta20, p. 278), você pode rolar novamente um teste recém-realizado (mas deve aceitar o novo resultado) e, quando recebe uma recompensa ou um castigo aleatório por uma busca (incluindo rolagens na Tabela 8-1; Tormenta20, p. 328), rola dois dados e escolhe entre os dois resultados.
+
+Baforada Dracônica
+
+Kallyadranoch
+
+Escolha um elemento entre ácido, eletricidade,
+
+fogo, frio, luz ou trevas (uma vez feita, essa escolha
+
+não pode ser mudada). Uma vez por rodada, você
+
+pode gastar PM (limitados por sua Constituição)
+
+para desferir um sopro elemental em uma criatura em
+
+alcance curto. Para cada PM que você gastar, o alvo
+
+sofre 1d10 pontos de dano do tipo escolhido (Reflexos
+
+CD Con reduz à metade). Recarga (movimento).
+
+Barreira de Coral
+
+Oceano
+
+Você pode gastar uma ação de movimento e 3 PM
+
+para cobrir seu corpo de coral. Até o fim da cena, você
+
+recebe +5 na Defesa e, sempre que sofrer um ataque
+
+corpo a corpo, o atacante sofre dano de perfuração
+
+igual a 1d6 + sua Constituição. Para cada patamar
+
+acima de iniciante, esse dano aumenta em +1d6. e
+
+Belo Presente
+
+Wynna
+
+Uma vez por cena, você pode pedir a Wynna o
+
+conhecimento de uma magia que tenha visto sendo
+
+lançada nessa aventura e que seja de um círculo a que
+
+você tenha acesso. Gaste uma ação padrão e faça um
+
+teste de Religião (CD 15 + custo em PM da magia).
+
+Se passar, você pode lançar essa magia até o fim do
+
+seu próximo turno (pagando seus custos normais).
+
+42 Capítulo 1
+
+===== Deuses p. 43 (PDF 45) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+Divindade Aharadak Allihanna Arsenal Azgher Hyninn Kallyadranoch Khalmyr Lena Lin-Wu Marah Megalokk Nimb Oceano Sszzaas Tanna-Toh Tenebra Thwor Thyatis Valkaria Wynna
+
+Tabela 1-2: Novos Poderes Concedidos
+Poderes Concedidos Corromper Equipamento, Espalhar a Corrupção, Júbilo na Dor, Mediador da Tempestade Companheiro Silvestre, Espírito Animal, Estouro da Trobada, O Sol que nos Aquece, Trilha Desimpedida Armas da Destruição, Expurgar a Derrota, Ferramentas da Guerra, Vitória a Qualquer Custo Imolação Sagrada, O Sol que nos Aquece, Proeminência Solar, Resplendor Divino A Ferramenta Certa, Armadilha Divina, Dom da Furtividade, O Dobro ou Nada Alimentar-se do Pavor, Baforada Dracônica, Poder sem Limites, Temor Arcano, Terror Profundo Dom da Vontade, Jurista Divino, Pilar de Heredrimm, Quebrar Encanto Companheiro Celeste, Curar o Espírito, Magia Piedosa, Transbordar Cura Cerimonialista Divino, Exaltar Honra, Jurista Divino, Mestre de Si, Saque Celestial Cancioneiro da Esperança, Companheiro Celeste, Discurso Conciliador, Remorso do Belicista Alimentar-se do Pavor, Armas da Selvageria, Chamado Monstruoso, Terror Profundo Magia Caótica, Nimb, O Dobro ou Nada, Só os Loucos Sabem Barreira de Coral, Égide dos Mares, Golpe Tempestuoso, Mar Revolto, Navegador Sagrado Dom dos Segredos, Magia Venenosa, Manto Ardiloso, Mordida de Víbora Biblioteca Divina, Espírito do Conhecimento, Golpe Semântico, Palavra de Poder, Perceber Farsas Adaga Noturna, Armadura de Ossos, Passo Sombrio, Toque de Não Vida Alma de Mudança, O Futuro que Vier Disso, Terror Profundo, Ushultt Abraço da Fênix, Imolação Sagrada, Magia Piedosa, Redirecionar Destino Alma de Mudança, Andarilho Carregado, Aventureiro Inquieto, Convicção Ambiciosa Belo Presente, Familiar Elemental, Poder do Vínculo, Sorvo de Mana
+
+Biblioteca Divina
+
+Tanna-Toh
+
+Você recebe uma perícia treinada. A cada patamar
+
+de jogo (Tormenta20, p. 35) acima de iniciante, recebe
+
+mais uma perícia treinada.
+
+Cancioneiro da Esperança
+
+Marah
+
+Você pode gastar uma ação padrão e 2 PM para
+
+entoar uma canção de superação e paz. Criaturas
+
+escolhidas (limitadas por seu Carisma) em alcance
+
+curto recebem +2 em testes (exceto testes de ataque)
+
+e +3m de deslocamento até o fim da cena. Se uma
+
+criatura afetada for executar uma ação hostil, perde
+
+esses bônus.
+
+Cerimonialista Divino Lin-Wu﻿
+Uma vez por dia, você pode gastar 1 hora para executar uma cerimônia tradicional que afeta até 1 + seu Carisma criaturas por 1 dia. Faça um teste de Religião com um bônus igual ao seu Carisma. Para cada 10 pontos do resultado, cada criatura afetada recebe um dado de auxílio. Quando faz um teste de atributo ou perícia (exceto Enganação, Furtividade e Ladinagem),
+
+a criatura pode gastar um deles para receber +1d6 de bônus no teste. Para criaturas que gastarem T$ 25 em oferendas no ritual, esse bônus muda para +1d8.
+Chamado Monstruoso Megalokk
+Você aprende e pode lançar Conjurar Monstro e pode lançar e sustentar essa magia sem violar suas Obrigações & Restrições. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e
+Companheiro CelesteLena, Marah
+Você possui um luminar (veja p. 277) que o acompanha como um parceiro iniciante. Se perder esse luminar, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas.
+Companheiro Silvestre Allihanna
+Você possui um espírito da natureza que o acompanha como um parceiro perseguidor iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um bogum inciante (p. 190). Se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas.
+
+Campeões dos Deuses 43
+
+===== Deuses p. 44 (PDF 46) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+Convicção Ambiciosa Valkaria
+Quando luta em desvantagem (um encontro contra o dobro de inimigos que seu grupo, ou com ND maior que o do grupo), você recebe +2 em testes de perícia até o fim da cena. Além disso, se houver um ou mais inimigos de ND igual ou maior que seu nível, você recebe uma ação padrão extra em seu primeiro turno de combate.
+
+Corromper Equipamento
+
+Aharadak
+
+Você pode gastar 2 PM para cobrir uma arma, um escudo ou um esotérico que esteja empunhando com carapaça quitinosa. Até o fim da cena, o item recebe os benefícios de matéria vermelha (Tormenta20, p. 167), cumulativo com outros materiais especiais. Se usar este poder em uma arma produzida com Armamento Aberrante, seu custo é reduzido em –1 PM.
+
+Curar o Espírito
+
+Lena
+
+Você pode gastar uma ação completa para inspirar esperança em uma criatura que possa tocar. Faça um teste de Carisma (CD 10). Se você passar, a criatura recupera 1d4+1 PM. Você só pode usar este poder uma vez por dia numa mesma criatura.
+
+Discurso Conciliador Marah
+Quando faz um teste de Diplomacia para mudar atitude, você pode rolar dois dados e usar o melhor resultado ou ambos (como se tivesse usado mudar atitude duas vezes). Se passar em ambos, as mudanças de atitude são cumulativas.
+
+Dom da Furtividade
+
+Hyninn
+
+Você soma sua Sabedoria em Furtividade e, para
+
+você, lançar magias é um ato pouco chamativo, o que
+
+reduz a penalidade para se esconder após conjurar
+
+para –10 (mas você ainda precisa de gestos e palavras).
+
+Dom da Vontade
+
+Khalmyr
+
+Você recebe +2 em Vontade e, uma vez por cena,
+
+quando passa em um teste de Vontade contra um
+
+efeito de um inimigo ou de um perigo apresentado
+
+pelo mestre, recebe 1d4 PM temporários.
+
+Dom dos Segredos
+
+Sszzaas
+
+Você pode gastar uma ação padrão e 2 PM para suplicar a Sszzaas por um segredo místico. Faça um teste de Carisma (CD 10, +2 para cada vez que usou este poder no mesmo dia). Se passar, você aprende e pode lançar uma magia de 1º círculo até o fim da cena (atributo-chave Car ou o seu atributo de conjuração, se houver).
+
+Égide dos Mares
+
+Oceano
+
+Você possui um espírito das águas que o acompanha como um parceiro guardião iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um escudeiro inciante (p. 191). Em ambos os casos, se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas.
+
+Espalhar a Corrupção Aharadak
+Quando chega em uma comunidade, você pode gastar um dia e fazer um teste de Religião (CD 20). Se passar, você planta a semente da corrupção no coração das pessoas em uma área equivalente a uma aldeia, um castelo ou um bairro de uma cidade grande. Por uma semana, ou até você partir do lugar, a categoria de atitude dessas pessoas em relação umas às outras piora em um passo, à medida que o senso moral delas se deteriora e seus piores desejos vêm à tona. Isso pode ser útil para gerar conflitos entre elas, embora caiba a você descobrir exatamente como se aproveitar deles.
+
+Espírito Animal
+
+Allihanna
+
+Você pode gastar uma ação de movimento e 2 PM para conjurar um espírito animal que o envolve e luta com você. Até o fim da cena, você não pode ser flanqueado e recebe 10 PV temporários e uma arma natural (dano 1d6, crítico x2, tipo a sua escolha entre corte, impacto ou perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com essa arma. Quando usa este poder, você pode gastar PM adicionais (custo total limitado por sua Sabedoria). Para cada PM adicional, os PV temporários aumentam em +5. e
+
+Espírito do Conhecimento
+
+Tanna-Toh
+
+Você pode gastar uma ação padrão e 2 PM para invocar uma manifestação do saber em um espaço desocupado em alcance curto. Ela é um espírito Minúsculo que tem deslocamento de voo 6m, Força nula, Defesa 15, 1 PV, visão no escuro e falha em qualquer teste oposto. No início de seus turnos, ela pode usar a ação movimentar-se uma vez. Você pode perceber tudo que a manifestação for capaz de perceber e pode lançar magias a partir dela (exceto magias de alcance pessoal com alvo você). A manifestação desaparece quando morre ou no fim da cena. e
+
+Estouro da Trobada Allihanna
+Você pode gastar uma ação completa e 2 PM para convocar uma manada de trobos (ou outro animal da
+
+44 Capítulo 1
+
+===== Deuses p. 45 (PDF 47) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+região) em um ponto desocupado a sua escolha em alcance curto com duração sustentada. A manada é Enorme e pode passar pelo espaço de outras criaturas. Você pode gastar uma ação de movimento para mover a manada 12m em linha reta. Criaturas pelas quais ela passar sofrem 3d6 pontos de dano de impacto e ficam caídas (Fort CD Sab reduz à metade e evita a condição).
+
+Exaltar Honra
+
+Lin-Wu
+
+Você pode gastar 2 PM para gerar uma aura de honradez de 9m de raio que dura até o fim da cena. Dentro dessa área, devotos de Lin-Wu e personagens que sigam algum código de conduta (como Código de Honra ou Código do Herói) recebem +5 em Diplomacia e Nobreza, e todas as criaturas na área sofrem –5 em perícias desonradas (Enganação, Furtividade e Ladinagem). Apenas personagens com a habilidade Abençoado ou Devoto Fiel podem escolher este poder.
+
+Expurgar a Derrota Arsenal
+Se estiver com 0 PM, você pode gastar seus pontos de vida (exceto PV temporários) no lugar de mana, à taxa de 3 PV por 1 PM. Você não pode reduzir seus PV a 0 ou menos dessa forma e não pode usar este poder se estiver sob efeito de ter descumprido suas Obrigações & Restrições. Pontos de vida gastos dessa forma só podem ser recuperados com descanso.
+
+Familiar Elemental
+
+Wynna
+
+Você possui um espírito arcano que o acompanha como um familiar com as habilidades de um adepto iniciante. Alternativamente, se você tiver o suplemento Ameaças de Arton, pode receber um familiar elemental inciante, escolhido entre aquin'ne, t'peel, pakk ou terrier (p. 88). Em ambos os casos, se perder esse parceiro, você pode receber outro com uma cerimônia que exige 1 dia e T$ 100 em oferendas.
+
+Ferramentas da Guerra Arsenal
+Uma vez por dia, você pode gastar 1 hora e T$ 10 por item para abençoar uma quantidade de itens limitada por sua Sabedoria. Armas abençoadas dessa forma fornecem +2 em rolagens de dano, e armaduras e escudos fornecem RD 2. Se o usuário de um item abençoado for derrotado em combate, o item é destruído. Os efeitos da bênção duram 1 dia. e
+
+Golpe Semântico
+
+Tanna-Toh
+
+Você pode substituir testes de Diplomacia e Intimidação por Conhecimento.
+
+Golpe Tempestuoso
+
+Oceano
+
+Quando acerta um ataque corpo a corpo, você pode gastar 2 PM. Se fizer isso, a criatura é empurrada 3m em uma direção a sua escolha e fica desprevenida por 1 rodada.
+
+Imolação Sagrada Azgher, Thyatis
+Você pode gastar uma ação padrão e 1 PM para cobrir seus braços com chamas com duração sustentada. Nesse estado, seus ataques corpo a corpo causam +1d6 pontos de dano de fogo. e
+
+Júbilo na Dor
+
+Aharadak
+
+Quando causa ou sofre dano, você recebe redução de dano 1. Esse efeito é cumulativo e limitado por sua Sabedoria e termina se você passar 1 rodada sem causar ou sofrer dano.
+
+Jurista Divino
+
+Lin-Wu, Khalmyr
+
+Você pode usar Sabedoria para Nobreza (em vez de Inteligência) e pode usar essa perícia no lugar de Diplomacia e Intimidação.
+
+Magia Caótica
+
+Nimb
+
+Quando lança uma magia, você pode gastar +2 PM. Se fizer isso, a CD para resistir a essa magia é calculada com 1d20 + seus modificadores, em vez de 10 + seus modificadores.
+
+Magia Piedosa
+
+Lena, Thyatis
+
+Quando lança uma magia que causa dano, você pode fazer com que ela cause dano não letal.
+
+Magia Venenosa
+
+Sszzaas
+
+Suas magias com resistência Fortitude recebem o seguinte aprimoramento. +1 PM: além do normal, criaturas que falharem perdem 1d12 PV por veneno, ou 1d6 se passarem na resistência.
+
+Manto Ardiloso
+
+Sszzaas
+
+Você aprende a magia Disfarce Ilusório (CD Car). Na primeira vez que interage com alguém enquanto está sob efeito dessa magia, você recebe +10 no teste de Diplomacia para mudar a atitude dela. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e
+
+Mar Revolto
+
+Oceano
+
+Você pode gastar 1 PM para gerar uma aura de 6m de raio com duração sustentada. No início de seus turnos, criaturas a sua escolha na área devem passar em um teste de Acrobacia (CD Sab, +5 se a criatura estiver dentro da água) para não cair. e
+
+Campeões dos Deuses 45
+
+===== Deuses p. 46 (PDF 48) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+Mediador da Tempestade
+
+Aharadak
+
+Você pode se comunicar com lefeu inteligentes (Int –3 ou maior) livremente e recebe +5 em testes de Diplomacia e Intuição com criaturas da Tormenta e devotos de Aharadak.
+
+Mestre de Si
+
+Lin-Wu
+
+Você passa automaticamente no primeiro teste de Vontade contra um efeito de um inimigo que fizer a cada cena.
+
+Mordida de Víbora
+
+Sszzaas
+
+Você recebe uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Suas presas são retráteis e podem armazenar até 2 doses de veneno de contato. Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se acertar, pode inocular uma das doses de veneno no alvo.
+
+Navegador Sagrado Oceano
+Você pode usar Sabedoria para Pilotagem (em vez de Destreza) e, enquanto estiver em uma embarcação aquática, suas magias divinas custam –2 PM.
+
+Nimb
+
+Nimb
+
+Você é Nimb. Ou um filho ou filha dele. Ou
+
+uma casca de banana na qual ele escorregou certa
+
+vez. Você pode gastar uma ação padrão e 2 PM para
+
+gerar uma habilidade única. Para isso, role 1d6 em
+
+cada coluna abaixo. e
+
+1d6 Área/Alvo
+
+Efeito
+
+Criaturas em
+
+Ficam verdes por 1 dia;
+
+1 um cone de 6m. sofrem –2 em testes
+
+baseados em Carisma.
+
+2 Até 1d3 criaturas em alcance médio.
+
+Curam 3d6 PV.
+
+Criaturas em
+
+Em seu próximo teste,
+
+3 um raio de 9m. rolam 2 dados e você
+
+escolhe o resultado.
+
+Criaturas em uma 4 esfera com 6m de raio
+em alcance curto.
+
+Perdem 3d6+3 pontos de vida.
+
+5 Criaturas em 1d3 linhas de 15m.
+
+Recebem 1d4 PM temporários que duram 1 rodada.
+
+Criaturas escolhidas
+
+Podem usar Poder
+
+6 em alcance curto. Oculto (Tormenta20, p.
+
+134) até o fim da cena.
+
+O dobro ou nada
+
+Hyninn, Nimb
+
+Quando usa uma habilidade com custo em PM, você pode pagar o dobro desse custo (após aplicar efeitos que alterem o custo) para aumentar a CD da habilidade em +5. Se pelo menos um alvo passar no teste de resistência, você fica alquebrado. Este poder não pode ser usado em magias, incluindo simuladas.
+
+O Futuro que vier disso Thwor
+Quando faz um teste, você pode rolar um dado a sua escolha (d4 a d20) e somar o resultado a esse teste. Quando você faz isso, o mestre recebe um dado do mesmo tipo, que pode gastar para aplicar como penalidade em um de seus testes até o fim da próxima sessão. Você não pode usar este poder novamente na mesma sessão até que o mestre use o dado que recebeu.
+
+O Sol que nos Aquece
+
+Allihanna, Azgher
+
+Você pode gastar uma ação padrão e 2 PM para projetar uma aura de luz solar em um raio de 6m. Nessa área, habilidades mágicas de fogo ou luz e relacionadas a plantas (como Controlar Plantas) custam –1 PM (cumulativo com outras reduções) e criaturas com sensibilidade a luz e mortos-vivos ficam vulneráveis. e
+
+Palavra de Poder
+
+Tanna-Toh
+
+Você aprende e pode lançar Comando. Caso aprenda novamente essa magia, seu custo diminui em –1 PM. e
+
+Passo Sombrio
+
+Tenebra
+
+Uma vez por rodada, você pode gastar 2 PM para se teleportar para um espaço desocupado em alcance curto. Se tanto você quanto esse espaço estiverem sob escuridão, o custo deste poder diminui em –1 PM. Você não pode usar este poder se estiver imóvel. e
+
+Perceber Farsas
+
+Tanna-Toh
+
+Você recebe +5 em Intuição e se torna imune a efeitos de ilusão.
+
+Pilar de Heredrimm
+
+Khalmyr
+
+Você pode gastar 2 PM para receber +2 na Defesa e redução de dano 5 até o fim da cena ou até encerrar este poder (uma ação livre). Enquanto esse efeito estiver ativo, seu deslocamento é reduzido à metade.
+
+Poder do Vínculo
+
+Wynna
+
+Você pode gastar uma ação de movimento e uma quantidade de PM (limitada ao círculo de magias a que tem acesso) para tocar em uma criatura capaz de lançar magias. O custo em PM da próxima magia que ela lançar diminui em um valor igual aos PM que você gastou.
+
+46 Capítulo 1
+
+===== Deuses p. 47 (PDF 49) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+Poder Sem Limites Kallyadranoch
+A CD e os limites de PM de suas habilidades (exceto magias e habilidades que as simulem) aumentam em um valor igual ao seu patamar.
+
+Proeminência Solar Azgher
+Suas magias que causam dano de fogo e que têm um teste de resistência recebem o seguinte aprimoramento: +1 PM: criaturas que falhem na resistência ficam em chamas e lentas até apagarem as chamas.
+
+Quebrar Encanto
+
+Khalmyr
+
+Você recebe +2 em testes de ataque para quebrar. Quando usa essa manobra, você pode gastar 2 PM. Se você acertar o ataque, o item e seu portador sofrem o efeito de Dissipar Magia, usando o resultado do teste de quebrar como teste de Misticismo e CD para resistir. e
+
+Redirecionar Destino Thyatis
+No início de cada dia, role um d20 e anote seu valor. Uma vez por rodada, quando uma criatura em alcance curto faz um teste, você pode gastar 3 PM para substituir o resultado do d20 desse teste pelo último valor anotado para este poder. O resultado do d20 substituído se torna seu novo valor anotado. e
+
+Remorso do Belicista Marah
+Uma vez por rodada, quando sofre dano de um inimigo, você pode gastar 1 PM. Se fizer isso, ele sofre uma penalidade cumulativa de –2 em testes de ataque e rolagens de dano até o fim da cena. Mental.
+
+Resplendor Divino
+
+Azgher
+
+Você pode gastar 2 PM para gerar uma aura de luz solar com 9m de raio que dura até o fim da cena. Além de sofrer os efeitos de exposição à luz, criaturas dentro da aura perdem toda camuflagem por escuridão e efeitos semelhantes (como da cobertura de sombras do aprimoramento da magia Escuridão). e
+
+Saque Celestial
+
+Lin-Wu
+
+Você pode gastar 1 PM para sacar ou guardar uma arma como uma ação livre. Se sacar sua arma e fizer um ataque corpo a corpo no mesmo turno, você recebe +2 nesse teste de ataque e seu dano aumenta em dois passos (apenas uma vez contra cada criatura por cena).
+
+Só os Loucos Sabem
+
+Nimb
+
+Role duas perícias na Tabela 6-6 (Tormenta20, p. 279). Você se torna treinado nelas (se já for, recebe +3 nessa perícia). No começo de cada dia, você pode gastar 3 PM para rolar novas perícias.
+
+Sorvo de Mana
+
+Wynna
+
+Sempre que falhar no teste de resistência contra uma magia de um inimigo, você recupera uma quantidade de PM igual ao círculo dela.
+
+Temor Arcano
+
+Kallyadranoch
+
+Quando um inimigo em alcance médio sob efeito de uma condição de medo falha em um teste de resistência contra uma de suas magias, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível, e eles desaparecem no fim da cena.
+
+Terror Profundo
+Kallyadranoch, Megalokk, Thwor
+Você recebe +2 em Intimidação e na CD de seus efeitos de medo.
+
+Toque de Não Vida
+
+Tenebra
+
+Você pode gastar uma ação de movimento e 2 PM para fornecer a si mesmo ou a uma criatura adjacente 2d12 PV temporários (que são sempre os primeiros a serem perdidos) e, enquanto os PV temporários durarem, camuflagem leve. e
+
+Transbordar Cura
+
+Lena
+
+Quando você usa um efeito de cura, quaisquer pontos de vida excedentes desse efeito se tornam pontos de vida temporários, até um valor máximo igual ao dobro do nível do alvo.
+
+Trilha Desimpedida Allihanna
+Você aprende e pode lançar a magia Caminhos da Natureza. Se aprender essa magia, o custo dela diminui em –1 PM. e
+
+Ushultt
+
+Thwor
+
+Escolha um de seus aliados como seu ushultt. Enquanto estiverem em alcance curto um do outro, vocês recebem +2 em testes de ataque e rolagens de dano (esse bônus aumenta para +3 se o ushultt também for duyshidakk). Você pode trocar seu ushultt uma vez por aventura.
+
+Vitória a qualquer custo
+
+Arsenal
+
+Quando faz um teste de ataque, de resistência ou de Guerra, você pode gastar 2 PM para rolar novamente esse teste. Você pode fazer isso várias vezes no mesmo teste, mas cada novo uso aumenta o custo em +1 PM.
+
+Campeões dos Deuses 47
+
+===== Deuses p. 48 (PDF 50) — E:\RPG\Tormenta 20\livros\T20-Deuses-de-Arton-Ebook.pdf =====
+Equipamentos Religiosos
+
+Esta seção descreve diversos equipamentos relacionados às divindades de Arton. Embora geralmente sejam usados por devotos, muitos desses itens não exigem uma conexão divina e frequentemente são empregados por aventureiros sem nenhuma ligação com os deuses.
+Equipamento de Aventura
+Água Benta Concentrada. Criada com os mais puros ingredientes, esta água funciona como água benta (Tormenta20, p. 155), mas causa 4d10 pontos de dano. É fabricada com o mesmo aprimoramento de Abençoar Alimentos, mas seu componente material custa T$ 30.
+Amuleto de Khalmyr. Este amuleto em formato de balança não é usado apenas por devotos de Khalmyr — todos os artonianos podem se beneficiar dele. Contudo, por não ser mágico, dizem que apenas os chatos mais previsíveis o utilizam... Quando faz um teste de perícia, você pode fazer um teste de Sabedoria (CD 10). Se passar, pode escolher 10 para esse teste de perícia (em vez de usar o valor rolado no d20). Uma vez que você use este efeito em um teste, o amuleto perde seus “poderes”, tornando-se inútil.
+Amuleto de Nimb. Este amuleto em formato de dado não é usado apenas por devotos de Nimb — todos os artonianos podem se beneficiar dele. Contudo, por não ser mágico, dizem que apenas os crédulos o utilizam... Quando faz um teste de perícia, você pode fazer um teste de Inteligência (CD 10). Se fizer o teste de Inteligência e falhar nele, pode rolar novamente o teste de perícia e usar o melhor resultado. Uma vez que você use este efeito em um teste, o amuleto perde seus “poderes”, tornando-se inútil.
+Apanhador de Sonhos. Muitos artonianos acreditam que ficam mais vulneráveis enquanto estão dormindo — não apenas a ataques físicos, mas também a espíritos inquietos, tentações demoníacas e, é claro, pesadelos. Este item é uma pequena estrutura de madeira, cordões, contas e penas feita por um
+
+sacerdote para proteger o descanso de seus fiéis. Se estiver em posso de um apanhador de sonhos, recebe +2 em testes de resistência quando estiver dormindo.
+Aspersório. Este item parece uma maça, mas sua cabeça é um reservatório de água benta feito de metal perfurado. Você pode gastar uma ação padrão para dispersar uma dose de água benta (normal ou concentrada) em um cone de 4,5m; a CD para resistir à água benta aumenta em +2. Um aspersório pode armazenar até 3 doses de água benta. Carregá-lo exige uma ação completa e o gasto das doses.
+Cajado de Pastor. Um cajado comprido, com uma extremidade reta e a outra em semicírculo. Usado originalmente para guiar ovelhas, é símbolo de algumas religiões pacíficas e campestres. Se você rezar uma Missa (Tormenta20, p. 58) usando um cajado de pastor, cada participante recebe 5 PV e 1 PM temporários (cumulativos com os efeitos da missa).
+Cálice Consagrado. Um cálice santificado feito de um material relacionado ao deus (ouro para Azgher, madeira para Allihanna, obsidiana para Tenebra...). Se você for um devoto da divindade, pode usar o cálice para beber uma poção ou para aplicá-la em um aliado. Se fizer isso, o efeito da poção aumenta em +1 dado do mesmo tipo. Para usar o cálice você precisa gastar uma ação de movimento derramando a poção em seu interior, além do tempo necessário para consumi-la ou aplicá-la. A critério do mestre, esse efeito pode não funcionar com devotos de um deus inimigo (por exemplo, Azgher e Tenebra).
+Colar do Suplicante. Este colar simples possui 10 contas de um material ligado à divindade em questão, como jade para Lin-Wu ou cristal para Wynna. Se você estiver vestindo um colar do suplicante de um deus do qual é devoto, uma vez por dia você pode gastar uma ação de movimento e uma das contas para recuperar 1 PM. Uma vez que as contas sejam gastas, o colar perde seu efeito.
+Emblema Religioso. Esta chapa fina de cobre maleável é gravada com a imagem de uma figura religiosa importante e vendida ou distribuída para peregrinos e fiéis em igrejas e templos. É um lembrete dos ensinamentos religiosos que até mesmo os devotos mais humildes ou ignorantes recebem. Existem emblemas religiosos específicos para cada
+
+48 Capítulo 1

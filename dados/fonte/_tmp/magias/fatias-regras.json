@@ -1,0 +1,86 @@
+[
+ {
+  "nome": "Classificação",
+  "livro": "lb",
+  "pagina": 170,
+  "texto": "Todas as magias são classificadas em tipos (arcana ou divina) e círculos (do 1º ao 5º).\n\nMagia Arcana. Manipula diretamente as energias do mundo, permitindo ao conjurador violar as leis naturais e alterar a realidade. Este tipo de mágica pode ser dominado por estudo ou aptidão natural. Seus efeitos costumam ser impressionantes, destruidores e fantásticos — como produzir relâmpagos, metamorfosear criaturas, transportar por longas distâncias e criar imagens ilusórias.\n\nMagia Divina. Provém de uma causa ou entidade poderosa — normalmente um deus maior. Através da devoção a essa causa ou entidade, o conjurador recebe poder mágico. A magia divina geralmente envolve proteção, fortalecimento e cura.\n\nCírculos. Magias são divididas em círculos, do 1º ao 5º. Quanto mais alto o círculo da magia, mais poderosa ela é. Magias de 1º círculo são pouco mais que truques, mal excedendo capacidades mundanas. Já magias de 5º círculo podem invocar chuvas de meteoros, parar o tempo e até mesmo realizar desejos!"
+ },
+ {
+  "nome": "Atributo-chave",
+  "livro": "lb",
+  "pagina": 170,
+  "texto": "A magia é intensa em Arton e pode ser dominada de várias formas.\n\n• Inteligência. Atributo-chave dos bruxos e magos. Eles seguem métodos e fórmulas antigas, herméticas, registradas em livros e pergaminhos. Para eles, magia é ciência.\n\n• Sabedoria. Atributo-chave dos clérigos e druidas. É a magia espiritual, baseada no contato com os deuses e a percepção da natureza. Para eles, magia é fé.\n\n• Carisma. Atributo-chave dos bardos e feiticeiros. Eles invocam seu próprio poder interior, alimentando magias com autoc onfiança e força de personalidade. Para eles, magia é arte.\n\nO atributo-chave afeta seus pontos de mana e a CD dos testes de resistência para resistir a suas magias."
+ },
+ {
+  "nome": "Aprendendo Magias",
+  "livro": "lb",
+  "pagina": 170,
+  "texto": "Sua classe diz que tipo de magia você pode lançar: arcanistas e bardos lançam magias arcanas; clérigos e druidas lançam magias divinas. Sua classe também diz com quantas magias você começa e quantas ganha por nível.\n\nAlgumas habilidades permitem que você aprenda magias novas. Caso a habilidade não diga qual magia você aprende, você pode escolher qualquer magia de um tipo e círculo que possa lançar com aquela classe."
+ },
+ {
+  "nome": "Lançando Magias",
+  "livro": "lb",
+  "pagina": 170,
+  "texto": "Magias são habilidades mágicas e seguem todas as regras vistas a partir da página 224.\n\nCusto em PM. Lançar uma magia exige gastar uma ação (varia de magia para magia) e pontos de mana (de acordo com o círculo da magia).\n\nTabela 4-1: Custo de Magias\n\nCírculo\n\nCusto\n\n1º\n\n1 PM\n\n2º\n\n3 PM\n\n3º\n\n6 PM\n\n4º\n\n10 PM\n\n5º\n\n15 PM\n\nGestos e Palavras. Lançar uma magia envolve pronunciar palavras mágicas e gesticular com pelo menos uma mão livre. É um ato chamativo, perceptível por aqueles ao redor. Um conjurador amordaçado ou incapaz de usar as mãos não pode lançar magias.\n\nConcentração. Lançar uma magia também exige calma e concentração. Por isso, um conjurador em situação difícil deve passar em um teste de Vontade. Se falhar no teste a magia é perdida, mas os PM são gastos mesmo assim.\n\n• Ser ferido durante a execução da magia: CD igual ao dano. Para magias que exigem uma ação padrão ou menos, o conjurador só pode ser ferido durante a execução se for atacado como uma reação ou se estiver sofrendo dano contínuo (por chamas ou veneno, por exemplo).\n\n• Condição ruim: CD 15 + custo em PM da magia. Exemplos incluem movimento vigoroso, como montado a galope, caído ou em uma tempestade.\n\n• Condição terrível: CD 20 + custo em PM da magia. Exemplos incluem movimento violento, como uma carroça desgovernada, agarrado ou em um terremoto.\n\nArmaduras e Magia Arcana. O uso de armaduras atrapalha os gestos necessários para lançar magias arcanas. Lançar uma magia arcana usando armadura exige um teste de Misticismo (CD 20 + o custo em PM da magia). O teste sofre penalidade de armadura. Se falhar, a magia não funciona, mas gasta PM. Magias lançadas por habilidades de raça, poderes ou itens mágicos não sofrem esta limitação."
+ },
+ {
+  "nome": "Aprimoramentos",
+  "livro": "lb",
+  "pagina": 171,
+  "texto": "Algumas magias permitem gastar mais pontos de mana ao serem lançadas para aumentar seu efeito. Estas opções são chamadas de aprimoramentos.\n\nLimite de PM. Como qualquer habilidade com custo variável, o máximo de PM que você pode gastar ao lançar uma magia obedece às regras para gasto de PM vistas na página 224.\n\nAprimoramentos Cumulativos. Para aprimoramentos que aumentam um valor (o texto começa com a palavra “aumenta”), você pode gastar aquela quantidade de PM várias vezes para acumular o aumento. A magia Bola de Fogo causa 6d6 pontos de dano e tem um aprimoramento que aumenta esse dano em +2d6 por +2 PM. Um arcanista de 11º nível pode gastar até 11 PM ao lançar essa magia, causando 14d6 pontos de dano.\n\nMago de batalha de Wynlla. Magia pode ser a arma suprema\n\nAprimoramentos que Mudam Magias. Alguns aprimoramentos alteram a descrição da magia (o texto começa com a palavra “muda”). Nesse caso, a magia continua igual em tudo, exceto a parte mudada pelo aprimoramento. Mudanças na mesma característica da magia nunca se acumulam.\n\nTruque. Este aprimoramento transforma a magia em uma versão mais simples e reduz seu custo em PM para zero. Truques não podem ser usados em conjunto com outros aprimoramentos.\n\nPré-requisitos. Alguns aprimoramentos exigem que você seja capaz de lançar magias de determinado círculo. Para magias de classe, você deve cumprir o requisito com a classe com a qual usa a magia. Para magias utilizadas de outra forma, você não tem como cumprir esses pré-requisitos."
+ },
+ {
+  "nome": "Características de magias",
+  "livro": "lb",
+  "pagina": 172,
+  "texto": ""
+ },
+ {
+  "nome": "Escolas",
+  "livro": "lb",
+  "pagina": 172,
+  "texto": "Todas as magias, sejam arcanas ou divinas, pertencem a uma escola. A escolha de uma magia indica como ela utiliza e manipula energia.\n\nEscolas de magia contam como tipos de efeitos (veja a página 228), o que indica sua relação com outros efeitos. Por exemplo, um bônus em testes de resistência contra ilusões se aplica contra quaisquer magias de ilusão.\n\nAbjuração (Abjur). Magias de proteção, que anulam outras magias ou expulsam criaturas invocadas de volta a seus planos de existência nativos.\n\nAdivinhação (Adiv). Magias de detecção ou que vasculham passado e futuro.\n\nConvocação (Conv). Magias que transportam matéria. Esse transporte é realizado através do Éter Entre Mundos; por isso, qualquer efeito que bloqueia viagens etéreas também impede convoca-\n\nções. Criaturas convocadas surgem em uma superfície desocupada e, quando destruídas, desaparecem e são devolvidas a seus mundos nativos.\n\nEncantamento (Encan). Magias que afetam a mente. Todas as magias de encantamento são efeitos mentais.\n\nEvocação (Evoc). Magias que manipulam ou geram energia pura. Ácido, eletricidade, fogo e frio são as energias geradas pelos quatro elementos, respectivamente terra, ar, fogo e água. Magias de fogo funcionam sob a água, mas criam vapor quente em vez de chamas abertas. Luz é energia positiva, cuja manifestação é capaz de iluminar, curar e causar dano de luz. Por fim, essência é energia mágica pura.\n\nIlusão. Essas magias fazem outros perceberem algo que não existe ou ignorarem algo real. Todas as magias de ilusão são efeitos mentais.\n\nNecromancia (Necro). Magias que canalizam energia negativa, criando escuridão, drenando a força vital de criaturas vivas e criando mortos-vivos. Magias de necromancia são efeitos de trevas.\n\nTransmutação (Trans). Magias que alteram as propriedades físicas de uma criatura ou objeto.\n\nUma magia será tão poderosa quanto seu conjurador"
+ },
+ {
+  "nome": "Execução",
+  "livro": "lb",
+  "pagina": 173,
+  "texto": "A ação necessária para lançar a magia.\n\nAção Livre. Você só pode lançar uma magia com execução de ação livre por rodada. Isso inclui magias afetadas por habilidades como Magia Acelerada.\n\nReação. Magias com execução de reação só podem ser lançadas em reação àquilo contra o qual se aplicam (por exemplo, uma magia que fornece bônus na Defesa pode ser lançada em reação a um ataque).\n\nAção Completa. No caso de magias com execução maior do que uma ação completa, você fica desprevenido enquanto estiver lançando a magia."
+ },
+ {
+  "nome": "Alcance",
+  "livro": "lb",
+  "pagina": 173,
+  "texto": "Indica a distância máxima a partir do conjurador que a magia alcança. Veja a página 224 para detalhes."
+ },
+ {
+  "nome": "Efeito",
+  "livro": "lb",
+  "pagina": 173,
+  "texto": "Determina se a magia afeta um alvo, uma área ou cria algo. Veja as páginas 224 e 225 para detalhes."
+ },
+ {
+  "nome": "Duração",
+  "livro": "lb",
+  "pagina": 173,
+  "texto": "A duração indica por quanto tempo a magia mantém seu efeito. Quando ela termina, a energia mágica se dissipa e a magia acaba. Veja a página 227 para detalhes.\n\nUma magia permanente ainda pode ser dissipada para encerrar sua duração."
+ },
+ {
+  "nome": "Resistência",
+  "livro": "lb",
+  "pagina": 173,
+  "texto": "Magias prejudiciais normalmente permitem que seus alvos façam um teste de resistência para evitar ou reduzir seus efeitos. Veja a página 227 para detalhes.\n\nDificuldade. A CD do teste de resistência contra uma magia é 10 + metade do nível do personagem + atributo-chave da magia.\n\nSamira é uma qareen feiticeira de 8º nível com Carisma 5. A CD para resistir a suas magias é 19 (10 +4 +5 = 19).\n\nSucesso em Testes de Resistência. Uma criatura que passe em\n\nseu teste contra uma magia sem efeitos óbvios sente um tipo de formigamento ou força hostil, mas não pode deduzir a natureza exata do ataque. O conjurador também sente que a magia falhou — não é possível fingir ter sido enfeitiçado por Enfeitiçar, pois o conjurador saberá. No entanto, você não sabe se um alvo passou em um teste de resistência contra magias de área ou efeito."
+ },
+ {
+  "nome": "Custos Especiais",
+  "livro": "lb",
+  "pagina": 173,
+  "texto": "Algumas magias poderosas exigem outros custos além de pontos de mana. Veja a página 224 para detalhes. Se uma magia possuir custo especial, isso estará indicado no fim do texto descritivo dela."
+ },
+ {
+  "nome": "Anulando Magias",
+  "livro": "lb",
+  "pagina": 173,
+  "texto": "Você pode anular uma magia conjurada por outra pessoa, fazendo uma contramágica. Para isso, use a ação preparar (veja a página 234) para agir quando uma criatura lançar uma magia. Nesse instante, você deve lançar uma magia que possa anular a magia original.\n\nNormalmente, uma magia só pode ser anulada por outra igual — se um inimigo lança Bola de Fogo, você deve lançar outra Bola de Fogo para anulá-la. Mas algumas magias podem anular outras: por exemplo, Luz anula Escuridão (e vice-versa). Em caso de dúvida, cabe ao mestre julgar se uma magia anula outra. Como regra geral, uma magia nunca pode anular outra de círculo maior.\n\nDissipar Magia é uma exceção — pode ser usada para anular qualquer magia (mesmo de círculos maiores), mas você deve fazer um teste de Misticismo oposto por Misticismo ou Vontade de quem está lançando a magia (o que for maior). Se você vencer, seu Dissipar Magia funciona como contramágica.\n\nTanto a magia anulada quanto a usada como contramágica desfazem-se instantaneamente.\n\nOs símbolos das oito escolas de magia"
+ }
+]

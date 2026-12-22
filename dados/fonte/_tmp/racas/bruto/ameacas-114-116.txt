@@ -1,0 +1,66 @@
+114| Gnoll Caçador de Cabeças
+114| Arton é um mundo habitado por inúmeros povos e raças. Nem todos são cordiais: muitos são hostis, perigosos. Podem ser mais ou menos inteligentes, mais ou menos parecidos com feras. Não raras vezes mostram uma aparência híbrida entre humanos e algum animal selvagem. É o caso dos gnolls.
+114| Estes humanoides com traços de hiena vivem em regiões ermas. São caçadores e salteadores, espreitando rotas comerciais menos protegidas. Embora perigosos, são muitas vezes considerados um problema “menor” por regentes e outras autoridades. Roubam e pilham, mas raramente matam — exceto quando a vítima mostra resistência. Por isso em geral, apenas aventureiros iniciantes (ou baratos) são contratados para lidar com eles.
+114| A cultura gnoll considera a rendição um ato honrado. Quando estão perdendo uma luta ou percebem que subestimaram um inimigo, gnolls não têm pudor em largar as armas e parar de lutar. Rendem-se de imediato, esperando receber a liberdade, ainda que percam todas as posses. Da mesma forma, um gnoll sempre aceita a rendição de um inimigo, levando o que puder carregar, mas deixando o oponente vivo e livre. Sob o ponto de vista gnoll, atacar alguém que já ofereceu rendição é impensável — quem fizer isso será considerado louco ou maligno, possivelmente caçado sem trégua por todas as alcateias da região. Ainda mais honrado é o ato de se render quando em clara vantagem, ou mesmo após vencer uma luta: entre gnolls, não há prova maior de dignidade e bravura.
+114| Exceto por seu código de rendição, gnolls são animalescos: respeitam apenas a lei do mais forte, fazem o que têm vontade, seguem seus instintos e desejos. Tomam o que pertence a outros sem cerimônia. Aqueles que se distanciam muito deste comportamento são vistos como “anormais” e muitas vezes expulsos do bando, ou se afastam por vontade própria. Não é improvável que acabem se juntando a grupos de aventureiros.
+114| Gnoll Caçador de Cabeças
+114| “Pensei que gnolls só andavam em bandos. Pensei que fossem covardes.”
+114| — Reginold Torakk, humano clérigo de Tanna-Toh
+114| As setas envenenadas vieram de algum ponto nas árvores logo atrás. Vocês percebem um vulto escondido nos galhos altos, a silhueta disfarçada por um capuz. Ele não diz nada, mas deixa escapar algo como uma risada estridente…
+114| O gnoll que não se ajusta aos padrões da raça, ou que acaba afastado dos seus, muitas vezes procura outros com quem viver — o que não é fácil, levando em conta sua reputação como bandidos covardes. Um gnoll desgarrado pode muito bem acabar juntando-se a aventureiros, estes indivíduos habituados a lidar com todo tipo de criatura estranha: uma vez aceito na nova “matilha”, rapidamente se torna leal aos companheiros. Gnolls aventureiros são valorizados por seu conhecimento dos ermos e habilidades em áreas selvagens.
+114| O gnoll solitário é muito raro, mas não de todo impossível. De fato, alguns fazem fama no Reinado como caça-recompensas, usando o faro apurado para rastrear seus alvos de forma implacável. Cobrando altos preços por seus serviços, podem acabar habituados à vida urbana no submundo do crime, conquistando respeito (e infâmia) em guildas de ladrões.
+114| O gnoll caçador de cabeças não segue mais o código de sua cultura nativa: aceita pedidos de rendição apenas quando a recompensa por alvos vivos é maior. Contudo, como sugere o título, sua preferência é entregar ao contratante a cabeça decepada.
+114| Gnoll Caçador de Cabeças
+114| Humanoide (gnoll) Médio
+114| ND 8
+114| Iniciativa +12, Percepção +10, faro Defesa 33, Fort +15, Ref +20, Von +9, imunidade a medo Pontos de Vida 320 Deslocamento 12m (8q)
+114| Corpo a Corpo Espada longa x2 +26 (1d8+15, 19) e mordida + 26 (1d6+15).
+114| À Distância Besta leve x2 +27 (2d8+30, 19/x3). Caminhos Selvagens O caçador de cabeças pode atravessar
+114| terrenos naturais difíceis sem sofrer redução em seu deslocamento. Disparo Preciso O caçador pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque. Emboscar Na primeira rodada de combate, o caçador pode realizar uma ação padrão adicional.
+115| Marca da Presa (Movimento) O caçador analisa uma criatura em alcance médio. Até o fim da cena, ele recebe +1d8 em rolagens de dano contra essa criatura (esse bônus é dobrado se a criatura for humanoide).
+115| For 1, Des 4, Con 2, Int 1, Sab 1, Car –1
+115| Perícias Atletismo +9, Furtividade +14, Sobrevivência +11. Equipamento Bálsamo restaurador x3, besta leve precisa, couro
+115| batido, espada longa, virotes x20. Tesouro Padrão.
+115| Gnoll Capanga
+115| “Viu o novo guarda-costas do chefe? Lá está ele, comendo alguma… coisa…?”
+115| — Garmund, humano ladino
+115| Em meio aos goblins frenéticos, uma criatura maior se destaca. É alto, apesar da pose recurvada, e coberto de pelagem escura. Na cabeça robusta, grandes orelhas arredondadas e um focinho largo, que exibe uma boca cheia de presas amareladas.
+115| Como povo, gnolls são hostis e raivosos, reagindo a qualquer não gnoll com violência — atacam sem dar atenção a raça, brasões e bandeiras. Como indivíduo, contudo, o gnoll odeia e teme ficar sozinho. Sendo uma criatura de matilha, estar em menor número é sempre uma desvantagem e estar isolado é morte certa. Se por alguma razão acaba desgarrado de seus semelhantes, não mede esforços para se juntar a quaisquer outros humanoides (quase sempre oferecendo rendição para mostrar sua lealdade).
+115| Nem sempre funciona. O costume de se render leva muitos a achar que os gnolls são covardes e desonrados — sendo incomum, portanto, que formem bandos com outros monstros. Mas não chega a ser raro ver um gnoll em meio a outros povos humanoides, ou agindo como guarda ou capanga para algum vilão. Existem até casos em que um gnoll solitário faz amizade com uma criança humana.
+115| Gnoll Capanga
+115| Humanoide (gnoll) Médio
+115| Iniciativa +3, Percepção +3, faro Defesa 14, Fort +5, Ref +3, Von +0 Pontos de Vida 8 Deslocamento 9m (6q)
+115| ND 1/2
+115| Corpo a Corpo Espada curta +9 (1d6+3, 19) e mordida +9 (1d6+3).
+115| Bote (Completa) O gnoll faz uma investida e ataca com sua espada curta e sua mordida. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra a mesma criatura.
+115| For 3, Des 1, Con 3, Int –1, Sab 1, Car –1
+115| Perícias Sobrevivência +5.
+115| Gnoll Caçador de Cabeças
+115| Gnoll: Habilidades de Raça
+115| Constituição +2, Sabedoria +1, Inteligência –1. Faro. Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha. Mordida. Você possui uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Oportunista. Você recebe +2 nas rolagens de dano contra criaturas que tenham sofrido dano de outras criaturas desde seu último turno. Rendição. Quando um inimigo se rende, você recebe 1d4 PM temporários cumulativos. Da mesma forma, quando é reduzido a um quarto de seus PV ou menos, seu instinto é se render. Caso continue lutando, fica alquebrado. Longevidade. Normal. Devotos. Allihanna, Hyninn, Marah, Megalokk, Nimb, Tenebra.
+116| Equipamento Armadura de couro, escudo leve, espada curta. Tesouro Metade.
+116| Gnoll Saqueador
+116| Humanoide (gnoll) Médio
+116| Iniciativa +5, Percepção +4, faro Defesa 15, Fort +7, Ref +7, Von +1 Pontos de Vida 15 Deslocamento 9m (6q)
+116| ND 1
+116| Corpo a Corpo Lança +10 (1d6+4) e mordida +10 (1d6+4). À Distância Arco curto +9 (1d6+3, x3).
+116| For 3, Des 2, Con 3, Int –2, Sab 1, Car –1
+116| Equipamento Arco curto, flechas x20, lança. Tesouro Metade.
+116| Gnoll Filibusteiro
+116| Humanoide (gnoll) Médio
+116| Iniciativa +9, Percepção +4, faro Defesa 19, Fort +7, Ref +7, Von +4 Pontos de Vida 60 Deslocamento 9m (6q)
+116| ND 2
+116| Corpo a Corpo Espada curta +11 (1d6+4, 19) e mordida +11 (1d6+4).
+116| À Distância Mosquete +12 (2d8+9, 19/x3). Recarga Rápida O gnoll filibusteiro pode recarregar seu mos-
+116| quete como uma ação de movimento.
+116| For 3, Des 4, Con 3, Int –1, Sab 2, Car –1
+116| Equipamento Balas x20, espada curta, mosquete. Tesouro Padrão.
+116| Gnoll Líder de Alcateia
+116| “Ela é grande, mas não é duas! Está comandando vários, mas... Ah, vocês entenderam!”
+116| — Octavius, minotauro guerreiro
+116| Os latidos-risadas dos gnolls são enervantes, eles estão claramente tentando abalar vocês. Ainda as-
+116| sim, apesar da cacofonia caótica, uma gargalhada se sobrepõe às demais. Vocês percebem um gnoll maior e mais bem armado, incitando os outros.
+116| Um bando gnoll esgota rapidamente os recursos de qualquer lugar onde permaneça. Eles também preferem não atuar por muito tempo na mesma região, para evitar represálias das autoridades locais. Por isso quase nunca formam comunidades fixas: vivem em caravanas viajantes, ou alcateias.
+116| Existem casos de aldeias humanas remotas, longe de qualquer grande centro urbano, tomadas à força por uma alcateia gnoll. Os sobreviventes são expulsos. Deste ponto os gnolls lançam ataques contra comunidades vizinhas, até que alguma autoridade
+116| ou grupo de heróis fique sabendo (o que pode levar anos) e venha lidar com eles.
+116| Gnoll Capanga

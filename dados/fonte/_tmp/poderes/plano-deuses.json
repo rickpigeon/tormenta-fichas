@@ -1,0 +1,109 @@
+[
+ {
+  "livro": "lb",
+  "de": 96,
+  "ate": 105,
+  "nomes": [
+   "Deuses",
+   "Deuses do Panteão",
+   "Aharadak",
+   "Allihanna",
+   "Arsenal",
+   "Azgher",
+   "Hyninn",
+   "Kallyadranoch",
+   "Khalmyr",
+   "Lena",
+   "Lin-Wu",
+   "Marah",
+   "Megalokk",
+   "Nimb",
+   "Oceano",
+   "Sszzaas",
+   "Tanna-Toh",
+   "Tenebra",
+   "Thwor",
+   "Thyatis",
+   "Valkaria",
+   "Deuses Menores",
+   "Wynna"
+  ]
+ },
+ {
+  "livro": "deuses",
+  "de": 34,
+  "ate": 35,
+  "nomes": [
+   "outros devotos",
+   "Aharadak",
+   "Allihanna",
+   "Arsenal",
+   "Azgher",
+   "Hyninn",
+   "Kallyadranoch",
+   "Khalmyr",
+   "Lena",
+   "Lin-Wu",
+   "Marah",
+   "Megalokk",
+   "Nimb",
+   "Oceano",
+   "Sszzaas",
+   "Tanna-Toh",
+   "Tenebra",
+   "Thwor",
+   "Thyatis",
+   "Valkaria",
+   "Wynna"
+  ]
+ },
+ {
+  "livro": "deuses",
+  "de": 11,
+  "ate": 11,
+  "nomes": [
+   "Classes Divinas",
+   "Fundamentalistas",
+   "Outros Fundamentalistas",
+   "Posso servir a mais de uma divindade?",
+   "Nova Regra: Devoção Ampla"
+  ]
+ },
+ {
+  "livro": "deuses",
+  "de": 41,
+  "ate": 41,
+  "nomes": [
+   "Dom da Ressurreição e Frades"
+  ],
+  "fim": "• Sermão da Égide"
+ },
+ {
+  "livro": "deuses",
+  "de": 230,
+  "ate": 233,
+  "nomes": [
+   "Deuses Menores e Paladinos",
+   "Devotos de Deuses Menores",
+   "Círculos de Magias",
+   "Poder Concedido",
+   "Deuses Menores de Arton",
+   "Gwendolynn, a Deusa da Liberdade",
+   "Liberdade Irrestrita",
+   "Mauziell, a Deusa das Avós",
+   "Guardei para Você Poder Concedido",
+   "Tibar, o Deus do Comércio",
+   "Incentivador da Economia",
+   "Jogando como um Deus Menor"
+  ]
+ },
+ {
+  "livro": "herois",
+  "de": 281,
+  "ate": 281,
+  "nomes": [
+   "Devoções Abertas"
+  ],
+  "fim": "Regras Opcionais"
+ }
+]

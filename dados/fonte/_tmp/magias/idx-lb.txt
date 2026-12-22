@@ -1,0 +1,198 @@
+Abençoar Alimentos
+Acalmar Animal
+Adaga Mental
+Alarme
+Aliado Animal
+Alterar Destino
+Alterar Memória
+Alterar Tamanho
+Amarras Etéreas
+Amedrontar
+Animar Objetos
+Anular a Luz
+Aparência Perfeita
+Aprisionamento
+Arma Espiritual
+Arma Mágica
+Armadura Arcana
+Armamento da Natureza
+Assassino Fantasmagórico
+Augúrio
+Aura Divina
+Aviso
+Banimento
+Barragem Elemental de Vectorius
+Bola de Fogo
+Buraco Negro
+Bênção
+Caminhos da Natureza
+Campo Antimagia
+Campo de Força
+Camuflagem Ilusória
+Chuva de Meteoros
+Coluna de Chamas
+Comando
+Compreensão
+Comunhão com a Natureza
+Conceder Milagre
+Concentração de Combate
+Condição
+Conjurar Elemental
+Conjurar Monstro
+Conjurar Mortos-Vivos
+Consagrar
+Contato Extraplanar
+Controlar Fogo
+Controlar Madeira
+Controlar Plantas
+Controlar Terra
+Controlar a Gravidade
+Controlar o Clima
+Controlar o Tempo
+Controlar Água
+Convocação Instantânea
+Criar Elementos
+Criar Ilusão
+Crânio Voador de Vladislav
+Curar Ferimentos
+Círculo da Justiça
+Círculo da Restauração
+Cólera de Azgher
+Cúpula de Repulsão
+Deflagração de Mana
+Desejo
+Desespero Esmagador
+Desintegrar
+Despedaçar
+Despertar Consciência
+Detectar Ameaças
+Dificultar Detecção
+Disfarce Ilusório
+Dispersar as Trevas
+Dissipar Magia
+Duplicata Ilusória
+Enfeitiçar
+Engenho de Mana
+Enxame Rubro de Ichabod
+Enxame de Pestes
+Erupção Glacial
+Escudo da Fé
+Esculpir Sons
+Escuridão
+Explosão Caleidoscópica
+Explosão de Chamas
+Ferver Sangue
+Flecha Ácida
+Forma Etérea
+Físico Divino
+Fúria do Panteão
+Globo da Verdade de Gwen
+Globo de Invulnerabilidade
+Guardião Divino
+Heroísmo
+Hipnotismo
+Ilusão Lacerante
+Imagem Espelhada
+Imobilizar
+Infligir Ferimentos
+Intervenção Divina
+Invisibilidade
+Invulnerabilidade
+Lança Ígnea de Aleph
+Legião
+Lendas e Histórias
+Leque Cromático
+Libertação
+Ligação Sombria
+Ligação Telepática
+Localização
+Luz
+Lágrimas de Wynna
+Manto de Sombras
+Manto do Cruzado
+Mapear
+Marca da Obediência
+Marionete
+Mata-Dragão
+Mente Divina
+Metamorfose
+Miasma Mefítico
+Miragem
+Missão Divina
+Montaria Arcana
+Muralha Elemental
+Muralha de Ossos
+Mão Poderosa de Talude
+Névoa
+Oração
+Orientação
+Palavra Primordial
+Pele de Pedra
+Perdição
+Poeira da Podridão
+Possessão
+Potência Divina
+Premonição
+Primor Atlético
+Profanar
+Projetar Consciência
+Proteção Divina
+Proteção contra Magia
+Purificação
+Queda Suave
+Raio Polar
+Raio Solar
+Raio do Enfraquecimento
+Reanimação Impura
+Refúgio
+Relâmpago
+Relâmpago Flamejante de Reynard
+Resistência a Energia
+Rogar Maldição
+Roubar a Alma
+Runa de Proteção
+Réquiem
+Salto Dimensional
+Santuário
+Segunda Chance
+Selo de Mana
+Semiplano
+Servo Divino
+Servo Morto-Vivo
+Servos Invisíveis
+Seta Infalível de Talude
+Silêncio
+Soco de Arsenal
+Sombra Assassina
+Sonho
+Sono
+Sopro da Salvação
+Sopro das Uivantes
+Suporte Ambiental
+Sussurros Insanos
+Talho Invisível de Edauros
+Teia
+Telecinesia
+Teletransporte
+Tempestade Divina
+Tentáculos de Trevas
+Terremoto
+Toque Chocante
+Toque Vampírico
+Toque da Morte
+Tranca Arcana
+Tranquilidade
+Transformação de Guerra
+Transmutar Objetos
+Velocidade
+Vestimenta da Fé
+Viagem Arbórea
+Viagem Planar
+Vidência
+Visão Mística
+Visão da Verdade
+Vitalidade Fantasma
+Voo
+Voz Divina
+Área Escorregadia
+Âncora Dimensional

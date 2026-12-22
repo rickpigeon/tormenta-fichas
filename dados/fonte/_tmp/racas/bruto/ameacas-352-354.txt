@@ -1,0 +1,92 @@
+352| peludos e com muita gordura sob a pele, da mesma forma que os iaques (tipo de boi selvagem). Vivem em nomadismo, formando acampamentos temporários até que os recursos naturais da região se esgotem, para então procurar outro lugar.
+352| Assim como o antigo Império de Tauron, minotauros da Manada eram escravistas — mas ainda mais brutais. Qualquer humanoide em seu caminho corre o risco de ser transformado em escravo, a menos que demonstre força suficiente para garantir a própria segurança e liberdade. Escravos da Manada vivem em condições cruéis, não sendo raro morrerem de frio, doença ou fadiga. Há rumores de que pequenos bandos da Manada às vezes viajam até reinos distantes em busca de novas vítimas.
+352| Minotauro da Manada
+352| Humanoide (minotauro) Médio
+352| ND 2
+352| Iniciativa +3, Percepção +4, faro Defesa 18, Fort +11, Ref +6, Von +3, redução de frio 5 Pontos de Vida 16 Deslocamento 9m (6q)
+352| Ogro Furioso
+352| Corpo a Corpo Machado de batalha +13 (2d8+5, x3) e chifres +13 (1d6+5).
+352| Capturar O minotauro da Manada recebe +2 em testes de agarrar e pode se deslocar normalmente enquanto arrasta uma criatura. Uma criatura arrastada desta forma sofre 1d4 pontos de dano de impacto para cada 3m que for arrastada.
+352| Ver Vermelho Se tiver sido alvo de um efeito hostil (ataque, habilidade, magia…) desde o fim de seu último turno, o minotauro recebe +2 em testes de perícia.
+352| For 4, Des 0, Con 3, Int 0, Sab 1, Car –2
+352| Perícias Atletismo +9, Intimidação +7. Equipamento Gibão de peles, machado de batalha. Tesouro
+352| Padrão.
+352| Minotauro Chefe da Manada
+352| Humanoide (minotauro) Médio
+352| ND 6
+352| Iniciativa +11, Percepção +10, faro Defesa 26, Fort +17, Ref +11, Von +5, redução de frio 5 Pontos de Vida 232 Deslocamento 9m (6q)
+352| Corpo a Corpo Machado de batalha x2 +19 (2d8+12, x3) e chifres +19 (1d6+12).
+352| Liderança Brutal Aliados do minotauro chefe da Manada em alcance curto recebem os bônus em ataque e dano de sua habilidade Marca da Presa.
+352| Marca da Presa (Movimento) O chefe analisa uma criatura em alcance curto. Até o fim da cena, ele recebe +2 em testes de perícia e +1d8 em rolagens de dano contra essa criatura (esses bônus são dobrados contra anões, elfos e humanos).
+352| Ver Vermelho Se tiver sido alvo de um efeito hostil (ataque, habilidade, magia…) desde o fim de seu último turno, o minotauro recebe +2 em testes de perícia.
+352| For 2, Des 4, Con 3, Int –1, Sab 3, Car –2
+352| Perícias Atletismo + 9, Furtividade +11, Sobrevivência +10 (+12 em ambientes nevados).
+352| Equipamento Gibão de peles, machado de batalha preciso x2. Tesouro Padrão.
+352| Ogro Furioso
+352| “Ah, claro, claro! Como se existisse algum ogro calmo em todo este mundo!”
+352| — Valagnar, osteon clérigo de Hyninn
+352| Os seres abrutalhados são altos como cabanas e fortes como cavalos, vestindo camadas de peles e ossos de
+352| animais que certamente eles próprios mataram. Empunham tacapes atrozes e espinhosos, reforçados com galhadas de alces. Aquele que parece ser o líder, ainda maior, ergue uma clava feita com um crânio de mamute.
+353| Os Furiosos são a maior tribo de ogros nas Uivantes. Originalmente eram um único grande bando, mas este se tornou mais numeroso ao longo dos anos; hoje espalham-se em inúmeros bandos, que aterrorizam toda a região.
+353| Furiosos esmagam suas vítimas a cruéis golpes de tacape, então usando seus crânios como ornamentos. Cada ogro tem consigo um colar com vários crânios, cada um com um grande buraco onde a vítima recebeu o golpe. Além da tolerância ao frio, sua maior diferença em relação aos ogros comuns é a fúria selvagem e incontrolável que lhes dá o nome.
+353| Alguns bandos são liderados por um gigante. Diz-se que o primeiro líder do bando original, Keylor, ainda está vivo; alguns relatos, contudo, sugerem que “Keylor” na verdade seria um título guerreiro, utilizado por todos os gigantes que lideram os Furiosos.
+353| Ogro Furioso
+353| Humanoide (gigante) Grande
+353| ND 5
+353| Iniciativa +5, Percepção +2, visão na penumbra Defesa 24, Fort +17, Ref +11, Von +0, redução de frio 5 Pontos de Vida 222 Deslocamento 9m (6q)
+353| Corpo a Corpo Tacape +17 (4d12+14). Burro Demais… O ogro furioso sofre –5 em testes de Intuição
+353| e Vontade (já contabilizado). …Para Morrer! Todo o dano de corte, impacto e perfuração
+353| que o ogro sofre é reduzido à metade. Fúria Imparável O ogro não fica inconsciente quando é
+353| reduzido a 0 PV ou menos e só morre quando é reduzido a -111 PV. Raiva Inflamável Cada vez que acerta um ataque ou é atingido por um ataque, o ogro recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano até o fim da cena.
+353| For 5, Des 1, Con 3, Int –1, Sab 0, Car –2
+353| Perícias Atletismo +11, Intimidação +11, Intuição –3. Equipamento Gibão de peles, tacape aumentado. Tesouro
+353| Metade.
+353| Keylor
+353| Humanoide (gigante) Grande
+353| ND 9
+353| Iniciativa +8, Percepção +9, visão na penumbra Defesa 34, Fort +21, Ref +8, Von +16, redução de frio 10 Pontos de Vida 360 Deslocamento 9m (6q)
+353| Corpo a Corpo Machado de guerra x2 +27 (3d6+28, x3). Arremessar Rochas (Completa) Criaturas em um qua-
+353| drado de 3m em alcance curto sofrem 4d6+20 pontos de dano (Ref CD 28 reduz à metade). Aura de Frio No início de cada turno do Keylor, todas as criaturas em um raio de 3m sofrem 2d6+8 pontos de dano de frio.
+353| Varrer Uma vez por rodada, quando o Keylor faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode fazer um ataque adicional contra outra criatura dentro do seu alcance.
+353| For 6, Des 0, Con 4, Int 1, Sab 1, Car –1
+353| Perícias Sobrevivência +11. Equipamento Gibão de peles, machado de guerra aumentado.
+353| Tesouro Padrão.
+353| Soterrado
+353| “Está morto há semanas. O pobre coitado não teve a menor — AHH, CUIDADO!”
+353| — Sigbert Claydenn, lefou paladino de Thyatis
+353| Aquilo que pareciam ser ossadas presas no gelo logo se revela como algo diferente e terrível. Os seres macabros parecem a esqueletos humanos, enegrecidos, mas sob armaduras translúcidas de gelo azulado. Luzes azuis pálidas brilham nas órbitas vazias.
+353| Soterrados são esqueletos revestidos com grossas camadas de gelo que os tornam mais resistentes. Permanecem imóveis no gelo e na neve, até que qualquer criatura viva se aproxime: talvez por guardarem recordação de sua morte horrível — ou movidos por uma necessidade desesperada do calor dos vivos —, buscam agarrar vítimas para sugar sua energia vital.
+353| Supõe-se que estes mortos-vivos surgem a partir de vítimas soterradas em avalanches, explicando seu nome. Contudo, também é verdade que alguns necromantes conseguem conjurá-los. Uns poucos, ainda, manifestam inteligência e vontade próprias; acabam integrando a curiosa raça osteon, muito embora não sejam particularmente queridos entre aventureiros.
+353| Soterrado vagante
+353| Morto-vivo Médio
+353| ND 2
+353| Iniciativa +2, Percepção +3, visão no escuro Defesa 20, Fort +1, Ref +5, Von +10, redução de corte e
+353| perfuração 5, redução de frio 10 Pontos de Vida 21 Deslocamento 6m (4q)
+353| Corpo a Corpo Dois punhos +14 (2d6+6 mais 2 frio). Agarrar Aprimorado (Livre) Punho (teste +16). Constrição Congelante (Padrão) No início de cada um
+353| de seus turnos, o soterrado vagante causa 4d6 pontos de dano de frio em cada criatura que estiver agarrando. Esse dano aumenta em +1d6 para cada rodada consecutiva que o soterrado estiver agarrando essa criatura. Esquife de Gelo O soterrado sofre 1 ponto de dano adicional por dado de dano de fogo.
+353| For 5, Des –1, Con 0, Int —, Sab 2, Car –1
+353| Perícias Furtividade +2 (+7 em terrenos nevados). Tesouro Nenhum.
+354| Soterrado
+354| Raça Variante: Soterrado
+354| Soterrado é uma variante da raça osteon. Para criar um personagem desta raça, use as habilidades de osteon, mas substitua Armadura Óssea e Memória Póstuma pelas seguintes. Abraço Gélido. Você recebe +2 em testes para agarrar. Além disso, seus ataques desarmados e com armas naturais causam 2 pontos de dano de frio extras. Esquife de Gelo. Você recebe redução de corte e perfuração 5 e redução de frio 10. Entretanto, sofre 1 ponto de dano adicional por dado de dano de fogo.
+354| Stagh
+354| “Elementais do gelo? Está certa disso? Mas sequer existe tal coisa?”
+354| — Eliran Madrepérola, tritão arcanista A pequena criatura lembra uma aranha de cristal com um número incerto de patas, que terminam em pontas muito afiadas. O corpo, formado apenas por um núcleo frio e pulsante, não tem olhos ou outros traços anatômicos visíveis. Staghs são pequenas criaturas elementais únicas - elementais do gelo. Suas patas são afiadas o bastante para penetrar rocha sólida, permitindo que se movimentem livremente sobre superfícies inclinadas. São
+354| muito comuns na região das Uivantes, onde o frio sobrenatural facilita seu surgimento.
+354| Em estado selvagem, staghs são assustadiços quando sozinhos, mas agressivos em bandos; ainda que não precisem realmente se alimentar, usam a aura de frio acumulada do bando para congelar e matar suas presas. Conjuradores especializados em magias de frio
+354| por vezes tentam obter staghs como familiares, para potencializar seus poderes.
+354| Stagh
+354| Espírito (elemental) Pequeno
+354| ND 3
+354| Iniciativa +6, Percepção +4, visão no escuro
+354| Defesa 22, Fort +7, Ref +12, Von +4, imunidade a acertos críticos, atordoado, cansaço, efeitos de metabolismo, frio e paralisia, vulnerabilidade a fogo Pontos de Vida 35 Deslocamento 9m (6q), escalada 9m (6q)
+354| Corpo a Corpo Duas garras +16 (1d6+4 mais 1d6 frio). Aura de Frio No início de cada turno do stagh, todas as
+354| criaturas em um raio de 9m sofrem 1d6+3 pontos de dano de frio (Fort CD 17 reduz à metade).
+354| For 2, Des 3, Con 3, Int –4, Sab 1, Car –1
+354| Tesouro 1 dose de éter elemental (frio) (CD 18 para extrair). Familiar Um stagh concede +1 na CD de suas magias de frio.
+354| Urso das Neves
+354| “Meu conhecimento sobre assuntos da natureza é limitado, mas ursos deveriam ter cristais no lombo?”
+354| — Shariann, osteon nobre
+354| A fera lembra um urso, mas bem maior que outros que vocês tenham visto. Tem pelagem completamente branca, mas com olhos, focinho e garras vermelhos. Ainda, a parte posterior do dorso traz formações afiadas que lembram cristais de gelo.
+354| O urso das neves parece uma versão glacial do urso das cavernas, com protuberâncias dorsais afiadas, cobertas de gelo. Estudiosos afirmam que esses órgãos servem para absorver e concentrar o calor do sol, como uma espécie de lente. Outros afirmam ser ornamentos para atrair parceiros na época do acasalamento.
+354| Como outros ursos, são predadores perigosos, muito mais ágeis do que parecem. Percorrem as Uivantes solitários ou em casais, patrulhando uma grande área próxima do covil e atacando qualquer criatura que pareça comestível. São também excelentes nadadores, de longo fôlego, mergulhando atrás de presas em rios e lagos gelados.

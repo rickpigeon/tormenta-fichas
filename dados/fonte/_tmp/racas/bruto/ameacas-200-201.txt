@@ -1,0 +1,59 @@
+200| Cocatriz-Real
+200| Monstro Grande
+200| Iniciativa +17, Percepção +8, visão no escuro Defesa 32, Fort +20, Ref +12, Von +7, evasão Pontos de Vida 250 Deslocamento 6m (4q), voo 12m (8q)
+200| ND 7
+200| Corpo a Corpo Bicada +24 (2d8+12 perfuração) e cauda de serpente +20 (1d8+10 impacto).
+200| Bicada Petrificante Uma criatura que sofra dano da bicada da cocatriz-real fica lenta (Fort CD 26 evita). Se já estiver lenta, fica petrificada permanentemente. Efeitos que removem paralisia revertem a petrificação.
+200| Voo de Galinha A cocatriz só consegue percorrer curtas distâncias voando; ela sempre termina seu movimento sobre o chão ou outra superfície firme.
+200| For 2, Des 7, Con 3, Int –5, Sab 1, Car –2
+200| Tesouro 1 dose de lágrima pétrea (CD 22 para extrair) e 1d4 ovos de cocatriz (cada ovo permite preparar uma
+200| refeição coc-au-triz ). Parceiro A cocatriz-real é um parceiro montaria (Grande) que
+200| fornece os benefícios a seguir. Iniciante: seu deslocamento muda para 12m e você ignora terreno difícil. Veterano: uma vez por rodada, quando acerta um ataque corpo a corpo, você pode fazer com que a vítima fique lenta (Fort CD For evita). Mestre: seu deslocamento muda para 12m (normal e de voo). Entretanto, quando voa, você deve terminar seu movimento sobre o chão ou outra superfície firme.
+200| Harpia
+200| “Estamos sendo observados. Não, não é nenhuma sensação. Estão bem ali!”
+200| — Allysen Naviere, humana inventora
+200| O monstro lembra uma mulher humana, velha e sinistra como uma bruxa, com cabelo emaranhado e sujo de sangue. Tem a parte inferior do corpo, pernas e asas de um pássaro enorme, com penas marrons e imundas. A face feroz e a voz estridente chegam a amedrontá-los.
+200| Harpias são criaturas sádicas e malignas, que caçam não apenas para se alimentar, mas pelo regozijo de causar sofrimento e morte. São encontradas em masmorras, mas também espreitam comunidades humanas em busca de novas vítimas — especialmente crianças, que gostam de atormentar na presença dos pais.
+200| Não se sabe sobre a existência de harpias machos, nem se estes monstros têm formas naturais de procriação. Como outros seres mágicos, talvez seu nascimento seja alguma ocorrência sobrenatural ou simples desejo dos deuses. Também existe a teoria de que harpias machos são pequenos e fracos, mantidos confinados em cavernas secretas apenas como reprodutores.
+200| Harpias não usam roupas ou armadura, mas às vezes empunham armas com os pés. Preferem arcos e
+200| Harpia
+200| bestas, atacando à distância enquanto voam. No entanto, quando as vítimas já estão muito feridas, muitas vezes não resistem ao impulso assassino de mergulhar e acabar de matá-las com as próprias garras. Também é comum que capturem vítimas para torturá-las durante horas, ou mesmo dias, antes da refeição.
+200| Apesar de sua ferocidade incontrolável, harpias às vezes podem ser encontradas atuando como guardas ou capangas para vilões, sobretudo devotos de Megalokk. Dizem existir harpias heroicas, que acabam se reunindo a grupos de aventureiros — mas estas são incrivelmente raras.
+200| Harpia saqueadora
+200| Monstro (harpia) Médio
+200| Iniciativa +13, Percepção +7, visão no escuro Defesa 18, Fort +10, Ref +15, Von +5 Pontos de Vida 32 Deslocamento 9m (6q), voo 12m (8q)
+200| ND 4
+200| Corpo a Corpo Maça +20 (1d8+11) e garra +20 (1d6+11) ou duas garras +20 (1d6+11).
+200| Grito Aterrorizante (Padrão) A harpia saqueadora emite um grito estridente e apavorante. Criaturas em alcance curto ficam abaladas (Von CD 18 evita e a criatura não pode mais ser abalada por esta habilidade até o fim da cena).
+200| Rasante (Completa) A harpia faz uma investida e ataca com sua maça e uma garra (ou com as duas garras, se estiver desarmada). Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo. Após o ataque, a harpia pode continuar seu movimento, até o limite de seu deslocamento.
+200| For 1, Des 4, Con 2, Int –1, Sab 3, Car 2
+201| Perícias Intimidação +8, Sobrevivência +9. Equipamento Maça. Tesouro Nenhum.
+201| Glop
+201| “Espere, não o mate ainda! Preciso de uma amostra para estudo!”
+201| — Selussa Faerondalan, meia-elfa arcanista
+201| Com seus aposentos e corredores imundos, contaminados com dejetos e detritos alquímicos, masmorras produzem criaturas rastejantes e disformes classificadas como “gosmas”. Seres primitivos, que vivem apenas para se alimentar e reproduzir.
+201| Embora gosmas existam em infinitas variedades, glops são as mais simples e comuns. São uma praga constante não apenas em túneis e labirintos, mas também em esgotos, porões ou adegas — livrar-se deles é trabalho comum para aventureiros iniciantes.
+201| Pensava-se que glops existiam apenas em tamanhos diminutos. Contudo, versões maiores e mais perigosas têm sido reveladas, sugerindo até que estes seres talvez tenham alguma forma de sociedade.
+201| Glop
+201| A coisinha pulsante é pouco maior que um pão. Tem um estranho formato de gota d’água, e uma cor esverdeada, tóxica. Move-se aos saltos, deixando manchas de corrosão nos lugares que toca.
+201| O glop perambula em bandos nos subterrâneos, em busca de comida — que eles ingerem expelindo um forte ácido digestivo, para então absorvê-la. Qualquer matéria orgânica servirá, como animais mortos, alimentos estocados, aventureiros adormecidos…
+201| Glops são muitas vezes deixados em masmorras, para mantê-las limpas de detritos e também como proteção contra invasores. Arcanistas que adotam essa prática normalmente são imunes a ácido ou tratam logo de adquirir essa proteção.
+201| Glop
+201| Monstro Pequeno
+201| ND 1/4
+201| Iniciativa +0, Percepção +0, percepção às cegas Defesa 10, Fort +0, Ref +2, Von –5, imunidade a ácido Pontos de Vida 10 Deslocamento 9m (6q)
+201| Corpo a Corpo Pancada +7 (1d4 mais 1d4 ácido).
+201| For 0, Des 0, Con 0, Int —, Sab –5, Car –5
+201| Tesouro Nenhum.
+201| Harpia: Habilidades de Raça
+201| Destreza +2, Carisma +1, Inteligência –1.
+201| Asas de Abutre. Você possui asas no lugar dos braços e das mãos. Você pode pairar a 1,5m do chão com deslocamento 12m. Isso permite que você ignore terreno difícil e o torna imune a dano por queda (a menos que esteja inconsciente). Se não estiver usando armadura pesada, você pode gastar 1 PM por rodada para voar com deslocamento de 12m.
+201| Cria de Masmorra. Você é uma criatura do tipo monstro e recebe visão no escuro e +2 em Intimidação e Sobrevivência.
+201| Grito Aterrorizante. Você pode gastar uma ação padrão e 1 PM para emitir um grito estridente. Criaturas em alcance curto ficam abaladas (Von CD Car evita).
+201| Pés Rapinantes. Seus pés podem ser usados como mãos ou como duas armas naturais de garras (dano 1d6 cada, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com uma arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com uma das garras, desde que ela esteja livre e não tenha sido usada para atacar neste turno. Como alternativa, se tiver habilidades que exijam uma arma secundária (como Estilo de Duas Armas), você pode usá-las com suas garras.
+201| Longevidade. Normal.
+201| Devotos. Hyninn, Megalokk, Tenebra.
+201| Glooop
+201| A criatura poderia lembrar uma grande saca de grãos — isto é, uma que tenha sido esquecida e deixada apodrecer até ganhar uma camada de gosma nauseante. Apesar da ausência de olhos, percebe a presença de vocês e rasteja em sua direção com um chiado ácido.
+201| O glop comum se reproduz ingerindo comida suficiente até se dividir em dois ou mais seres. Alguns, contudo, jamais realizam a separação, apenas comendo e crescendo até atingir tamanhos surpreendentes.
+201| Por devorar praticamente toda a comida disponível, um glooop logo é abandonado pelo bando, levando uma vida solitária. Sinais de infestação glop, quando

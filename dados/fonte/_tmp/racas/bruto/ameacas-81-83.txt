@@ -1,0 +1,73 @@
+81| Cada Um por Si! Quando é reduzida a 0 PV ou menos, a gangue se dispersa, deixando apenas os mais fracos para trás. Ela se transforma em 1d4+2 goblins salteadores (Tormenta20, p. 300).
+81| For 1, Des 3, Con 1, Int –1, Sab –1, Car –2
+81| Tesouro Metade.
+81| Horda Goblin
+81| Humanoide (goblin) Colossal
+81| ND 14
+81| Iniciativa +14, Percepção +23, visão no escuro Defesa 42, Fort +28, Ref +23, Von +16 Pontos de Vida 666 Deslocamento 9m (6q), escalada 9m (6q)
+81| Enxame 14d6 pontos de dano de perfuração. Pilhar e Devorar A horda saqueia e consome tudo à sua
+81| volta em uma velocidade assustadora. Quando causa dano, a horda recupera uma quantidade de pontos de vida igual à metade do resultado de sua rolagem de dano (independente de quantas criaturas sofreram dano). Cada vez que uma criatura sofre dano da horda, um de seus itens a sua escolha entre armadura, escudo e arma empunhada, é avariado (Ref CD 35 evita). Sobrepujar (Livre) No início do seu turno, a horda faz a manobra agarrar (teste +49) contra todas as criaturas de tamanho Grande ou menor em seu espaço.
+81| For 3, Des 3, Con 1, Int 0, Sab –1, Car –2
+81| Tesouro Metade.
+81| Gangue Goblin
+81| Goblin-Bomba
+81| “Conheço esses tipos. O segredo é explodir eles antes que eles explodam a gente.”
+81| — Hibisco, suraggel inventora
+81| Os pequenos seres cinzentos de olhos injetados não parecem diferentes de outros goblins. Contudo, um olhar atento revela que estes transportam frascos, potes e pacotes de vários tipos e tamanhos — alguns brilhando, outros fumegando, outros borbulhando. Com sorrisos de dentes afiados, eles arremessam vários em sua direção…
+81| Para outros povos, é difícil diferenciar a engenhosidade goblin de loucura, imprudência ou até mesmo autodestruição. Mas é inegável que ela produz resultados, ainda que muitas vezes sejam destrutivos.
+81| Goblins-bombas usam todo tipo de ingrediente improvável (alguns bem nojentos) para fabricar bombas caseiras. É impossível replicar suas fórmulas; os próprios goblins não sabem recriar bombas que eles mesmos tenham feito, sempre encontrando fórmulas novas. Igualmente impossível é tentar utilizá-las — nas mãos de qualquer outra pessoa, uma granada goblin vai falhar. Ou detonar por acidente. Ou curar em vez de ferir. Ou provocar diarreia.
+81| Além de explosões, granadas goblins podem causar uma série de outros efeitos, como produzir cortinas de fumaça ou chuva venenosa. Não há certeza se os próprios goblins conseguem prever o que suas bombas farão!
+81| Goblins-bombas são às vezes encontrados em meio a bandos de goblins salteadores. Aqueles um pouco mais espertos procuram manter distância dos
+81| goblins-bombas, devido a seu mau hábito de explodir quando atacados…
+82| Goblin-Bomba
+82| Humanoide (goblin) Pequeno
+82| ND 3
+82| Iniciativa +9, Percepção +2, visão no escuro Defesa 19, Fort +9, Ref +15, Von +3, redução de ácido e fogo
+82| 5, resistência a veneno +5 Pontos de Vida 74 Deslocamento 9m (6q), escalada 9m (6q)
+82| Granadas a Granel (Padrão) O goblin-bomba arremessa uma granada em alcance médio. Estas criaturas raramente pensam antes de arremessar uma de suas granadas, e suas bandoleiras são totalmente desorganizadas! Quando o goblin-bomba acertar uma granada em um alvo, role 1d4 e use um dos efeitos a seguir.
+82| 1) O alvo e criaturas adjacentes sofrem 3d6+8 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição).
+82| 2) O alvo e criaturas adjacentes sofrem 2d4+10 pontos de dano de ácido, mais 2d4 na rodada seguinte (Ref CD 18 reduz à metade e evita o dano secundário).
+82| 3) O alvo perde 1d12 pontos de vida por veneno e fica fraco (Fort CD 18 reduz a perda à metade e evita a condição).
+82| 4) Gera um efeito semelhante ao da magia Névoa, centrada no alvo, com o aprimoramento de cheiro horrível (Fort CD 18 evita).
+82| Grand Finale (Reação) Quando o goblin-bomba chegar a 0 PV, role 1d6: um resultado 1 ou 2 significa que todas as granadas explodem; o goblin e seu equipamento são destruídos e todas as criaturas a 3m sofrem 2d6 pontos de dano de fogo, de ácido e de veneno (para um total de 6d6) e ficam atordoadas por 1 rodada (Ref CD 18 reduz à metade e evita a condição).
+82| For 0, Des 4, Con 2, Int 3, Sab –1, Car 0
+82| Perícias Furtividade +7, Ofício (alquimista) +9. Equipamento Bandoleira de poções, couro batido. Tesouro
+82| Padrão mais insumos (valem T$ 50 para fabricar itens alquímicos).
+82| Goblin de Ferro
+82| “Estou admirado! Não pensei que algo tão rudimentar funcionaria!”
+82| — Sigma Redbelt, kliren inventor
+82| Em meio ao bando de bandoleiros endiabrados, um deles é diferente. Alguns diriam que ele veste uma armadura feita de sucata. Para outros, mais parece que alguma máquina infernal o engoliu.
+82| Engenhoqueiros goblins são conhecidos por produzir aparelhos perigosos, em especial para eles próprios. Alguns, ainda mais laboriosos, constroem
+82| Goblin-Bomba e Goblin de Ferro
+82| vestes mecânicas completas com o propósito de aumentar sua força e agilidade, além de oferecer habilidades ofensivas e defensivas. Quase todos morrem tentando. Alguns conseguem.
+82| Um goblin de ferro usa uma armadura mecanizada com inúmeros engenhos, diferentes em cada indivíduo. Quase todas fornecem algum grau de proteção ao usuário, mesmo que por acidente. Muitas trazem armas embutidas, que funcionam metade das vezes e explodem na outra metade. Algumas voam; entre estas, algumas conseguem pousar.
+82| A única certeza sobre um goblin de ferro é que ele pode ser tão perigoso para seus inimigos quanto para seus aliados.
+82| Goblin de Ferro
+82| Humanoide (goblin) Médio
+82| ND 5
+82| Iniciativa +11, Percepção +2, visão no escuro Defesa 28, Fort +17, Ref +11, Von +5, redução de corte, impacto
+82| e perfuração 10 Pontos de Vida 150
+83| Deslocamento 12m (8q), escalada 12m (8q)
+83| Corpo a Corpo Pancada +16 (2d8+22). Armadura Blindada A veste mecânica do goblin de ferro fornece
+83| +10 na Defesa e em redução de corte, impacto e perfuração 10 (já contabilizados). Engenhocas de Combate (Padrão) O goblin de ferro ativa uma das engenhocas de sua armadura, escolhida aleatoriamente (role 1d6 e consulte a lista abaixo). Isso exige um teste de Ofício (engenhoqueiro) com CD 20. Em caso de falha, a engenhoca pifa e não pode mais ser usada. Se uma engenhoca pifada for selecionada novamente, explode, causando 4d6 pontos de dano de fogo em todas as criaturas (inclusive o goblin) em alcance curto (Ref CD 21 reduz à metade). A CD para resistir às engenhocas do goblin de ferro é 21. 1) Garra eletrificada: como a magia Toque Chocante. 2) Lança-chamas: como a magia Explosão de Chamas. 3) Disparador de rede: como a magia Teia. 4) Foguetes teleguiados: como a magia Seta Infalível, mas com dano de fogo. 5) Campo de força: como a magia Campo de Força. 6) Míssil explosivo: como a magia Bola de Fogo.
+83| For 3, Des 3, Con 2, Int 5, Sab –1, Car 0
+83| Perícias Atletismo +11, Ofício (engenhoqueiro) +16. Equipamento Instrumentos de ofício (engenhoqueiro).
+83| Tesouro Padrão mais peças sobressalentes (valem T$ 500 para fabricar engenhocas).
+83| Goblin de Ferro Mark II ND 8
+83| Humanoide (goblin) Grande
+83| Iniciativa +17, Percepção +6, visão no escuro Defesa 36, Fort +15, Ref +21, Von +7, redução de corte,
+83| impacto e perfuração 20 Pontos de Vida 300 Deslocamento 12m (8q), escalada 12m (8q), voo 18m (12q)
+83| Corpo a Corpo Duas garras +24 (3d6+26, alcance 3m). Arco Voltaico (Movimento) Uma vez por rodada, o
+83| goblin de ferro mark II causa 4d8+4 pontos de dano de eletricidade em dois alvos a até 3m (Ref CD 25 reduz à metade). Se o alvo usa armadura de metal (ou carrega muito metal, a critério do mestre), sofre –5 no teste de resistência. Alvos agarrados não têm direito ao teste de Reflexos. Armadura Blindada A veste mecânica do goblin de ferro fornece +15 na Defesa e em redução corte, impacto e perfuração 20 (já contabilizados). Canhão Congelante (Padrão) Uma vez por rodada, o goblin de ferro dispara um raio que aprisiona uma criatura em alcance médio em um bloco de gelo. O alvo sofre 6d8 pontos de dano de frio e fica paralisado (Fort CD 25 reduz à metade e muda a condição para lento por 1 rodada). É possível quebrar o gelo para libertar a criatura: o bloco tem 10 PV, redução de dano 8 e vulnerabilidade a fogo. Uma criatura presa pode usar uma ação completa para fazer um teste de Força (CD 18) e tentar se libertar do gelo.
+83| Foguete Explosivo (Livre) Uma vez por rodada, o goblin de ferro dispara um projétil em uma criatura em alcance médio. O alvo sofre 4d6 pontos de dano de fogo e fica em chamas; criaturas adjacentes ao alvo sofrem metade do dano e também ficam em chamas (Ref CD 25 reduz à metade e evita a condição).
+83| Garra-Gancho (Padrão) O goblin de ferro faz a manobra agarrar (teste +19) contra uma criatura Média ou menor em alcance curto. Se agarrar a criatura, pode puxá-la para qualquer espaço adjacente como parte desta ação. No início do seu turno, o goblin causa 3d10+8 pontos de dano de impacto em cada criatura que estiver agarrando (ele pode agarrar até duas criaturas, uma com cada garra).
+83| For 4, Des 4, Con 2, Int 8, Sab –1, Car 0
+83| Perícias Atletismo +14, Ofício (engenhoqueiro) +26. Equipamento Instrumentos de Ofício (engenhoqueiro) aprimo-
+83| rados. Tesouro Padrão mais peças sobressalentes (valem T$ 2.000 para fabricar engenhocas).
+83| Hobgoblin Atirador
+83| “Serei morto um dia, é certo que sim. Mas não agora. Nem por você!”
+83| — Latanaur de Tollon, humano caçador
+83| O hobgoblin de armadura leve recua, protegido pelos soldados na linha de frente. Ele empunha um tipo de lança metálica robusta, de aspecto peculiar, cheia de peças com mecanismos incomuns. Súbito, com um estampido, a extremidade parece cuspir uma breve labareda — e um ferimento explode em seu peito. Aquilo não é uma lança!
+83| Não apenas os bandoleiros do Reinado usam armas de fogo. Se os hobgoblins roubaram esse segredo, ou se foram eles os primeiros a idealizar tais artefatos de morte, talvez nem os deuses saibam.
+83| O uso de pólvora é muito difundido entre os militaristas hobgoblins, nem um pouco perturbados por sua possível procedência demoníaca. Com sua alta inteligência e perícia em forjar armas de alta qualidade, eles conseguem produzir uma variedade de mosquetes, rifles e outras armas de cano longo equipadas com baionetas em suas extremidades — ou mesmo combinadas com armas de combate corporal, podendo ser assim utilizadas quando o inimigo está muito próximo ou acaba a munição.
+83| Assim, embora seja capaz de empunhar sua arma como uma lança ou alabarda quando necessário, o hobgoblin atirador prefere se manter recuado, provendo fogo de cobertura aos soldados. Não raras vezes um ou mais destes também estarão escondidos enquanto o resto do bando faz uma emboscada de beira de estrada.

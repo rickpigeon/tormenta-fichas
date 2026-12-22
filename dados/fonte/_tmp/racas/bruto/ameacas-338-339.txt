@@ -1,0 +1,72 @@
+338| trolls nobres
+338| Se outrora estes monstros degenerados eram ameaça apenas para os anões de Doherimm, sua recente atuação na Guerra Artoniana — em aliança temporária com a Supremacia Purista — demonstrou o contrário. De pensamento similar àquele cultivado pelos puristas, finntroll acreditam ser as criaturas mais perfeitas na existência, cabendo a todos os outros seres o papel de servi-los a seu bel-prazer.
+338| Os trolls nobres governam um império subterrâneo cuja real extensão é desconhecida; apesar de sua imensa arrogância, são planejadores ardilosos que sabem proteger seus segredos. Ainda assim, há relatos sobre vastas cidades que hospedam largas populações destes seres, situadas em profundidades ainda maiores que os territórios dos anões, raras vezes alcançadas por outros seres exceto quando levados como prisioneiros.
+338| Embora os caçadores e feitores sejam aqueles mais frequentemente encontrados por aventureiros, a sociedade finntroll é sofisticada e segmentada em numerosos outros papéis — sobretudo aqueles dedicados à conjuração de magias, campo de domínio entre estes seres astutos.
+338| Arcanista Finntroll
+338| “Sou fascinado por magia, é verdade. Mas para tudo existe limite, canalha!”
+338| — Gabrix A’ Leirb, o Capuz
+338| Pouco da pele pálida pode ser visto sob o manto negro e elegante, adornado com bordas prateadas e esmeraldas cintilantes. Sem que ele desvie os olhos profundos, a boca de lábios finos vocifera palavras arcanas enquanto a mão de dedos longos e unhas escuras gesticula uma conjuração.
+338| Exceto pelos caçadores e feitores, a maioria dos trolls nobres não usa armas, nem exerce qualquer forma de combate físico. Por se considerarem mentalmente superiores, delegam essas “tarefas braçais rústicas” a soldados trolls e outros servos.
+338| Isso não significa que sejam inofensivos em combate, muito pelo contrário. Por seu elevado intelecto e tradições arcanas, finntroll são praticantes de magia exímios, até capazes de rivalizar com as artes élficas em seu auge. Arcanistas finntroll estão entre os conjuradores arcanos
+338| mais perigosos de Arton. Em geral dispensam magias de dano direto por achá-las “primitivas e deselegantes”, preferindo efeitos incapacitantes, paralisia, controle mental e morte instantânea.
+338| É bastante raro que um arcanista abandone o conforto de sua torre luxuosa e seus escravos mentalmente dominados. Quando forçado a viajar pela necessidade, está sempre acompanhado por um séquito de servos e soldados. E caso seja de alguma forma apanhado sem trolls para protegê-lo, vai simplesmente conjurar alguns.
+338| Arcanista Finntroll
+338| Monstro (finntroll) Médio
+338| ND 14
+338| Iniciativa +17, Percepção +13, visão no escuro Defesa 43, Fort +24, Ref +16, Von +30, imunidade a ofuscado Pontos de Vida 423 Deslocamento 9m (6q)
+338| Pontos de Mana 90 Corpo a Corpo Açoite finntroll +35 (1d8+2). Conjurar Trolloides (Padrão, 5 PM) O arcanista finntroll
+338| invoca 2d4+1 trolloides em espaços desocupados em alcance curto. Os trolloides agem a partir da próxima rodada do arcanista e têm deslocamento 9m, For 5, Des 2, Defesa 25, 1 PV, são imunes a dano, exceto de ácido ou fogo, e falham automaticamente em qualquer teste de resistência ou oposto. O arcanista pode gastar uma ação de movimento para dar um dos seguintes comandos a qualquer número de trolloides. Eles desaparecem quando morrem ou no fim da cena e não agem sem receber uma ordem. Recarga (todos os trolloides foram destruídos). • Andar. Cada trolloide se move até 9m (6q). • Canalizar. A próxima magia que o arcanista lança tem como ponto de origem um trolloide a sua escolha, que é destruído após a magia ser lançada. • Esmagar. Cada trolloide causa 6d12 pontos de dano de impacto a uma criatura adjacente (Ref CD 40 reduz à metade). • Proteger. Cada trolloide adjacente ao arcanista fornece +2 nos testes de resistência e de manobras de combate dele neste turno. Contramágica Nobre (Reação) Uma vez por rodada, quando vê uma magia ser conjurada, o arcanista faz uma contramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado. Servidão Arcana Quando o arcanista lança uma magia, todas as criaturas em alcance médio sofrem dano de essência igual ao dobro dos pontos de mana gastos na magia (Fort CD 40 reduz à metade). Para cada criatura que falhar neste teste, o arcanista recupera 3 PM (limitado ao custo da magia).
+339| Magias Como um mago de 17º nível (CD 40, limite de PM 25). • Toque da Morte (Padrão, 17 PM) Uma criatura em alcance
+339| • Campo de Força (Reação, 7 PM) Quando sofre dano, o
+339| curto sofre 10d8+10 pontos de dano de trevas. Se estiver
+339| arcanista recebe RD 50 contra esse dano.
+339| com menos da metade de seus PV, em vez disso ela deve
+339| • Controlar a Gravidade (Padrão, 10 PM, sustentada) O arcanista
+339| fazer um teste de Fortitude; se passar sofre o dano normal,
+339| controla os efeitos da gravidade em um cubo de 12m em
+339| caso contrário seus PV são reduzidos a –10.
+339| alcance médio (veja Tormenta20, p. 186). • Dissipar Magia (Padrão, 3 PM) O arcanista escolhe uma
+339| For –2, Des 4, Con 3, Int 8, Sab 2, Car 3
+339| criatura, objeto ou esfera de 3m em alcance médio e faz Perícias Conhecimento +19, Intimidação +14, Misticismo +21.
+339| um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Marionete (Padrão, 10 PM, sustentada) O arcanista controla as ações físicas de uma criatura em alcance médio. Ao sofrer
+339| Equipamento Açoite finntroll , bolsa de pó poderosa canalizadora, essência de mana x4, manto pesado , robe do arquimago. Tesouro Dobro.
+339| a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. • Raio do Enfraquecimento (Padrão, 8 PM) Criaturas escolhidas
+339| Defeituoso
+339| em alcance curto ficam exaustas (Fort muda
+339| “Tudo que podemos fazer, amigos queridos, é enviar
+339| para fatigado).
+339| esses infelizes para os deuses.”
+339| • Pele de Pedra (Padrão, 10 PM) Uma criatura
+339| — Lizbeth de Lena, humana clériga
+339| adjacente é transformada em uma estátua de pedra sem consciência por 1d4 rodadas (Fort evita).
+339| Arcanista Finntroll
+339| Aquele ser pode ter sido humano algum dia — algumas partes humanas, ao menos, ainda estão preservadas. Outras, no entanto, foram horrivelmente
+339| distorcidas por algum poder mágico. Como pode
+339| ainda estar vivo, impossível dizer.
+339| Finntroll: Habilidades de Raça
+339| Inteligência +2, Constituição +1, Força –1.
+339| Corpo Vegetal. Você é uma criatura do tipo monstro e recebe natureza vegetal e visão no escuro.
+339| Presença Arcana. Você recebe +2 em Misticismo e resistência a magia +2.
+339| Nem todos aqueles capturados pelos finntroll são mantidos como escravos — estes,
+339| na verdade, são os mais “afortunados”. Muitos outros terminam como cobaias em experimentos doentios, com o objetivo de criar servos ainda mais poderosos.
+339| Não raras vezes, tais experiências resultam em “defeituosos”, como acabam sendo chamados: monstruosidades disformes, incon-
+339| Regeneração Vegetal. Uma vez por rodada, você pode gastar 1 PM para recuperar 5 PV. Esta habilidade não cura dano de ácido ou fogo.
+339| Intolerância a Luz. Você recebe sensibilidade a luz e, quando exposto à luz do sol ou similar, não consegue ativar sua Regeneração Vegetal.
+339| troláveis e, portanto, inúteis para os trolls nobres. Considerando-se “dignos” demais para abatê-los e poupá-los de ainda mais sofrimento, os finntroll apenas os libertam muito longe de suas cidades, onde não lhes causem problemas. Infelizmente para os povos de Arton,
+339| alguns destes monstros — solitários
+339| Longevidade. Normal.
+339| ou em pequenos grupos — terminam
+339| Devotos. Kallyanadroch,
+339| por alcançar o Reinado.
+339| Megalokk, Sszzaas, Tenebra.
+339| Ainda que cada defeituoso seja
+339| Finntroll que rejeitam a maldade
+339| diferente (e com seus próprios poderes
+339| do Império Trollkyrka podem ser
+339| estranhos), quase todos são maníacos
+339| devotos de qualquer divindade.
+339| violentos que buscam um fim para suas
+339| Personagens jogadores finntroll são sempre
+339| vidas agonizantes.
+339| membros da raça que abandonaram o Império
+339| Trollkyrka e rejeitam suas práticas escravistas.

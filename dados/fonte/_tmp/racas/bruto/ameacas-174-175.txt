@@ -1,0 +1,49 @@
+174| Legionários insanos são comuns nas terras do Império e além — surgem de súbito em qualquer lugar, podendo até mesmo emergir de algum beco em plena capital! Convertidos em monstros pela loucura da Tormenta, não passam de matadores sanguinários, levados a “patrulhar” estradas e lutar juntos por algum resquício da antiga disciplina militar. Casos de vilas destruídas por estes maníacos têm sido cada vez mais numerosos, muitas vezes levando governadores e regentes a contratar aventureiros para caçá-los.
+174| Minaura
+174| Legionário Insano
+174| Humanoide (minotauro) Médio
+174| ND 8
+174| Iniciativa +10, Percepção +7, faro Defesa 30, Fort +20, Ref +16, Von +7, imunidade a medo,
+174| resistência a magia +5 Pontos de Vida 80 Deslocamento 6m (4q)
+174| Corpo a Corpo Gládio x2 +27 (1d8+16, 19/x3) e chifres +27 (1d6+14).
+174| Desapego à Vida O legionário insano não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a -40 PV.
+174| Olhar Desesperador (Livre) Uma vez por rodada, o legionário encara um inimigo em alcance curto, que
+174| fica apavorado por 1 rodada e então abalado (Von CD 26 reduz para abalado por 1 rodada e o alvo fica imune a esta habilidade até o fim da cena). Retribuição Ensandecida (Reação) Uma vez por rodada, quando sofre dano de um inimigo adjacente, o legionário pode usar uma ação agredir contra essa criatura.
+174| For 7, Des 2, Con 6, Int –1, Sab –1, Car –3
+174| Equipamento Gládio , loriga segmentada. Tesouro Metade.
+174| Minauro
+174| “Fui embora daquele reino maldito porque sou minaura. Achavam que eu era a mais fraca, mas agora vamos ver!”
+174| — Minara Minostini, minaura guerreira
+174| Ela lembra uma humana robusta, como a maioria dos minotauros. Também tem cabeça bovina, mas com olhos grandes e expressivos, focinho curto e chifres menores que aqueles vistos em minotauros. Tem pés humanos calçando sandálias. Veste armadura de couro e empunha algo que, se não fosse absurdo, poderia ser um canhão.
+174| Minotauros precisam de fêmeas humanas, élficas ou qareen para se reproduzir — pois, apesar de existirem minotauras mulheres, não existem minotauros fêmeas. Filhos do sexo masculino são minotauros. Filhas do sexo feminino são humanas, elfas ou qareen. No entanto, em raras ocasiões, uma criatura totalmente nova vem à luz.
+174| Os meios-minotauros, ou minauros, lembram humanos com traços táuricos. Não demonstram a grande força da raça de Tauron, mas também estão livres de suas fraquezas. E, diferente destes, podem ter qualquer sexo. Já foram considerados aberrações, “coisas que não deveriam existir” — preconceito que ficou no passado, exceto para os mais intolerantes.
+174| Quando nascidos e criados no Império de Tauron, meios-minotauros agem e se comportam como seus pais, demonstrando disciplina, honra e orgulho. No entanto, talvez por sua força física inferior, sentem mais necessidade
+175| de demonstrar suas capacidades, competindo com minotauros “puros” o tempo todo. Sua parte humana também pode levar a uma curiosidade imprudente por assuntos “proibidos” para o povo táurico, como armas de longo alcance, magia arcana ou talentos ladinos. De fato, minauros tendem a mostrar comportamento mais diverso, desenvolvem gostos e aversões imprevisíveis.
+175| Minauros e minotauros não se relacionam bem. Mesmo o minotauro mais nobre e generoso não consegue disfarçar a mágoa, considerando os minauros inferiores, dignos de pena. Minauros são tratados como doentes, inválidos ou “irmãozinhos” pequenos — o que eles detestam! Por isso preferem deixar o convívio com minotauros para viver entre outras raças, onde sua força acima da média é respeitada e bem-vinda.
+175| Se resolvem ser aventureiros, minauros ficam muito à vontade em grupos formados por pessoas diversas. Entendem que sua grande força é importante para a equipe, adotando classes combativas, mas também podem “nadar contra a corrente” e seguir carreiras totalmente contrárias à raça dos pais, como arcanistas, bardos, inventores e ladinos.
+175| Minauro Arcanista
+175| Humanoide (minauro) Médio
+175| Iniciativa +5, Percepção +6, faro Defesa 17, Fort +9, Ref +4, Von +15 Pontos de Vida 64 Deslocamento 9m (6q)
+175| ND 3
+175| Pontos de Mana 34 Corpo a Corpo Espada curta +7 (1d6+2, 19). Magias Como um mago de 5º nível (CD 20 limite de PM 5). • Armadura Arcana (Reação, 2 PM) O minauro recebe +5 na
+175| Defesa contra o próximo ataque que sofrer. • Bola de Fogo (Padrão, 5 PM) O minauro causa 8d6 pontos
+175| de dano de fogo em todas as criaturas em um raio de 6m em alcance médio (Ref reduz à metade). • Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição). • Primor Atlético (Padrão, 4 PM) Até o fim da cena, o deslocamento do minauro muda para 18m, ele recebe +10 em Atletismo e quando faz testes de perícias baseadas em Força, Destreza e Constituição (exceto testes de ataque e resistência) rola dois dados e usa o melhor.
+175| For 2, Des 0, Con 2, Int 4, Sab 1, Car 0
+175| Perícias Atletismo +5, Conhecimento +9, Diplomacia +5, Investigação +11, Misticismo +9.
+175| Equipamento Essência de mana, espada curta, varinha arcana. Tesouro Padrão.
+175| Minauro: Habilidades de Raça
+175| Força +1, +1 em dois atributos.
+175| Faro. Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha.
+175| Mente Aberta. Você recebe +2 em Diplomacia e Investigação.
+175| Plurivalente. Você recebe um poder geral a sua escolha.
+175| Longevidade. Normal.
+175| Devotos. Qualquer.
+175| Minauro Ladino
+175| Humanoide (minauro) Médio
+175| ND 6
+175| Iniciativa +11, Percepção +5, faro Defesa 25, Fort +8, Ref +18, Von +10, evasão aprimorada Pontos de Vida 147 Deslocamento 9m (6q)
+175| Corpo a Corpo Espada curta 2x +18 (2d6+15, 19). Ataque Furtivo +3d6. Bombardeiro Veloz (Padrão) O minauro ladino saca uma de
+175| suas bombas e a arremessa em alcance curto. Uma bomba de fumaça gera fumaça espessa em um raio de 6m até o fim da cena (veja a página 396) e uma bomba causa 6d6 pontos de dano de impacto em todas as criaturas em um raio de 3m (Ref CD 24 reduz à metade). Fuga Formidável (Completa) Até o fim da cena, o minauro ladino recebe +3m em seu deslocamento, +5 em Acrobacia e Atletismo e ignora penalidades em movimento por terreno difícil. Ele perde esses benefícios se fizer uma ação que não seja diretamente relacionada a fugir. Mãos Leves O minauro ladino faz testes de Ladinagem como uma ação livre. Além disso, ele não sofre penalidade em testes de Furtividade por se mover ao seu deslocamento normal e reduz a penalidade por atacar e fazer outras ações chamativas para –10. Pirueta Defensiva (Reação) Uma vez por rodada, quando sofre dano de um ataque, o minauro reduz esse dano à metade.
+175| For 2, Des 4, Con 2, Int 3, Sab 0, Car –1
+175| Perícias Acrobacia +11, Atletismo +7, Diplomacia +6, Furtividade +11, Investigação +10, Jogatina +6, Ladinagem +11.
+175| Equipamento Bomba x3, bomba de fumaça x3, espada curta, gazua. Tesouro Padrão.
