@@ -10,7 +10,7 @@ const require = createRequire(import.meta.url);
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 globalThis.PDFLib = require(path.join(RAIZ, 'js/vendor/pdf-lib.min.js'));
 const html = fs.readFileSync(path.join(RAIZ, 'index.html'), 'utf8');
-for (const [, src] of html.matchAll(/<script src="([^"]+)"/g)) if (!/vendor|app\.js/.test(src)) require(path.join(RAIZ, src));
+for (const [, src] of html.matchAll(/<script src="([^"?]+)/g)) if (!/vendor|app\.js/.test(src)) require(path.join(RAIZ, src));
 const { regras: R, pdf: P, dados: D } = globalThis.T20;
 const SAIDA = path.resolve(process.argv[2] || os.tmpdir());
 
@@ -104,7 +104,7 @@ s.fontes = { ...s.fontes, skyfall: true };
   r.escolhas[R.chaveVaga(2)] = { id: 'armadura-ossea-retornado', fonte: 'maldicao', colecao: 'skyfall' };
   const { txt, doc } = await gerar('retornado', r, { anexo: true });
   const tudo = ['Habilidades de Raça e Origem', 'caracteristicas', 'Anotações'].map((n) => { try { return txt(n); } catch (e) { return ''; } }).join(' ').replace(/\s+/g, ' ');
-  for (const n of ['Natureza Esquelética', 'Preço da Não Vida', 'Armadura Óssea']) if (!tudo.includes(n)) erros.push(`Retornado: "${n}" não aparece na ficha`);
+  for (const n of ['Não Vida', 'Memórias Póstumas', 'Armadura Óssea']) if (!tudo.includes(n)) erros.push(`Retornado: "${n}" não aparece na ficha`);
   if (doc.getPageCount() < 3) erros.push('Retornado: anexo não foi gerado');
   if (!/RD corte 5; frio 5; perfuração 5/.test(txt('caracteristicas').replace(/\s+/g, ' '))) erros.push('Retornado: RD por tipo não aparece nas proficiências');
   if (/\?/.test(txt('Habilidades de Raça e Origem'))) erros.push('quebra de linha virou "?" no campo multilinha');

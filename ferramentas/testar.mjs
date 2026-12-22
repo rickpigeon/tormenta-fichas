@@ -9,7 +9,7 @@ const require = createRequire(import.meta.url);
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // mesma ordem do index.html, só os dados e o motor
 const html = fs.readFileSync(path.join(RAIZ, 'index.html'), 'utf8');
-for (const [, src] of html.matchAll(/<script src="([^"]+)"/g)) if (/js\/dados\/|regras\.js/.test(src)) require(path.join(RAIZ, src));
+for (const [, src] of html.matchAll(/<script src="([^"?]+)/g)) if (/js\/dados\/|regras\.js/.test(src)) require(path.join(RAIZ, src));
 const { regras: R, dados: D } = globalThis.T20;
 
 let falhas = 0, total = 0;
@@ -252,38 +252,106 @@ caso('Skyfall: trilha no passo próprio (Skyfall p. 24)', () => {
   igual('5º nível: pendência de continuar ou trocar no passo Trilha', f.pendencias.some((p) => p.passo === 'trilha' && /5º nível/.test(p.texto)), true);
 });
 
-caso('Skyfall: maldição Retornado (material da mesa)', () => {
+caso('Skyfall: maldição Retornado (material da mesa, 2ª versão)', () => {
   const e = R.estadoNovo();
   e.fontes = { ...e.fontes, skyfall: true };
   const legado = D.racas.find((r) => r.legado);
   e.raca = legado.id; e.classe = 'guerreiro'; e.origem = 'soldado'; e.maldicao = 'retornado'; e.nivel = 3;
   e.escolhas[R.chaveVaga(2)] = { id: 'armadura-ossea-retornado', fonte: 'maldicao', colecao: 'skyfall' };
-  e.escolhas[R.chaveVaga(3)] = { id: 'memoria-postuma-retornado', fonte: 'maldicao', colecao: 'skyfall' };
-  e.escolhas['poder.memoria-postuma-retornado:memoria'] = 'Treinado em uma perícia';
-  e.escolhas['poder.memoria-postuma-retornado:pericias'] = ['misticismo'];
   let f = R.calcular(e);
   igual('as do livro vêm antes (Retornado por último)', D.maldicoes.map((m) => m.id), ['aetherideo', 'gorgon', 'sombrio', 'retornado']);
   igual('maldição na ficha', f.maldicao && f.maldicao.nome, 'Retornado');
-  igual('duas habilidades da maldição', f.fontes.filter((x) => x.chave.startsWith('maldicao.')).map((x) => x.nome), ['Natureza Esquelética', 'Preço da Não Vida']);
-  igual('marcada como regra da mesa', f.fontes.filter((x) => x.chave.startsWith('maldicao.')).map((x) => x.livro), ['Skyfall, regra da mesa', 'Skyfall, regra da mesa']);
+  igual('duas habilidades da maldição', f.fontes.filter((x) => x.chave.startsWith('maldicao.')).map((x) => x.nome), ['Não Vida', 'Memórias Póstumas']);
+  igual('marcadas como regra da mesa', f.fontes.filter((x) => x.chave.startsWith('maldicao.')).map((x) => x.livro), ['Skyfall, regra da mesa', 'Skyfall, regra da mesa']);
+  igual('quatro poderes (Memória Póstuma deixou de ser poder)', D.maldicoesPorId.retornado.poderes.map((p) => p.nome), ['Armadura Óssea', 'Explosão Óssea', 'Manipulação Esquelética', 'Ossos Afiados']);
+  igual('o poder antigo saiu dos dados', D.poderesSkyfallPorId['memoria-postuma-retornado'], undefined);
   igual('visão no escuro', f.sentidos.includes('visão no escuro'), true);
-  igual('imunidades da Natureza Esquelética', f.imunidades.some((x) => /cansaço/.test(x)), true);
+  igual('imunidades da Não Vida', f.imunidades.some((x) => /cansaço/.test(x)), true);
   igual('Armadura Óssea: redução 5 de corte, frio e perfuração', ['corte', 'frio', 'perfuração'].every((t) => new RegExp(t + '[^,;]*5|5[^,;]*' + t).test(f.rdTexto || '')), true);
-  igual('Memória Póstuma: Misticismo treinada', f.pericia('misticismo').treinada, true);
-  igual('sem aviso de poder de outra maldição', f.avisos.filter((a) => /maldição/.test(a)), []);
-  e.escolhas['poder.memoria-postuma-retornado:memoria'] = 'Um poder de legado';
-  const pLeg = D.poderesSkyfall.find((p) => p.grupo === 'legado' && p.de === legado.id);
-  e.escolhas['poder.memoria-postuma-retornado:poder'] = { id: pLeg.id, fonte: 'legado', colecao: 'skyfall' };
+  igual('Memórias Póstumas sem escolha: pendência no passo Raça', f.pendencias.some((p) => p.passo === 'raca' && /Memórias Póstumas: o que recebe/.test(p.texto)), true);
+  e.escolhas['maldicao.memorias-postumas:memoria'] = 'Treinado em uma perícia';
+  e.escolhas['maldicao.memorias-postumas:pericias'] = ['misticismo'];
   f = R.calcular(e);
-  igual('Memória Póstuma: poder de legado entra', f.fontes.some((x) => x.poder && x.poder.id === pLeg.id), true);
-  igual('Memória Póstuma: a perícia saiu', f.pericia('misticismo').treinada, false);
+  igual('Memórias Póstumas: Misticismo treinada', f.pericia('misticismo').treinada, true);
+  igual('sem pendência de Memórias Póstumas', f.pendencias.filter((p) => /Memórias Póstumas/.test(p.texto)), []);
+  igual('sem aviso de poder de outra maldição', f.avisos.filter((a) => /maldição/.test(a)), []);
+  e.escolhas['maldicao.memorias-postumas:memoria'] = 'Um poder de legado';
+  f = R.calcular(e);
+  igual('poder de legado: vaga no passo Poderes', f.pendencias.some((p) => p.passo === 'poderes' && /Memórias Póstumas: poder de legado/.test(p.texto)), true);
+  const pLeg = D.poderesSkyfall.find((p) => p.grupo === 'legado' && p.de === legado.id);
+  e.escolhas['maldicao.memorias-postumas:poder'] = { id: pLeg.id, fonte: 'legado', colecao: 'skyfall' };
+  f = R.calcular(e);
+  igual('Memórias Póstumas: poder de legado entra', f.fontes.some((x) => x.poder && x.poder.id === pLeg.id), true);
+  igual('Memórias Póstumas: a perícia saiu', f.pericia('misticismo').treinada, false);
+  e.escolhas['maldicao.memorias-postumas:memoria'] = 'Um poder concedido da sua divindade';
+  f = R.calcular(e);
+  igual('poder concedido: o rótulo da vaga muda', f.pendencias.some((p) => /Memórias Póstumas: poder concedido/.test(p.texto)) || f.fontes.some((x) => x.escolhas.some((y) => y.rotulo === 'Memórias Póstumas: poder concedido')), true);
   e.fontes = { ...e.fontes, skyfall: false };
   f = R.calcular(e);
   igual('sem Skyfall, as habilidades da maldição saem', f.fontes.some((x) => x.chave.startsWith('maldicao.')), false);
   igual('sem Skyfall, poder do Retornado esquecido na vaga gera aviso', f.avisos.some((a) => /Armadura Óssea é de Skyfall/.test(a)), true);
   // o app limpa as vagas de maldição ao desligar o Skyfall
-  delete e.escolhas[R.chaveVaga(2)]; delete e.escolhas[R.chaveVaga(3)];
+  delete e.escolhas[R.chaveVaga(2)];
   igual('sem Skyfall e sem as vagas, sem maldição', R.calcular(e).maldicao, null);
+  // ficha salva antes da 2ª versão, com o poder Memória Póstuma numa vaga
+  e.fontes = { ...e.fontes, skyfall: true };
+  e.escolhas[R.chaveVaga(3)] = { id: 'memoria-postuma-retornado', fonte: 'maldicao', colecao: 'skyfall' };
+  f = R.calcular(e);
+  igual('ficha antiga: aviso do poder que não existe mais', f.avisos.some((a) => /"memoria-postuma-retornado" escolhido no 3º nível não existe mais/.test(a)), true);
+  igual('ficha antiga: a vaga do 3º nível volta a pedir poder', f.pendencias.some((p) => p.texto === 'Poder do 3º nível'), true);
+});
+
+caso('Regra da mesa: dois poderes da maldição na criação', () => {
+  const e = R.estadoNovo();
+  e.fontes = { ...e.fontes, skyfall: true };
+  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'soldado'; e.maldicao = 'retornado'; e.nivel = 2;
+  let f = R.calcular(e);
+  igual('dois poderes da maldição na criação', R.PODERES_MALDICAO_NA_CRIACAO, 2);
+  igual('sem os poderes: pendência no passo Raça', f.pendencias.some((p) => p.passo === 'raca' && /2 poder\(es\) da maldição/.test(p.texto)), true);
+  e.escolhas['maldicao:poderes'] = [{ id: 'armadura-ossea-retornado', fonte: 'maldicao', colecao: 'skyfall' }, { id: 'memoria-postuma-retornado', fonte: 'maldicao', colecao: 'skyfall' }];
+  f = R.calcular(e);
+  igual('poder que sumiu não conta para a criação', f.pendencias.some((p) => /Escolha 1 poder\(es\) da maldição/.test(p.texto)), true);
+  e.escolhas['maldicao:poderes'] = [{ id: 'armadura-ossea-retornado', fonte: 'maldicao', colecao: 'skyfall' }, { id: 'ossos-afiados-retornado', fonte: 'maldicao', colecao: 'skyfall' }];
+  f = R.calcular(e);
+  igual('pendência some', f.pendencias.some((p) => /poder\(es\) da maldição/.test(p.texto)), false);
+  igual('Armadura Óssea da criação entra', /corte 5/.test(f.rdTexto || ''), true);
+  igual('Ossos Afiados da criação entra', f.fontes.some((x) => x.poder && x.poder.id === 'ossos-afiados-retornado'), true);
+  // Aetherídeo: poder da criação também conta para Sangue Contaminado
+  const a = R.estadoNovo();
+  a.fontes = { ...a.fontes, skyfall: true };
+  a.raca = 'humano'; a.classe = 'guerreiro'; a.origem = 'soldado'; a.maldicao = 'aetherideo';
+  const resist = (g) => g.fontes.find((x) => x.chave === 'maldicao.sangue-contaminado').efeitos.filter((x) => x.t === 'resistContra').reduce((s, x) => s + x.v, 0);
+  const antes = resist(R.calcular(a));
+  a.escolhas['maldicao:poderes'] = [{ id: 'protuberancias-cristalizadas', fonte: 'maldicao', colecao: 'skyfall' }];
+  igual('poder de aetherídeo da criação piora Sangue Contaminado em –1', resist(R.calcular(a)) - antes, -1);
+  a.fontes = { ...a.fontes, skyfall: false };
+  igual('sem Skyfall, sem pendência de poder de maldição', R.calcular(a).pendencias.some((p) => /da maldição/.test(p.texto)), false);
+});
+
+caso('Origem Duplo Feérico (Atlas p. 474)', () => {
+  const e = R.estadoNovo();
+  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'duplo-feerico';
+  let f = R.calcular(e);
+  const op = escolhaDoTipo(f, (x) => x.chave === 'origem:classe');
+  igual('a própria classe fica de fora', op.opcoes.includes('Guerreiro'), false);
+  igual('a variante da própria classe também', op.opcoes.includes('Inovador'), false);
+  igual('as outras classes estão lá', ['Bárbaro', 'Bardo', 'Ladino'].every((n) => op.opcoes.includes(n)), true);
+  igual('sem escolha: pendência no passo Origem', f.pendencias.some((p) => p.passo === 'origem'), true);
+  e.escolhas['origem:classe'] = 'Bárbaro'; e.escolhas['origem:habilidade'] = 'Fúria';
+  f = R.calcular(e);
+  igual('recebe a Fúria do bárbaro', f.fontes.some((x) => x.chave.startsWith('concede.origem') && x.habId === 'furia'), true);
+  igual('sem pendência na origem', f.pendencias.filter((p) => p.passo === 'origem'), []);
+  const pm = f.pm;
+  e.escolhas['origem:classe'] = 'Bardo'; e.escolhas['origem:habilidade'] = 'Magias';
+  const magia = Object.values(D.magias).find((m) => m.circulo === 1 && m.tipo === 'arcana');
+  e.escolhas['origem:magia'] = { id: magia.id, atr: 'car' };
+  f = R.calcular(e);
+  igual('Magias: +1 PM, sem o atributo', f.pm, pm + 1);
+  igual('Magias: a magia escolhida entra', f.fontes.some((x) => x.chave === 'origem' && x.efeitos.some((y) => y.t === 'magia' && y.id === magia.id)), true);
+  igual('Magias: não traz a habilidade inteira', f.fontes.some((x) => x.chave.startsWith('concede.origem')), false);
+  e.classe = 'bardo';
+  f = R.calcular(e);
+  igual('mudou para a classe escolhida: a escolha deixa de valer', f.fontes.some((x) => x.chave === 'origem' && x.efeitos.some((y) => y.t === 'pm')), false);
 });
 
 caso('Tabela 3-1 inteira (LB p. 140)', () => {

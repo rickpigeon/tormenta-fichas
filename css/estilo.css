@@ -362,6 +362,7 @@ select { appearance: none; padding-right: 32px; background-image: var(--chevron)
 .fatos dt { font-size: 13px; color: var(--tinta-3); }
 .fatos dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
 .escolhas-bloco { margin-top: 22px; padding-top: 16px; border-top: 1px dashed var(--linha-forte); }
+.escolhas-bloco h3 { font: 700 17px/1.3 var(--fonte); margin: 18px 0 4px; }
 .escolhas-bloco > h3:first-child { margin-top: 0; }
 .vazio-estado { padding: 26px 24px; border: 1px dashed var(--linha-forte); border-radius: 10px; color: var(--tinta-2); max-width: 70ch; }
 .vazio-estado strong { color: var(--tinta); display: block; font-size: 18px; margin-bottom: 4px; }

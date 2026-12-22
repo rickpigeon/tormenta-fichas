@@ -545,11 +545,46 @@
       efeitos: [...tr('guerra'), ...prof('espada-bastarda', 'escudo')],
       itens: [ref('brunea', { nome: 'Brunea com símbolo purista raspado' }), ref('escudo-pesado'), ref('espada-bastarda'), ref('racao-de-viagem', { qtd: 10 })],
     },
-    // pendência: escolher a habilidade de 1º nível de outra classe precisa da lista das classes (motor)
-    'duplo-feerico': {
-      fixo: true, resumo: 'Uma habilidade de 1º nível de outra classe, como se tivesse 1 nível nela (Magias: uma magia e +1 PM, sem o atributo-chave)',
-      itens: [ref('essencia-de-mana'), obj('Marca no corpo ou traço físico que sua versão original não tem', 0)],
-    },
+    // Atlas p. 474: uma habilidade de 1º nível de outra classe, como se tivesse 1 nível nela. Magias: uma magia só
+    // (do tipo da classe, com o atributo-chave dela) e +1 PM, sem somar o atributo. ctx = classe e classes do personagem
+    // e os livros ligados (vem do motor); a classe vale por nome, sem a sua nem as variantes dela.
+    'duplo-feerico': (() => {
+      const CH = 'origem:classe', HB = 'origem:habilidade';
+      const DD = () => T.dados || { classes: [], classesPorId: {} };
+      const familia = (c) => c.varianteDe || c.id;
+      const classesOk = (ctx) => {
+        const D = DD();
+        const minhas = (ctx && ctx.classes && ctx.classes.length ? ctx.classes : [ctx && ctx.classe]).map((id) => D.classesPorId[id]).filter(Boolean).map(familia);
+        return D.classes.filter((c) => !minhas.includes(familia(c)) && (!ctx || !ctx.ativo || ctx.ativo(c.fonte))).sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+      };
+      const habs = (c, ctx) => c.habilidades.filter((h) => (h.desde || 1) === 1 && !h.soCom && (!ctx || !ctx.ativo || ctx.ativo(h.fonte || c.fonte)));
+      const escolhida = (E, ctx) => {
+        const c = classesOk(ctx).find((x) => x.nome === (E || {})[CH]);
+        const h = c && habs(c, ctx).find((x) => x.nome === (E || {})[HB]);
+        return { c, h };
+      };
+      const atrsMagia = (c) => { const m = c.magias || {}; const op = String(c.atributo || '').toLowerCase().match(/int|sab|car/g); return op && op.length > 1 ? op : [m.atributo || 'car']; };
+      return {
+        fixo: true,
+        resumo: (n, E, ctx) => {
+          const { c, h } = escolhida(E, ctx);
+          if (!h) return 'Uma habilidade de 1º nível de outra classe, como se tivesse 1 nível nela (Magias: uma magia e +1 PM, sem o atributo-chave)';
+          return h.id === 'magias' ? `Magias (${c.nome.toLowerCase()}): uma magia de 1º círculo e +1 PM, sem o atributo-chave` : `${h.nome} (${c.nome.toLowerCase()}), como se tivesse 1 nível de ${c.nome.toLowerCase()}`;
+        },
+        escolhas: (n, E, ctx) => {
+          const cs = classesOk(ctx);
+          const out = [{ id: 'classe', tipo: 'opcao', opcoes: cs.map((c) => c.nome), rotulo: 'Duplo Feérico: classe (não a sua)' }];
+          const c = cs.find((x) => x.nome === (E || {})[CH]);
+          if (c) out.push({ id: 'habilidade', tipo: 'opcao', opcoes: habs(c, ctx).map((h) => h.nome), rotulo: `Habilidade de 1º nível de ${c.nome.toLowerCase()}` });
+          const { h } = escolhida(E, ctx);
+          if (h && h.id === 'magias') { const m = c.magias || {}; out.push({ id: 'magia', tipo: 'magia', circulo: 1, tipoMagia: m.tipo || 'qualquer', atributos: atrsMagia(c), rotulo: `Magias de ${c.nome.toLowerCase()}: a magia que aprende` }); }
+          return out;
+        },
+        efeitos: (n, E, ctx) => { const { h } = escolhida(E, ctx); return h && h.id === 'magias' ? [{ t: 'pm', v: 1 }] : []; },
+        concede: (n, E, ctx) => { const { c, h } = escolhida(E, ctx); return h && h.id !== 'magias' ? [{ tipo: 'habilidade', classe: c.id, id: h.id }] : []; },
+        itens: [ref('essencia-de-mana'), obj('Marca no corpo ou traço físico que sua versão original não tem', 0)],
+      };
+    })(),
     'duyshidakk-infiltrado': {
       fixo: true, resumo: '+2 em Furtividade e Vontade; pode usar Sabedoria em Enganação',
       efeitos: [...mais(2, 'furtividade', 'vontade'), ...atrPode('sab', 'enganacao')],

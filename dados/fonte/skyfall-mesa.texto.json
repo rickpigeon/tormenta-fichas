@@ -1,23 +1,22 @@
 {
-  "_sobre": "Material da mesa para o Skyfall (não está no livro do Skyfall). Maldição Retornado: texto literal do PDF do usuário \"Maldição: Esqueleto\" (v4, \"Adaptação de Maldição para Mundo das Quedas (baseado em Skyfall RPG)\", material de apoio para mesa), recebido em 22/12/2026. A pedido do usuário, a maldição passou a se chamar Retornado: trocado só o nome dela (título e \"Um Esqueleto conserva\" → \"Um Retornado conserva\"); o resto (Natureza Esquelética, Manipulação Esquelética, \"partes do próprio esqueleto\") ficou como no PDF. Sem página: o app mostra \"regra da mesa\" no lugar do link para o livro.",
+  "_sobre": "Material da mesa para o Skyfall (não está no livro do Skyfall). Maldição Retornado: texto literal do PDF do usuário \"Maldição: Retornado\" (\"Adaptação de Maldição para Mundo das Quedas (baseado em Skyfall RPG)\", material de apoio para mesa), segunda versão, recebida em 22/12/2026. Ela substitui a primeira (\"Maldição: Esqueleto\" v4, renomeada para Retornado a pedido do usuário): Natureza Esquelética e Preço da Não Vida viraram uma habilidade só, Não Vida (sem a nota \"o mestre pode limitar a conversão por cena\"), e Memórias Póstumas deixou de ser poder e virou a segunda habilidade. Sem página: o app mostra \"regra da mesa\" no lugar do link para o livro.",
   "maldicoes": [
     {
       "id": "retornado",
       "nome": "Retornado",
       "fonte": "skyfall",
       "mesa": true,
-      "nomeOriginal": "Esqueleto",
       "descricao": "Quando a morte não encerra a história, o corpo pode retornar apenas como arma, ruína ou memória teimosa. Um Retornado conserva consciência, técnica e vontade própria, mas sua existência é sustentada por uma maldição que troca calor, sustento e estabilidade por resistência incomum e truques anatômicos.",
       "habilidades": [
         {
-          "id": "natureza-esqueletica",
-          "nome": "Natureza Esquelética",
-          "texto": "Você é uma criatura do tipo morto-vivo, recebe visão no escuro e é imune a efeitos de cansaço, metabólicos, de trevas e de veneno, além de não precisar respirar, alimentar-se ou dormir. Em contrapartida, efeitos mágicos de cura de luz causam dano a você, você não se beneficia de itens da categoria alimentação e dano de trevas recupera seus PV (o mestre pode limitar a conversão por cena para evitar abusos)."
+          "id": "nao-vida",
+          "nome": "Não Vida",
+          "texto": "Você é uma criatura do tipo morto-vivo, recebe visão no escuro e é imune a efeitos de cansaço, metabólicos, de trevas e de veneno, além de não precisar respirar, alimentar-se ou dormir. Em contrapartida, efeitos mágicos de cura de luz causam dano a você, você não se beneficia de itens da categoria alimentação e dano de trevas recupera seus PV. Além disso, você precisa passar oito horas sob a luz de estrelas ou no subterrâneo. Se cumprir isso, recupera PV e PM por descanso em condições normais (sem ser afetado por condições boas ou ruins de descanso); caso contrário, sofre os efeitos de fome/exaustão da maldição."
         },
         {
-          "id": "preco-da-nao-vida",
-          "nome": "Preço da Não Vida",
-          "texto": "Você precisa passar oito horas sob a luz de estrelas ou no subterrâneo. Se cumprir isso, recupera PV e PM por descanso em condições normais (sem ser afetado por condições boas ou ruins de descanso); caso contrário, sofre os efeitos de fome/exaustão da maldição."
+          "id": "memorias-postumas",
+          "nome": "Memórias Póstumas",
+          "texto": "Você se torna treinado em uma perícia (não precisa ser da sua classe) ou recebe um poder de legado ou um poder concedido da sua deidade à sua escolha."
         }
       ],
       "poderes": [
@@ -40,13 +39,6 @@
           "nome": "Manipulação Esquelética",
           "execucao": "Ação de Movimento • 1 PM",
           "texto": "Você pode gastar uma ação de movimento e 1 PM para estender os braços (+1,5m de alcance natural), alongar as pernas (+3m de deslocamento terrestre) ou transformar-se numa pilha de ossos (+5 em Furtividade; nessa forma você só pode fazer reações ou cancelar esse efeito). A manipulação dura até o fim da cena, até você usar outra manipulação ou até cancelar o efeito como uma ação livre.",
-          "preRequisito": null
-        },
-        {
-          "id": "memoria-postuma-retornado",
-          "nome": "Memória Póstuma",
-          "execucao": "Passivo",
-          "texto": "Você se torna treinado em uma perícia (não precisa ser da sua classe) ou recebe um poder de legado ou um poder concedido da sua deidade à sua escolha.",
           "preRequisito": null
         },
         {

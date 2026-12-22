@@ -57,6 +57,8 @@
   // o Skyfall começa desligado; os outros livros (o Guia de Deuses Menores incluído) começam ligados
 // material da mesa para o Skyfall (mesa: true): não está no livro; aparece assim no lugar de "Skyfall p. N"
 const LIVRO_MESA = 'Skyfall, regra da mesa';
+// regra da mesa (22/12/2026): quem escolhe uma maldição ganha dois poderes dela na criação (o livro, Skyfall p. 22, só dá as duas habilidades)
+const PODERES_MALDICAO_NA_CRIACAO = 2;
 const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'skyfall' ? !!(estado.fontes || {}).skyfall : (estado.fontes || {})[fonte] !== false);
   const ativo = (estado, x) => !!x && livroAtivo(estado, x.fonte);
   const opcional = (estado, id) => !!(estado.opcionais || {})[id];
@@ -410,6 +412,8 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       chave: 'maldicao.' + h.id, tipo: 'maldicao', nome: h.nome, pagina: h.pagina || maldicao.pagina, livro: maldicao.mesa ? LIVRO_MESA : 'Skyfall', mesa: !!maldicao.mesa, resumo: val(h.resumo, nivel, E), texto: h.texto,
       efeitos: val(h.efeitos, nivel, E), escolhas: comChave('maldicao.' + h.id, val(h.escolhas, nivel, E)), porPoderDeMaldicao: h.porPoderDeMaldicao || null, maldicaoId: maldicao.id,
     }));
+    // regra da mesa: dois poderes da maldição na criação, como os de legado
+    if (maldicao) lista(E['maldicao:poderes']).slice(0, PODERES_MALDICAO_NA_CRIACAO).forEach((pe, i) => { if (pe && pe.id) poderesEscolhidos.push({ chave: 'maldicao:poderes.' + i, id: pe.id, param: pe.param, colecao: 'skyfall', de: 'Maldição ' + maldicao.nome, tipoFonte: 'maldicao' }); });
 
     // classes: cada uma com as habilidades do seu nível de classe (multiclasse, LB p. 35)
     const chavesUsadas = new Set();
@@ -488,8 +492,10 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
           }
         });
       } else {
-        const v = (x) => val(x, nivel, E);
-        add({ chave: 'origem', tipo: 'origem', nome: origem.nome, pagina: origem.pagina, livro: d.sigla(origem.fonte), resumo: v(origem.resumo), texto: origem.beneficiosTexto, efeitos: v(origem.efeitos), escolhas: comChave('origem', v(origem.escolhas)), origem: true, deOrigem: true, origemId: origem.id, fixa: true });
+        // contexto para origens que dependem da classe (Duplo Feérico, Atlas p. 474)
+        const ctxOrigem = { classe: estado.classe, classes: prog.ordem.slice(), ativo: (fonte) => livroAtivo(estado, fonte) };
+        const v = (x) => val(x, nivel, E, ctxOrigem);
+        add({ chave: 'origem', tipo: 'origem', nome: origem.nome, pagina: origem.pagina, livro: d.sigla(origem.fonte), resumo: v(origem.resumo), texto: origem.beneficiosTexto, efeitos: v(origem.efeitos), escolhas: comChave('origem', v(origem.escolhas)), concede: v(origem.concede) || null, origem: true, deOrigem: true, origemId: origem.id, fixa: true });
         lista(origem.poderes).forEach((id, i) => poderesEscolhidos.push({ chave: 'origem:poderes.' + i, id, de: 'Origem ' + origem.nome, deOrigem: true, unico: origem.poderUnico && origem.poderUnico.id === id ? origem.poderUnico : null }));
         lista(origem.poderesClasse).forEach((pc, i) => poderesEscolhidos.push({ chave: 'origem:poderesClasse.' + i, id: pc.id, deClasse: pc.classe, de: 'Origem ' + origem.nome, deOrigem: true }));
         // benefício que treina perícia já treinada: outra perícia de classe no lugar (Heróis p. 46; Atlas p. 470)
@@ -646,15 +652,22 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     // poderes: primeiro resolve todos (para contar os da Tormenta), depois cria as fontes; escolhas de poder podem trazer outros
     const cPoder = (qtdTormenta) => ({ poderesTormenta: qtdTormenta, circulo: circuloGeral });
     const resolvidos = [];
+    // poder guardado que não existe mais nos dados (ex.: Memória Póstuma, que virou habilidade do Retornado): vira aviso
+    const poderesPerdidos = [];
     let fila = poderesEscolhidos.splice(0);
     for (let volta = 0; volta < 5 && fila.length; volta++) {
-      const novos = fila.map((pe) => ({ pe, p: resolverPoder(pe) })).filter((x) => x.p);
+      const tentados = fila.map((pe) => ({ pe, p: resolverPoder(pe) }));
+      tentados.forEach((x) => { if (!x.p && x.pe && x.pe.id) poderesPerdidos.push(x.pe); });
+      const novos = tentados.filter((x) => x.p);
       resolvidos.push(...novos);
       const qtdT = resolvidos.filter((x) => x.p.grupo === 'tormenta' || x.p.tormenta).length;
       const criadas = [];
       novos.forEach(({ pe, p }) => {
         const nivelP = pe.deClasse ? prog.niveis[pe.deClasse] || nivel : nivel;
-        const c = cPoder(qtdT);
+        // o mesmo poder escolhido de novo (repetível) guarda as escolhas próprias em poder.<id>#2:<escolha>
+        const inst = fontes.filter((f) => f.poder && f.poder.id === p.id).length;
+        const prefixo = inst ? `poder.${p.id}#${inst + 1}` : 'poder.' + p.id;
+        const c = { ...cPoder(qtdT), prefixo };
         let efeitos = lista(val(p.efeitos, nivelP, E, c));
         let nome = p.nome;
         const temParam = p.parametro && (Array.isArray(pe.param) ? pe.param.some(Boolean) : pe.param != null && pe.param !== '');
@@ -675,9 +688,6 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         const unico = pe.unico || null;
         if (unico) efeitos = efeitos.concat(lista(val(unico.efeitos, nivel, E)));
         const tipoFonte = pe.tipoFonte || (p.grupo === 'maldicao' ? 'maldicao' : 'poder');
-        // o mesmo poder escolhido de novo (repetível) guarda as escolhas próprias em poder.<id>#2:<escolha>
-        const inst = fontes.filter((f) => f.poder && f.poder.id === p.id).length;
-        const prefixo = inst ? `poder.${p.id}#${inst + 1}` : 'poder.' + p.id;
         criadas.push(add({
           chave: 'poder.' + pe.chave, tipo: tipoFonte, nome, pagina: p.pagina, livro: p.mesa ? LIVRO_MESA : d.sigla(p.fonte || p.livro), mesa: !!p.mesa, resumo: val(p.resumo, nivelP, E, c) || (unico && unico.resumo) || null, texto: p.texto,
           efeitos, escolhas: comChave(prefixo, [...lista(val(p.escolhas, nivelP, E, c)), ...lista(unico && val(unico.escolhas, nivel, E))]), poder: p, param: pe.param, de: pe.de, escolhaChave: pe.chave,
@@ -732,6 +742,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     }
     const intEscolhidas = lista(E['int:pericias']);
     if (intEscolhidas.length) add({ chave: 'int.pericias', tipo: 'pericias-int', nome: 'Perícias por Inteligência', efeitos: intEscolhidas.map((p) => ({ t: 'treino', p, escolhida: true })), oculta: true });
+    fontes.poderesPerdidos = poderesPerdidos;
     return fontes;
   }
 
@@ -1296,6 +1307,8 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     const pendencias = [];
     const E = estado.escolhas;
     const fontes = coletarFontes(estado);
+    const poderesPerdidos = fontes.poderesPerdidos || [];
+    poderesPerdidos.forEach((pe) => avisos.push(`O poder "${pe.id}" escolhido ${pe.origemTxt ? 'no ' + pe.origemTxt + ' ' : pe.de ? 'em ' + pe.de + ' ' : ''}não existe mais nos dados do app: escolha outro no lugar.`));
     const efeitos = [];
     fontes.forEach((f) => f.efeitos.forEach((e) => efeitos.push({ ...e, fonte: f })));
     const somar = (t, filtro) => efeitos.filter((e) => e.t === t && (!filtro || filtro(e))).reduce((s, e) => s + (e.v || 0), 0);
@@ -1829,6 +1842,9 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       if (vistos[chaveRep] && p.poder.id !== 'aumento-de-atributo') avisos.push(`O poder ${p.poder.nome} foi escolhido duas vezes${p.poder.repetivel ? ' com a mesma escolha' : ''}.`);
       vistos[chaveRep] = true;
     });
+    // repetível com limite (repetivel: N): aviso a partir da (N+1)ª vez
+    const vezes = {};
+    poderes.forEach((p) => { if (typeof p.poder.repetivel !== 'number') return; vezes[p.poder.id] = (vezes[p.poder.id] || 0) + 1; if (vezes[p.poder.id] === p.poder.repetivel + 1) avisos.push(`${p.poder.nome} pode ser escolhido no máximo ${p.poder.repetivel} vezes.`); });
     // Aumento de Atributo: uma vez por patamar para o mesmo atributo (LB p. 37)
     const aumentos = {};
     poderes.filter((p) => p.poder.id === 'aumento-de-atributo' && p.param).forEach((p) => {
@@ -1836,7 +1852,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       if (aumentos[k]) avisos.push(`Aumento de Atributo em ${NOME_ATR[p.param]} duas vezes no patamar ${patamar(p.nivelVaga || 1)}; o limite é uma vez por patamar.`);
       aumentos[k] = true;
     });
-    vagasNivel.forEach((k) => { const v = E[chaveVaga(k)]; if (!v || !v.id) pendencias.push({ passo: 'poderes', texto: `Poder do ${k}º nível` }); });
+    vagasNivel.forEach((k) => { const v = E[chaveVaga(k)]; if (!v || !v.id || poderesPerdidos.some((pe) => pe.chave === chaveVaga(k))) pendencias.push({ passo: 'poderes', texto: `Poder do ${k}º nível` }); });
 
     // devoção: classes devotas, concedidos, restrições
     if (dev.classeDevota && !dev.devoto) pendencias.push({ passo: 'devocao', texto: `${dev.classeDevota.nome} é devoto: escolha a divindade` });
@@ -1860,7 +1876,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     // pendências de escolhas
     fontes.forEach((f) => f.escolhas.forEach((e) => {
       const v = E[e.chave] != null ? E[e.chave] : e.fixo != null ? e.fixo : null;
-      const passo = f.tipo === 'origem' ? 'origem' : f.raca || f.tipo === 'maldicao' ? 'raca' : ['classe', 'habilidade-classe'].includes(f.tipo) ? 'classe' : f.tipo === 'devocao' ? 'devocao' : ['trilha', 'habilidade-trilha'].includes(f.tipo) ? 'trilha' : ['complicacao', 'idade', 'objetivo', 'papel'].includes(f.tipo) ? 'inicio' : 'poderes';
+      const passo = f.tipo === 'origem' || f.chave.startsWith('concede.origem') ? 'origem' : f.raca || f.tipo === 'maldicao' ? 'raca' : ['classe', 'habilidade-classe'].includes(f.tipo) ? 'classe' : f.tipo === 'devocao' ? 'devocao' : ['trilha', 'habilidade-trilha'].includes(f.tipo) ? 'trilha' : ['complicacao', 'idade', 'objetivo', 'papel'].includes(f.tipo) ? 'inicio' : 'poderes';
       const faltando = () => pendencias.push({ passo: e.tipo === 'poder' ? 'poderes' : e.tipo === 'versatil' ? 'pericias' : e.tipo === 'itemLivre' ? 'equipamento' : e.tipo === 'escolas' ? 'magias' : passo, texto: e.rotulo || f.nome });
       if (e.opcional) return;
       if (e.tipo === 'atributos') { if (!v || lista(v).filter((a) => !(e.excluir || []).includes(a)).length < e.quantidade) faltando(); }
@@ -1915,6 +1931,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     }
     if (!raca) pendencias.push({ passo: 'raca', texto: sky ? 'Escolha a raça ou o legado' : 'Escolha a raça' });
     if (raca && raca.legado) { const q = lista(E['raca:poderesLegado']).filter((x) => x && x.id).length; if (q < (raca.poderesNaCriacao || 2)) pendencias.push({ passo: 'raca', texto: `Escolha ${(raca.poderesNaCriacao || 2) - q} poder(es) de legado` }); }
+    if (sky && estado.maldicao && d.maldicoesPorId[estado.maldicao]) { const q = lista(E['maldicao:poderes']).filter((x, i) => x && x.id && !poderesPerdidos.some((pe) => pe.chave === 'maldicao:poderes.' + i)).length; if (q < PODERES_MALDICAO_NA_CRIACAO) pendencias.push({ passo: 'raca', texto: `Escolha ${PODERES_MALDICAO_NA_CRIACAO - q} poder(es) da maldição (regra da mesa)` }); }
     if (!classe) pendencias.push({ passo: 'classe', texto: 'Escolha a classe' });
     if (!estado.origem && !(faixa && faixa.semOrigem) && !(raca && raca.semOrigem)) pendencias.push({ passo: 'origem', texto: 'Escolha a origem' });
     if (estado.origem && raca && raca.semOrigem) avisos.push(`${raca.nome} não tem origem (Propósito de Criação): a origem marcada não conta.`);
@@ -2163,7 +2180,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     ATRS, NOME_ATR, ABREV, CUSTO_PONTOS, PONTOS_TOTAL, CUSTO_CIRCULO, OFICIOS, NOME_OFICIO, PROFICIENCIAS, ESCOLAS, TAMANHOS, NIVEL_MAX, LIVROS_LIGAVEIS, ARRANJO_KHALMYR, DEVOCOES_ESPECIAIS,
     converterRolagem, converterNimb, pontosGastos, pontosDoMetodo, atributosBase, metodoDe, rolarMetodo, ehRolagem, treinoBonus, sinal, rolar, patamar, patamarIndice, nivelDe, nivelDoGrupo, faixaDe, chaveVaga, progressao, vagasDaProgressao, magiasEscolhidasDe,
     melhoriasDoItem, dependentesDe, montarPossuido, valorSuperior, circuloNoNivel, magiasDaClasseNoNivel, magiasDe, chaveEscolas, dinheiroInicialDoNivel, parametroCompleto, resolverPoder,
-    livroAtivo, ativo, opcional, skyfallLigado, racaAtiva, devocaoDe, concedidosDe, deusesDoConcedido, podeSerDevotoDe, deusesDaClasse, herancaEscolhida, atributoChaveDaClasse,
+    livroAtivo, PODERES_MALDICAO_NA_CRIACAO, ativo, opcional, skyfallLigado, racaAtiva, devocaoDe, concedidosDe, deusesDoConcedido, podeSerDevotoDe, deusesDaClasse, herancaEscolhida, atributoChaveDaClasse,
     estadoNovo, normalizarEstado, calcular, coletarFontes, passoDano, avaliarPreRequisito, listaDeMagiasDaClasse, magiasDoCirculo, nomePericia, rotuloParametro, efeitosDoParametro,
   };
 })(typeof window !== 'undefined' ? window : globalThis);
