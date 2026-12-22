@@ -1,0 +1,155 @@
+// Testes do motor de regras com personagens conferidos à mão contra os livros.
+// Uso: node ferramentas/testar.mjs
+import { createRequire } from 'node:module';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const require = createRequire(import.meta.url);
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+// mesma ordem do index.html, só os dados e o motor
+const html = fs.readFileSync(path.join(RAIZ, 'index.html'), 'utf8');
+for (const [, src] of html.matchAll(/<script src="([^"]+)"/g)) if (/js\/dados\/|regras\.js/.test(src)) require(path.join(RAIZ, src));
+const { regras: R, dados: D } = globalThis.T20;
+
+let falhas = 0, total = 0;
+const igual = (nome, obtido, esperado) => {
+  total++;
+  const ok = JSON.stringify(obtido) === JSON.stringify(esperado);
+  if (!ok) { falhas++; console.log(`  FALHOU ${nome}: obtido ${JSON.stringify(obtido)}, esperado ${JSON.stringify(esperado)}`); }
+};
+const caso = (nome, fn) => { console.log('• ' + nome); try { fn(); } catch (e) { falhas++; console.log('  ERRO ' + e.stack.split('\n').slice(0, 3).join(' | ')); } };
+const escolhaDoTipo = (f, pred) => f.fontes.flatMap((x) => x.escolhas).find(pred);
+
+if (D.problemas.length) { console.log('Problemas nos dados:', D.problemas); falhas++; }
+
+caso('Humano guerreiro soldado, 1º nível (LB pp. 19, 66, 88, 140, 153)', () => {
+  const e = R.estadoNovo();
+  e.atributos.base = { for: 3, des: 2, con: 2, int: 1, sab: 1, car: 0 }; // 4 + 2 + 2 + 1 + 1 = 10 pontos
+  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'soldado';
+  e.escolhas['raca:atributos'] = ['for', 'con', 'sab'];
+  e.escolhas['raca.versatil:versatil'] = { pericias: ['atletismo', 'intimidacao'] };
+  e.escolhas['classe:ou0'] = 'luta';
+  e.escolhas['classe:pericias'] = ['iniciativa', 'percepcao'];
+  e.escolhas['int:pericias'] = ['cavalgar'];
+  e.escolhas['origem:beneficios'] = [{ tipo: 'pericia', id: 'guerra' }, { tipo: 'poder', id: 'influencia-militar' }];
+  e.equipamento = { ...e.equipamento, armaSimples: 'lanca', armaMarcial: 'espada-longa', armadura: 'couro-batido', dinheiroInicial: 14, origem: { 0: 'machado-de-batalha' } };
+  let f = R.calcular(e);
+  igual('atributos (+1 em For, Con e Sab)', f.atributos, { for: 4, des: 2, con: 3, int: 1, sab: 2, car: 0 });
+  igual('PV 20 + Con 3', f.pv, 23);
+  igual('PM 3', f.pm, 3);
+  igual('Defesa 10 + Des 2 + couro batido 3 + escudo leve 1', f.defesa.total, 16);
+  igual('Luta: treino 2 + For 4', f.pericia('luta').total, 6);
+  igual('Fortitude (fixa): 2 + Con 3', f.pericia('fortitude').total, 5);
+  igual('Guerra treinada pela origem', f.pericia('guerra').treinada, true);
+  igual('Furtividade: Des 2, couro batido –1, escudo leve –1', f.pericia('furtividade').total, 0);
+  const espada = f.ataques.find((a) => a.nome === 'Espada longa');
+  igual('ataque espada longa', espada && espada.testeTexto, '+6');
+  igual('dano espada longa 1d8 + For', espada && espada.dano, '1d8+4');
+  igual('deslocamento 9m', f.deslocamento, 9);
+  igual('limite de carga 10 + 2 × For 4', f.limiteCarga, 18);
+  igual('sem pendências', f.pendencias.map((p) => p.texto), []);
+  // brunea (pesada): sem Des na Defesa e –3m (LB p. 152)
+  e.equipamento.armadura = 'brunea';
+  f = R.calcular(e);
+  igual('Defesa com brunea: 10 + 5 + escudo 1', f.defesa.total, 16);
+  igual('deslocamento com armadura pesada', f.deslocamento, 6);
+  // 7º nível só de guerreiro: PV 23 + 6 × (5 + 3); treino +4 (Tabela 1-4)
+  e.nivel = 7;
+  f = R.calcular(e);
+  igual('PV no 7º nível', f.pv, 23 + 6 * 8);
+  igual('PM no 7º nível', f.pm, 21);
+  igual('Luta no 7º: ½ nível 3 + treino 4 + For 4', f.pericia('luta').total, 11);
+  igual('dinheiro do 7º nível (Tabela 3-1)', f.equipamento.partesDinheiro[0].v, 5000);
+  igual('patamar veterano', f.patamar, 'Veterano');
+});
+
+caso('Elfo arcanista mago, 5º nível (LB pp. 22, 36–37, 170)', () => {
+  const e = R.estadoNovo();
+  e.atributos.base = { for: 0, des: 1, con: 1, int: 4, sab: 1, car: 0 }; // 1 + 1 + 7 + 1 = 10
+  e.nivel = 5; e.raca = 'elfo'; e.classe = 'arcanista'; e.origem = 'acolito';
+  e.escolhas['classe.caminho-do-arcanista:caminho'] = 'mago';
+  const f = R.calcular(e);
+  igual('atributos (Int +2, Des +1, Con –1)', f.atributos, { for: 0, des: 2, con: 0, int: 6, sab: 1, car: 0 });
+  igual('PV 8 + 4 × 2', f.pv, 16);
+  igual('PM 6 × 5 + Int 6 + Sangue Mágico 5', f.pm, 41);
+  igual('deslocamento 12m (Graça de Glórienn)', f.deslocamento, 12);
+  igual('CD 10 + ½ nível 2 + Int 6', f.conjuracoes[0].cd, 18);
+  igual('lança até o 2º círculo', f.conjuracoes[0].circuloMax, 2);
+  igual('mago: 4 iniciais + 4 níveis + 1 pelo 2º círculo', f.conjuracoes[0].qtd, 9);
+  igual('Percepção: ½ nível 2 + Sab 1 + elfo 2', f.pericia('percepcao').total, 5);
+  igual('Misticismo (fixa): 2 + treino 2 + Int 6 + elfo 2', f.pericia('misticismo').total, 12);
+  igual('arcanista começa sem armadura', f.classe.semArmadura, true);
+});
+
+caso('Anão clérigo de Khalmyr, 1º nível (LB pp. 20, 56–57, 98)', () => {
+  const e = R.estadoNovo();
+  e.atributos.base = { for: 1, des: 0, con: 2, int: 0, sab: 4, car: 0 }; // 1 + 2 + 7 = 10
+  e.raca = 'anao'; e.classe = 'clerigo'; e.origem = 'acolito'; e.divindade = 'khalmyr';
+  e.equipamento = { ...e.equipamento, armadura: 'brunea' };
+  const f = R.calcular(e);
+  igual('atributos (Con +2, Sab +1, Des –1)', f.atributos, { for: 1, des: -1, con: 4, int: 0, sab: 5, car: 0 });
+  igual('PV 16 + Con 4 + Duro como Pedra 3', f.pv, 23);
+  igual('PM 5 + Sab 5', f.pm, 10);
+  igual('Devagar e Sempre: 6m mesmo de brunea', f.deslocamento, 6);
+  igual('Defesa 10 + brunea 5 + escudo leve 1 (sem a Des –1)', f.defesa.total, 16);
+  igual('CD 10 + Sab 5', f.conjuracoes[0].cd, 15);
+  igual('3 magias de 1º círculo', f.conjuracoes[0].qtd, 3);
+  igual('devoto de Khalmyr', f.divindade && f.divindade.id, 'khalmyr');
+  igual('pede 2 poderes concedidos (clérigo)', f.pendencias.some((p) => /2 poder\(es\) concedido/.test(p.texto)), true);
+});
+
+caso('Multiclasse: guerreiro 4 / arcanista 1 (LB p. 35)', () => {
+  const e = R.estadoNovo();
+  e.atributos.base = { for: 3, des: 1, con: 2, int: 2, sab: 0, car: 0 }; // 4 + 1 + 2 + 2 = 9
+  e.nivel = 5; e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'soldado';
+  e.escolhas['raca:atributos'] = ['for', 'des', 'int'];
+  e.classeNoNivel = { 5: 'arcanista' };
+  let f = R.calcular(e);
+  const cam = escolhaDoTipo(f, (x) => x.tipo === 'opcao' && (x.opcoes || []).includes('bruxo'));
+  igual('caminho do arcanista é pedido', !!cam, true);
+  if (cam) e.escolhas[cam.chave] = 'bruxo';
+  f = R.calcular(e);
+  // guerreiro: 20 + 2, mais 3 × (5 + 2); arcanista como classe nova: 2 + 2 (nível subsequente)
+  igual('PV', f.pv, 22 + 3 * 7 + 4);
+  // PM: 4 × 3 + 6, mais o atributo-chave do arcanista (Int 3)
+  igual('PM', f.pm, 12 + 6 + 3);
+  igual('rótulo das classes', f.classes.map((x) => x.classe.id + x.nivel), ['guerreiro4', 'arcanista1']);
+  igual('CD do arcanista usa o nível de personagem: 10 + 2 + Int 3', f.conjuracoes[0].cd, 15);
+});
+
+caso('Skyfall ligado e desligado', () => {
+  const e = R.estadoNovo();
+  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'soldado';
+  igual('sem Skyfall, sem PS/PC', R.calcular(e).skyfall, null);
+  e.fontes = { ...e.fontes, skyfall: true };
+  const f = R.calcular(e);
+  igual('com Skyfall, 5 PS e 0 PC (Skyfall p. 7)', f.skyfall && [f.skyfall.ps, f.skyfall.pc], [5, 0]);
+  const legado = D.racas.find((r) => r.legado);
+  igual('há legados do Skyfall', !!legado, true);
+  e.fontes = { ...e.fontes, skyfall: false };
+  e.raca = legado.id;
+  igual('legado com Skyfall desligado gera aviso ou pendência', (() => { const g = R.calcular(e); return g.avisos.length + g.pendencias.length > 0; })(), true);
+});
+
+caso('Regras opcionais de Heróis: idade e complicação', () => {
+  const e = R.estadoNovo();
+  e.nivel = 6; e.raca = 'humano'; e.classe = 'nobre'; e.origem = 'nobre';
+  e.opcionais = { 'idades-variadas': true, complicacoes: true };
+  e.idade = { faixa: 'velho' };
+  const comp = D.opcionais.complicacoes.find((c) => !c.classe);
+  e.complicacao = comp.id;
+  const f = R.calcular(e);
+  igual('faixa etária', f.idade.faixa && f.idade.faixa.id, 'velho');
+  igual('complicação vira fonte', f.fontes.some((x) => x.chave === 'complicacao'), true);
+  igual('complicação pede um poder', f.pendencias.some((p) => p.passo === 'poderes' || /poder/i.test(p.texto)), true);
+  e.opcionais = {};
+  igual('sem a regra, sem faixa', R.calcular(e).idade.faixa, null);
+});
+
+caso('Tabela 3-1 inteira (LB p. 140)', () => {
+  igual('dinheiro por nível', D.dinheiroPorNivel, { 2: 300, 3: 600, 4: 1000, 5: 2000, 6: 3000, 7: 5000, 8: 7000, 9: 10000, 10: 13000, 11: 19000, 12: 27000, 13: 36000, 14: 49000, 15: 66000, 16: 88000, 17: 110000, 18: 150000, 19: 200000, 20: 260000 });
+});
+
+console.log(`\n${total - falhas} de ${total} verificações passaram.`);
+process.exit(falhas ? 1 : 0);

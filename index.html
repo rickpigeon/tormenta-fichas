@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tormenta Fichas</title>
+  <meta name="description" content="Criação de personagens de Tormenta20, com todos os livros, regras opcionais e o suplemento Skyfall, passo a passo, com exportação para a ficha em PDF editável.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23221e18'/%3E%3Cg transform='translate(4 4)' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 6A3 3 0 0 1 8 3H16A3 3 0 0 1 19 6V11.5A9.946 9.946 0 0 1 12 21A9.946 9.946 0 0 1 5 11.5Z' fill='none' stroke='%23e6c66d' stroke-width='2'/%3E%3Cpath d='M12 3L12 21' fill='none' stroke='%23e6c66d' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E">
+  <script>(function(){var t;try{t=localStorage.getItem("tormenta-fichas:tema")}catch(e){}if(t!=="escuro"&&t!=="claro")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro";document.documentElement.setAttribute("data-tema",t)})()</script>
+  <link rel="stylesheet" href="css/fontes.css">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="pular" href="#corpo">Pular para o passo</a>
+  <header class="topo">
+    <div class="marca"><span class="selo-marca"><svg class="ic forte" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.25 6A2.75 2.75 0 0 1 8 3.25H16A2.75 2.75 0 0 1 18.75 6V11.5A9.713 9.713 0 0 1 12 20.75A9.713 9.713 0 0 1 5.25 11.5Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3.25L12 20.75" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></span><b>Tormenta Fichas</b><span>criação de personagem, do 1º ao 20º nível</span></div>
+    <div class="acoes">
+      <button class="btn-topo" data-acao="abrir" title="Abrir uma ficha salva (.json)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.7C3 6.585 3 5.879 3.439 5.439C3.879 5 4.585 5 5.7 5L7.923 5C8.45 5 8.825 5 9.123 5.151C9.422 5.302 9.643 5.605 9.955 6.03L10.915 7.338C11.115 7.611 11.257 7.806 11.449 7.903C11.641 8 11.882 8 12.221 8L15.4 8C16.886 8 17.828 8 18.414 8.586C19 9.172 19 10.114 19 11.6L19 12L19.219 12C19.954 12 20.392 12 20.633 12.297C20.873 12.594 20.781 13.023 20.627 13.742L20.034 16.51C19.813 17.538 19.667 18.222 19.185 18.611C18.704 19 18.005 19 16.953 19L8.4 19C6.171 19 4.757 19 3.879 18.121C3 17.243 3 15.829 3 13.6Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 12H7.5L6 19" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Abrir</span></button>
+      <button class="btn-topo" data-acao="salvar-json" title="Salvar a ficha num arquivo (.json)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><defs><mask id="save-c1-0" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><path d="M4 9.4C4 7.171 4 5.757 4.879 4.879C5.757 4 7.171 4 9.4 4L15.605 4C15.975 4 16.242 4 16.462 4.091C16.683 4.183 16.872 4.372 17.133 4.633L19.367 6.867C19.628 7.128 19.817 7.317 19.909 7.538C20 7.758 20 8.025 20 8.395L20 14.6C20 16.829 20 18.243 19.121 19.121C18.243 20 16.829 20 14.6 20L9.4 20C7.171 20 5.757 20 4.879 19.121C4 18.243 4 16.829 4 14.6Z" fill="none" stroke="#000" stroke-width="4.5"/><path d="M4 9.4C4 7.171 4 5.757 4.879 4.879C5.757 4 7.171 4 9.4 4L15.605 4C15.975 4 16.242 4 16.462 4.091C16.683 4.183 16.872 4.372 17.133 4.633L19.367 6.867C19.628 7.128 19.817 7.317 19.909 7.538C20 7.758 20 8.025 20 8.395L20 14.6C20 16.829 20 18.243 19.121 19.121C18.243 20 16.829 20 14.6 20L9.4 20C7.171 20 5.757 20 4.879 19.121C4 18.243 4 16.829 4 14.6Z" fill="#fff" fill-rule="evenodd"/></mask><mask id="save-c2-0" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><path d="M4 9.4C4 7.171 4 5.757 4.879 4.879C5.757 4 7.171 4 9.4 4L15.605 4C15.975 4 16.242 4 16.462 4.091C16.683 4.183 16.872 4.372 17.133 4.633L19.367 6.867C19.628 7.128 19.817 7.317 19.909 7.538C20 7.758 20 8.025 20 8.395L20 14.6C20 16.829 20 18.243 19.121 19.121C18.243 20 16.829 20 14.6 20L9.4 20C7.171 20 5.757 20 4.879 19.121C4 18.243 4 16.829 4 14.6Z" fill="none" stroke="#000" stroke-width="4.5"/><path d="M4 9.4C4 7.171 4 5.757 4.879 4.879C5.757 4 7.171 4 9.4 4L15.605 4C15.975 4 16.242 4 16.462 4.091C16.683 4.183 16.872 4.372 17.133 4.633L19.367 6.867C19.628 7.128 19.817 7.317 19.909 7.538C20 7.758 20 8.025 20 8.395L20 14.6C20 16.829 20 18.243 19.121 19.121C18.243 20 16.829 20 14.6 20L9.4 20C7.171 20 5.757 20 4.879 19.121C4 18.243 4 16.829 4 14.6Z" fill="#fff" fill-rule="evenodd"/></mask></defs><g mask="url(#save-c1-0)"><path d="M8 4V7A1 1 0 0 0 9 8H14A1 1 0 0 0 15 7V4" fill="none" class="cl-s" stroke-width="2"/></g><g mask="url(#save-c2-0)"><path d="M8 20V15A1 1 0 0 1 9 14H15A1 1 0 0 1 16 15V20" fill="none" class="cl-s" stroke-width="2"/></g><path d="M4 9.4C4 7.171 4 5.757 4.879 4.879C5.757 4 7.171 4 9.4 4L15.605 4C15.975 4 16.242 4 16.462 4.091C16.683 4.183 16.872 4.372 17.133 4.633L19.367 6.867C19.628 7.128 19.817 7.317 19.909 7.538C20 7.758 20 8.025 20 8.395L20 14.6C20 16.829 20 18.243 19.121 19.121C18.243 20 16.829 20 14.6 20L9.4 20C7.171 20 5.757 20 4.879 19.121C4 18.243 4 16.829 4 14.6Z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Salvar</span></button>
+      <button class="btn-topo" data-acao="nova" title="Começar uma ficha do zero"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8L15 8" fill="none" class="cl-s" stroke-width="2"/><path d="M9 12L13.75 12" fill="none" class="cl-s" stroke-width="2"/><path d="M10.4 21C8.171 21 6.757 21 5.879 20.121C5 19.243 5 17.829 5 15.6L5 8.4C5 6.171 5 4.757 5.879 3.879C6.757 3 8.171 3 10.4 3L13.6 3C15.829 3 17.243 3 18.121 3.879C19 4.757 19 6.171 19 8.4L19 12.75" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 15L16 21M13 18L19 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Nova</span></button>
+      <button class="btn-topo tema" data-acao="tema" aria-label="Usar o tema noturno" title="Usar o tema noturno"></button>
+    </div>
+  </header>
+  <div class="app">
+    <nav class="nav-passos" id="nav" aria-label="Passos da criação"></nav>
+    <main id="corpo" tabindex="-1"></main>
+    <aside class="painel" id="painel" aria-label="Ficha ao vivo"></aside>
+  </div>
+  <div class="aviso-voo" id="voo" role="status" aria-live="polite" hidden></div>
+  <input type="file" id="arquivo" accept=".json,application/json" hidden>
+  <noscript><p style="padding:24px">Este app precisa de JavaScript ligado.</p></noscript>
+
+  <script src="js/vendor/pdf-lib.min.js"></script>
+  <script src="js/ficha-modelo.js"></script>
+  <script src="js/dados/gerado.js"></script>
+  <script src="js/dados/mec-base.js"></script>
+  <script src="js/dados/mec-opcionais.js"></script>
+  <script src="js/dados/mec-racas.js"></script>
+  <script src="js/dados/mec-classes-lb1.js"></script>
+  <script src="js/dados/mec-classes-lb2.js"></script>
+  <script src="js/dados/mec-classes-herois.js"></script>
+  <script src="js/dados/mec-origens.js"></script>
+  <script src="js/dados/mec-poderes.js"></script>
+  <script src="js/dados/mec-equipamento.js"></script>
+  <script src="js/dados/mec-itens-magicos.js"></script>
+  <script src="js/dados/mec-distincoes.js"></script>
+  <script src="js/dados/mec-skyfall.js"></script>
+  <script src="js/dados/montar.js"></script>
+  <script src="js/regras.js"></script>
+  <script src="js/pdf.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
