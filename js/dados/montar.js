@@ -21,6 +21,8 @@
     atlas: { sigla: 'Atlas', nome: 'Atlas de Arton' },
     cdr: { sigla: 'CdR', nome: 'Coração de Rubi' },
     skyfall: { sigla: 'Skyfall', nome: 'Skyfall RPG: O Mundo das Quedas' },
+    // os 60 deuses menores do Guia (texto lido do documento do usuário "Deusas de Skyfall × Deuses de Tormenta20"); só com o Skyfall ligado
+    guia: { sigla: 'Guia', nome: 'Guia de Deuses Menores' },
   };
   const sigla = (f) => (LIVROS[f] || { sigla: f || 'LB' }).sigla;
 
@@ -118,6 +120,21 @@
   ];
   divindades.forEach((d) => d.poderes.forEach((id) => { if (!poderesPorId[id]) problemas.push(`divindade ${d.id}: poder concedido desconhecido "${id}"`); }));
   const divindadesPorId = porId(divindades);
+  // mapa da mesa (documento "Deusas de Skyfall × Deuses de Tormenta20"): deuses do Panteão e deuses menores sob cada divindade de Opath.
+  // Na deusa: opath = {deuses, menores, comparacao}; no deus: opath = id da deusa.
+  const mapaOpath = ger.mapaOpath || {};
+  Object.entries(mapaOpath).forEach(([dz, m]) => {
+    const deusa = divindadesPorId[dz];
+    if (!deusa || !deusa.skyfall) { problemas.push('mapa de Opath: divindade desconhecida ' + dz); return; }
+    deusa.opath = { deuses: lista(m.deuses), menores: lista(m.menores), comparacao: m.comparacao || null };
+    [...lista(m.deuses), ...lista(m.menores)].forEach((g) => {
+      const x = divindadesPorId[g];
+      if (!x) problemas.push(`mapa de Opath (${dz}): deus desconhecido "${g}"`);
+      else if (x.skyfall) problemas.push(`mapa de Opath (${dz}): "${g}" é deusa do Skyfall`);
+      else x.opath = dz;
+    });
+  });
+  divindades.filter((x) => !x.skyfall && !x.opath).forEach((x) => problemas.push('mapa de Opath: deus fora do mapa ' + x.id));
 
   // ---- raças e legados (Skyfall) ----
   const mecRacas = mec.racas || {};
@@ -282,7 +299,7 @@
     idiomas: lista(ger.idiomas), aposentadoria: lista(ger.aposentadoria),
     opcionais,
     textos: {
-      regrasDevocao: ger.regrasDevocao || {}, regraTormenta: ger.regraTormenta || null, regraGrupo: ger.regraGrupo || null, regrasPoderes: ger.regrasPoderes || {},
+      regrasDevocao: ger.regrasDevocao || {}, regrasMapaOpath: ger.regrasMapaOpath || {}, regraTormenta: ger.regraTormenta || null, regraGrupo: ger.regraGrupo || null, regrasPoderes: ger.regrasPoderes || {},
       regraOrigens: ger.regraOrigens || {}, regrasSkyfall: ger.regrasSkyfall || {}, regraAtributosLegado: ger.regraAtributosLegado || null, regrasClasses: ger.regrasClasses || null,
       regrasPericias: ger.regrasPericias || null, condicoes: lista(ger.condicoes), regrasCondicoes: ger.regrasCondicoes || null,
     },

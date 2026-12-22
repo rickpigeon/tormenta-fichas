@@ -821,7 +821,7 @@ a.btn { text-decoration: none; }
 .lista-check { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 18px; margin: 6px 0 4px; }
 .lista-check .check { align-items: flex-start; }
 .lista-check .check input { margin-top: 3px; flex: none; }
-.lista-check .check small { display: block; color: var(--tinta-3); font-size: 14px; line-height: 1.3; }
+.lista-check .check small, .check small.bloco { display: block; color: var(--tinta-3); font-size: 14px; line-height: 1.3; }
 .segmentos.quebra { display: flex; }
 .grupo-lista { margin: 14px 0 4px; padding: 0 2px; font: 700 13px/1.3 var(--fonte); letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta-3); }
 .grupo-lista:first-child { margin-top: 2px; }

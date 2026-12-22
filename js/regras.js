@@ -54,7 +54,8 @@
   const chaveVaga = (k) => `nivel.${k}:poder`;
 
   // ---------- livros e regras opcionais ligados ----------
-  const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'skyfall' ? !!(estado.fontes || {}).skyfall : (estado.fontes || {})[fonte] !== false);
+  // 'guia' (Guia de Deuses Menores, lido do mapa de Opath da mesa) só vale com o Skyfall ligado
+const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'skyfall' || fonte === 'guia' ? !!(estado.fontes || {}).skyfall : (estado.fontes || {})[fonte] !== false);
   const ativo = (estado, x) => !!x && livroAtivo(estado, x.fonte);
   const opcional = (estado, id) => !!(estado.opcionais || {})[id];
   const skyfallLigado = (estado) => !!(estado.fontes || {}).skyfall;
@@ -265,8 +266,11 @@
     const dv = c && c.devoto;
     if (!dv) return null;
     const ok = (x) => ativo(estado, x) && !x.skyfall;
-    if (dv.deuses === 'maior') return d.divindades.filter((x) => ok(x) && (!x.menor || livroAtivo(estado, 'deuses'))).map((x) => x.id);
-    if (Array.isArray(dv.deuses)) return [...dv.deuses, ...(livroAtivo(estado, 'deuses') ? DEUSES_EXTRAS[c.id] || [] : [])].filter((id) => d.divindadesPorId[id]);
+    // "Todos os deuses menores podem ter clérigos e frades" (Deuses p. 230; Guia p. 4)
+    if (dv.deuses === 'maior') return d.divindades.filter((x) => ok(x) && !x.proibidoJogadores && (!x.menor || livroAtivo(estado, 'deuses') || x.fonte === 'guia')).map((x) => x.id);
+    // "Conforme suas naturezas, também podem ter druidas e paladinos" (Deuses p. 230): os que trazem a classe entre os devotos
+    const menores = d.divindades.filter((x) => ok(x) && x.menor && !x.proibidoJogadores && lista((x.devotos || {}).classes).some((k) => k === c.id || k === c.varianteDe)).map((x) => x.id);
+    if (Array.isArray(dv.deuses)) return [...dv.deuses, ...(livroAtivo(estado, 'deuses') ? DEUSES_EXTRAS[c.id] || [] : []), ...menores].filter((id, i, a) => d.divindadesPorId[id] && a.indexOf(id) === i);
     return null;
   }
   /** Pode ser devoto de deus? {ok, motivo}. Raça ou classe na lista de devotos; humanos, meios-elfos, clérigos e frades, qualquer um. */
@@ -274,6 +278,8 @@
     const d = D();
     if (!deus) return { ok: false, motivo: '' };
     if (!ativo(estado, deus)) return { ok: false, motivo: `livro ${d.sigla(deus.fonte)} desligado` };
+    // a página da proibição vem no aviso (Sartan: ficha na p. 41, proibição na p. 42 do Guia)
+    if (deus.proibidoJogadores) { const pg = /p\.\s*(\d+)/.exec(deus.aviso || ''); return { ok: false, motivo: `${deus.nome} não é permitido para jogadores (${d.sigla(deus.fonte)} p. ${pg ? pg[1] : deus.pagina})` }; }
     const prog = progressao(estado);
     const devota = prog.ordem.map((cid) => d.classesPorId[cid]).find((c) => c && c.devoto && c.devoto.obrigatorio);
     if (devota) {
@@ -318,11 +324,36 @@
     const classeDevota = prog.ordem.map((cid) => d.classesPorId[cid]).find((c) => c && c.devoto && c.devoto.obrigatorio) || null;
     const devoto = !!(deus || especial);
     let concedidos = 0;
-    if (deus) concedidos = classeDevota && classeDevota.devoto.poderesConcedidos ? classeDevota.devoto.poderesConcedidos : 1;
+    const doisDaClasse = !!(classeDevota && classeDevota.devoto.poderesConcedidos >= 2);
+    // deus menor: "oferece um único poder concedido"; quem teria dois recebe 1 + status PM, limitados pelo nível (Deuses p. 231)
+    const menor = !!(deus && deus.menor);
+    if (deus) concedidos = menor ? 1 : classeDevota && classeDevota.devoto.poderesConcedidos ? classeDevota.devoto.poderesConcedidos : 1;
+    const pmMenor = menor && doisDaClasse ? Math.min(1 + (Number(deus.status) || 0), prog.n || 1) : 0;
     const fundamentalista = devoto && livroAtivo(estado, 'deuses') && !!estado.fundamentalista;
-    if (fundamentalista && deus) concedidos += 1;
+    // o deus menor só tem um poder: o adicional do fundamentalista não tem o que dar (fica com o mestre)
+    if (fundamentalista && deus && !menor) concedidos += 1;
     const ampla = !!especial && livroAtivo(estado, 'deuses');
-    return { devoto, deus, especial, concedidos, fundamentalista, ampla, classeDevota, poderGeralFundamentalista: fundamentalista && !!especial };
+    return { devoto, deus, especial, concedidos, fundamentalista, ampla, classeDevota, menor, pmMenor, poderGeralFundamentalista: fundamentalista && !!especial };
+  }
+  /** Poderes concedidos que a divindade oferece. Com o Skyfall ligado, cada deusa de Opath oferece os três dela
+   *  e os dos deuses de Arton que o mapa da mesa põe sob ela (deuses do Panteão e menores com o livro ligado). */
+  function concedidosDe(estado, deus) {
+    const d = D();
+    if (!deus) return [];
+    const ids = lista(deus.poderes).slice();
+    if (!deus.skyfall || !deus.opath || !skyfallLigado(estado)) return ids;
+    [...lista(deus.opath.deuses), ...lista(deus.opath.menores)].forEach((gid) => {
+      const g = d.divindadesPorId[gid];
+      if (g && ativo(estado, g)) lista(g.poderes).forEach((pid) => { if (!ids.includes(pid)) ids.push(pid); });
+    });
+    return ids;
+  }
+  /** Quem concede o poder na lista da divindade: a própria e, para a deusa de Opath, os deuses do mapa que também o têm. */
+  function deusesDoConcedido(estado, deus, pid) {
+    const d = D();
+    if (!deus) return [];
+    const sob = deus.skyfall && deus.opath && skyfallLigado(estado) ? [...lista(deus.opath.deuses), ...lista(deus.opath.menores)].map((g) => d.divindadesPorId[g]).filter((g) => g && ativo(estado, g)) : [];
+    return [deus, ...sob].filter((g) => lista(g.poderes).includes(pid));
   }
 
   // ---------- fontes de efeitos ----------
@@ -428,9 +459,10 @@
       const efs = [];
       // Devoção Ampla (Deuses p. 11): +2 PM por patamar
       if (dev.ampla) efs.push({ t: 'pm', v: 2 * patamarIndice(nivel) });
+      if (dev.pmMenor) efs.push({ t: 'pm', v: dev.pmMenor });
       const escs = [];
       if (dev.poderGeralFundamentalista) escs.push({ id: 'poderGeral', tipo: 'poder', rotulo: 'Fundamentalista: um poder geral (em vez de um concedido)' });
-      add({ chave: 'devocao', tipo: 'devocao', nome: 'Devoto: ' + alvo.nome, pagina: alvo.pagina, livro: d.sigla(alvo.fonte), resumo: dev.ampla ? `Devoção Ampla: sem poderes concedidos, +${2 * patamarIndice(nivel)} PM (+2 por patamar, Deuses p. 11)` : dev.fundamentalista ? 'Fundamentalista: +1 poder concedido; segue também os dogmas (Deuses p. 11)' : null, texto: alvo.obrigacoes || '', efeitos: efs, escolhas: comChave('devocao', escs), divindade: alvo });
+      add({ chave: 'devocao', tipo: 'devocao', nome: 'Devoto: ' + alvo.nome, pagina: alvo.pagina, livro: d.sigla(alvo.fonte), resumo: dev.ampla ? `Devoção Ampla: sem poderes concedidos, +${2 * patamarIndice(nivel)} PM (+2 por patamar, Deuses p. 11)` : dev.pmMenor ? `Deus menor: um único poder concedido; no lugar do segundo, +${dev.pmMenor} PM (1 + status ${dev.deus.status}, limitado pelo nível; Deuses p. 231)` : dev.fundamentalista ? 'Fundamentalista: +1 poder concedido; segue também os dogmas (Deuses p. 11)' : null, texto: alvo.obrigacoes || '', efeitos: efs, escolhas: comChave('devocao', escs), divindade: alvo });
       lista(E['devocao:poderes']).slice(0, dev.concedidos).forEach((pe, i) => { if (pe && pe.id) poderesEscolhidos.push({ chave: 'devocao:poderes.' + i, id: pe.id, param: pe.param, de: 'Devoção', concedidoDevocao: true }); });
     }
 
@@ -1764,7 +1796,7 @@
       if (p.poder.grupo === 'concedido') {
         const deus = dev.deus;
         if (!deus) avisos.push(`${p.poder.nome} é um poder concedido: exige ser devoto de um deus que o conceda.`);
-        else if (!lista(deus.poderes).includes(p.poder.id)) avisos.push(`${p.poder.nome} não está entre os poderes concedidos de ${deus.nome}.`);
+        else if (!concedidosDe(estado, deus).includes(p.poder.id)) avisos.push(`${p.poder.nome} não está entre os poderes concedidos de ${deus.nome}.`);
         if (complicacaoTem(fontes, 'semPoderesConcedidos')) avisos.push(`Crise de Fé: você não usa poderes concedidos (${p.poder.nome}).`);
       }
       // poder de raça (Heróis): só para a raça
@@ -1814,6 +1846,10 @@
       const cria = fontes.find((f) => f.complicacao && f.complicacao.proibidoDevotoDe);
       if (cria && cria.complicacao.proibidoDevotoDe === dev.deus.id) avisos.push(`${cria.complicacao.nome}: não pode ser devoto de ${dev.deus.nome}.`);
       if (complicacaoTem(fontes, 'impedeDevocao')) avisos.push('Sua complicação impede a devoção (Heróis p. 284).');
+      // devoto de deus menor em classe divina: só até o círculo que o deus oferece. O livro não traz a tabela;
+      // aqui vale círculo = status divino, deduzido do exemplo da p. 230 (status 2 não dá o 4º círculo)
+      if (dev.menor && Number(dev.deus.status)) conjuracoes.filter((cj) => cj.tipo === 'divina' && cj.circuloMax > Number(dev.deus.status)).forEach((cj) => avisos.push(`${dev.deus.nome} tem status divino ${dev.deus.status}: devotos de deus menor lançam magias divinas só até o círculo que o deus oferece (Deuses p. 230); como ${cj.classe.nome} você chegaria ao ${cj.circuloMax}º. O livro não traz a tabela: aqui considero até o ${dev.deus.status}º círculo; confira com o mestre.`));
+      if (dev.menor && dev.fundamentalista) avisos.push(`Fundamentalista de deus menor: ${dev.deus.nome} só oferece um poder concedido (Deuses p. 231), então o poder adicional não tem de onde vir; combine com o mestre.`);
     }
     const proibida = prog.ordem.map((cid) => d.classesPorId[cid]).find((c) => c && c.devoto && c.devoto.proibido);
     if (proibida && dev.devoto) avisos.push(`${proibida.nome} não pode ser devoto (Inimigo dos Deuses).`);
@@ -2125,7 +2161,7 @@
     ATRS, NOME_ATR, ABREV, CUSTO_PONTOS, PONTOS_TOTAL, CUSTO_CIRCULO, OFICIOS, NOME_OFICIO, PROFICIENCIAS, ESCOLAS, TAMANHOS, NIVEL_MAX, LIVROS_LIGAVEIS, ARRANJO_KHALMYR, DEVOCOES_ESPECIAIS,
     converterRolagem, converterNimb, pontosGastos, pontosDoMetodo, atributosBase, metodoDe, rolarMetodo, ehRolagem, treinoBonus, sinal, rolar, patamar, patamarIndice, nivelDe, nivelDoGrupo, faixaDe, chaveVaga, progressao, vagasDaProgressao, magiasEscolhidasDe,
     melhoriasDoItem, dependentesDe, montarPossuido, valorSuperior, circuloNoNivel, magiasDaClasseNoNivel, magiasDe, chaveEscolas, dinheiroInicialDoNivel, parametroCompleto, resolverPoder,
-    livroAtivo, ativo, opcional, skyfallLigado, racaAtiva, devocaoDe, podeSerDevotoDe, deusesDaClasse, herancaEscolhida, atributoChaveDaClasse,
+    livroAtivo, ativo, opcional, skyfallLigado, racaAtiva, devocaoDe, concedidosDe, deusesDoConcedido, podeSerDevotoDe, deusesDaClasse, herancaEscolhida, atributoChaveDaClasse,
     estadoNovo, normalizarEstado, calcular, coletarFontes, passoDano, avaliarPreRequisito, listaDeMagiasDaClasse, magiasDoCirculo, nomePericia, rotuloParametro, efeitosDoParametro,
   };
 })(typeof window !== 'undefined' ? window : globalThis);

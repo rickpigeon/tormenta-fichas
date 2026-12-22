@@ -147,6 +147,75 @@ caso('Regras opcionais de Heróis: idade e complicação', () => {
   igual('sem a regra, sem faixa', R.calcular(e).idade.faixa, null);
 });
 
+caso('Skyfall: mapa de Opath, deusas × deuses de Arton (regra da mesa)', () => {
+  const G = globalThis.T20.gerado;
+  const e = R.estadoNovo();
+  e.fontes = { ...e.fontes, skyfall: true };
+  const dz = D.divindadesPorId['a-arquiteta'];
+  igual('A Arquiteta tem o mapa', dz.opath.deuses, ['tanna-toh', 'arsenal', 'wynna']);
+  igual('Tanna-Toh fica sob A Arquiteta', D.divindadesPorId['tanna-toh'].opath, 'a-arquiteta');
+  // cada deusa: os 3 dela + os do mapa, na conta do documento (que não conta os 3 da deusa)
+  D.divindades.filter((x) => x.skyfall).forEach((x) => igual(`concedidos de ${x.nome}`, R.concedidosDe(e, x).length, G.mapaOpath[x.id].poderes + x.poderes.length));
+  igual('Conhecimento Enciclopédico (Tanna-Toh) está na lista', R.concedidosDe(e, dz).includes('conhecimento-enciclopedico'), true);
+  igual('Inspiração Concedida (Anilatir, Guia) está na lista', R.concedidosDe(e, dz).includes('inspiracao-concedida'), true);
+  igual('quem concede Conhecimento Enciclopédico', R.deusesDoConcedido(e, dz, 'conhecimento-enciclopedico').map((g) => g.id), ['tanna-toh']);
+  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'soldado'; e.divindade = 'a-arquiteta';
+  e.escolhas['devocao:poderes'] = [{ id: 'conhecimento-enciclopedico' }];
+  let fi = R.calcular(e);
+  igual('devoto da Arquiteta', fi.divindade && fi.divindade.id, 'a-arquiteta');
+  igual('sem aviso de concedido fora da lista', fi.avisos.filter((a) => /não está entre os poderes concedidos/.test(a)), []);
+  // Khalmyr fica sob A Ordem: um poder só dele não vale para quem serve à Arquiteta
+  const soKhalmyr = D.divindadesPorId.khalmyr.poderes.find((p) => !R.concedidosDe(e, dz).includes(p));
+  igual('Khalmyr tem poder fora da lista da Arquiteta', !!soKhalmyr, true);
+  e.escolhas['devocao:poderes'] = [{ id: soKhalmyr }];
+  fi = R.calcular(e);
+  igual('poder de Khalmyr na Arquiteta gera aviso', fi.avisos.some((x) => /não está entre os poderes concedidos de A Arquiteta/.test(x)), true);
+  e.divindade = 'a-ordem';
+  igual('o mesmo poder vale para quem serve à Ordem', R.calcular(e).avisos.filter((x) => /não está entre os poderes concedidos/.test(x)), []);
+  e.divindade = 'a-arquiteta';
+  e.fontes = { ...e.fontes, skyfall: false };
+  igual('sem o Skyfall, o Guia some', R.ativo(e, D.divindadesPorId.anilatir), false);
+  igual('sem o Skyfall, os deuses do Deuses de Arton continuam', R.ativo(e, D.divindadesPorId.gwendolynn), true);
+});
+
+caso('Deus menor: um único poder; clérigo ganha 1 + status PM (Deuses pp. 230–231; Guia p. 4)', () => {
+  const e = R.estadoNovo();
+  e.fontes = { ...e.fontes, skyfall: true };
+  e.atributos.base = { for: 1, des: 0, con: 2, int: 0, sab: 4, car: 0 };
+  e.raca = 'humano'; e.classe = 'clerigo'; e.origem = 'acolito'; e.divindade = 'granto'; // Granto: status 4
+  e.escolhas['raca:atributos'] = ['for', 'con', 'sab'];
+  let dev = R.devocaoDe(e);
+  igual('1 poder concedido', dev.concedidos, 1);
+  igual('PM extras limitados pelo nível (1º: 1)', dev.pmMenor, 1);
+  e.nivel = 9;
+  dev = R.devocaoDe(e);
+  igual('PM extras no 9º nível: 1 + 4 = 5', dev.pmMenor, 5);
+  let f = R.calcular(e);
+  igual('efeito +5 PM na devoção', f.fontes.find((x) => x.chave === 'devocao').efeitos.filter((x) => x.t === 'pm').map((x) => x.v), [5]);
+  igual('pede 1 concedido', f.pendencias.some((p) => /Escolha 1 poder\(es\) concedido/.test(p.texto)), true);
+  igual('status 4, 3º círculo no 9º nível: sem aviso de círculo', f.avisos.some((a) => /status divino/.test(a)), false);
+  e.divindade = 'esmeralda'; // status 2
+  f = R.calcular(e);
+  igual('status 2, 3º círculo: aviso de círculo', f.avisos.some((a) => /Esmeralda tem status divino 2/.test(a)), true);
+  e.fundamentalista = true;
+  igual('fundamentalista não ganha 2º concedido de deus menor', R.devocaoDe(e).concedidos, 1);
+  e.fundamentalista = false;
+  e.classe = 'guerreiro'; e.divindade = 'goharom'; e.nivel = 1;
+  dev = R.devocaoDe(e);
+  igual('guerreiro devoto de deus menor: 1 concedido, sem PM', [dev.concedidos, dev.pmMenor], [1, 0]);
+  igual('Sartan não é para jogadores (Guia p. 42)', R.podeSerDevotoDe(e, D.divindadesPorId.sartan).ok, false);
+  const druida = D.classesPorId.druida;
+  const lDruida = R.deusesDaClasse(e, druida);
+  igual('druida serve a Apis (aceita druidas)', lDruida.includes('apis'), true);
+  igual('druida não serve a Garth', lDruida.includes('garth'), false);
+  igual('druida continua com Allihanna', lDruida.includes('allihanna'), true);
+  igual('paladino serve a Gwendolynn (paladino único, Deuses p. 231)', R.deusesDaClasse(e, D.classesPorId.paladino).includes('gwendolynn'), true);
+  igual('clérigo não pode servir a Sartan', R.deusesDaClasse(e, D.classesPorId.clerigo).includes('sartan'), false);
+  e.fontes = { ...e.fontes, skyfall: false };
+  e.classe = 'clerigo'; e.divindade = 'gwendolynn';
+  igual('sem Skyfall, clérigo de Gwendolynn: 1 concedido (Deuses p. 231)', R.devocaoDe(e).concedidos, 1);
+});
+
 caso('Tabela 3-1 inteira (LB p. 140)', () => {
   igual('dinheiro por nível', D.dinheiroPorNivel, { 2: 300, 3: 600, 4: 1000, 5: 2000, 6: 3000, 7: 5000, 8: 7000, 9: 10000, 10: 13000, 11: 19000, 12: 27000, 13: 36000, 14: 49000, 15: 66000, 16: 88000, 17: 110000, 18: 150000, 19: 200000, 20: 260000 });
 });

@@ -18,6 +18,7 @@ App local (abre `index.html` por `file://`, scripts clássicos, sem build), irm�
 | `atlas` | Atlas de Arton | impressa (PDF − 2) |
 | `cdr` | Coração de Rubi | impressa (PDF − 1) |
 | `skyfall` | Skyfall RPG: O Mundo das Quedas (HTML) | o "p. N" que aparece no texto |
+| `guia` | Guia de Deuses Menores v1.1 (texto lido do documento da mesa, `deuses-menores.texto.json`); só vale com o Skyfall ligado | impressa (PDF − 2) |
 
 Ferramentas da skill (pasta `~/.claude/skills/tormenta`, rode de lá): `node scripts/buscar.mjs "termo" [--livro x]`, `node scripts/pagina.mjs <livro> <pág> [<pág-final>]`, `references/indice.tsv` (índice de nomes com tipo e página), `references/resumos/*.md` (resumos por capítulo, com as erratas em "Observações do leitor"). O **texto bruto é a fonte da verdade**; os resumos ajudam a achar e conferir.
 
@@ -50,7 +51,8 @@ Um objeto com as coleções do seu domínio. Campos comuns a toda entrada: `id`,
 - `poderesClasse` (poderes de classe de outros livros): `{classe, id, nome, fonte, pagina, texto, preRequisito}`.
 - `origens`: `{id, nome, fonte, pagina, tipo, regiao?, descricao, itensTexto, beneficiosTexto, poderUnico?:{id, nome, texto}}`. `tipo`: `comum` (LB: escolhe 2 benefícios), `heroica` (Heróis, benefício fixo), `regional` (Atlas, benefício fixo).
 - `poderes` (gerais): `{id, nome, fonte, pagina, grupo, texto, preRequisito, deuses?, repetivel?, tormenta?}`. `grupo`: `combate destino magia concedido tormenta raca grupo`. Concedidos levam `deuses: [ids]`.
-- `divindades`: `{id, nome, fonte, pagina, titulo, descricao, crencas, simbolo, energia, armaPreferida, devotosTexto, devotos:{racas:[], classes:[], qualquer:bool}, poderes:[ids de poderes concedidos], obrigacoes}`.
+- `divindades`: `{id, nome, fonte, pagina, titulo, descricao, crencas, simbolo, energia, armaPreferida, devotosTexto, devotos:{racas:[], classes:[], qualquer:bool}, poderes:[ids de poderes concedidos], obrigacoes}`. Deus menor: mais `menor: true, natureza, status` (1–5) e, se aceitar paladinos, `devotos.paladinoUnico: true`; `proibidoJogadores: true` + `aviso` quando o livro proíbe (Sartan, Guia p. 42).
+- `mapaOpath` (só em `deuses-menores.texto.json`, objeto, não lista): `{ <id da deusa>: {deuses:[ids do Panteão], menores:[ids], poderes:<quantos o documento lista, sem os 3 da deusa>, comparacao:{colunas, linhas}} }`. Regra da mesa: com o Skyfall ligado, a deusa oferece também os concedidos desses deuses (`R.concedidosDe`). Todo deus que não é deusa precisa estar em exatamente uma linha (o `validar.mjs` confere). `regrasMapaOpath`: os quadros de texto (`mapa`, `deusesMenores`).
 - `magias`: `{id, nome, fonte, pagina, tipo, circulo, escola, execucao, alcance, alvo, area, efeito, duracao, resistencia, descricao, aprimoramentos:[{custo, texto}]}`. `tipo`: `arcana divina universal`. `escola`: `abjuracao adivinhacao convocacao encantamento evocacao ilusao necromancia transmutacao`. Campos ausentes = `null`. `custo` como no livro (`"+1 PM"`, `"+2 PM"`, `"Truque"` quando for o aprimoramento que zera o custo).
 - `armas`: `{id, nome, fonte, pagina, categoria, proposito, empunhadura, preco, dano, critico, alcance, tipo, espacos, habilidades, texto}`. `categoria`: `simples marcial exotica fogo`; `proposito`: `corpo distancia`; `empunhadura`: `leve uma duas`; `preco` em T$ (número); `habilidades`: array de palavras do livro (`adaptavel`, `agil`, `alongada`, `arremesso`, `dupla`, `versatil` …).
 - `armaduras`: `{id, nome, fonte, pagina, categoria, preco, defesa, penalidade, espacos, texto}` (`categoria`: `leve pesada escudo`).

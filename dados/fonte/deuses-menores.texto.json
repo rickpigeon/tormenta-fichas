@@ -1,0 +1,3724 @@
+{
+ "_origem": "ferramentas/importar-deuses-menores.mjs, a partir de \"c2166851-Deusas de Skyfall x Deuses de Tormenta20 e Deuses Menores - Poderes Concedidos.html\" (documento do usuário). Texto do Guia de Deuses Menores v1.1 (Jambô, 2025), página impressa (PDF − 2).",
+ "divindades": [
+  {
+   "id": "anilatir",
+   "nome": "Anilatir",
+   "fonte": "guia",
+   "pagina": 7,
+   "titulo": "Deusa da Inspiração",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Reverenciar Anilatir com intensidade. Criar coisas novas. Estudar coisas novas. Tornar-se algo novo. Reinventar-se de tempos em tempos. Evoluir sempre e inspirar outros a fazer o mesmo.",
+   "simbolo": "Um escorpião, uma máscara, uma estrela, um pincel… — seu símbolo muda a cada 2d10+10 dias, mas seus devotos estão sempre cientes da mudança.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Adaga, espada, arco longo… — muda na mesma frequência que seu símbolo sagrado.",
+   "armaPreferidaId": null,
+   "devotosTexto": "Quaisquer. Anilatir não rejeita ninguém que queira criar ou ser algo novo.",
+   "devotos": {
+    "racas": [],
+    "classes": [],
+    "qualquer": true,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "inspiracao-concedida"
+   ],
+   "obrigacoes": "Devotos de Anilatir devem trocar pelo menos um item vestido ou empunhado por outro que ainda não tenham usado a cada 2d10+10 dias. (Para este efeito, versões aprimoradas ou encantadas de itens contam como itens diferentes.) Além disso, deve estar sempre atento às tramas de Yasshara, a Deusa Menor da Opressão, inimiga mortal de Anilatir.",
+   "opath": "a-arquiteta"
+  },
+  {
+   "id": "o-deus-das-cidades",
+   "nome": "O Deus das Cidades",
+   "fonte": "guia",
+   "pagina": 37,
+   "titulo": null,
+   "menor": true,
+   "natureza": "Conceito vivo",
+   "status": 4,
+   "crencas": "Formar comunidades e ajudar a desenvolvê-las. Estabelecer caravanas em entrepostos comerciais. Proteger o modo de vida das pessoas nos grandes centros.",
+   "simbolo": "Torres amontoadas atrás de um muro.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Martelo de guerra.",
+   "armaPreferidaId": "martelo-de-guerra",
+   "devotosTexto": "Anões, elfos, goblins, hynne, kliren, minotauros, arcanistas, bardos, inventores, ladinos, lutadores, nobres.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "goblin",
+     "hynne",
+     "kliren",
+     "minotauro"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "inventor",
+     "ladino",
+     "lutador",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "manha-da-cidade"
+   ],
+   "obrigacoes": "Devotos do Deus das Cidades jamais podem se manter afastados de um centro urbano por mais 2d10+10 dias, nem se recusar a auxiliar uma comunidade.",
+   "opath": "a-arquiteta"
+  },
+  {
+   "id": "esmeralda",
+   "nome": "Esmeralda",
+   "fonte": "guia",
+   "pagina": 19,
+   "titulo": "Deusa das Joias",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Fabricar joias. Identificar pedras preciosas. Usar as mais finas preciosidades. Exalar a nobreza. Exibir a riqueza dos minérios.",
+   "simbolo": "Um colar de ouro com um pingente de esmeralda.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Picareta.",
+   "armaPreferidaId": "picareta",
+   "devotosTexto": "Anões, elfos, qareen, sílfides, arcanistas, bardos, bucaneiros, inventores, ladinos, nobres.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "qareen",
+     "silfide"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "bucaneiro",
+     "inventor",
+     "ladino",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "toque-de-esmeralda"
+   ],
+   "obrigacoes": "Devotos de Esmeralda devem usar um item na forma de uma joia — que sempre será considerado um item vestido. A joia deve estar exposta. Se não estiver usando uma joia por motivo justificável (se for furtado ou preso, por exemplo), o devoto tem um dia para voltar a usar uma joia antes de descumprir estas Obrigações & Restrições.",
+   "opath": "a-arquiteta"
+  },
+  {
+   "id": "garanaam",
+   "nome": "Garanaam",
+   "fonte": "guia",
+   "pagina": 20,
+   "titulo": "Deus das Charadas",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Testar a inteligência dos artonianos. Jogar com as palavras. Compreender significados. Propor enigmas. Esconder o que é óbvio.",
+   "simbolo": "Um ponto de interrogação.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Bordão.",
+   "armaPreferidaId": "bordao",
+   "devotosTexto": "Goblins, kliren, qareen, arcanistas, bardos, bucaneiros, inventores, ladinos.",
+   "devotos": {
+    "racas": [
+     "goblin",
+     "kliren",
+     "qareen"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "bucaneiro",
+     "inventor",
+     "ladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "na-ponta-da-lingua"
+   ],
+   "obrigacoes": "Um devoto de Garanaam deve, pelo menos uma vez por cena, responder a uma pergunta com um enigma, uma charada ou um jogo de palavras que devem ser decifrados por quem perguntou.",
+   "opath": "a-arquiteta"
+  },
+  {
+   "id": "goharom",
+   "nome": "Goharom",
+   "fonte": "guia",
+   "pagina": 21,
+   "titulo": "Deus dos Machados",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 4,
+   "crencas": "Forjar e usar os melhores machados. Honrar e proteger a raça, a cultura e as tradições anãs. Admirar machados como obras de arte, mas respeitá-los e usá-los como as ferramentas de trabalho ou guerra que são.",
+   "simbolo": "Um machado.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Machado anão.",
+   "armaPreferidaId": "machado-anao",
+   "devotosTexto": "Anões, galokk, trogs, bárbaros, caçadores, cavaleiros, guerreiros, inventores.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "galokk",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "cavaleiro",
+     "guerreiro",
+     "inventor"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "amor-ao-machado"
+   ],
+   "obrigacoes": "As únicas armas empunhadas que o devoto de Goharom pode usar são machados. Além disso, para atacar com outras armas (como naturais), ele deve fazer ao menos um ataque com machado na rodada.",
+   "opath": "a-arquiteta"
+  },
+  {
+   "id": "granto",
+   "nome": "Granto",
+   "fonte": "guia",
+   "pagina": 22,
+   "titulo": "Deus dos Escultores",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 4,
+   "crencas": "Esculpir as mais belas obras de arte. Valorizar e pregar a importância do trabalho duro. Honrar e proteger a cultura e as tradições dos escultores. Unir estética e função.",
+   "simbolo": "Um cinzel e um martelo.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Martelo leve (Heróis de Arton, p. 221).",
+   "armaPreferidaId": "martelo-leve",
+   "devotosTexto": "Anões, golens, kliren, qareen, bárbaros, cavaleiros, guerreiros, inventores, lutadores, nobres.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "golem",
+     "kliren",
+     "qareen"
+    ],
+    "classes": [
+     "barbaro",
+     "cavaleiro",
+     "guerreiro",
+     "inventor",
+     "lutador",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "amago-de-escultor"
+   ],
+   "obrigacoes": "Devotos de Granto devem fabricar ou consertar uma escultura (um item não consumível simples com preço de T$ 150 por patamar) pelo menos uma vez por aventura.",
+   "opath": "a-arquiteta"
+  },
+  {
+   "id": "klangor",
+   "nome": "Klangor",
+   "fonte": "guia",
+   "pagina": 29,
+   "titulo": "Deus das Armaduras",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 4,
+   "crencas": "Forjar as melhores armaduras. Honrar e proteger a raça, a cultura e as tradições anãs. Defender a vida de guerreiros e soldados, dando-lhes as ferramentas para se protegerem.",
+   "simbolo": "Um elmo anão.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Martelo de guerra.",
+   "armaPreferidaId": "martelo-de-guerra",
+   "devotosTexto": "Aggelus, anões, cavaleiros, guerreiros, inventores, paladino.",
+   "devotos": {
+    "racas": [
+     "suraggel:aggelus",
+     "anao"
+    ],
+    "classes": [
+     "cavaleiro",
+     "guerreiro",
+     "inventor",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "manutencao-sagrada"
+   ],
+   "obrigacoes": "Devotos de Klangor devem passar pelo menos uma hora por dia limpando, consertando ou polindo uma armadura, ou treinando enquanto trajam uma armadura. Além disso, pelo menos uma vez por aventura o devoto deve fabricar uma armadura qualquer.",
+   "opath": "a-arquiteta"
+  },
+  {
+   "id": "rhond",
+   "nome": "Rhond",
+   "fonte": "guia",
+   "pagina": 39,
+   "titulo": "Deus das Armas",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Forjar e usar as melhores armas. Honrar e respeitar as armas como obras de arte. Vencer pela força ou estratégia. Realizar grandes feitos. Derrotar monstros e inimigos usando suas próprias criações.",
+   "simbolo": "Uma espada, um machado de batalha e um martelo de guerra cruzados sobre uma bigorna.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Martelo de guerra.",
+   "armaPreferidaId": "martelo-de-guerra",
+   "devotosTexto": "Anões, elfos, golens, minotauros, bárbaros, bucaneiros, caçadores, cavaleiros, guerreiros, inventores, nobres.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "golem",
+     "minotauro"
+    ],
+    "classes": [
+     "barbaro",
+     "bucaneiro",
+     "cacador",
+     "cavaleiro",
+     "guerreiro",
+     "inventor",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "artista-das-armas"
+   ],
+   "obrigacoes": "Devotos de Rhond devem passar pelo menos uma hora por dia limpando, consertando ou afiando uma arma, ou treinando com uma arma. Além disso, pelo menos uma vez por aventura o devoto deve fabricar uma arma qualquer.",
+   "opath": "a-arquiteta"
+  },
+  {
+   "id": "garth",
+   "nome": "Garth",
+   "fonte": "guia",
+   "pagina": 20,
+   "titulo": "Deus da Pólvora",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Matar. Matar rápido. Matar sempre. Jamais oferecer perdão ou rendição. Vingar-se de tudo e todos.",
+   "simbolo": "Uma pistola.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Pistola.",
+   "armaPreferidaId": "pistola",
+   "devotosTexto": "Anões, goblins, hobgoblins, kliren, meios-orcs, minauros, osteon, sulfure, bucaneiros, caçadores, inventores, ladinos.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "goblin",
+     "hobgoblin",
+     "kliren",
+     "meio-orc",
+     "minauro",
+     "osteon",
+     "suraggel:sulfure"
+    ],
+    "classes": [
+     "bucaneiro",
+     "cacador",
+     "inventor",
+     "ladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "polvora-sagrada"
+   ],
+   "obrigacoes": "Devotos de Garth não podem poupar inimigos nem aceitar ou oferecer perdão. Além disso, devem se vingar (de forma letal, usando armas de pólvora) de qualquer um que os prejudique seriamente.",
+   "opath": "a-furia"
+  },
+  {
+   "id": "hurlaagh",
+   "nome": "Hurlaagh",
+   "fonte": "guia",
+   "pagina": 25,
+   "titulo": "Deus dos Hobgoblins",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 3,
+   "crencas": "Promover a guerra e o conflito. Vencer a qualquer custo, por força ou estratégia. Jamais oferecer ou aceitar rendição. Jamais demonstrar fraquezas. Proteger a cultura e o modo de vida hobgoblin a qualquer custo.",
+   "simbolo": "Tambor de guerra hobgoblin.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Espada longa.",
+   "armaPreferidaId": "espada-longa",
+   "devotosTexto": "Goblins, hobgoblins, minotauros, orcs, bárbaros, caçadores, cavaleiros, guerreiros.",
+   "devotos": {
+    "racas": [
+     "goblin",
+     "hobgoblin",
+     "minotauro",
+     "orc"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "cavaleiro",
+     "guerreiro"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "selvageria-marcial"
+   ],
+   "obrigacoes": "Devotos de Hurlaagh jamais podem desobedecer à ordem de um superior (devoto de Hurlaagh de nível maior ou hobgoblin de patente militar superior). Além disso, devem lutar contra “o Mundo Como Deve Ser” proposto por Thwor.",
+   "opath": "a-furia"
+  },
+  {
+   "id": "kurur-lianth",
+   "nome": "Kurur Lianth",
+   "fonte": "guia",
+   "pagina": 30,
+   "titulo": "Deus Vulcão de Khubar",
+   "menor": true,
+   "natureza": "Objeto desperto",
+   "status": 1,
+   "crencas": "Cultuar o Velho Furioso. Proteger o povo da ilha de Hurtka e de Khubar em geral. Pregar a renovação que Kurur Lianth traz e a proteção que ele fará contra o grande mal descrito nas antigas profecias.",
+   "simbolo": "Um vulcão em erupção.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Lança.",
+   "armaPreferidaId": "lanca",
+   "devotosTexto": "Qareen, suraggel, trogs, bárbaros, bardos, druidas, guerreiros, lutadores.",
+   "devotos": {
+    "racas": [
+     "qareen",
+     "suraggel",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "bardo",
+     "druida",
+     "guerreiro",
+     "lutador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "alma-em-erupcao"
+   ],
+   "obrigacoes": "Devotos de Kurur Lianth devem se reunir com seu deus uma vez por ano para sacrificar um humanoide voluntário. Na ausência de um voluntário, o devoto mais velho deve se oferecer de imediato. Se não o fizer, deixa de ser um devoto imediatamente e seu destino como sacrifício passa para outro devoto mais velho.",
+   "opath": "a-furia"
+  },
+  {
+   "id": "lamashtu",
+   "nome": "Lamashtu",
+   "fonte": "guia",
+   "pagina": 32,
+   "titulo": "Deusa da Matança",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 4,
+   "crencas": "Praticar a violência em nome da Rainha dos Massacres. Jamais reprimir os próprios instintos e desejos. Jamais ser domado. Jamais oferecer perdão ou rendição. Destruir seus inimigos. Reunir joias e pedras preciosas para a Senhora do Genocídio.",
+   "simbolo": "Uma joia ensanguentada.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Cimitarra.",
+   "armaPreferidaId": "cimitarra",
+   "devotosTexto": "Medusas, minotauros, osteon, sulfure, trogs, bárbaros, bucaneiros, guerreiros, ladinos, lutadores, nobres.",
+   "devotos": {
+    "racas": [
+     "medusa",
+     "minotauro",
+     "osteon",
+     "suraggel:sulfure",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "bucaneiro",
+     "guerreiro",
+     "ladino",
+     "lutador",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "furacao-de-laminas"
+   ],
+   "obrigacoes": "Uma vez por nível, o personagem deve consagrar uma de suas vítimas fatais a Lamashtu. Essa vítima pode ser qualquer criatura inteligente (Int –3 ou maior) que o personagem tenha matado (para criaturas que o grupo inteiro enfrentou em combate, o devoto deve ter sido responsável pelo golpe fatal). Para devotar a criatura, o personagem deve executar um ritual, com a presença do corpo da vítima, e sacrificar um valor em joias igual a 10% da diferença do dinheiro inicial do nível atual para o seguinte (por exemplo, T$ 40 para subir para o 4° nível).",
+   "opath": "a-furia"
+  },
+  {
+   "id": "sckhar",
+   "nome": "Sckhar",
+   "fonte": "guia",
+   "pagina": 42,
+   "titulo": "Dragão-Rei do Fogo",
+   "menor": true,
+   "natureza": "Dragão-Real",
+   "status": 5,
+   "crencas": "Reverenciar a soberania de Sckhar. Reverenciar os filhos do Dragão-Rei do Fogo. Enfrentar heresia ou transgressão às leis, domínios e à honra de Sckhar. Combater as criaturas que ameacem os súditos de Sckharshantallas. Caçar quaisquer dragões que invadam o território sckharjagar.",
+   "simbolo": "Chamas vermelhas com uma coroa dourada no centro.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Lança.",
+   "armaPreferidaId": "lanca",
+   "devotosTexto": "Elfos, kallyanach, meios-elfos, arcanistas, bardos, cavaleiros, nobres, treinadores.",
+   "devotos": {
+    "racas": [
+     "elfo",
+     "kallyanach",
+     "meio-elfo"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "cavaleiro",
+     "nobre",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "ego"
+   ],
+   "obrigacoes": "Devotos de Sckhar devem obedecer cegamente às ordens do seu Dragão-Rei, especialmente quando convocados para expulsar dragões e outras criaturas aparentadas do território de Sckharshantallas. Além disso, uma vez por mês, os devotos devem doar 20% de todo seu tesouro para os cofres de Sckhar. Essa doação deve ser feita em ouro.",
+   "opath": "a-furia"
+  },
+  {
+   "id": "zakharov",
+   "nome": "Zakharov",
+   "fonte": "guia",
+   "pagina": 51,
+   "titulo": "Deus da Bravura",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 4,
+   "crencas": "Honrar e proteger a raça, a cultura e as tradições anãs. Combater os finntroll e quaisquer outros inimigos da raça anã. Lutar o bom combate. Demonstrar coragem. Não se proteger demais. Encarar desafios — quanto mais difíceis, melhor.",
+   "simbolo": "Um braço segurando o machado Zakharin.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Machado anão.",
+   "armaPreferidaId": "machado-anao",
+   "devotosTexto": "Anões, centauros, golens, minotauros, trogs, bárbaros, cavaleiros, guerreiros, lutadores, paladino.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "centauro",
+     "golem",
+     "minotauro",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "cavaleiro",
+     "guerreiro",
+     "lutador",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "irmao-da-coragem"
+   ],
+   "obrigacoes": "Devotos de Zakharov devem fazer pelo menos uma demonstração de coragem por aventura (ou por mês, de acordo com o mestre). Para este efeito, uma demonstração de coragem é qualquer ato no qual o personagem possa morrer ou sofrer uma consequência grave e/ou permanente, que seja realizado sem nenhuma preparação que garanta sua segurança. Por exemplo, lutar contra um ogro sozinho, tentar escalar uma montanha sem equipamento ou tomar para si um item mágico que provavelmente é amaldiçoado são demonstrações de coragem. Enfrentar o mesmo ogro com seu grupo, escalar a montanha devidamente equipado ou tomar paar si um item mágico qualquer não são. O mestre tem a palavra final sobre o que configura uma demonstração de coragem.",
+   "opath": "a-furia"
+  },
+  {
+   "id": "artaphan",
+   "nome": "Artaphan",
+   "fonte": "guia",
+   "pagina": 8,
+   "titulo": "Deus da Amizade",
+   "menor": true,
+   "natureza": "Conceito vivo",
+   "status": 2,
+   "crencas": "Reverenciar Artaphan e a amizade. Espalhar a amizade. Ajudar os outros. Aproveitar a vida em comunidade ou com um grupo seleto.",
+   "simbolo": "Um par de mãos dadas.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Funda.",
+   "armaPreferidaId": "funda",
+   "devotosTexto": "Gnolls, goblins, hynne, qareen, sílfides, bardos, cavaleiros, nobres, treinadores, paladino.",
+   "devotos": {
+    "racas": [
+     "gnoll",
+     "goblin",
+     "hynne",
+     "qareen",
+     "silfide"
+    ],
+    "classes": [
+     "bardo",
+     "cavaleiro",
+     "nobre",
+     "treinador",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "poder-da-amizade"
+   ],
+   "obrigacoes": "Devotos de Artaphan devem espalhar a amizade. Uma vez por dia (ou por sessão de jogo, o que demorar mais), o devoto deve aproximar pessoas. Ele pode convencer alguém a ajudar outrem, passar um recado com uma mensagem positiva, colocar duas pessoas para beber juntas… Em termos de jogo, uma ação exigindo um teste de Diplomacia com CD mínima 15 + metade do seu nível.",
+   "opath": "a-caridade"
+  },
+  {
+   "id": "canora",
+   "nome": "Canora",
+   "fonte": "guia",
+   "pagina": 14,
+   "titulo": "Deusa da Canção",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "A melodia é a perfeição. Treino vocal é imprescindível. O canto é a mais perfeita forma de arte e o jeito certo de conquistar corações. A voz é a mais poderosa das armas.",
+   "simbolo": "Uma flor em forma de nota musical.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Florete.",
+   "armaPreferidaId": "florete",
+   "devotosTexto": "Anões, elfos, harpias, hynne, qareen, sátiros, sereias/tritões, sílfides, arcanistas, bardos, bucaneiros, nobres, paladino.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "harpia",
+     "hynne",
+     "qareen",
+     "satiro",
+     "sereia",
+     "silfide"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "bucaneiro",
+     "nobre",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "cancao-divina"
+   ],
+   "obrigacoes": "Devotos de Canora nunca recusam uma oportunidade de cantar. Além disso, uma vez por semana (ou por sessão de jogo, o que demorar mais), devem se apresentar para uma grande plateia, como uma taverna lotada, a corte de um nobre local ou um festival em uma vila.",
+   "opath": "a-caridade"
+  },
+  {
+   "id": "gratissa",
+   "nome": "Gratissa",
+   "fonte": "guia",
+   "pagina": 23,
+   "titulo": "Deusa da Hospitalidade",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Servir bem a todos os que buscam descanso. Pregar o cuidado. Acolher outros da melhor maneira possível. Praticar e ensinar a tradição da hospitalidade.",
+   "simbolo": "Uma lareira.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Não há. Devotos desta deusa não podem lançar a magia Arma Espiritual e similares.",
+   "armaPreferidaId": null,
+   "devotosTexto": "Anões, centauros, elfos, hynne, minotauros, qareen, bardos, bucaneiros, caçadores, druidas, nobres, paladino.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "centauro",
+     "elfo",
+     "hynne",
+     "minotauro",
+     "qareen"
+    ],
+    "classes": [
+     "bardo",
+     "bucaneiro",
+     "cacador",
+     "druida",
+     "nobre",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "igual-ao-lar"
+   ],
+   "obrigacoes": "Devotos de Gratissa não podem causar dano, perda de PV e condições (exceto enfeitiçado, fascinado e pasmo) a criaturas inteligentes (Int –3 ou maior) que estejam convivendo, hospedadas ou sendo recebidas no mesmo local (como fregueses em uma taverna ou membros de uma caravana), nem podem fornecer bônus em dano contra essas criaturas. Além disso, não podem recusar hospitalidade a ninguém.",
+   "opath": "a-caridade"
+  },
+  {
+   "id": "irione",
+   "nome": "Irione",
+   "fonte": "guia",
+   "pagina": 28,
+   "titulo": "Deus da Sedução",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Provar seu valor, tornando-se alvo de desejo. Seduzir os outros para obter favores e adulações. Gerar suspiros de pretendentes. Tornar-se inalcançável para que todos venham atrás de você.",
+   "simbolo": "Marca de beijo.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Chicote.",
+   "armaPreferidaId": "chicote",
+   "devotosTexto": "Elfos, harpias, medusas, nagahs, naidoras, sereias/tritões, sílfides, suraggel, arcanistas, bardos, bucaneiros, ladinos, lutadores, nobres.",
+   "devotos": {
+    "racas": [
+     "elfo",
+     "harpia",
+     "medusa",
+     "nagah",
+     "sereia",
+     "silfide",
+     "suraggel"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "bucaneiro",
+     "ladino",
+     "lutador",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": [
+     "naidoras"
+    ]
+   },
+   "poderes": [
+    "fisgar-coracoes"
+   ],
+   "obrigacoes": "Devotos de Irione devem obter a adoração de uma pessoa que originalmente não era prestativa, pelo menos uma vez por avetura (ou por mês, o que demorar menos), como forma de honrar sua divindade. Isso significa tornar um NPC prestativo e, após isso, tornar-se objeto da admiração e adoração desse personagem.",
+   "opath": "a-caridade"
+  },
+  {
+   "id": "sunnary",
+   "nome": "Sunnary",
+   "fonte": "guia",
+   "pagina": 43,
+   "titulo": "Deusa da Culinária",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Reverenciar a arte da culinária. Alimentar os necessitados. Cozinhar com prazer. Criar novas receitas. Espalhar a palavra da boa culinária.",
+   "simbolo": "Panela sobre uma fogueira.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Adaga.",
+   "armaPreferidaId": "adaga",
+   "devotosTexto": "Aggelus, anões, elfos, hynne, qareen, bardos, druidas, nobres, paladino.",
+   "devotos": {
+    "racas": [
+     "suraggel:aggelus",
+     "anao",
+     "elfo",
+     "hynne",
+     "qareen"
+    ],
+    "classes": [
+     "bardo",
+     "druida",
+     "nobre",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "alimento-da-alma"
+   ],
+   "obrigacoes": "Devotos de Sunnary não podem se negar a atender um pedido para cozinhar para alguém, e devem preparar pelo menos um prato especial por semana.",
+   "opath": "a-caridade"
+  },
+  {
+   "id": "ayllana",
+   "nome": "Ayllana",
+   "fonte": "guia",
+   "pagina": 9,
+   "titulo": "Deusa das Sereias",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Proteger as sereias e sua soberania. Enaltecer a magia arcana. Dominar os oceanos. Derrotar os elfos-do-mar.",
+   "simbolo": "Uma barbatana dorsal multicolorida.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Não há. Devotos desta deusa não podem usar a magia Arma Espiritual e similares.",
+   "armaPreferidaId": null,
+   "devotosTexto": "Qareen, sereias/tritões, arcanistas, bardos, bucaneiros.",
+   "devotos": {
+    "racas": [
+     "qareen",
+     "sereia"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "bucaneiro"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "cancao-dos-mares"
+   ],
+   "obrigacoes": "Devotos de Ayllana são proibidos de matar sereias e tritões, recusar-se a ajudar sereias e tritões inocentes, e recusar missões para resgatar ou proteger sereias/tritões e sua cultura.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "benthos",
+   "nome": "Benthos",
+   "fonte": "guia",
+   "pagina": 11,
+   "titulo": "Dragão-Rei dos Mares",
+   "menor": true,
+   "natureza": "Dragão-Real",
+   "status": 4,
+   "crencas": "Reverenciar a magnificência de Benthos. Promover harmonia entre Khubar e o domínio submerso do Dragão-Rei dos Mares. Respeitar as dádivas providas pelas criaturas marinhas, além de retribuí-las sempre que possível. Proclamar a superioridade do Mar do Dragão-Rei e de suas ilhas. Vingar transgressões contra Khubar.",
+   "simbolo": "Uma coroa feita de conchas e pérolas.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Tridente.",
+   "armaPreferidaId": "tridente",
+   "devotosTexto": "Elfos-do-mar, kallyanach, sereias/tritões, tabrachi, bucaneiros, caçadores, druidas, guerreiros, ladinos.",
+   "devotos": {
+    "racas": [
+     "elfo-do-mar",
+     "kallyanach",
+     "sereia",
+     "tabrachi"
+    ],
+    "classes": [
+     "bucaneiro",
+     "cacador",
+     "druida",
+     "guerreiro",
+     "ladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "investida-tempestade"
+   ],
+   "obrigacoes": "Devotos de Benthos não podem recusar pedidos de ajuda feitos por criaturas marinhas ou khubarianos inocentes. Além disso, não podem permanecer mais de um dia sem contato com água.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "hydora",
+   "nome": "Hydora",
+   "fonte": "guia",
+   "pagina": 26,
+   "titulo": "Dragão-Rei das Nuvens",
+   "menor": true,
+   "natureza": "Dragão-Real",
+   "status": 4,
+   "crencas": "Reverenciar a altivez de Hydora. Reverenciar os céus, o vento e a liberdade. Jamais ceder ao conformismo. Evitar descer dos céus. Promover o progresso e a inventividade. Agir conforme os próprios instintos, jamais deixando-se influenciar pelos outros.",
+   "simbolo": "Uma nuvem negra em forma de asa cuspindo três raios.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Cimitarra.",
+   "armaPreferidaId": "cimitarra",
+   "devotosTexto": "Elfos, kallyanach, kliren, naidoras, qareen, sílfides, suraggel, tengu, arcanistas, bardos, caçadores, cavaleiros, guerreiros, inventores.",
+   "devotos": {
+    "racas": [
+     "elfo",
+     "kallyanach",
+     "kliren",
+     "qareen",
+     "silfide",
+     "suraggel",
+     "tengu"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "cacador",
+     "cavaleiro",
+     "guerreiro",
+     "inventor"
+    ],
+    "qualquer": false,
+    "outrasRacas": [
+     "naidoras"
+    ]
+   },
+   "poderes": [
+    "alcancar-os-ceus"
+   ],
+   "obrigacoes": "Devotos de Hydora devem ser inquietos e inconstantes como os ventos, proibidos de passar mais de um dia com os pés no chão — escalar uma montanha ou voar por uma rodada é suficiente para agradar ao Dragão-Rei. Além disso, não podem fixar moradia exceto em local mais próximo dos céus do que da terra.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "inghlblhpholstgt",
+   "nome": "Inghlblhpholstgt",
+   "fonte": "guia",
+   "pagina": 27,
+   "titulo": "Grande Divindade Anfíbia",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 3,
+   "crencas": "Reverenciar Inghlblhpholstgt. Proteger o povo-sapo e os demais anfíbios. Pregar a evolução e a transformação do mundo em um grande pântano. Auxiliar a vinda do grande dilúvio profetizado eras atrás.",
+   "simbolo": "Um sapo sobre uma pirâmide.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Lança.",
+   "armaPreferidaId": "lanca",
+   "devotosTexto": "Dahllan, goblins, lefou, sereias/tritões, tabrachi, trogs, arcanistas, bárbaros, caçadores, druidas, ladinos, treinadores.",
+   "devotos": {
+    "racas": [
+     "dahllan",
+     "goblin",
+     "lefou",
+     "sereia",
+     "tabrachi",
+     "trog"
+    ],
+    "classes": [
+     "arcanista",
+     "barbaro",
+     "cacador",
+     "druida",
+     "ladino",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "salto-anurideo"
+   ],
+   "obrigacoes": "Devotos de Inghlblhpholstgt devem espalhar sua fé com afinco, angariando pelo menos um novo devoto por mês. Além disso, devem ajudar e proteger criaturas anfíbias, desde que isso não prejudique seus aliados.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "laan",
+   "nome": "Laan",
+   "fonte": "guia",
+   "pagina": 31,
+   "titulo": "Deus das Viagens",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 3,
+   "crencas": "Viajar. Deslocar-se de um lugar a outro. Explorar. Conhecer o mundo. Descobrir novos locais. Entregar mensagens. Levar pessoas e objetos até onde são necessários.",
+   "simbolo": "Uma estrada que se perde no horizonte.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Bordão.",
+   "armaPreferidaId": "bordao",
+   "devotosTexto": "Goblins, golens, kliren, lefou, naidoras, bardos, bucaneiros, caçadores, guerreiros, paladino.",
+   "devotos": {
+    "racas": [
+     "goblin",
+     "golem",
+     "kliren",
+     "lefou"
+    ],
+    "classes": [
+     "bardo",
+     "bucaneiro",
+     "cacador",
+     "guerreiro",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [
+     "naidoras"
+    ],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "pe-na-estrada"
+   ],
+   "obrigacoes": "Devotos de Laan são proibidos de fixar moradia, não podendo permanecer mais de 1d10+10 dias na mesma cidade (ou vila, aldeia, povoado...) ou 1d4+1 meses no mesmo reino.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "marina",
+   "nome": "Marina",
+   "fonte": "guia",
+   "pagina": 34,
+   "titulo": "Deusa dos Marinheiros",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Explorar o mar. Desafiar as ondas. Desbravar o oceano. Enfrentar tempestades. Vencer limites. Desafiar o impossível. Construir, consertar e pilotar embarcações.",
+   "simbolo": "Um redemoinho marinho.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Florete.",
+   "armaPreferidaId": "florete",
+   "devotosTexto": "Elfos, elfos-do-mar, hynne, kappa, minotauros, qareen, sereias/tritões, arcanistas, bárbaros, bucaneiros, caçadores, druidas, ladinos.",
+   "devotos": {
+    "racas": [
+     "elfo",
+     "elfo-do-mar",
+     "hynne",
+     "kappa",
+     "minotauro",
+     "qareen",
+     "sereia"
+    ],
+    "classes": [
+     "arcanista",
+     "barbaro",
+     "bucaneiro",
+     "cacador",
+     "druida",
+     "ladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "mar-aberto"
+   ],
+   "obrigacoes": "Devotos de Marina devem sempre carregar consigo um recipiente fechado com água do mar (em termos de jogo, um item que ocupa 0,5 espaço). Além disso, uma vez por aventura, devem passar pelo menos uma noite em uma embarcação no mar.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "nerelim",
+   "nome": "Nerelim",
+   "fonte": "guia",
+   "pagina": 35,
+   "titulo": "Deusa da Água Doce",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Reverenciar e proteger os rios, os lagos e os seres que ali habitam. Promover harmonia entre os seres das águas e o mundo seco. Proteger os seres fluviais. Exigir devido respeito às águas correntes.",
+   "simbolo": "Um rio cortando a várzea.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Arpão (Ameaças de Arton, p. 392).",
+   "armaPreferidaId": "arpao",
+   "devotosTexto": "Elfos, elfos-do-mar, hynne, kappa, minotauros, qareen, sereias/tritões, bárbaros, bucaneiros, caçadores, druidas, treinadores.",
+   "devotos": {
+    "racas": [
+     "elfo",
+     "elfo-do-mar",
+     "hynne",
+     "kappa",
+     "minotauro",
+     "qareen",
+     "sereia"
+    ],
+    "classes": [
+     "barbaro",
+     "bucaneiro",
+     "cacador",
+     "druida",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "agua-da-vida"
+   ],
+   "obrigacoes": "Devotos de Nerelim não podem se manter afastados de um grande corpo de água doce (como um lago ou rio) por mais de um mês. Além disso, devem pescar em um rio ou outro corpo de água doce pelo menos uma vez por semana.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "piscigeros",
+   "nome": "Piscigeros",
+   "fonte": "guia",
+   "pagina": 39,
+   "titulo": "Deus dos Homens-Peixes",
+   "menor": true,
+   "natureza": "Conceito vivo",
+   "status": 1,
+   "crencas": "Obedecer aos arautos do Pai Peixe acima de tudo. Vencer a qualquer custo, pela força ou estratégia. Proteger a cultura e o modo de vida dos homens-peixes. Dominar os mares e os seres sob as ondas.",
+   "simbolo": "Um peixe imenso em um cardume de peixes menores.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Tridente.",
+   "armaPreferidaId": "tridente",
+   "devotosTexto": "Dahllan, elfos-do-mar, hynne, kappa, minotauros, sereias/tritões, bárbaros, bucaneiros, caçadores, druidas, treinadores.",
+   "devotos": {
+    "racas": [
+     "dahllan",
+     "elfo-do-mar",
+     "hynne",
+     "kappa",
+     "minotauro",
+     "sereia"
+    ],
+    "classes": [
+     "barbaro",
+     "bucaneiro",
+     "cacador",
+     "druida",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "bolha-hidrica"
+   ],
+   "obrigacoes": "Devotos de Piscigeros jamais podem ignorar um pedido de ajuda de um homem-peixe e devem proteger qualquer membro de seu povo até a morte, se preciso. Além disso, devotos do Pai Peixe jamais podem desobedecer às ordens dos arautos de sua divindade ou causar dano letal ou perda de PV a eles (habilidades que forneçam bônus em dano letal ou em perda de vida para criaturas em combate contra eles também são proibidas). Esse último dogma vem sendo contestado por alguns sacerdotes de Piscigeros, mas não se sabe ainda as consequências de fazer isso.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "tessalus",
+   "nome": "Tessalus",
+   "fonte": "guia",
+   "pagina": 46,
+   "titulo": "Deus dos Elfos-do-Mar",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Proteger os elfos-do-mar e sua soberania. Levar sua fúria às sereias e aos povos do mundo seco. Dominar os oceanos. Derrotar as sereias.",
+   "simbolo": "Um tridente.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Tridente.",
+   "armaPreferidaId": "tridente",
+   "devotosTexto": "Elfos-do-mar, qareen, bárbaros, bucaneiros, caçadores.",
+   "devotos": {
+    "racas": [
+     "elfo-do-mar",
+     "qareen"
+    ],
+    "classes": [
+     "barbaro",
+     "bucaneiro",
+     "cacador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "arsenal-do-oceano"
+   ],
+   "obrigacoes": "Devotos de Tessalus são proibidos de matar elfos-do-mar, recusar-se a ajudar elfos-do-mar, e recusar missões para resgatar ou proteger elfos-do-mar e seus ritos.",
+   "opath": "a-mare"
+  },
+  {
+   "id": "o-deus-do-medo",
+   "nome": "O Deus do Medo",
+   "fonte": "guia",
+   "pagina": 38,
+   "titulo": null,
+   "menor": true,
+   "natureza": "Conceito vivo",
+   "status": 4,
+   "crencas": "Espalhar o medo e o terror. Afugentar inimigos. Amedrontar a todos. Fazer com que ninguém se sinta em segurança, nem mesmo em casa. Apavorar crianças. Temer.",
+   "simbolo": "Uma silhueta sombria.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Corrente de espinhos.",
+   "armaPreferidaId": "corrente-de-espinhos",
+   "devotosTexto": "Bugbears, lefou, minotauros, medusas, osteon, sulfure, trogs, voracis, arcanistas, bárbaros, bardos, bucaneiros, guerreiros, ladinos, lutadores.",
+   "devotos": {
+    "racas": [
+     "bugbear",
+     "lefou",
+     "minotauro",
+     "medusa",
+     "osteon",
+     "suraggel:sulfure",
+     "trog",
+     "voracis"
+    ],
+    "classes": [
+     "arcanista",
+     "barbaro",
+     "bardo",
+     "bucaneiro",
+     "guerreiro",
+     "ladino",
+     "lutador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "dominio-do-medo"
+   ],
+   "obrigacoes": "Devotos do Deus do Medo devem deixar uma criatura sob qualquer efeito de medo pelo menos uma vez por dia (ou por sessão de jogo, o que demorar mais) em adoração a sua divindade.",
+   "opath": "a-morte"
+  },
+  {
+   "id": "luvithy",
+   "nome": "Luvithy",
+   "fonte": "guia",
+   "pagina": 33,
+   "titulo": "Deusa da Peste",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Espalhar doenças. Trazer de volta a antiga glória de Luvithy.",
+   "simbolo": "Um crânio encapuzado.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Gadanho.",
+   "armaPreferidaId": "gadanho",
+   "devotosTexto": "Dahllan, kobolds, nezumi, orcs, osteon, sulfure, trogs, arcanistas, bárbaros, caçadores, druidas, guerreiros, ladinos.",
+   "devotos": {
+    "racas": [
+     "dahllan",
+     "kobolds",
+     "nezumi",
+     "orc",
+     "osteon",
+     "suraggel:sulfure",
+     "trog"
+    ],
+    "classes": [
+     "arcanista",
+     "barbaro",
+     "cacador",
+     "druida",
+     "guerreiro",
+     "ladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "toque-pestilento"
+   ],
+   "obrigacoes": "Devotos de Luvithy devem contaminar pelo menos uma criatura Pequena ou maior com uma doença por semana. Na falta de uma vítima adequada, um devoto pode contaminar a si mesmo.",
+   "opath": "a-morte"
+  },
+  {
+   "id": "mzzileyn",
+   "nome": "Mzzileyn",
+   "fonte": "guia",
+   "pagina": 34,
+   "titulo": "Dragão-Rei das Trevas",
+   "menor": true,
+   "natureza": "Dragão-Real",
+   "status": 3,
+   "crencas": "Reverenciar a sagacidade de Mzzileyn. Praticar a mentira, a traição e a trapaça. Propagar caos, desordem e destruição. Usar dos recursos de qualquer um para alcançar seus próprios objetivos. Promover a soberania das sombras e da escuridão.",
+   "simbolo": "O crânio de um dragão vertendo sombras.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Adaga.",
+   "armaPreferidaId": "adaga",
+   "devotosTexto": "Finntroll, gnolls, goblins, kallyanach, nagah, tengu, arcanistas, bardos, bucaneiros, ladinos.",
+   "devotos": {
+    "racas": [
+     "finntroll",
+     "gnoll",
+     "goblin",
+     "kallyanach",
+     "nagah",
+     "tengu"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "bucaneiro",
+     "ladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "sombras-venenosas"
+   ],
+   "obrigacoes": "Sempre que estiver diante de um desafio (um combate, um perigo complexo ou outra cena que envolva vencer ou superar algo desafiador) você deve passar em pelo menos um teste de Enganação que seja útil contra esse desafio. O mestre tem a palavra final sobre quais ações se encaixam nessa descrição.",
+   "opath": "a-morte"
+  },
+  {
+   "id": "sartan",
+   "nome": "Sartan",
+   "fonte": "guia",
+   "pagina": 41,
+   "titulo": "Deus da Desolação",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 4,
+   "crencas": "Trazer Sartan de volta a Arton. Preparar-se para o retorno do Deus da Desolação. Espalhar a guerra, a morte, a fome e doenças pelo mundo, até que restem apenas os eleitos. Praticar a devassidão e a perversão. Deturpar tudo que é comum. Abraçar a agonia e a crueldade.",
+   "simbolo": "Uma cabeça de demônio com a bocarra arreganhada.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Maça.",
+   "armaPreferidaId": "maca",
+   "devotosTexto": "Quaisquer. Sartan não rejeita ninguém que queira ajudá-lo a retornar a Arton.",
+   "devotos": {
+    "racas": [],
+    "classes": [],
+    "qualquer": true,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "inimigo-dos-deuses"
+   ],
+   "obrigacoes": "Devotos de Sartan jamais podem se recusar a participar de tentativas de trazer seu padroeiro de volta para Arton. Eles devem estar sempre estudando os alinhamentos dos astros para antecipar seu retorno. Além disso, devem praticar o mal através de algum ato de crueldade, como ferir uma criatura indefesa, pelo menos uma vez por dia (ou por sessão de jogo, o que demorar mais), como oferenda a Sartan.",
+   "opath": "a-morte",
+   "proibidoJogadores": true,
+   "aviso": "Esta divindade menor não é permitida para jogadores. (Guia de Deuses Menores, p. 42)"
+  },
+  {
+   "id": "cette",
+   "nome": "Cette",
+   "fonte": "guia",
+   "pagina": 14,
+   "titulo": "Deus dos Arqueiros",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Manter vivas as tradições de arquearia élficas. Treinar e aperfeiçoar-se nas artes do tiro e da guerra. Honrar juramentos. Lutar por causas justas. Demonstrar força sob pressão e franqueza nas palavras.",
+   "simbolo": "Uma flecha com folhas verdes.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Arco longo.",
+   "armaPreferidaId": "arco-longo",
+   "devotosTexto": "Elfos, medusas, naidoras, caçadores, inventores, guerreiros, nobres, paladino.",
+   "devotos": {
+    "racas": [
+     "elfo",
+     "medusa"
+    ],
+    "classes": [
+     "cacador",
+     "inventor",
+     "guerreiro",
+     "nobre",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [
+     "naidoras"
+    ],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "disparo-sublime"
+   ],
+   "obrigacoes": "As únicas armas empunhadas que o devoto de Cette pode usar são arcos. Além disso, para atacar com outras armas (como naturais), ele deve fazer ao menos um ataque com arco na rodada.",
+   "opath": "a-ordem"
+  },
+  {
+   "id": "dahriol",
+   "nome": "Dahriol",
+   "fonte": "guia",
+   "pagina": 16,
+   "titulo": "Deus dos Selos",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 1,
+   "crencas": "Proteger os selos. Impedir que ameaças seladas causem mal a Arton. Estudar selos místicos e manter o mal afastado através deles.",
+   "simbolo": "Um selo de cera.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Bordão.",
+   "armaPreferidaId": "bordao",
+   "devotosTexto": "Anões, elfos, qareen, arcanistas, bardos, cavaleiros, guerreiros, nobres, paladino.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "qareen"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "cavaleiro",
+     "guerreiro",
+     "nobre",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "selo-impedidor"
+   ],
+   "obrigacoes": "Devotos de Dahriol não podem recusar pedidos de ajuda para entregar mensagens ou impedir que selos sejam abertos. Além disso, não podem abrir selos trancados sem permissão. Para estes fins, um “selo” é qualquer barreira, como uma porta, tranca ou fechadura, mundana ou mágica.",
+   "opath": "a-ordem"
+  },
+  {
+   "id": "drumak",
+   "nome": "Drumak",
+   "fonte": "guia",
+   "pagina": 16,
+   "titulo": "Deus do Duelo",
+   "menor": true,
+   "natureza": "Conceito vivo",
+   "status": 1,
+   "crencas": "Honrar duelos individuais. Aventurar-se. Aperfeiçoar a arte do combate. Participar do Torneio Deus do Duelo. Ir ao encontro do mais forte.",
+   "simbolo": "Duas espadas se cruzando.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Espada longa.",
+   "armaPreferidaId": "espada-longa",
+   "devotosTexto": "Quaisquer “combatentes”. A critério do mestre, qualquer personagem que use o combate físico como tática principal pode ser convidado para o Torneio Deus do Duelo e, assim também pode ser devoto de Drumak.",
+   "devotos": {
+    "racas": [],
+    "classes": [],
+    "qualquer": true,
+    "outrasRacas": [],
+    "criterioMestre": true
+   },
+   "poderes": [
+    "um-contra-um"
+   ],
+   "obrigacoes": "Devotos de Drumak devem competir no Torneio Deus do Duelo e não podem interromper ou recusar lutas justas entre dois oponentes.",
+   "opath": "a-ordem"
+  },
+  {
+   "id": "a-espada-deus",
+   "nome": "A Espada-Deus",
+   "fonte": "guia",
+   "pagina": 5,
+   "titulo": null,
+   "menor": true,
+   "natureza": "Objeto desperto",
+   "status": 1,
+   "crencas": "Estar pronto para cortar, perfurar e matar. Defender-se, defender aqueles que se ama, defender sua honra e orgulho. Estar sempre pronto para empunhar uma espada — e usá-la. Realizar grandes feitos. Provar-se digno.",
+   "simbolo": "Uma espada.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Espada longa.",
+   "armaPreferidaId": "espada-longa",
+   "devotosTexto": "Anões, elfos, minotauros, bárbaros, caçadores, cavaleiros, guerreiros.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "minotauro"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "cavaleiro",
+     "guerreiro"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "espadachim-divino"
+   ],
+   "obrigacoes": "As únicas armas empunhadas que o devoto da Espada-Deus pode usar são espadas. Além disso, para atacar com outras armas (como naturais), ele deve fazer ao menos um ataque com espada na rodada.",
+   "opath": "a-ordem"
+  },
+  {
+   "id": "jandra",
+   "nome": "Jandra",
+   "fonte": "guia",
+   "pagina": 29,
+   "titulo": "Deusa das Boas Maneiras",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Ensinar boas maneiras. Julgar a etiqueta dos presentes em ocasiões formais. Educar futuros aristocratas sobre as formas corretas de se portar entre os nobres. Ensinar servos a cumprir seu dever de maneira elegante e ao mesmo tempo imperceptível. Tratar cada convidado como o mais importante de um evento.",
+   "simbolo": "Uma xícara.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Adaga.",
+   "armaPreferidaId": "adaga",
+   "devotosTexto": "Aggelus, anões, elfos, golens, hynne, minotauros, bardos, cavaleiros, nobres.",
+   "devotos": {
+    "racas": [
+     "suraggel:aggelus",
+     "anao",
+     "elfo",
+     "golem",
+     "hynne",
+     "minotauro"
+    ],
+    "classes": [
+     "bardo",
+     "cavaleiro",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "etiqueta-a-toda-hora"
+   ],
+   "obrigacoes": "Devotos de Jandra nunca deixam de fazer testes de Diplomacia ou Nobreza quando isso é socialmente adequado. Além disso, não suportam falta de modos e desconhecimento de etiqueta; quando presencia uma falha em um teste de Diplomacia ou Nobreza, o devoto deve corrigir a pessoa que falhou (em termos de jogo, deve passar em um teste da perícia apropriada com a mesma CD, enquanto explica de forma discreta e elegante onde ela errou).",
+   "opath": "a-ordem"
+  },
+  {
+   "id": "yasshara",
+   "nome": "Yasshara",
+   "fonte": "guia",
+   "pagina": 49,
+   "titulo": "Deusa da Opressão",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Destruir o caos e a aleatoriedade. Pregar a ordem e a estabilidade. Fazer com que tudo seja igual, sempre. Moldar a realidade em padrões simplistas e compreensíveis até mesmo por aqueles de mente mais fechada. Impedir inovações.",
+   "simbolo": "Uma balança dentro de um círculo perfeito.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Espada longa.",
+   "armaPreferidaId": "espada-longa",
+   "devotosTexto": "Anões, elfos, finntroll, minotauros, cavaleiros, guerreiros, nobres.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "finntroll",
+     "minotauro"
+    ],
+    "classes": [
+     "cavaleiro",
+     "guerreiro",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "oprimir-escolhas"
+   ],
+   "obrigacoes": "Devotos de Yasshara devem escolher o destino dos outros para que o mundo tenha ordem óbvia. Eles precisam garantir que, pelo menos uma vez por dia (ou por sessão de jogo, o que demorar mais), uma criatura obedeça a suas ordens. Em termos de jogo, uma ação exigindo um teste de Diplomacia ou Intimidação com CD mínima 15 + metade do seu nível. Além disso, o devoto deve estar sempre atento às tramas de Anilatir, a Deusa Menor da Inspiração, inimiga mortal de Yasshara. Por último, sempre que houver possibilidade de escolher 10 em um teste, o devoto deve fazer isso.",
+   "opath": "a-ordem"
+  },
+  {
+   "id": "canastra",
+   "nome": "Canastra",
+   "fonte": "guia",
+   "pagina": 13,
+   "titulo": "Deus das Armadilhas",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Planejar adiante. Estar sempre um passo à frente. Emboscar inimigos. Preparar armadilhas. Manipular outros a seu favor.",
+   "simbolo": "Uma armadilha arataca.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Rede.",
+   "armaPreferidaId": "rede",
+   "devotosTexto": "Finntroll, gnolls, goblins, harpias, hynne, kliren, kobolds, nezumi, sílfides, trogs, bardos, caçadores, inventores, ladinos.",
+   "devotos": {
+    "racas": [
+     "finntroll",
+     "gnoll",
+     "goblin",
+     "harpia",
+     "hynne",
+     "kliren",
+     "kobolds",
+     "nezumi",
+     "silfide",
+     "trog"
+    ],
+    "classes": [
+     "bardo",
+     "cacador",
+     "inventor",
+     "ladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "dom-de-armadilheiro"
+   ],
+   "obrigacoes": "Devotos de Canastra devem sempre estar um passo à frente de seus adversários. Uma vez por dia (ou por sessão de jogo, o que demorar mais), devem executar uma armadilha ou uma emboscada com sucesso.",
+   "opath": "a-sorte"
+  },
+  {
+   "id": "champarr",
+   "nome": "Champarr",
+   "fonte": "guia",
+   "pagina": 15,
+   "titulo": "Deus dos Jogos",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Reverenciar os jogos. Incitar disputas. Derrotar inimigos. Desafiar a si mesmo. Superar limites. Promover e participar de torneios e jogos. Vencer em condições justas.",
+   "simbolo": "Um troféu.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Espada curta.",
+   "armaPreferidaId": "espada-curta",
+   "devotosTexto": "Anões, elfos, hynne, sátiros, sílfides, bardos, bucaneiros, guerreiros, ladinos, lutadores, nobres.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "hynne",
+     "satiro",
+     "silfide"
+    ],
+    "classes": [
+     "bardo",
+     "bucaneiro",
+     "guerreiro",
+     "ladino",
+     "lutador",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "jogada-decisiva"
+   ],
+   "obrigacoes": "Devotos de Champarr devem vencer um jogo por dia (ou por sessão de jogo, o que demorar mais). Em termos de regras, devem vencer um teste oposto de Jogatina, Luta ou Pontaria contra um oponente digno (a critério do mestre). Outras perícias podem ser usadas para atender essa obrigação, também a critério do mestre.",
+   "opath": "a-sorte"
+  },
+  {
+   "id": "dunsark",
+   "nome": "Dunsark",
+   "fonte": "guia",
+   "pagina": 17,
+   "titulo": "Deus dos Mercenários",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Lutar por dinheiro. Planejar e arriscar tudo por ouro, joias e espólios. Usar estratégias e técnicas superiores sempre. Colocar lucro acima de lealdade. Assumir grandes riscos por grandes recompensas.",
+   "simbolo": "Uma espada longa entre joias.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Espada longa.",
+   "armaPreferidaId": "espada-longa",
+   "devotosTexto": "Gnolls, goblins, kobolds, lefou, nezumi, orcs, osteon, suraggel, trogs, bárbaros, bucaneiros, caçadores, guerreiros, ladinos, lutadores, nobres.",
+   "devotos": {
+    "racas": [
+     "gnoll",
+     "goblin",
+     "kobolds",
+     "lefou",
+     "nezumi",
+     "orc",
+     "osteon",
+     "suraggel",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "bucaneiro",
+     "cacador",
+     "guerreiro",
+     "ladino",
+     "lutador",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "armas-e-espolios"
+   ],
+   "obrigacoes": "Devotos de Dunsark não podem recusar aventuras que envolvam uma recompensa em dinheiro e não podem aceitar aventuras que não tenham esse tipo de recompensa. Além disso, não podem ajudar alguém sem receber algo em troca e devem ajudar quem estiver disposto a pagar mais.",
+   "opath": "a-sorte"
+  },
+  {
+   "id": "elrophin",
+   "nome": "Elrophin",
+   "fonte": "guia",
+   "pagina": 18,
+   "titulo": "Deus da Vaidade",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Conhecer seu próprio valor e demonstrá-lo. Conquistar o que deseja através da lábia ou da força. Admirar-se e ser a maior prioridade de si mesmo.",
+   "simbolo": "Uma espada bastarda entre rosas.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Espada bastarda.",
+   "armaPreferidaId": "espada-bastarda",
+   "devotosTexto": "Elfos, goblins, medusas, minauros, minotauros, naidoras, qareen, suraggel, tabrachi, bardos, bucaneiros, cavaleiros, guerreiros, lutadores, nobres.",
+   "devotos": {
+    "racas": [
+     "elfo",
+     "goblin",
+     "medusa",
+     "minauro",
+     "minotauro",
+     "qareen",
+     "suraggel",
+     "tabrachi"
+    ],
+    "classes": [
+     "bardo",
+     "bucaneiro",
+     "cavaleiro",
+     "guerreiro",
+     "lutador",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": [
+     "naidoras"
+    ]
+   },
+   "poderes": [
+    "vangloria"
+   ],
+   "obrigacoes": "Devotos de Elrophin devem pregar o quanto eles mesmos — e seu deus — são incríveis e convencer pessoas de seus feitos pelo menos uma vez por dia (ou por sessão de jogo, o que demorar mais). Em termos de jogo, uma ação exigindo um teste de Diplomacia com CD mínima 15 + metade do seu nível.",
+   "opath": "a-sorte"
+  },
+  {
+   "id": "akok",
+   "nome": "Akok",
+   "fonte": "guia",
+   "pagina": 5,
+   "titulo": "Deus dos Lobos",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Reverenciar Akok como o único grande alfa. Trabalhar em equipe. Proteger alcateias. Promover harmonia entre matilhas e a civilização. Combater ameaças que perturbam o equilíbrio natural.",
+   "simbolo": "Uma grande pata de lobo rodeada por patas menores.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Espada curta.",
+   "armaPreferidaId": "espada-curta",
+   "devotosTexto": "Centauros, dahllan, elfos, gnolls, goblins, kobolds, bárbaros, caçadores, druidas, guerreiros, ladinos, lutadores, treinadores.",
+   "devotos": {
+    "racas": [
+     "centauro",
+     "dahllan",
+     "elfo",
+     "gnoll",
+     "goblin",
+     "kobolds"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "druida",
+     "guerreiro",
+     "ladino",
+     "lutador",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "espirito-da-alcateia"
+   ],
+   "obrigacoes": "Devotos de Akok não podem aprisionar ou matar lobos de qualquer tipo (como lobos-das-cavernas), nem permitir que outros o façam. Além disso, o grupo ao qual o devoto pertence (família, aventureiros, guilda…) é considerado sua alcateia. Ele não pode enganá-la, traí-la ou abandoná-la.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "altair",
+   "nome": "Altair",
+   "fonte": "guia",
+   "pagina": 6,
+   "titulo": "Deus das Montanhas",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Reverenciar Altair e as cadeias montanhosas de Arton. Desafiar as montanhas e seus perigos. Proteger as montanhas. Nunca recuar perante as dificuldades da natureza.",
+   "simbolo": "Uma montanha com um machado cravado.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Machado de guerra.",
+   "armaPreferidaId": "machado-de-guerra",
+   "devotosTexto": "Anões, minotauros, naidoras, trogs, bárbaros, caçadores, druidas, guerreiros, lutadores.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "minotauro",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "druida",
+     "guerreiro",
+     "lutador"
+    ],
+    "qualquer": false,
+    "outrasRacas": [
+     "naidoras"
+    ]
+   },
+   "poderes": [
+    "liberdade-das-montanhas"
+   ],
+   "obrigacoes": "Devotos de Altair nunca podem recusar uma missão que envolva escalar ou desbravar uma montanha. Além disso, a cada 1d4+2 meses o devoto deve escalar a maior montanha da região onde está e passar um dia meditando em seu cume, para se reconectar com a natureza e com sua divindade.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "apis",
+   "nome": "Apis",
+   "fonte": "guia",
+   "pagina": 8,
+   "titulo": "Deusa das Abelhas",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Reverenciar Apis e as abelhas. Proteger a colmeia e o futuro das abelhas. Promover harmonia entre as abelhas e a civilização, e combater ameaças a essa harmonia.",
+   "simbolo": "Uma abelha em um hexágono imitando um favo de mel.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Lança.",
+   "armaPreferidaId": "lanca",
+   "devotosTexto": "Dahllan, hobgoblins, kobolds, sílfides, trogs, bárbaros, caçadores, druidas.",
+   "devotos": {
+    "racas": [
+     "dahllan",
+     "hobgoblin",
+     "kobolds",
+     "silfide",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "druida"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "chamado-da-colmeia"
+   ],
+   "obrigacoes": "Devotos de Apis não podem aprisionar ou matar abelhas de qualquer tipo (como abelhas monstruosas), nem permitir que outros o façam. Além disso, devem consumir T$ 1 por nível em mel todos os dias.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "escamandra",
+   "nome": "Escamandra",
+   "fonte": "guia",
+   "pagina": 19,
+   "titulo": "Deusa da Permanência",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 1,
+   "crencas": "Proteger as medusas e sua cultura. Proteger o Santuário das Estátuas Eternas e manter sua localização em sigilo, exceto de medusas em busca de abrigo. Lutar pela permanência e defender a imutabilidade.",
+   "simbolo": "Olhos de cobra em uma face de mármore.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Arco curto.",
+   "armaPreferidaId": "arco-curto",
+   "devotosTexto": "Anões, centauros, elfos, golens, medusas, osteon, arcanistas, bárbaros, caçadores, cavaleiros, druidas, nobres.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "centauro",
+     "elfo",
+     "golem",
+     "medusa",
+     "osteon"
+    ],
+    "classes": [
+     "arcanista",
+     "barbaro",
+     "cacador",
+     "cavaleiro",
+     "druida",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "olhar-atordoante"
+   ],
+   "obrigacoes": "Devotos de Escamandra não podem causar dano letal ou perda de PV a medusas, nagahs, trogs e outras criaturas relacionadas com cobras (fornecer bônus em dano letal contra elas também é proibido) a critério do mestre. Podem causar dano não letal e prejudicar essas criaturas (em termos de jogo, impondo condições), desde que não causem dano letal ou perda de PV. Além disso, não podem recusar pedidos de ajuda de medusas inocentes.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "hippion",
+   "nome": "Hippion",
+   "fonte": "guia",
+   "pagina": 24,
+   "titulo": "Deus dos Cavalos",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 4,
+   "crencas": "Reverenciar Hippion e respeitar os cavalos. Defender o vínculo e promover a harmonia entre montarias e ginetes. Combater monstros, mortos-vivos e outras criaturas que perturbam o equilíbrio natural. Galopar.",
+   "simbolo": "Um cavalo galopando.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Lança.",
+   "armaPreferidaId": "lanca",
+   "devotosTexto": "Aggelus, centauros, eiradaan, bárbaros, caçadores, cavaleiros, druidas, guerreiros, nobres, treinadores, paladino.",
+   "devotos": {
+    "racas": [
+     "suraggel:aggelus",
+     "centauro",
+     "eiradaan"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "cavaleiro",
+     "druida",
+     "guerreiro",
+     "nobre",
+     "treinador",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "ginete-altivo"
+   ],
+   "obrigacoes": "Devotos de Hippion jamais podem matar cavalos, nem mesmo suas variantes monstruosas (como cavalos glaciais). Além disso, não podem permitir que cavalos sejam assassinados ou maltratados. Também nunca podem usar selas ou outros equipamentos de montaria enquanto estiverem montados.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "lupan",
+   "nome": "Lupan",
+   "fonte": "guia",
+   "pagina": 33,
+   "titulo": "Deus dos Caçadores",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Reverenciar os seres da natureza. Proteger o equilíbrio da vida selvagem. Promover harmonia entre a natureza e a civilização. Combater monstros, mortos-vivos e outras criaturas que perturbam o equilíbrio natural. Caçar para o próprio sustento.",
+   "simbolo": "Um cão de caça.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Arco curto.",
+   "armaPreferidaId": "arco-curto",
+   "devotosTexto": "Dahllan, elfos, medusas, sereias/tritões, trogs, bárbaros, caçadores, druidas, ladinos, treinadores.",
+   "devotos": {
+    "racas": [
+     "dahllan",
+     "elfo",
+     "medusa",
+     "sereia",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "druida",
+     "ladino",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "passo-do-cacador"
+   ],
+   "obrigacoes": "Devotos de Lupan não podem matar criaturas não inteligentes (Int –4 ou –5) grávidas ou filhotes, nem permitir que elas sejam mortas. Além disso, devem extrair algo de útil de qualquer criatura não inteligente que matarem (em termos de jogo, passar em um teste de Sobrevivência com CD 15 + ND da criatura). Alternativamente, se você tiver o suplemento Ameaças de Arton, o devoto deve extrair pelo menos um recurso natural da criatura (veja p. 401).",
+   "opath": "a-terra"
+  },
+  {
+   "id": "tamagrah",
+   "nome": "Tamagrah",
+   "fonte": "guia",
+   "pagina": 44,
+   "titulo": "Deus da Ilha Viva",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 3,
+   "crencas": "Reverenciar Tamagrah. Proteger a vida selvagem e o povo da Ilha Viva. Combater monstros, mortos-vivos e invasores que perturbam o equilíbrio natural do ecossistema da Ilha Viva.",
+   "simbolo": "Um casco de tartaruga com seis nadadeiras de peixe.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Lança.",
+   "armaPreferidaId": "lanca",
+   "devotosTexto": "Anões, dahllan, elfos, hynne, sílfides, bárbaros, bucaneiros, caçadores, druidas, treinadores.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "dahllan",
+     "elfo",
+     "hynne",
+     "silfide"
+    ],
+    "classes": [
+     "barbaro",
+     "bucaneiro",
+     "cacador",
+     "druida",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "casco-de-tartaruga"
+   ],
+   "obrigacoes": "Devotos de Tamagrah devem proteger seu deus e, consequentemente, seu habitat, por meio de missões além mar para prevenir ameaças (pelo menos uma missão a cada 1d4+2 meses), mas não podem permanecer mais de 1d4+2 meses longe de Tamagrah.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "teldiskan",
+   "nome": "Teldiskan",
+   "fonte": "guia",
+   "pagina": 44,
+   "titulo": "Gigante Máximo",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 1,
+   "crencas": "Vigiar o céu e prever o clima. Reverenciar e proteger as Montanhas Teldiskan.",
+   "simbolo": "Vários picos de montanhas surgindo por cima das nuvens.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Tacape.",
+   "armaPreferidaId": "tacape",
+   "devotosTexto": "Dahllan, gnolls, harpias, hynne, kallyanach, medusas, ogros, trogs, bárbaros, caçadores, druidas, lutadores.",
+   "devotos": {
+    "racas": [
+     "dahllan",
+     "gnoll",
+     "harpia",
+     "hynne",
+     "kallyanach",
+     "medusa",
+     "ogro",
+     "trog"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "druida",
+     "lutador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "despertar-do-gigante"
+   ],
+   "obrigacoes": "Devotos de Teldiskan devem pregar a benevolência de sua divindade por meio de seus atos e previsões climáticas. Uma vez por dia (ou por sessão de jogo, o que demorar mais), o devoto precisa convencer outra pessoa de que Teldiskan é um salvador ou prever o clima da região. Em termos de jogo, deve passar em um teste de Enganação ou Sobrevivência com CD mínima 15 + metade do seu nível.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "tukala",
+   "nome": "Tukala",
+   "fonte": "guia",
+   "pagina": 47,
+   "titulo": "Deusa dos Texugos Alados",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 1,
+   "crencas": "Proteger todos os texugos e outros pequenos mamíferos escavadores e permitir que eles voem livres pelos céus. Combater Sszzaas e todas as formas de mentira. Impedir que qualquer ser inocente tenha suas asas roubadas. Voar, como é natural para todos os texugos.",
+   "simbolo": "Contorno cinza do rosto de um texugo sobreposto a um par de asas de morcego.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Espada curta.",
+   "armaPreferidaId": "espada-curta",
+   "devotosTexto": "Duendes, goblins, kobolds, sílfides, bárbaros, bardos, caçadores, druidas, inventores, treinadores.",
+   "devotos": {
+    "racas": [
+     "duende",
+     "goblin",
+     "kobolds",
+     "silfide"
+    ],
+    "classes": [
+     "barbaro",
+     "bardo",
+     "cacador",
+     "druida",
+     "inventor",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "revoada-de-texugos"
+   ],
+   "obrigacoes": "Devotos de Tukala não podem trilhar os caminhos de Sszzaas; eles são proibidos de mentir ou usar qualquer forma de Enganação. Eles também são proibidos de matar texugos e outros pequenos mamíferos escavadores (incluindo carcajus, raposas, tatus e canídeos). Jamais podem negar o desejo de voar de outras criaturas, a menos que isso seja usado para a mentira ou o mal.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "ur",
+   "nome": "Ur",
+   "fonte": "guia",
+   "pagina": 48,
+   "titulo": "Deus dos Carvalhos",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 3,
+   "crencas": "Reverenciar Ur, as árvores e os seres da natureza. Proteger as florestas e a vida selvagem. Combater incêndios, desmatamentos desenfreados, monstros, mortos-vivos e outras situações ou criaturas que perturbam o equilíbrio natural das florestas. Peregrinar até Ur.",
+   "simbolo": "Um carvalho com uma face.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Bordão.",
+   "armaPreferidaId": "bordao",
+   "devotosTexto": "Anões, dahllan, eiradaan, elfos, sílfides, bárbaros, caçadores, druidas.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "dahllan",
+     "eiradaan",
+     "elfo",
+     "silfide"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "druida"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "trilhas-das-arvores-antigas"
+   ],
+   "obrigacoes": "Devotos de Ur não podem causar dano de fogo direta ou indiretamente a nenhuma criatura. Além disso, não podem descansar em nenhuma comunidade maior que uma aldeia (não perdem seus poderes, mas também não recuperam pontos de vida ou mana).",
+   "opath": "a-terra"
+  },
+  {
+   "id": "zadbblein",
+   "nome": "Zadbblein",
+   "fonte": "guia",
+   "pagina": 50,
+   "titulo": "Dragoa-Rainha das Florestas",
+   "menor": true,
+   "natureza": "Dragão-Real",
+   "status": 4,
+   "crencas": "Reverenciar Zadbblein. Promover harmonia entre todas as criaturas vivas nas florestas. Aperfeiçoar as criaturas das florestas. Reverenciar a superioridade dos dragões da terra. Combater quaisquer criaturas que invadam o território da Dragoa-Rainha das Florestas. Promover a expansão e a evolução dos domínios de Zadbblein.",
+   "simbolo": "Árvore cujas folhas são escamas verdes.",
+   "energiaTexto": "Negativa.",
+   "energia": "negativa",
+   "armaPreferida": "Bordão.",
+   "armaPreferidaId": "bordao",
+   "devotosTexto": "Centauros, dahllan, eiradann, elfos, kallyanach, sátiros, tabrachi, trogs, arcanistas, bárbaros, caçadores, druidas, guerreiros, treinadores.",
+   "devotos": {
+    "racas": [
+     "centauro",
+     "dahllan",
+     "eiradaan",
+     "elfo",
+     "kallyanach",
+     "satiro",
+     "tabrachi",
+     "trog"
+    ],
+    "classes": [
+     "arcanista",
+     "barbaro",
+     "cacador",
+     "druida",
+     "guerreiro",
+     "treinador"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "natureza-gloriosa"
+   ],
+   "obrigacoes": "Devotos de Zadbblein devem proteger a Floresta das Escamas Verdes e não podem ferir nenhum animal ou dragão nativo dessa floresta, ou de outras florestas que sejam território de Zadbblein. Além disso, uma vez por mês, devem expandir os domínios ou a influência da Dragoa-Rainha significativamente.",
+   "opath": "a-terra"
+  },
+  {
+   "id": "caerdellach",
+   "nome": "Caerdellach",
+   "fonte": "guia",
+   "pagina": 13,
+   "titulo": "Deus dos Unicórnios",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 3,
+   "crencas": "Preservar e pregar a sacralidade de corpo, mente e alma. Proteger bosques, florestas, clareiras pacíficas, córregos límpidos e outros locais onde os unicórnios habitam. Curar os feridos.",
+   "simbolo": "Um chifre dourado.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Lança.",
+   "armaPreferidaId": "lanca",
+   "devotosTexto": "Aggelus, centauros, dahllan, eiradaan, elfos, meios-elfos, sílfides, cavaleiros, druidas, treinadores, paladino.",
+   "devotos": {
+    "racas": [
+     "suraggel:aggelus",
+     "centauro",
+     "dahllan",
+     "eiradaan",
+     "elfo",
+     "meio-elfo",
+     "silfide"
+    ],
+    "classes": [
+     "cavaleiro",
+     "druida",
+     "treinador",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "pureza-corporal"
+   ],
+   "obrigacoes": "Devotos de Caerdellach devem ser sacros e castos, recusando-se a se casar ou ter relações íntimas com outras pessoas. Além disso, não podem recusar pedidos de ajuda de pessoas inocentes ou animais em perigo.",
+   "opath": "a-vida"
+  },
+  {
+   "id": "o-deus-cristal-de-urielka",
+   "nome": "O Deus Cristal de Urielka",
+   "fonte": "guia",
+   "pagina": 37,
+   "titulo": null,
+   "menor": true,
+   "natureza": "Objeto desperto",
+   "status": 1,
+   "crencas": "Proteger a vila de Urielka e sua população. Abençoar viajantes e forasteiros que visitam o local. Espalhar a palavra e as bênçãos do Cristal.",
+   "simbolo": "Um cristal.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Lança.",
+   "armaPreferidaId": "lanca",
+   "devotosTexto": "Aggelus, elfos, hynne, qareen, bardos, caçadores, cavaleiros, nobres, paladino.",
+   "devotos": {
+    "racas": [
+     "suraggel:aggelus",
+     "elfo",
+     "hynne",
+     "qareen"
+    ],
+    "classes": [
+     "bardo",
+     "cacador",
+     "cavaleiro",
+     "nobre",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "conjurar-cristal"
+   ],
+   "obrigacoes": "Devotos do Deus Cristal de Urielka devem peregrinar até a aldeia pelo menos uma vez por aventura (ou tempo entre aventuras) e, pelo menos uma vez por ano, devem fazer essa peregrinação levando consigo um novo devoto convertido.",
+   "opath": "a-vida"
+  },
+  {
+   "id": "neruite",
+   "nome": "Neruíte",
+   "fonte": "guia",
+   "pagina": 36,
+   "titulo": "Deusa do Sono",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Ensinar a importância de um bom sono. Auxiliar as pessoas a obterem o descanso adequado. Velar pelo sono alheio. Desvendar pesadelos. Interpretar sonhos. Sonhar.",
+   "simbolo": "Uma vela apagada.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Maça.",
+   "armaPreferidaId": "maca",
+   "devotosTexto": "Aggelus, elfos, qareen, sereias/tritões, sílfides, arcanistas, bardos, caçadores, nobres.",
+   "devotos": {
+    "racas": [
+     "suraggel:aggelus",
+     "elfo",
+     "qareen",
+     "sereia",
+     "silfide"
+    ],
+    "classes": [
+     "arcanista",
+     "bardo",
+     "cacador",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "sono-reparador"
+   ],
+   "obrigacoes": "Devotos de Neruíte jamais podem acordar intencionalmente alguém que esteja dormindo, ou permitir que outros o façam. Além disso, sempre que acorda, o devoto fica pasmo por 1 rodada, enquanto seu espírito lentamente desperta de seu sono sagrado.",
+   "opath": "a-vida"
+  },
+  {
+   "id": "beluhga",
+   "nome": "Beluhga",
+   "fonte": "guia",
+   "pagina": 10,
+   "titulo": "Dragoa-Rainha do Gelo",
+   "menor": true,
+   "natureza": "Dragão-Real",
+   "status": 4,
+   "crencas": "Reverenciar o cadáver congelado de Beluhga e impedir que ele seja profanado. Perpetuar as tradições criadas no território da Dragoa-Rainha do Gelo. Combater quaisquer criaturas que ameacem pessoas, animais e outros seres nativos das Montanhas Uivantes.",
+   "simbolo": "Uma lágrima azul cristalizada.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Machado de guerra.",
+   "armaPreferidaId": "machado-de-guerra",
+   "devotosTexto": "Anões, hynne, galokk, golens, kallyanach, minotauros, ogros, bárbaros, caçadores, druidas, guerreiros, paladino.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "hynne",
+     "galokk",
+     "golem",
+     "kallyanach",
+     "minotauro",
+     "ogro"
+    ],
+    "classes": [
+     "barbaro",
+     "cacador",
+     "druida",
+     "guerreiro",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "bencao-do-frio"
+   ],
+   "obrigacoes": "Devotos de Beluhga não devem permitir que não nativos das Uivantes adentrem a caverna onde repousa o corpo da Dragoa-Rainha. Não podem negar pedidos de ajuda feitos por um nativo inocente das Uivantes. Além disso, devem retornar às Uivantes para prestar seus respeitos a Beluhga a cada 1d4+2 meses.",
+   "opath": "o-monitor"
+  },
+  {
+   "id": "betsumial",
+   "nome": "Betsumial",
+   "fonte": "guia",
+   "pagina": 11,
+   "titulo": "Deus dos Vigias",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 1,
+   "crencas": "Vigiar os arredores. Manter-se alerta. Preparar-se para os perigos e reagir a eles com antecipação. Proteger os mais fracos e indefesos.",
+   "simbolo": "Um olho aberto.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Arco longo.",
+   "armaPreferidaId": "arco-longo",
+   "devotosTexto": "Anões, elfos, hynne, kliren, naidoras, bárbaros, bucaneiros, caçadores, cavaleiros, guerreiros, ladinos, paladino.",
+   "devotos": {
+    "racas": [
+     "anao",
+     "elfo",
+     "hynne",
+     "kliren"
+    ],
+    "classes": [
+     "barbaro",
+     "bucaneiro",
+     "cacador",
+     "cavaleiro",
+     "guerreiro",
+     "ladino",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [
+     "naidoras"
+    ],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "olhos-do-vigia"
+   ],
+   "obrigacoes": "Devotos de Betsumial sempre se oferecem para vigiar um local, objeto ou criatura, se isso for necessário, e jamais se recusam a fazê-lo (mas não precisam permanecer em vigília por mais de 1 dia).",
+   "opath": "o-monitor"
+  },
+  {
+   "id": "blinar",
+   "nome": "Blinar",
+   "fonte": "guia",
+   "pagina": 12,
+   "titulo": "Deus das Máscaras",
+   "menor": true,
+   "natureza": "Mortal ascendido",
+   "status": 2,
+   "crencas": "Nunca mostrar sua verdadeira face. Provar-se mais esperto do que os demais. Deixar todos imaginando quem você é. Fazer aquilo que só é possível com anonimato total.",
+   "simbolo": "Uma máscara de baile.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Adaga.",
+   "armaPreferidaId": "adaga",
+   "devotosTexto": "Goblins, hynne, medusas, osteon, sílfides, sulfure, bardos, bucaneiros, ladinos, nobres.",
+   "devotos": {
+    "racas": [
+     "goblin",
+     "hynne",
+     "medusa",
+     "osteon",
+     "silfide",
+     "suraggel:sulfure"
+    ],
+    "classes": [
+     "bardo",
+     "bucaneiro",
+     "ladino",
+     "nobre"
+    ],
+    "qualquer": false,
+    "outrasRacas": []
+   },
+   "poderes": [
+    "mascara-mistica"
+   ],
+   "obrigacoes": "Devotos de Blinar devem sempre usar máscaras em público (a máscara conta como um item vestido).. Além disso, uma vez por semana devem fazer um estranho acreditar que sua identidade é outra.",
+   "opath": "o-monitor"
+  },
+  {
+   "id": "toris",
+   "nome": "Toris",
+   "fonte": "guia",
+   "pagina": 46,
+   "titulo": "Deusa de Jallar",
+   "menor": true,
+   "natureza": "Entidade primordial",
+   "status": 1,
+   "crencas": "Proteger Jallar, seu povo e suas fronteiras. Conscientizar a população de que Jallar é seguro, e que o restante do mundo é perigoso e implacável.",
+   "simbolo": "Um castelo dentro de um círculo.",
+   "energiaTexto": "Qualquer.",
+   "energia": "qualquer",
+   "armaPreferida": "Espada longa.",
+   "armaPreferidaId": "espada-longa",
+   "devotosTexto": "Caçadores, cavaleiros, guerreiros, ladinos, nobres, paladino.",
+   "devotos": {
+    "racas": [],
+    "classes": [
+     "cacador",
+     "cavaleiro",
+     "guerreiro",
+     "ladino",
+     "nobre",
+     "paladino"
+    ],
+    "qualquer": false,
+    "outrasRacas": [],
+    "paladinoUnico": true
+   },
+   "poderes": [
+    "veu-de-toris"
+   ],
+   "obrigacoes": "Devotos de Toris jamais podem ignorar um pedido de ajuda de um cidadão de Jallar e devem proteger qualquer membro de seu povo até a morte, se preciso. Além disso, mesmo nas raras ocasiões em que deve sair do reino para realizar alguma missão a pedido de sua deusa, o devoto deve manter contato com ela, não podendo permanecer mais de 2d10+10 dias sem conversar com ela (por meios mundanos ou mágicos) nem passar 1d4+2 meses sem voltar a Jallar para se reportar pessoalmente. Toris é infame por seus ciúmes. Qualquer atenção demasiada que um devoto dê a qualquer outra pessoa, coisa ou entidade pode valer sua fúria (contando como um descumprimentos das Obrigações & Restrições ou valendo um relâmpago na cabeça…).",
+   "opath": "o-monitor"
+  }
+ ],
+ "poderes": [
+  {
+   "id": "inspiracao-concedida",
+   "nome": "Inspiração Concedida",
+   "fonte": "guia",
+   "pagina": 7,
+   "grupo": "concedido",
+   "texto": "Você pode gastar 2 PM para evocar o poder da criatividade. Até o fim da cena, sempre que fizer um teste de perícia, você recebe um bônus cumulativo de +1 nesse teste (ou seja, +1 no primeiro teste, +2 no segundo teste, +3 no terceiro e assim por diante). Esse bônus dura até o fim da cena ou até você fazer um teste de uma perícia que já tenha usado nesta cena.",
+   "preRequisito": null,
+   "deuses": [
+    "anilatir"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "manha-da-cidade",
+   "nome": "Manha da Cidade",
+   "fonte": "guia",
+   "pagina": 38,
+   "grupo": "concedido",
+   "texto": "Quando está em uma comunidade, você soma sua Sabedoria (mínimo de 1) em testes de Conhecimento, Investigação, Ladinagem e Nobreza, e pode fazer testes dessas perícias mesmo sem ser treinado. Além disso, em comunidades pode fazer testes para interrogar sem precisar falar com pessoas ou gastar tibares, questionando a própria cidade.",
+   "preRequisito": null,
+   "deuses": [
+    "o-deus-das-cidades"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "toque-de-esmeralda",
+   "nome": "Toque de Esmeralda",
+   "fonte": "guia",
+   "pagina": 20,
+   "grupo": "concedido",
+   "texto": "Se fabricar um item que possa receber as melhorias banhado a ouro ou cravejado de joias, você pode gastar T$ 100 para aplicar uma dessas melhorias automaticamente, sem aumento na CD e sem que ela conte como uma melhoria. Sempre que você encontra uma riqueza aleatória (Tormenta20, p. 330), pode rolar duas vezes na tabela e escolher o melhor valor.",
+   "preRequisito": null,
+   "deuses": [
+    "esmeralda"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "na-ponta-da-lingua",
+   "nome": "Na Ponta da Língua",
+   "fonte": "guia",
+   "pagina": 20,
+   "grupo": "concedido",
+   "texto": "Sempre que fizer um teste de Vontade para resistir a uma habilidade de uma criatura inteligente (Int –3 ou maior), você pode gastar 2 PM para propor uma charada a ela. Faça um teste de Enganação, oposto pelo Conhecimento ou Intuição da criatura. Se você vencer o teste, passa automaticamente no teste de Vontade. Caso contrário, faça o teste de Vontade normalmente.",
+   "preRequisito": null,
+   "deuses": [
+    "garanaam"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "amor-ao-machado",
+   "nome": "Amor ao Machado",
+   "fonte": "guia",
+   "pagina": 22,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação padrão e 3 PM para tocar um machado e colocar nele um encanto de arma a sua escolha. O encanto não pode ter pré-requisitos e dura até o fim da cena ou até você usar este poder novamente.",
+   "preRequisito": null,
+   "deuses": [
+    "goharom"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "amago-de-escultor",
+   "nome": "Âmago de Escultor",
+   "fonte": "guia",
+   "pagina": 22,
+   "grupo": "concedido",
+   "texto": "Você paga 20% a menos em aposentos e mobílias de bases e construções de domínios. Além disso, pode construir um aposento ou construção acima do limite definido pelo tamanho da base ou nível do domínio.",
+   "preRequisito": null,
+   "deuses": [
+    "granto"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "manutencao-sagrada",
+   "nome": "Manutenção Sagrada",
+   "fonte": "guia",
+   "pagina": 30,
+   "grupo": "concedido",
+   "texto": "Uma vez por dia, você pode gastar 10 minutos ajustando sua própria armadura. Faça um teste de Ofício (armeiro) para ajudar. Enquanto estiver trajando esta armadura, você recebe um bônus na Defesa igual ao bônus de ajuda fornecido pelo teste. Entretanto, a cada vez que você for atingido por um ataque, esse bônus diminui em 1 (até um mínimo de 0).",
+   "preRequisito": null,
+   "deuses": [
+    "klangor"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "artista-das-armas",
+   "nome": "Artista das Armas",
+   "fonte": "guia",
+   "pagina": 40,
+   "grupo": "concedido",
+   "texto": "Você pode infundir armas com uma fagulha divina. Gaste uma semana e T$ 100 e faça um teste de Ofício (armeiro) com CD igual à de fabricação da arma. Se passar, a arma se torna mágica e recebe uma melhoria cujos pré-requisitos cumpra (exceto material especial), que não conta em seu limite de melhorias.",
+   "preRequisito": null,
+   "deuses": [
+    "rhond"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "polvora-sagrada",
+   "nome": "Pólvora Sagrada",
+   "fonte": "guia",
+   "pagina": 21,
+   "grupo": "concedido",
+   "texto": "Você recebe proficiência com armas de fogo. Além disso, pode gastar 1 PM para abençoar até 10 balas. Até o fim da cena, estas balas fornecem +1 na margem de ameaça e +2 nas rolagens de dano (cumulativo com outros bônus de itens).",
+   "preRequisito": null,
+   "deuses": [
+    "garth"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "selvageria-marcial",
+   "nome": "Selvageria Marcial",
+   "fonte": "guia",
+   "pagina": 26,
+   "grupo": "concedido",
+   "texto": "Você pode usar Sobrevivência no lugar de Guerra. Além disso, se passar em um teste para analisar terreno, além das vantagens descobertas, você fornece um bônus de +1 em testes de ataque e rolagens de dano de seus aliados em alcance curto até o fim da cena.",
+   "preRequisito": null,
+   "deuses": [
+    "hurlaagh"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "alma-em-erupcao",
+   "nome": "Alma em Erupção",
+   "fonte": "guia",
+   "pagina": 31,
+   "grupo": "concedido",
+   "texto": "Você recebe redução de fogo 10 e, quando causa dano, pode perder 2 pontos de vida (exceto PV temporários) para causar +1d8 pontos de dano de fogo.",
+   "preRequisito": null,
+   "deuses": [
+    "kurur-lianth"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "furacao-de-laminas",
+   "nome": "Furacão de Lâminas",
+   "fonte": "guia",
+   "pagina": 32,
+   "grupo": "concedido",
+   "texto": "Uma vez por rodada, quando erra um ataque corpo a corpo, você pode gastar 2 PM para fazer um novo ataque (com a mesma arma) contra outra criatura ao seu alcance.",
+   "preRequisito": null,
+   "deuses": [
+    "lamashtu"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "ego",
+   "nome": "Ego",
+   "fonte": "guia",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Quando faz um teste, você pode gastar 1 PM para receber +5 nesse teste. Se fizer isso e falhar no teste, até o fim da cena você sofre uma penalidade de –2 em testes e não pode usar este poder.",
+   "preRequisito": null,
+   "deuses": [
+    "sckhar"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "irmao-da-coragem",
+   "nome": "Irmão da Coragem",
+   "fonte": "guia",
+   "pagina": 51,
+   "grupo": "concedido",
+   "texto": "Você se torna imune a medo (se já for imune, em vez disso recebe +2 em Vontade). Além disso, uma vez por cena envolvendo um perigo, você pode substituir um teste de perícia por um teste de Vontade.",
+   "preRequisito": null,
+   "deuses": [
+    "zakharov"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "poder-da-amizade",
+   "nome": "Poder da Amizade",
+   "fonte": "guia",
+   "pagina": 9,
+   "grupo": "concedido",
+   "texto": "Escolha um personagem para ser seu amigo de fé. Se estiver em alcance médio dele e vocês puderem pelo menos trocar olhares, você recebe +2 em todos os testes de perícia e o custo de suas habilidades que tenham ele como alvo diminui em –1 PM (cumulativo com outras reduções). Entretanto, se ele morrer, seus pontos de mana máximos diminuem em 1 por nível até o fim da aventura. Se perder seu amigo de fé, você pode escolher outro entre os demais personagens no início da próxima aventura.",
+   "preRequisito": null,
+   "deuses": [
+    "artaphan"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "cancao-divina",
+   "nome": "Canção Divina",
+   "fonte": "guia",
+   "pagina": 14,
+   "grupo": "concedido",
+   "texto": "Você pode usar Sabedoria para Atuação (em vez de Carisma) e como atributo-chave de suas magias de bardo (se as tiver). Além disso, aprende e pode lançar a magia Despedaçar. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.",
+   "preRequisito": null,
+   "deuses": [
+    "canora"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "igual-ao-lar",
+   "nome": "Igual ao Lar",
+   "fonte": "guia",
+   "pagina": 23,
+   "grupo": "concedido",
+   "texto": "Uma vez por dia, você pode gastar alguns minutos para transformar um espaço de descanso em um lar provisório por um dia. Todas as criaturas que descansarem nesse local aumentam sua recuperação de PV ou PM em +1 por nível (a escolha da criatura) e, enquanto estiverem nesse lar, recebem +1 em testes de perícias.",
+   "preRequisito": null,
+   "deuses": [
+    "gratissa"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "fisgar-coracoes",
+   "nome": "Fisgar Corações",
+   "fonte": "guia",
+   "pagina": 29,
+   "grupo": "concedido",
+   "texto": "Você aprende e pode lançar a magia Enfeitiçar (atributo-chave Carisma) usando apenas concentração, sem necessidade de gestos ou palavras (como se sob efeito do poder Magia Discreta). Caso aprenda novamente essa magia, seu custo diminui em –1 PM.",
+   "preRequisito": null,
+   "deuses": [
+    "irione"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "alimento-da-alma",
+   "nome": "Alimento da Alma",
+   "fonte": "guia",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você recebe treinamento em Ofício (cozinheiro) e aprende e pode lançar Abençoar Alimentos. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.",
+   "preRequisito": null,
+   "deuses": [
+    "sunnary"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "cancao-dos-mares",
+   "nome": "Canção dos Mares",
+   "fonte": "guia",
+   "pagina": 9,
+   "grupo": "concedido",
+   "texto": "Você adquire a habilidade Canção dos Mares das sereias/tritões (Tormenta20, p. 30). Se já tiver essa habilidade, você pode escolher outras magia da lista da habilidade, ou as mesmas para diminuir seu custo.",
+   "preRequisito": null,
+   "deuses": [
+    "ayllana"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "investida-tempestade",
+   "nome": "Investida Tempestade",
+   "fonte": "guia",
+   "pagina": 11,
+   "grupo": "concedido",
+   "texto": "Quando faz uma investida, você pode gastar 2 PM para cobrir seu corpo com eletricidade. Se fizer isso, seu ataque causa +2d8 pontos de dano de eletricidade. Além disso, criaturas adjacentes ao caminho que você percorre na investida sofrem 2d8 pontos de dano de eletricidade e ficam ofuscadas por 1 rodada (Ref CD Sab reduz à metade e evita a condição).",
+   "preRequisito": null,
+   "deuses": [
+    "benthos"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "alcancar-os-ceus",
+   "nome": "Alcançar os Céus",
+   "fonte": "guia",
+   "pagina": 27,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma quantidade de PM limitada por sua Sabedoria (mínimo de 1) para receber deslocamento de voo até o fim do seu turno. Esse deslocamento é igual a 12m, +3m para cada PM gasto além do primeiro.",
+   "preRequisito": null,
+   "deuses": [
+    "hydora"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "salto-anurideo",
+   "nome": "Salto Anurídeo",
+   "fonte": "guia",
+   "pagina": 28,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação de movimento e 2 PM para saltar 9m em qualquer direção. Se terminar o salto em alcance corpo a corpo de uma criatura e atacá-la no mesmo turno, você recebe os benefícios e as penalidades de uma investida e sua arma causa um dado extra de dano do mesmo tipo durante esse ataque. Você pode aprender Primor Atlético como uma magia divina. Se fizer isso, o custo dela diminui em –1 PM.",
+   "preRequisito": null,
+   "deuses": [
+    "inghlblhpholstgt"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "pe-na-estrada",
+   "nome": "Pé na Estrada",
+   "fonte": "guia",
+   "pagina": 31,
+   "grupo": "concedido",
+   "texto": "Você pode gastar 3 PM para fornecer o dom da caminhada a criaturas escolhidas em alcance curto. Até o fim da cena, as criaturas afetadas recebem +3m em deslocamento, ficam imunes às condições imóvel e lento e passam automaticamente em testes de Fortitude para marcha forçada (Tormenta20, p. 270).",
+   "preRequisito": null,
+   "deuses": [
+    "laan"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "mar-aberto",
+   "nome": "Mar Aberto",
+   "fonte": "guia",
+   "pagina": 34,
+   "grupo": "concedido",
+   "texto": "Você aprende e pode lançar Caminhos da Natureza. Você só pode lançar essa magia em ambientes aquáticos, mas pode aplicar seu bônus em deslocamento em qualquer embarcação em que esteja. Caso aprenda novamente essa magia, pode usá-la em qualquer ambiente e seu custo diminui em –1 PM.",
+   "preRequisito": null,
+   "deuses": [
+    "marina"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "agua-da-vida",
+   "nome": "Água da vida",
+   "fonte": "guia",
+   "pagina": 36,
+   "grupo": "concedido",
+   "texto": "Uma vez por dia, você pode transformar um jarro (ou outro recipiente equivalente que ocupe 0,5 espaço) de água doce em uma poção mágica. Beber essa água mágica é uma ação padrão e recupera 2d8+2 PV e 1d4+1 PM. A água mantém suas propriedades mágicas por 1 semana ou até ser bebida.",
+   "preRequisito": null,
+   "deuses": [
+    "nerelim"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "bolha-hidrica",
+   "nome": "Bolha Hídrica",
+   "fonte": "guia",
+   "pagina": 39,
+   "grupo": "concedido",
+   "texto": "Uma vez por rodada, quando você ou um aliado em alcance curto faz um teste de resistência ou sofre dano, você pode gastar 2 PM para cuspir uma bolha de água protetora que fornece +5 nesse teste de resistência ou RD 15 contra esse dano. Estes benefícios são dobrados contra efeitos de fogo.",
+   "preRequisito": null,
+   "deuses": [
+    "piscigeros"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "arsenal-do-oceano",
+   "nome": "Arsenal do Oceano",
+   "fonte": "guia",
+   "pagina": 46,
+   "grupo": "concedido",
+   "texto": "Você recebe proficiência em tridente e recebe +1 em testes de ataque e na margem de ameaça com essa arma. Se já for proficiente em tridente, seu dano aumenta em um passo.",
+   "preRequisito": null,
+   "deuses": [
+    "tessalus"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "dominio-do-medo",
+   "nome": "Domínio do Medo",
+   "fonte": "guia",
+   "pagina": 39,
+   "grupo": "concedido",
+   "texto": "Você recebe +2 em Intimidação e na CD de seus efeitos de medo, e pode escolher poderes relacionados a efeitos de medo sem necessidade de cumprir pré-requisitos de classe ou devoção. Por fim, pode aprender magias de medo como magias divinas.",
+   "preRequisito": null,
+   "deuses": [
+    "o-deus-do-medo"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "toque-pestilento",
+   "nome": "Toque Pestilento",
+   "fonte": "guia",
+   "pagina": 34,
+   "grupo": "concedido",
+   "texto": "Você aprende e pode lançar Infligir Ferimentos e, quando você usa essa magia, se o alvo falhar no teste de resistência, ele também é exposto à doença maldição pegajosa (Tormenta20, p. 318) e sofre seu efeito inicial imediadamente. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.",
+   "preRequisito": null,
+   "deuses": [
+    "luvithy"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "sombras-venenosas",
+   "nome": "Sombras Venenosas",
+   "fonte": "guia",
+   "pagina": 35,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação de movimento e 1 PM para envenenar uma arma que esteja usando. A arma causa perda de 1d12 PV por veneno. O veneno dura até você acertar um ataque ou até o fim da cena (o que acontecer primeiro). Além disso, se você estiver em uma área de escuridão, a CD para resistir aos seus venenos aumenta em +2 e a perda de vida deles aumenta em +2 por dado.",
+   "preRequisito": null,
+   "deuses": [
+    "mzzileyn"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "inimigo-dos-deuses",
+   "nome": "Inimigo dos Deuses",
+   "fonte": "guia",
+   "pagina": 42,
+   "grupo": "concedido",
+   "texto": "Você recebe resistência a magia divina +5 e, contra devotos de outros deuses, recebe +2 em testes de ataque e na CD de suas habilidades.",
+   "preRequisito": null,
+   "deuses": [
+    "sartan"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "disparo-sublime",
+   "nome": "Disparo Sublime",
+   "fonte": "guia",
+   "pagina": 15,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação de movimento e 2 PM para fazer um teste de Percepção (CD 15 + ND da criatura) contra uma criatura em alcance médio. Se passar no teste e acertar um ataque com arco contra o alvo na mesma rodada, esse ataque é um acerto crítico automático. Se for o paladino de Cette, você pode usar Golpe Divino com ataques com arco à distância.",
+   "preRequisito": null,
+   "deuses": [
+    "cette"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "selo-impedidor",
+   "nome": "Selo Impedidor",
+   "fonte": "guia",
+   "pagina": 16,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação padrão e 3 PM para impedir uma criatura em alcance curto de usar uma habilidade a sua escolha até o fim da cena (Von CD Sab evita). Você só pode escolher uma habilidade que tenha visto a criatura usar ou que tenha identificado com um teste de perícia (como um teste de Misticismo para identificar criatura). Você não pode escolher a habilidade Magias (ou habilidades equivalentes), mas pode escolher uma magia específica. Uma mesma criatura só pode ser afetada por este poder uma vez por cena.",
+   "preRequisito": null,
+   "deuses": [
+    "dahriol"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "um-contra-um",
+   "nome": "Um Contra Um",
+   "fonte": "guia",
+   "pagina": 17,
+   "grupo": "concedido",
+   "texto": "Você pode gastar 2 PM para escolher um oponente em alcance curto e receber +2 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se atacar outro oponente, o bônus termina. Se tiver a habilidade Duelo, em vez disso seu custo diminui em –1 PM.",
+   "preRequisito": null,
+   "deuses": [
+    "drumak"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "espadachim-divino",
+   "nome": "Espadachim Divino",
+   "fonte": "guia",
+   "pagina": 5,
+   "grupo": "concedido",
+   "texto": "Você recebe +1 nas rolagens de dano e no multiplicador de crítico com espadas e, para você, todas as espadas marciais são armas simples.",
+   "preRequisito": null,
+   "deuses": [
+    "a-espada-deus"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "etiqueta-a-toda-hora",
+   "nome": "Etiqueta A Toda Hora",
+   "fonte": "guia",
+   "pagina": 29,
+   "grupo": "concedido",
+   "texto": "Uma vez por cena, você pode gastar uma ação de movimento e 1 PM para fazer um teste de Nobreza para ajudar. Cada aliado em alcance curto pode usar o bônus de ajuda fornecido por este teste em um de seus testes de perícia feito até o fim da cena.",
+   "preRequisito": null,
+   "deuses": [
+    "jandra"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "oprimir-escolhas",
+   "nome": "Oprimir Escolhas",
+   "fonte": "guia",
+   "pagina": 49,
+   "grupo": "concedido",
+   "texto": "Quando uma criatura em alcance curto faz um teste de perícia, você pode gastar 2 PM para forçar essa criatura a escolher 10 nesse teste (mesmo que isso não seja possível). A criatura tem direito a um teste de Vontade (CD Sab) para resistir a esse efeito. Você só pode usar este poder uma vez por criatura em cada cena.",
+   "preRequisito": null,
+   "deuses": [
+    "yasshara"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "dom-de-armadilheiro",
+   "nome": "Dom de Armadilheiro",
+   "fonte": "guia",
+   "pagina": 14,
+   "grupo": "concedido",
+   "texto": "Você recebe um poder de Armadilha do caçador a sua escolha e a CD de todas as suas armadilhas aumenta em +2. Além disso, você pode aprender Conjurar Armadilha (Heróis de Arton, p. 252) como uma magia divina.",
+   "preRequisito": null,
+   "deuses": [
+    "canastra"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "jogada-decisiva",
+   "nome": "Jogada Decisiva",
+   "fonte": "guia",
+   "pagina": 16,
+   "grupo": "concedido",
+   "texto": "Uma vez por dia, quando faz um teste, você pode gastar 1 PM para somar +2 por patamar no teste.",
+   "preRequisito": null,
+   "deuses": [
+    "champarr"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "armas-e-espolios",
+   "nome": "Armas e Espólios",
+   "fonte": "guia",
+   "pagina": 18,
+   "grupo": "concedido",
+   "texto": "Você recebe uma proficiência a sua escolha entre armaduras pesadas, armas de fogo, armas marciais ou escudos. Se já tiver proficiência com armas marciais, pode escolher armas exóticas. Além disso, quando rolar um tesouro, como na tabela de Tesouro por Nível de Desafio (Tormenta20, p. 328), você pode rolar duas vezes para cada coluna apropriada e escolher entre os dois resultados.",
+   "preRequisito": null,
+   "deuses": [
+    "dunsark"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "vangloria",
+   "nome": "Vanglória",
+   "fonte": "guia",
+   "pagina": 18,
+   "grupo": "concedido",
+   "texto": "Uma vez por cena, quando faz um teste de perícia, você pode gastar 1 PM para somar +1d6 como um bônus no teste. Se rolar o valor máximo nesse dado de bônus, role um segundo d6 e adicione ao resultado. Você não pode usar esta habilidade em testes de ataque.",
+   "preRequisito": null,
+   "deuses": [
+    "elrophin"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "espirito-da-alcateia",
+   "nome": "Espírito da Alcateia",
+   "fonte": "guia",
+   "pagina": 6,
+   "grupo": "concedido",
+   "texto": "Você pode se comunicar livremente com todos os tipos de cães e lobos, como se estivesse sob efeito da magia Voz Divina. Além disso, quando ataca um inimigo que você esteja flanqueando, você recebe +2 na rolagem de dano.",
+   "preRequisito": null,
+   "deuses": [
+    "akok"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "liberdade-das-montanhas",
+   "nome": "Liberdade das Montanhas",
+   "fonte": "guia",
+   "pagina": 7,
+   "grupo": "concedido",
+   "texto": "Quando faz um teste de Atletismo para escalar, você rola dois dados e usa o melhor resultado. Além disso, se você estiver em terreno elevado, recebe +2 em testes de perícia contra criaturas em terreno inferior.",
+   "preRequisito": null,
+   "deuses": [
+    "altair"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "chamado-da-colmeia",
+   "nome": "Chamado da Colmeia",
+   "fonte": "guia",
+   "pagina": 8,
+   "grupo": "concedido",
+   "texto": "Você pode gastar 1 PM e uma ação padrão para invocar um enxame de abelhas Grande com duração sustentada, que surge em um espaço a sua escolha em alcance médio. O enxame pode passar pelo espaço de outras criaturas e não impede que outras criaturas entrem no espaço dele. No final de seus turnos, o enxame causa 2d6 pontos de dano de perfuração a qualquer criatura em seu espaço (Reflexos CD Sab reduz à metade). Você pode gastar uma ação de movimento para mover o enxame 12m. A cada patamar além de iniciante, você pode gastar +1 PM quando invoca o enxame para aumentar seu dano em +2d6.",
+   "preRequisito": null,
+   "deuses": [
+    "apis"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "olhar-atordoante",
+   "nome": "Olhar Atordoante",
+   "fonte": "guia",
+   "pagina": 19,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação de movimento e 1 PM para forçar uma criatura em alcance curto a fazer um teste de Fortitude (CD Car). Se falhar, a criatura fica atordoada por 1 rodada (apenas uma vez por cena). Se você já tiver esta habilidade, em vez disso ela passa a afetar criaturas a sua escolha em alcance curto e a CD para resistir a ela aumenta em +2.",
+   "preRequisito": null,
+   "deuses": [
+    "escamandra"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "ginete-altivo",
+   "nome": "Ginete Altivo",
+   "fonte": "guia",
+   "pagina": 25,
+   "grupo": "concedido",
+   "texto": "Enquanto está montado sobre um cavalo, você recebe +2 em testes de ataque e em Cavalgar. Além disso, você passa automaticamente em testes de Cavalgar para não cair do cavalo quando sofre dano e não sofre penalidades para atacar à distância ou lançar magias quando montado em cavalos. Este poder conta como o poder Ginete para efeitos de pré-requisitos de outras habilidades. Se você é um centauro, os benefícios deste poder mudam para: você pode fazer investidas em terreno difícil e não sofre a penalidade de –2 na Defesa por fazer uma investida. Por fim, recebe +2 nas rolagens de dano com armas em investidas.",
+   "preRequisito": null,
+   "deuses": [
+    "hippion"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "passo-do-cacador",
+   "nome": "Passo do Caçador",
+   "fonte": "guia",
+   "pagina": 33,
+   "grupo": "concedido",
+   "texto": "Você recebe +2 em Sobrevivência e soma sua Sabedoria em Furtividade. Além disso, contra criaturas desprevenidas ou surpreendidas, seus ataques causam +1d6 pontos de dano.",
+   "preRequisito": null,
+   "deuses": [
+    "lupan"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "casco-de-tartaruga",
+   "nome": "Casco de Tartaruga",
+   "fonte": "guia",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Uma vez por rodada, quando sofre dano, você pode gastar 2 PM para receber RD 20 contra esse dano.",
+   "preRequisito": null,
+   "deuses": [
+    "tamagrah"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "despertar-do-gigante",
+   "nome": "Despertar do Gigante",
+   "fonte": "guia",
+   "pagina": 46,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação de movimento e 3 PM para se tornar fisicamente mais imponente. Até o fim da cena você recebe +1 em Força e é considerado uma categoria de tamanho maior para modificadores de manobra de combate.",
+   "preRequisito": null,
+   "deuses": [
+    "teldiskan"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "revoada-de-texugos",
+   "nome": "Revoada de Texugos",
+   "fonte": "guia",
+   "pagina": 48,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação de movimento e 3 PM para invocar uma revoada de 1d4+1 texugos alados espirituais que ficam ao seu redor até o fim da cena. Enquanto estiverem ao seu redor, os texugos fornecem +2 em rolagens de dano corpo a corpo e na Defesa. Além disso, quando sofre dano, você pode “gastar” um dos texugos alados para receber RD 5 contra esse dano.",
+   "preRequisito": null,
+   "deuses": [
+    "tukala"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "trilhas-das-arvores-antigas",
+   "nome": "Trilhas das Árvores Antigas",
+   "fonte": "guia",
+   "pagina": 49,
+   "grupo": "concedido",
+   "texto": "Uma vez por rodada, você pode gastar 1 PM para entrar em uma árvore adjacente de tamanho igual ou maior que o seu e sair em outra árvore em alcance longo (também de tamanho igual ou maior que o seu). Você não precisa de linha de visão para a árvore de saída, mas deve estar ciente de sua existência.",
+   "preRequisito": null,
+   "deuses": [
+    "ur"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "natureza-gloriosa",
+   "nome": "Natureza Gloriosa",
+   "fonte": "guia",
+   "pagina": 51,
+   "grupo": "concedido",
+   "texto": "Você pode gastar 2 PM para que uma parte de seu corpo assuma uma forma animalesca até você ficar inconsciente ou escolher encerrá-la (uma ação livre). Quando faz isso, você recebe dois benefícios a sua escolha entre os seguintes: uma arma natural à sua escolha (dano 1d6, crítico x2, a sua escolha entre corte, impacto ou perfuração); +1 passo de dano em uma de suas armas naturais; +2 na Defesa; +6m de deslocamento; deslocamento de natação 9m; faro; ou +5 em Atletismo e Fortitude.",
+   "preRequisito": null,
+   "deuses": [
+    "zadbblein"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "pureza-corporal",
+   "nome": "Pureza Corporal",
+   "fonte": "guia",
+   "pagina": 13,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação de movimento e 1 PM para cobrir sua mão com luz e tocar uma criatura em alcance corpo a corpo. A criatura recupera 2d6+2 PV. Além disso, aprende e pode lançar a magia Purificação. Se aprender essa magia novamente, o custo dela diminui em –1 PM.",
+   "preRequisito": null,
+   "deuses": [
+    "caerdellach"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "conjurar-cristal",
+   "nome": "Conjurar Cristal",
+   "fonte": "guia",
+   "pagina": 37,
+   "grupo": "concedido",
+   "texto": "Você pode gastar uma ação de movimento e 3 PM para conjurar um cristal azul, verde ou vermelho. Conforme a cor do cristal, você pode quebrá-lo para gerar um efeito: azul (recebe RD 20 contra um dano recém-sofrido); verde (rola novamente um teste de resistência recém-realizado); vermelho (ganha uma ação de movimento nesse turno). O cristal dura até o fim da cena, até ser usado ou até você conjurar outro cristal.",
+   "preRequisito": null,
+   "deuses": [
+    "o-deus-cristal-de-urielka"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "sono-reparador",
+   "nome": "Sono Reparador",
+   "fonte": "guia",
+   "pagina": 36,
+   "grupo": "concedido",
+   "texto": "Se descansar (dormindo) em condições normais ou melhores, você pode melhorar sua recuperação de PV ou PM em um passo. Alternativamente, você pode ter um sonho inspirador: ao despertar, recebe +1d6 em um teste de perícia a sua escolha realizado até o fim do dia.",
+   "preRequisito": null,
+   "deuses": [
+    "neruite"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "bencao-do-frio",
+   "nome": "Bênção do Frio",
+   "fonte": "guia",
+   "pagina": 10,
+   "grupo": "concedido",
+   "texto": "Você recebe redução de frio 5. Além disso, se terminar o seu turno adjacente a um ou mais inimigos, eles ficam enredados por cristais de gelo por 1 rodada. Se já estavam enredados dessa forma, em vez disso ficam imóveis por 1 rodada (Fortitude evita a condição imóvel).",
+   "preRequisito": null,
+   "deuses": [
+    "beluhga"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "olhos-do-vigia",
+   "nome": "Olhos do Vigia",
+   "fonte": "guia",
+   "pagina": 12,
+   "grupo": "concedido",
+   "texto": "Você recebe +2 em Percepção, não fica surpreendido e desprevenido contra inimigos que não possa perceber e nunca acerta o alvo errado ao atacar alguém envolvido na manobra agarrar. Quando erra um ataque devido a camuflagem, pode rolar mais uma vez o dado da chance de falha.",
+   "preRequisito": null,
+   "deuses": [
+    "betsumial"
+   ],
+   "deusMenor": true
+  },
+  {
+   "id": "mascara-mistica",
+   "nome": "Máscara Mística",
+   "fonte": "guia",
+   "pagina": 12,
+   "grupo": "concedido",
+   "texto": "Se estiver usando uma máscara, você pode lançar as magias Disfarce Ilusório e Proteção Divina (mas apenas em você mesmo). Caso aprenda uma dessas magias, seu custo diminui em –1 PM enquanto você estiver de máscara.",
+   "preRequisito": null,
+   "deuses": [
+    "blinar"
+   ],
+   "deusMenor": true,
+   "magico": true
+  },
+  {
+   "id": "veu-de-toris",
+   "nome": "Véu de Toris",
+   "fonte": "guia",
+   "pagina": 47,
+   "grupo": "concedido",
+   "texto": "Você recebe +5 em Furtividade e não sofre penalidade de armadura em testes dessa perícia. Além disso, você sempre sabe em que direção está Jallar, sendo capaz de encontrar o pequeno reino mesmo com a magia de proteção contra detecção invocada pela deusa.",
+   "preRequisito": null,
+   "deuses": [
+    "toris"
+   ],
+   "deusMenor": true
+  }
+ ],
+ "mapaOpath": {
+  "a-arquiteta": {
+   "deuses": [
+    "tanna-toh",
+    "arsenal",
+    "wynna"
+   ],
+   "menores": [
+    "anilatir",
+    "o-deus-das-cidades",
+    "esmeralda",
+    "garanaam",
+    "goharom",
+    "granto",
+    "klangor",
+    "rhond"
+   ],
+   "poderes": 33,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Arquiteta (Skyfall p. 40)",
+     "Tanna-Toh",
+     "Arsenal",
+     "Wynna"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Positiva ou negativa (escolha)",
+      "Qualquer",
+      "Qualquer",
+      "Qualquer"
+     ],
+     [
+      "Arma preferida",
+      "Arma fabricada pelo próprio devoto",
+      "Bordão",
+      "Martelo de guerra",
+      "Adaga"
+     ],
+     [
+      "Símbolo",
+      "Par de luvas brancas",
+      "Rolo de pergaminho e pena",
+      "Duas armas cruzadas: Martelo dos Trovões e Holy Avenger",
+      "Anel metálico, com ou sem runas"
+     ],
+     [
+      "Temas",
+      "Ofício, projetos, soluções, conhecimento compartilhado",
+      "Verdade, descobertas, escrita, artes, ensino, ciência, livros, progresso",
+      "Guerra, estratégia, armas, vitória",
+      "Magia, arcanistas, gênios"
+     ]
+    ]
+   }
+  },
+  "a-furia": {
+   "deuses": [
+    "thwor",
+    "megalokk"
+   ],
+   "menores": [
+    "garth",
+    "hurlaagh",
+    "kurur-lianth",
+    "lamashtu",
+    "sckhar",
+    "zakharov"
+   ],
+   "poderes": 20,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Fúria (Skyfall p. 40)",
+     "Thwor",
+     "Megalokk"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Positiva ou negativa (escolha)",
+      "Qualquer",
+      "Negativa"
+     ],
+     [
+      "Arma preferida",
+      "Machado de batalha",
+      "Machado de guerra",
+      "Maça"
+     ],
+     [
+      "Símbolo",
+      "Carvão em brasa que não queima o dono",
+      "Grande punho fechado",
+      "Garra ou figura de monstro"
+     ],
+     [
+      "Temas",
+      "Vingança, fogo, força física, cremação dos mortos honrados",
+      "Duyshidakk, liberdade, guerra, vida, morte, lealdade, superação, vingança",
+      "Monstros, morte, fúria, destruição"
+     ]
+    ]
+   }
+  },
+  "a-caridade": {
+   "deuses": [
+    "marah"
+   ],
+   "menores": [
+    "artaphan",
+    "canora",
+    "gratissa",
+    "irione",
+    "mauziell",
+    "sunnary"
+   ],
+   "poderes": 14,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Caridade (Skyfall p. 40)",
+     "Marah"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Positiva",
+      "Positiva"
+     ],
+     [
+      "Arma preferida",
+      "Nenhuma",
+      "Nenhuma"
+     ],
+     [
+      "Símbolo",
+      "Presente recebido de outro devoto",
+      "Pena sobre um coração (Deuses) / coração vermelho (LB)"
+     ],
+     [
+      "Temas",
+      "Presentear, dedicar-se ao outro, trabalho comunitário",
+      "Paz, amor, paixão, alegria, festas, beleza"
+     ]
+    ]
+   }
+  },
+  "a-mare": {
+   "deuses": [
+    "oceano",
+    "valkaria"
+   ],
+   "menores": [
+    "ayllana",
+    "benthos",
+    "gwendolynn",
+    "hydora",
+    "inghlblhpholstgt",
+    "laan",
+    "marina",
+    "nerelim",
+    "piscigeros",
+    "tessalus"
+   ],
+   "poderes": 27,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Maré (Skyfall p. 40)",
+     "Oceano",
+     "Valkaria"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Positiva ou negativa (escolha)",
+      "Qualquer",
+      "Positiva"
+     ],
+     [
+      "Arma preferida",
+      "Tridente",
+      "Tridente",
+      "Mangual"
+     ],
+     [
+      "Símbolo",
+      "Concha tegula com cheiro de mar",
+      "Concha",
+      "Estátua de Valkaria ou seis faixas entrelaçadas"
+     ],
+     [
+      "Temas",
+      "Águas selvagens, sacrifício, movimento constante",
+      "Mares, criaturas marinhas, marinheiros, água, tempestades",
+      "Humanos, ambição, ousadia, evolução, conquista, aventuras"
+     ]
+    ]
+   }
+  },
+  "a-morte": {
+   "deuses": [
+    "tenebra",
+    "aharadak"
+   ],
+   "menores": [
+    "o-deus-do-medo",
+    "luvithy",
+    "mzzileyn",
+    "sartan"
+   ],
+   "poderes": 20,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Morte (Skyfall p. 41)",
+     "Tenebra",
+     "Aharadak"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Negativa",
+      "Negativa",
+      "Negativa"
+     ],
+     [
+      "Arma preferida",
+      "Foice e corrente",
+      "Adaga",
+      "Corrente de espinhos"
+     ],
+     [
+      "Símbolo",
+      "Livro de couro",
+      "Estrela negra de cinco pontas",
+      "Olho macabro de pupila vertical cercado de espinhos"
+     ],
+     [
+      "Temas",
+      "Ritos de passagem, memória dos mortos, encarar o próprio fim",
+      "Noite, mortos-vivos, necromantes, criaturas noturnas e subterrâneas, segredos",
+      "Tormenta, devassidão, dor, loucura, fome, servidão, corrupção, evolução"
+     ]
+    ]
+   }
+  },
+  "a-ordem": {
+   "deuses": [
+    "khalmyr",
+    "lin-wu"
+   ],
+   "menores": [
+    "cette",
+    "dahriol",
+    "drumak",
+    "a-espada-deus",
+    "jandra",
+    "yasshara"
+   ],
+   "poderes": 21,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Ordem (Skyfall p. 41)",
+     "Khalmyr",
+     "Lin-Wu"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Positiva ou negativa (escolha)",
+      "Positiva",
+      "Qualquer"
+     ],
+     [
+      "Arma preferida",
+      "Yedo",
+      "Espada longa",
+      "Katana"
+     ],
+     [
+      "Símbolo",
+      "Sabre Yedo perfeitamente equilibrado",
+      "Espada sobreposta a uma balança",
+      "Dragão celestial"
+     ],
+     [
+      "Temas",
+      "Leis e costumes, arbitrar conflitos, restaurar o caos",
+      "Justiça, ordem, guerra justa, lei, defesa, cavalaria, simetria",
+      "Honra, dignidade, honestidade, nobreza, Tamu-ra"
+     ]
+    ]
+   }
+  },
+  "a-sorte": {
+   "deuses": [
+    "nimb",
+    "hyninn"
+   ],
+   "menores": [
+    "canastra",
+    "champarr",
+    "dunsark",
+    "elrophin",
+    "tibar"
+   ],
+   "poderes": 20,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Sorte (Skyfall p. 41)",
+     "Nimb",
+     "Hyninn"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Ao acaso (par positiva, ímpar negativa, a cada cena)",
+      "Qualquer",
+      "Qualquer"
+     ],
+     [
+      "Arma preferida",
+      "Armas improvisadas",
+      "Nenhuma e todas",
+      "Adaga"
+     ],
+     [
+      "Símbolo",
+      "Par de dados: um só com \"1\", outro só com \"6\"",
+      "Dado de seis faces",
+      "Adaga atravessando uma máscara, ou uma raposa"
+     ],
+     [
+      "Temas",
+      "Jogos de azar, viajar sem destino, entregar-se ao acaso",
+      "Caos, sorte, azar, loucura, coragem, destino, mudanças",
+      "Ladrões, armadilhas, mentira, ilusão, disfarces, furtividade, esperteza, crime, masmorras"
+     ]
+    ]
+   }
+  },
+  "a-terra": {
+   "deuses": [
+    "allihanna"
+   ],
+   "menores": [
+    "akok",
+    "altair",
+    "apis",
+    "escamandra",
+    "hippion",
+    "lupan",
+    "tamagrah",
+    "teldiskan",
+    "tukala",
+    "ur",
+    "zadbblein"
+   ],
+   "poderes": 20,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Terra (Skyfall p. 41)",
+     "Allihanna"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Positiva",
+      "Positiva"
+     ],
+     [
+      "Arma preferida",
+      "Malho (martelo de guerra)",
+      "Bordão"
+     ],
+     [
+      "Símbolo",
+      "Venda de tecido simples",
+      "Pequena árvore (ou o animal do culto)"
+     ],
+     [
+      "Temas",
+      "Silêncio, cegueira voluntária, imobilidade, o solo",
+      "Natureza, animais, plantas, povos bárbaros, terra"
+     ]
+    ]
+   }
+  },
+  "a-vida": {
+   "deuses": [
+    "lena",
+    "thyatis"
+   ],
+   "menores": [
+    "caerdellach",
+    "o-deus-cristal-de-urielka",
+    "neruite"
+   ],
+   "poderes": 17,
+   "comparacao": {
+    "colunas": [
+     "",
+     "A Vida (Skyfall p. 42)",
+     "Lena",
+     "Thyatis"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Positiva",
+      "Positiva",
+      "Positiva"
+     ],
+     [
+      "Arma preferida",
+      "Bordão",
+      "Nenhuma",
+      "Espada longa"
+     ],
+     [
+      "Símbolo",
+      "Planta com as raízes expostas e abertas",
+      "Lua crescente prateada",
+      "Ave fênix"
+     ],
+     [
+      "Temas",
+      "Corpo são, misericórdia, plantio, histórias dos antepassados",
+      "Vida, cura, fertilidade, luz, mulheres, pessoas grávidas",
+      "Ressurreição, profecia, segundas chances, redenção, aventureiros, coragem, fogo"
+     ]
+    ]
+   }
+  },
+  "o-monitor": {
+   "deuses": [
+    "azgher",
+    "kallyadranoch",
+    "sszzaas"
+   ],
+   "menores": [
+    "beluhga",
+    "betsumial",
+    "blinar",
+    "toris"
+   ],
+   "poderes": 29,
+   "comparacao": {
+    "colunas": [
+     "",
+     "O Monitor (Skyfall p. 42)",
+     "Azgher",
+     "Kallyadranoch",
+     "Sszzaas"
+    ],
+    "linhas": [
+     [
+      "Energia",
+      "Positiva ou negativa (escolha)",
+      "Positiva",
+      "Negativa",
+      "Negativa"
+     ],
+     [
+      "Arma preferida",
+      "Espada longa",
+      "Cimitarra",
+      "Lança",
+      "Adaga"
+     ],
+     [
+      "Símbolo",
+      "Colar de escamas coloridas de iguana",
+      "Sol dourado",
+      "Figura de um dragão, ou escamas de cinco cores",
+      "Naja vertendo veneno pelas presas"
+     ],
+     [
+      "Temas",
+      "Testemunhar sem ser notado, relatar, vigilância",
+      "Dia, vigilância, proteção, deserto, bom tempo, fogo, luz",
+      "Tirania, magia, dragões",
+      "Conhecimento proibido, segredos, manipulação, traição, veneno, serpentes"
+     ]
+    ]
+   }
+  }
+ },
+ "regrasMapaOpath": {
+  "mapa": {
+   "titulo": "O mapa",
+   "fonte": "mesa",
+   "texto": "Os 20 deuses do Panteão de Tormenta20 e os 63 deuses menores (60 do Guia de Deuses Menores e 3 de Deuses de Arton) foram distribuídos entre as 10 divindades de Skyfall (Cap. 1, pp. 39–44). Cada deus menor concede um único poder. Os poderes vêm dos livros, com o texto do livro."
+  },
+  "deusesMenores": {
+   "titulo": "Deuses menores",
+   "fonte": "guia",
+   "pagina": 4,
+   "texto": "- **Um único poder.** Cada deus menor oferece um único poder concedido. Para devotos de classes divinas (que normalmente teriam acesso a dois poderes concedidos), em vez de um segundo poder, o devoto recebe uma quantidade de PM adicionais igual a 1 + o status divino do deus, limitada por seu nível (Guia de Deuses Menores p. 4; Deuses p. 231).\n- **Natureza e status.** Cada deus menor tem uma natureza (conceito vivo, entidade primordial, Dragão-Real, mortal ascendido ou objeto desperto) e um status divino de 1 a 5, que mede seu poder (Guia pp. 3–4).\n- **Círculos de magias.** Devotos em classes conjuradoras divinas (clérigos, druidas, frades…) só aprendem e lançam magias até o círculo máximo que seu deus oferece, mesmo que o nível permita mais (Guia p. 4).\n- **Paladino único.** Um deus menor que aceite paladinos pode ter apenas um deles por vez (Guia p. 4).\n- **Deuses mortos.** Vários dos deuses menores do Guia estão mortos na época atual de Arton; muitos morreram na Batalha de Tamu-ra, no Exército de Deuses de Orion Drake. Todos estão vivos durante A Libertação de Valkaria. O Guia sugere ainda trazer um deles de volta por meio de uma busca, ou deixar que um personagem ou NPC assuma o portfólio, surgindo com o mesmo status divino (Guia pp. 52–53).\n- **Sartan**, o Deus da Desolação, não é permitido para jogadores (Guia p. 42)."
+  }
+ }
+}

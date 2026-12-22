@@ -8,7 +8,8 @@ const require = createRequire(import.meta.url);
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const so = process.argv[2];
 const erros = [], avisos = [];
-const FONTES = new Set(['lb', 'herois', 'deuses', 'ameacas', 'atlas', 'cdr', 'skyfall']);
+// 'guia': Guia de Deuses Menores, lido do documento do usuário (só vale com o Skyfall ligado)
+const FONTES = new Set(['lb', 'herois', 'deuses', 'ameacas', 'atlas', 'cdr', 'skyfall', 'guia']);
 const PERICIAS = new Set('acrobacia adestramento atletismo atuacao cavalgar conhecimento cura diplomacia enganacao fortitude furtividade guerra iniciativa intimidacao intuicao investigacao jogatina ladinagem luta misticismo nobreza oficio percepcao pilotagem pontaria reflexos religiao sobrevivencia vontade'.split(' '));
 const ATRS = new Set(['for', 'des', 'con', 'int', 'sab', 'car', 'chave']);
 const EFEITOS = new Set('atr pericia treino pv1 pvNivel pvNivelSeguinte pvAtr pvAtrNivel pm pmNivel pmMeioNivel pmAtr defesa defesaAtrAlternativo defesaAtrLimitado defesaAtrPesada desloc deslocBase deslocTipo semReducaoArmadura ataque danoCorpo danoTodos resist resistContra rd imunidade atrPericia atrPericiaMax somaAtrPericia magia magiasExtras cdMagias cdHabilidades custoMagias sentido tamanho tipoCriatura vestidos carga proficiencia idioma armaNatural nota limitePMAtr cargaAtr meioEspacoQuarto armaCond saqueRapido acuidade arremessoPotente escudoBonus semReducaoArmaduraPesada criticoCorpo danoAtrLimitado solidez equipamentoPadrao magiasForaLista cdMagiaFortalecida'.split(' '));
@@ -17,12 +18,16 @@ const periciaOk = (p) => typeof p === 'string' && PERICIAS.has(p.split(':')[0]);
 
 // textos
 const textos = {};
+const refsPoder = []; // poderes citados por id dentro de uma divindade (deuses menores do Guia)
+let mapaOpath = null;
 const dir = path.join(RAIZ, 'dados', 'fonte');
 for (const arq of fs.readdirSync(dir).filter((f) => f.endsWith('.texto.json'))) {
   if (so && !arq.startsWith(so)) continue;
   let j;
   try { j = JSON.parse(fs.readFileSync(path.join(dir, arq), 'utf8')); } catch (e) { erros.push(`${arq}: JSON inválido (${e.message})`); continue; }
   for (const [col, lista] of Object.entries(j)) {
+    if (col.startsWith('_') || col === 'regrasMapaOpath') continue;
+    if (col === 'mapaOpath') { mapaOpath = { arq, m: lista }; continue; }
     if (!Array.isArray(lista)) { avisos.push(`${arq}: ${col} não é lista (ignorado na conferência)`); continue; }
     textos[col] = textos[col] || new Map();
     for (const r of lista) {
@@ -37,10 +42,25 @@ for (const arq of fs.readdirSync(dir).filter((f) => f.endsWith('.texto.json'))) 
       if (typeof r.texto === 'string' && /Pré-requisitos?:/.test(r.texto) && 'preRequisito' in r) avisos.push(`${onde}: o texto ainda contém "Pré-requisito"`);
       for (const sub of ['habilidades', 'poderes']) if (Array.isArray(r[sub])) {
         const vistos = new Set();
-        for (const h of r[sub]) { if (!h.id || vistos.has(h.id)) erros.push(`${onde}: ${sub} com id ausente/repetido (${h.id})`); vistos.add(h.id); if (!h.texto) avisos.push(`${onde}: ${sub}/${h.id} sem texto`); }
+        for (const h of r[sub]) { if (typeof h === 'string') { if (vistos.has(h)) erros.push(`${onde}: ${sub} repetido (${h})`); vistos.add(h); refsPoder.push({ onde, id: h }); continue; } if (!h.id || vistos.has(h.id)) erros.push(`${onde}: ${sub} com id ausente/repetido (${h.id})`); vistos.add(h.id); if (!h.texto) avisos.push(`${onde}: ${sub}/${h.id} sem texto`); }
       }
     }
   }
+}
+
+// poderes citados por id e o mapa de Opath (deusas do Skyfall × deuses de Arton, regra da mesa)
+for (const r of refsPoder) if (!(textos.poderes && textos.poderes.has(r.id))) erros.push(`${r.onde}: poder "${r.id}" não existe na coleção poderes`);
+if (mapaOpath) {
+  const deusas = textos.deusas || new Map(), divs = textos.divindades || new Map(), vistos = new Map();
+  for (const [dz, m] of Object.entries(mapaOpath.m)) {
+    if (!deusas.has(dz)) erros.push(`${mapaOpath.arq} mapaOpath/${dz}: deusa do Skyfall desconhecida`);
+    for (const g of [...(m.deuses || []), ...(m.menores || [])]) {
+      if (!divs.has(g)) erros.push(`${mapaOpath.arq} mapaOpath/${dz}: deus "${g}" não existe`);
+      if (vistos.has(g)) erros.push(`${mapaOpath.arq} mapaOpath/${dz}: "${g}" já está sob ${vistos.get(g)}`);
+      vistos.set(g, dz);
+    }
+  }
+  if (!so) for (const g of divs.keys()) if (!vistos.has(g)) erros.push(`${mapaOpath.arq} mapaOpath: deus "${g}" fora do mapa`);
 }
 
 // mecânica
