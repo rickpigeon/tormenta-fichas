@@ -1,0 +1,626 @@
+{"arcanista":20,"barbaro":20,"bardo":20,"bucaneiro":21,"cacador":22,"cavaleiro":20,"clerigo":21,"druida":22,"guerreiro":21,"inventor":20,"ladino":20,"lutador":20,"nobre":20,"paladino":21} 288
+-- [arcanista] Agrilhoar os Mortos (p. 54) [M] PRE: 3º nível de arcanista
+Quando uma de suas magias de necromancia reduz os PV de um inimigo vivo a 0 ou menos, você pode aprisionar uma parte de seu espírito, que então fica flutuando ao seu redor. Para cada espírito, você recebe +2 na Defesa e em testes de resistência. Quando lança uma magia de dano, você pode libertar um espírito para causar +2d6 pontos de dano de trevas. Você pode acumular um máximo de espíritos simultâneos igual ao seu atributo-chave e eles permanecem ao seu redor até serem libertados ou até o fim do dia.
+-- [arcanista] Alquimia Arcana (p. 54) PRE: treinado em Ofício (alquimista)
+A CD para resistir aos preparados alquímicos e poções que você usa aumenta em +1 para cada círculo de magia a que você tiver acesso.
+-- [arcanista] Apoteose Celestial (p. 54) PRE: Herança Superior (linhagem celestial), 17° nível de arcanista
+Sua conexão com o divino se torna ainda mais profunda, às custas de uma fração de sua mortalidade. Você recebe +1 em Sabedoria e aprende uma magia divina de cada círculo a que tenha acesso. Entretanto, sua Constituição diminui em –1.
+-- [arcanista] Apoteose Dracônica (p. 54) PRE: Herança Superior (linhagem dracônica), 17° nível de arcanista
+A influência de sua magia dracônica se torna cada vez mais evidente, tornando-o mais e mais próximo dos dragões. As magias do seu elemento escolhido causam +1 ponto de dano por dado e, contra criaturas imunes a esse elemento, ainda causam metade do dano. Contudo, você não pode mais lançar magias do tipo oposto ao seu elemento escolhido (fogo para frio e ácido para eletricidade).
+-- [arcanista] Apoteose Feérica (p. 54) PRE: Herança Superior (linhagem feérica), 17° nível de arcanista
+Sua natureza feérica se acentua, mas isso o afasta do mundo dos mortais. Sempre que um ou mais inimigos falharem em um teste de Vontade contra uma de suas magias, você recebe 1 PM temporário cumulativo que dura até o fim da cena. Se a magia é de encantamento ou ilusão, em vez disso você recebe 2 PM temporários. Em ambos os casos, o ganho é limitado pelo total de PM gasto na magia. Contudo, você não pode mais lançar magias de convocação e necromancia.
+-- [arcanista] Apoteose Rubra (p. 54) PRE: Herança Superior (linhagem rubra), 17° nível de arcanista
+Você acolheu a corrupção rubra em seu ser — uma escolha que pode ser percebida por todos ao redor. Escolha uma magia que cause dano de cada círculo a que tem acesso. O tipo de dano dessas magias muda para psíquico. Além disso, quando lança uma magia de dano psíquico, você soma seu total de poderes da Tormenta na rolagem de dano. Este poder conta como um poder da Tormenta (exceto para perda de Carisma).
+-- [arcanista] Arcanista de Linha de Frente (p. 54) PRE: null
+Quando você lança uma magia, criaturas adjacentes sofrem –2 em seus testes de resistência contra ela e, se ela causar dano, causa um dado extra do mesmo tipo.
+-- [arcanista] Asas de Sapo (p. 54) PRE: treinado em Ofício (alquimista)
+Você pode empunhar dois catalisadores diferentes em uma mão ao mesmo tempo e, quando lança uma magia, pode gastar ambos para aplicar seus efeitos.
+-- [arcanista] Contingência Arcana (p. 54) PRE: Runa de Proteção
+Quando lança Runa de Proteção com o aprimoramento que muda o alvo para “você”, você pode substituir o componente material da magia por uma penalidade em PM igual ao círculo da magia inscrita na runa.
+-- [arcanista] Contramágica Superior (p. 54) PRE: Contramágica Aprimorada, 9º nível de arcanista
+Quando anula uma magia com uma contramágica, você recebe uma quantidade de PM temporários igual ao círculo da magia anulada (limitada pelos PM que gastou para anular).
+-- [arcanista] Especialista em Invocações (p. 55) PRE: null
+Você soma seu atributo-chave na Defesa de suas criaturas conjuradas por habilidades mágicas (incluindo capangas) e a ação necessária para comandá-las diminui em um passo (de padrão para movimento e de movimento para livre). Contudo, cada comando só pode ser executado uma vez por rodada.
+-- [arcanista] Familiar Aprimorado (p. 55) PRE: Familiar, 5º nível de arcanista
+Seu familiar pode falar e passa a fornecer um segundo benefício, escolhido entre os tipos comuns de familiares (Tormenta20, p. 38).
+-- [arcanista] Ingrediente Especial (p. 55) PRE: Caldeirão do Bruxo, 5º nível de arcanista
+Quando usa uma poção, você pode usar um catalisador e aplicar seus efeitos a ela.
+-- [arcanista] Magia Performática (p. 55) PRE: Car 1, treinado em Atuação
+Quando lança uma magia diante de uma ou mais criaturas inteligentes (Int –3 ou mais), você pode fazer um teste de Atuação (CD 20 + custo em PM da magia) para lançá-la de forma impressionante. Se você passar, a CD da magia aumenta em +1. Esse bônus aumenta em +1 para cada 10 pontos pelos quais o teste passar da CD. Se falhar, a magia não funciona.
+-- [arcanista] Memória Súbita (p. 55) PRE: Mago
+Escolha uma de suas magias que não esteja memorizada. Você pode gastar uma ação de movimento para memorizar essa magia até o fim da cena. Se fizer isso, uma de suas outras magias memorizadas, a sua escolha, deixa de estar memorizada.
+-- [arcanista] O Próprio Sangue (p. 55) PRE: Feiticeiro
+Se você aprender novamente como feiticeiro uma magia que já possa lançar por uma habilidade qualquer (como uma habilidade de raça ou um poder concedido), a CD para resistir a ela aumenta em +2.
+-- [arcanista] Raio Dividido (p. 56) PRE: Raio Arcano, 5º nível de arcanista
+Você pode usar Raio Arcano como uma ação completa, em vez de padrão. Se fizer isso, ele afeta um número de alvos igual ao seu atributo-chave.
+-- [arcanista] Sifão de Mana (p. 56) PRE: 17° nível de arcanista
+Quando você lança uma magia e pelo menos um inimigo falha no teste de resistência contra ela, você recupera uma quantidade de pontos de mana igual ao círculo da magia (limitada pelo total de PM gastos nela).
+-- [arcanista] Trama Célere (p. 56) PRE: 9º nível de arcanista
+Uma vez por rodada, quando usa uma ação padrão para lançar uma magia, você pode gastar 2 PM para fazer uma conjuração dupla. Isso permite que você lance uma segunda magia de 1º círculo como ação livre, pagando seu custo em PM como normal.
+-- [arcanista] Transliteração Impossível (p. 56) PRE: Escriba Arcano
+Quando usa um pergaminho de uma magia que conheça, você recebe +2 PM para gastar em aprimoramentos e a magia não pode ser anulada por contramágica.
+-- [barbaro] Alma Inabalável (p. 56) PRE: treinado em Intimidação
+Quando faz um teste de resistência, você pode gastar 1 PM para substituir a perícia normal por Intimidação. Se você passar no teste e a fonte do efeito for uma criatura, ela fica abalada por 1d4 rodadas (Vontade CD igual ao resultado do teste de Intimidação evita).
+-- [barbaro] Ampliar Brado (p. 56) PRE: null
+O alcance de seus brados aumenta para médio e a CD para resistir a eles aumenta em +2.
+-- [barbaro] Arremesso Violento (p. 56) PRE: Fúria da Savana
+Enquanto você está em fúria, o dano e o alcance de suas armas de arremesso aumenta em um passo (de curto para médio e de médio para longo) e a penalidade em ataques que você sofre por arremessar armas sem alcance diminui para –2.
+-- [barbaro] Beberrão Selvagem (p. 56) PRE: Con 3
+Você pode gastar uma ação de movimento para ingerir um preparado alquímico que cause dano e tenha uma criatura como alvo. Se fizer isso, armazena o equivalente a 3 cargas do preparado em sua boca.
+
+Até o fim da cena, sempre que acerta um ataque corpo a corpo, você pode gastar uma carga para que o ataque cause dano adicional igual ao do preparado.
+-- [barbaro] Brado: Assombroso (p. 56) PRE: Brado Assustador
+Você pode gastar uma quantidade de PM limitada pela sua Constituição. Para cada PM que gastar, você causa 1d6 pontos de dano psíquico em todos os inimigos no alcance do brado (Von CD Con reduz à metade). Medo.
+-- [barbaro] Brado: Retardante (p. 56) PRE: null
+Você dá um berro que faz seus inimigos hesitarem. Criaturas a sua escolha no alcance do brado ficam lentas por 1 rodada. Medo.
+-- [barbaro] Brado: Sísmico (p. 56) PRE: outro poder de brado
+Você emite um brado que faz o chão tremer. Criaturas no alcance do brado ficam vulneráveis por 1d4 rodadas e caídas (Fort CD For reduz para vulneráveis por 1 rodada). Criaturas que já estavam vulneráveis, inclusive por este efeito, ficam desprevenidas pelo mesmo tempo.
+-- [barbaro] Brado: Vitorioso (p. 56) PRE: Brado Assustador, Sangue dos Inimigos
+Quando faz um acerto crítico ou reduz um inimigo a 0 ou menos PV enquanto está em fúria, você pode usar um dos seus poderes de brado como ação livre.
+-- [barbaro] Enigma do Aço (p. 56) PRE: 17º nível de bárbaro
+Após tantas lutas e matanças, você descobriu que a verdadeira força não reside na arma, mas na mão de quem a empunha. Se estiver empunhando uma arma mundana, você recebe +5 em testes de ataque e causa dois dados extras de dano do mesmo tipo.
+-- [barbaro] Espiritualista (p. 56) [M] PRE: Sab 2, Totem Espiritual, 6º nível de bárbaro
+Você recebe +1 PM a cada nível ímpar. Além disso, aprende e pode lançar uma magia adicional definida pelo seu animal totêmico (atributo-chave Sabedoria) e pode lançá-la e sustentá-la mesmo em fúria. As magias são: Coruja (Augúrio), Corvo (Voz Divina), Falcão (Mapear), Grifo (Físico Divino), Lobo (Localização), Raposa (Camuflagem Ilusória), Tartaruga (Vestimenta da Fé), Urso (Soco de Arsenal).
+-- [barbaro] Fúria Bestial (p. 56) PRE: null
+Enquanto você está em fúria, o dano das suas armas naturais aumenta em dois passos e o multiplicador de crítico delas aumenta em +1.
+-- [barbaro] Fúria Elemental (p. 57) [M] PRE: Totem Espiritual, 11º nível de bárbaro
+Escolha um elemento entre ácido, eletricidade, fogo ou frio. Uma vez feita, essa escolha não pode ser mudada. Enquanto está em fúria e faz um ataque em que aplique seus benefícios, você causa +1d12 pontos de dano do tipo escolhido.
+-- [barbaro] Impiedoso (p. 57) PRE: null
+Você recebe +2 em testes de ataque, rolagens de dano e na CD de suas habilidades contra criaturas vulneráveis.
+-- [barbaro] Invocar os Ancestrais (p. 57) [M] PRE: Totem Espiritual, 11º nível de bárbaro
+Você pode gastar uma ação completa e 2 PM para invocar 1d4+1 ancestrais capangas em espaços desocupados em alcance curto. Eles têm Defesa igual à sua, 1 PV, são incorpóreos e falham automaticamente em qualquer teste de resistência ou oposto. Você pode gastar uma ação de movimento para fazê-los se mover (deslocamento 9m). Cada ancestral fornece um bônus cumulativo de +2 em rolagens de dano a um personagem adjacente e, uma vez por rodada, quando faz a ação agredir, você pode gastar um ancestral pra fazer um ataque adicional.
+-- [barbaro] Manifestar Totem (p. 57) [M] PRE: Totem Espiritual, 7º nível de bárbaro
+Escolha um tipo de parceiro entre assassino, atirador, combatente, fortão, guardião, perseguidor ou montaria. Uma vez feita, essa escolha não pode ser mudada. Você pode gastar 3 PM e uma ação de movimento para invocar uma manifestação espiritual de seu animal totêmico até o fim da cena. Ele é um parceiro veterano do tipo escolhido.
+-- [barbaro] Recuperação Gutural (p. 57) PRE: Alma de Bronze, um poder de brado
+Quando usa um brado enquanto está em fúria, você recebe uma quantidade de PV temporários igual à metade do seu nível + sua Força.
+-- [barbaro] Regeneração Sobrenatural (p. 57) PRE: Con 5, Vigor Primal, 5º nível de bárbaro
+Enquanto está em fúria e com menos da metade de seus PV máximos, você tem Cura Acelerada 5.
+-- [barbaro] Revide (p. 57) PRE: Frenesi, 11º nível de bárbaro
+Uma vez por rodada, quando sofre dano de um ataque corpo a corpo enquanto está em fúria, você pode gastar 2 PM para fazer um ataque corpo a corpo contra a criatura que o atacou, desde que ela esteja em seu alcance.
+-- [barbaro] Rigidez Selvagem (p. 57) PRE: null
+Enquanto está em fúria, você soma o bônus da fúria na Defesa, em Fortitude e em RD.
+-- [barbaro] Sede Sanguinária (p. 57) PRE: Sangue dos Inimigos, 5º nível de bárbaro
+Enquanto está em fúria, quando faz um acerto crítico ou reduz um inimigo a 0 PV ou menos, você recupera 10 PV e 3 PM.
+-- [bardo] Acorde Místico (p. 57) [M] PRE: null
+Se estiver empunhando um instrumento musical, você pode gastar uma ação padrão para fazer um teste de Atuação oposto ao teste de Vontade de uma criatura em alcance curto. Se você vencer, a criatura sofre 1d6 pontos de dano de essência e fica vulnerável por 1 rodada. Esse dano aumenta em +1d6 para cada círculo de magia acima do 1º que você puder lançar. Quando faz um ataque como parte da resolução de uma magia (como pelo aprimoramento de Toque Chocante), você pode usar este poder no lugar do ataque.
+-- [bardo] Acorde Poderoso (p. 57) [M] PRE: Acorde Místico
+Os dados de dano do seu Acorde Místico aumentam para d10, o alcance dele aumenta para médio e, se você vencer o teste oposto, a vítima fica desprevenida, em vez de vulnerável.
+-- [bardo] Adereço Musical (p. 57) PRE: null
+Você pode gastar 10 minutos para acoplar (ou desacoplar) um item esotérico a um instrumento musical. Isso permite empunhar o esotérico com a mesma mão que empunha o instrumento e usar seu efeito em Acorde Místico, como se esse poder fosse uma magia. Cada instrumento musical só pode ter um esotérico acoplado.
+-- [bardo] Apresentação Impactante (p. 58) PRE: null
+Quando usa Inspiração, você impacta também os inimigos dentro do alcance. Na próxima vez que um inimigo fizer um teste de ataque ou de resistência nessa cena, ele rola dois dados e usa o pior resultado (apenas uma vez por cena).
+-- [bardo] Balada do Atirador (p. 58) PRE: Esgrima Mágica
+Você pode usar Esgrima Mágica, e qualquer poder de bardo que o tenha como pré-requisito, com armas de ataque à distância leves ou de uma mão. Quando faz isso, você pode substituir testes de Pontaria por Atuação.
+-- [bardo] Celebridade Artoniana (p. 58) PRE: Estrelato, 17º nível de bardo
+No início de cada cena, você pode gastar 3 PM para fazer um teste de Atuação oposto pelo teste de Vontade de uma criatura inteligente (Int –3 ou maior) que possa ver. Se você vencer, a criatura se revela sua fã. Você recebe +5 em todos os testes de perícia contra ela e ela sofre –5 em todos os testes dela contra você até o fim da aventura. Quem vai querer agredir seu ídolo?
+-- [bardo] Dança Acrobática (p. 58) PRE: null
+Você pode substituir testes de Acrobacia por Atuação. Quando você faz isso para passar por um inimigo, ele só pode usar Acrobacia ou Iniciativa no teste oposto.
+-- [bardo] Espada Encantada (p. 58) PRE: Golpe Elemental
+Quando você causa dano com seu Golpe Elemental, o alvo sofre uma condição conforme o tipo de dano escolhido. Ácido: vulnerável por 1 rodada. Eletricidade: ofuscado por 1 rodada. Fogo: em chamas. Frio: lento por 1 rodada.
+-- [bardo] História de Acampamento (p. 58) PRE: null
+Você pode gastar 1 hora para entreter um número de pessoas igual ao seu nível com histórias e canções. A recuperação de PM por descanso dessas pessoas aumenta em +1 por nível nesse dia.
+-- [bardo] Inspiração Espirituosa (p. 58) PRE: 11º nível de bardo
+Na primeira vez que você usa Inspiração em cada combate, você e seus aliados recebem uma quantidade de PM temporários igual ao bônus fornecido por essa habilidade.
+-- [bardo] Inspiração Resoluta (p. 58) PRE: null
+Quando você usa Inspiração, você e seus aliados aplicam o bônus recebido na Defesa (além de testes de perícia).
+-- [bardo] Inspiração Revigorante (p. 58) PRE: null
+Quando você usa Inspiração, você e seus aliados recebem uma quantidade de PV temporários igual a 5 vezes o bônus fornecido.
+-- [bardo] Magia Performática (p. 58) PRE: Car 1, treinado em Atuação
+Quando lança uma magia diante de uma ou mais criaturas inteligentes (Int –3 ou mais), você pode fazer um teste de Atuação (CD 20 + custo em PM da magia) para lançá-la de forma impressionante. Se você passar, a CD da magia aumenta em +1. Esse bônus aumenta em +1 para cada 10 pontos pelos quais o teste passar da CD. Se falhar, a magia não funciona.
+-- [bardo] Mago Vermelho (p. 58) PRE: treinado em Misticismo
+Se estiver empunhando uma arma leve ou ágil, você soma o círculo máximo de magias que pode lançar nos testes de ataque e nas rolagens de dano com ela. Além disso, a mão da arma é considerada livre para lançar magias.
+-- [bardo] Música: Marcha Vitoriosa (p. 58) PRE: Inspiração Marcial, 5º nível de bardo
+Faça um teste de Atuação. Para cada 10 pontos no resultado desse teste, seus aliados dentro do alcance recebem +1 em rolagens de dano por 1 rodada.
+-- [bardo] Música: Réquiem Sombrio (p. 58) [M] PRE: necromancia como uma de suas escolas de magia
+Um cadáver de uma criatura Média ou menor dentro do alcance se ergue como um morto-vivo sob seu comando. Ele é um parceiro iniciante de um tipo a sua escolha aprovado pelo mestre que não conta em seu limite de parceiros. Você pode animar um máximo de cadáveres simultâneos igual ao seu Carisma. Os cadáveres se decompõem no fim da cena.
+-- [bardo] Música: Sonata da Distração (p. 58) PRE: null
+Faça um teste de Atuação oposto pela Vontade de cada criatura a sua escolha dentro do alcance (você faz um único teste). Alvos que falharem ficam desprevenidos por 1 rodada. Alvos que passarem ficam imunes a este efeito por 1 dia. Mental.
+-- [bardo] Portas da Fama (p. 58) PRE: Estrelato
+Você recebe +10 em testes de Diplomacia, Enganação e Furtividade para entrar em lugares proibidos — as pessoas simplesmente presumem que você tem acesso a tudo!
+-- [bardo] Ressoar (p. 58) PRE: 17º nível de bardo
+Quando lança uma magia que tenha apenas você como alvo, você pode gastar 2 PM e fazer um teste de Atuação (CD 15 + custo em PM da magia). Se você passar, um aliado em alcance curto que esteja sob efeito de sua Inspiração é afetado pelo efeito básico da magia como se você a tivesse lançado nele.
+-- [bardo] Triunfo do Amor (p. 59) PRE: null
+Se você “conquistar” romanticamente um NPC, seus PM aumentam em +1 por nível até o fim da aventura. O mestre define exatamente o que você precisa fazer, de acordo com o NPC. Por padrão, isso envolve aumentar a atitude dele em relação a você para prestativo e então passar em um teste de Atuação, Diplomacia ou Enganação oposto pela Vontade do NPC +10. Você pode receber esse benefício até duas vezes por aventura (ou seja, pode conquistar até duas pessoas por aventura para ganhar +2 PM por nível).
+-- [bucaneiro] Ardil Afiado (p. 59) PRE: Car 1, treinado em Enganação
+Você pode usar Audácia em testes de manobra. Se fizer isso contra um oponente desprevenido, soma o dobro do Carisma no teste.
+-- [bucaneiro] Bloqueio Desconcertante (p. 59) PRE: Esgrimista
+Quando uma criatura erra um ataque corpo a corpo contra você, ou quando você bloqueia um ataque com Aparar, você pode gastar 1 PM. Se você fizer isso, a criatura fica desprevenida contra seu próximo ataque feito até o fim do seu próximo turno.
+-- [bucaneiro] Bom de Trago (p. 59) PRE: null
+Uma vez por rodada, você pode ingerir uma bebida, preparado ou poção que esteja empunhando como uma ação livre.
+-- [bucaneiro] Charme Cafajeste (p. 59) PRE: treinado em Enganação, 3º nível de bucaneiro
+Você aprende e pode lançar Enfeitiçar (atributo-chave Carisma). A CD para resistir a esta habilidade aumenta em +2 para criaturas inamistosas e em +5 para criaturas hostis. Esta não é uma habilidade mágica e provém de sua habilidade de cativar seus adversários (veja “Magias Simuladas”, p. 44).
+-- [bucaneiro] Cobrir de Pólvora (p. 59) PRE: null
+Você pode gastar uma ação de movimento, 1 PM e uma bala de arma de fogo para cobrir uma criatura em alcance curto com uma pequena quantidade de pólvora. O alvo fica cego por 1 rodada (Ref CD Car evita) e, até o fim da cena, o próximo ataque contra ele causa +1d6 pontos de dano de fogo e deixa-o em chamas.
+-- [bucaneiro] Cortejo de Espadas (p. 59) PRE: treinado em Acrobacia
+Quando você faz um teste de Acrobacia para passar por um inimigo, o espaço ocupado por esse inimigo não conta como terreno difícil e ele só pode usar Iniciativa para o teste oposto. Se você vencer esse teste, recebe +2 na Defesa e em Reflexos contra esse inimigo por 1 rodada.
+-- [bucaneiro] Dançar nas Cordas (p. 59) PRE: Ataque Acrobático
+Se você usar Ataque Acrobático tendo vencido um teste oposto para passar pelo espaço de um inimigo, os bônus fornecidos por esse poder aumentam para +5 e se aplicam a todos os seus ataques contra esse inimigo nessa rodada.
+-- [bucaneiro] Entrada Triunfal (p. 59) PRE: null
+Se um combate começar e você for o primeiro na iniciativa, recebe uma quantidade de PV temporários igual à metade de seus PV máximos.
+-- [bucaneiro] Esgrima Sambur (p. 59) PRE: Esgrimista
+Se estiver empunhando duas armas corpo a corpo leves ou ágeis e fizer a ação agredir, você pode gastar 1 PM para fazer dois ataques, um com cada arma (se tiver Ambidestria ou Estilo de Duas Armas, em vez disso não sofre penalidade para usá-los). Além disso, se tiver o poder Aparar, pode usá-lo uma segunda vez na rodada.
+-- [bucaneiro] Estampido Ensurdecedor (p. 59) PRE: Grudar o Cano
+Quando faz um ataque à distância com uma arma de fogo, você pode pagar 1 PM para deixar todas as criaturas adjacentes a você abaladas e surdas (Fort CD Car reduz a duração das condições para 1 rodada).
+-- [bucaneiro] Estocada no Flanco (p. 59) PRE: Cortejo de Espadas
+Uma vez por rodada, quando vence um teste oposto para passar por um inimigo, você pode gastar 2 PM para fazer um ataque contra ele. Se você acertar o ataque e causar dano de corte ou perfuração, o inimigo fica sangrando.
+-- [bucaneiro] Gole da Coragem (p. 59) PRE: null
+Uma vez por cena, quando ingerir uma bebida, preparado ou poção, você recebe uma ação padrão adicional nesse turno.
+-- [bucaneiro] Golpe Humilhante (p. 59) PRE: null
+Você pode gastar 2 PM para humilhar uma criatura em alcance curto. Até o fim da cena, sempre que você acertar um ataque nessa criatura, ela sofre uma penalidade de –1 na Defesa. A penalidade é cumulativa, limitada pelo seu Carisma e dura até o fim da cena.
+-- [bucaneiro] Introdução Calorosa (p. 60) PRE: null
+Na primeira rodada de um combate, você pode gastar uma ação a para se apresentar. Veja o quadro acima para os tipos de ação que você pode gastar e seus respectivos benefícios. Você recebe todos os benefícios das ações anteriores e eles duram até o fim da cena.
+-- [bucaneiro] Lorotas da Terra e do Mar (p. 60) PRE: treinado em Enganação, 11º nível de bucaneiro
+Você pode gastar 10 minutos para contar uma mentira sobre seu passado. Escolha uma cena de uma de suas aventuras e reconte-a de forma “criativa” para um NPC que não a testemunhou. Então faça um teste de Enganação (CD 15 + 5 para cada vez que usou este poder na mesma aventura). Se passar, pode usar um poder qualquer cujos pré-requisitos cumpra e que seja relacionado à sua mentira (a critério do mestre), até o fim do dia ou até usar este efeito novamente. Se falhar, não pode mais usar este efeito até o fim da aventura.
+-- [bucaneiro] Lobo do Mar (p. 60) PRE: 17º nível de bucaneiro
+Você já viu quase todo o mundo e almeja ver o resto. Quando você chega a um lugar no qual nunca esteve antes, pelo resto da aventura o custo de Audácia diminui em –1 PM e você pode usá-la em testes de ataque (ambos nesse lugar).
+-- [bucaneiro] Onda de Sangue (p. 60) PRE: Estocada no Flanco
+Sempre que você deixa alguém sangrando, a perda de vida causada por sangramento aumenta em um passo (cumulativo até um máximo de d12) e a criatura falha automaticamente em seu próximo teste de Constituição para remover essa condição.
+-- [bucaneiro] Passo das Ondas (p. 60) PRE: Pernas do Mar
+Uma vez por rodada, quando acerta um ataque em um inimigo, você pode gastar 2 PM para se mover até a metade do seu deslocamento. Esse deslocamento ignora terreno difícil e não ativa reações dos inimigos (como pelo poder Ataque Reflexo).
+-- [bucaneiro] Pirouette (p. 60) PRE: En Garde
+Enquanto está sob efeito de En Garde, você pode gastar uma ação de movimento para receber +5 na Defesa por 1 rodada.
+-- [bucaneiro] Remise (p. 60) PRE: En Garde, 7º nível de bucaneiro
+Enquanto está sob efeito de En Garde, uma vez por rodada, quando usa a ação agredir, você pode gastar 2 PM para realizar um ataque adicional.
+-- [bucaneiro] Sucesso Atrai Sucesso (p. 61) PRE: null
+Você pode gastar 2 PM para invocar uma onda de boa sorte. Sempre que fizer um acerto crítico em um inimigo, você recebe um bônus cumulativo de +2 nas rolagens de dano (limitado pelo seu Carisma) até o fim da cena.
+-- [cacador] Armadilha Alquímica (p. 61) PRE: Armadilheiro
+Quando prepara uma armadilha, você pode gastar uma dose de um preparado alquímico. Se fizer isso, as criaturas afetadas pela armadilha também sofrem os efeitos desse preparado automaticamente.
+-- [cacador] Avanço do Predador (p. 61) PRE: Ímpeto, 11° nível de caçador
+Uma vez por rodada, quando uma criatura marcada por sua Marca da Presa se afasta voluntariamente de você, você pode gastar 1 PM para se mover na direção dela (até o limite do seu deslocamento).
+-- [cacador] Batedor Marcial (p. 61) PRE: null
+Você pode usar testes de Sobrevivência no lugar de testes de Guerra. Além disso, se passar em um teste para analisar terreno, além de quaisquer benefícios encontrados, na próxima vez que usar Marca da Presa nessa cena você recupera 1 PM.
+-- [cacador] Curandeiro dos Ermos (p. 61) PRE: Ervas Curativas
+Você pode usar Ervas Curativas como uma ação de movimento e os dados de cura dessa habilidade aumentam para d8.
+-- [cacador] Elo com a Natureza Maior (p. 61) [M] PRE: Elo com a Natureza
+Escolha duas magias entre Abençoar Alimentos, Acalmar Animal, Alarme, Aviso, Conjurar Armadilhas , Detectar Ameaças, Orientação ou Suporte Ambiental. Você aprende e pode lançar as magias escolhidas (atributo-chave Sabedoria) e pode usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um druida do seu nível. Você pode escolher este poder mais vezes para magias diferentes.
+-- [cacador] Explorador Viajado (p. 61) PRE: 5º nível de caçador
+Você pode escolher dois tipos de terrenos extras para sua habilidade Explorador. Você pode escolher este poder mais vezes para tipos de terrenos adicionais.
+-- [cacador] Flecheiro (p. 61) PRE: 3° nível de caçador
+Você pode usar Sobrevivência no lugar de Ofício para fabricar munições e pode fabricar munições com uma melhoria.
+-- [cacador] Golpe do Predador (p. 61) PRE: null
+Se você causar dano em uma criatura analisada por sua Marca da Presa, ela fica sangrando. Se ela já estiver sangrando, a perda de vida por sangramento aumenta em um passo (cumulativo até um máximo de d12) e ela falha automaticamente em seu próximo teste de Constituição para remover essa condição.
+-- [cacador] Herói do Povo (p. 61) PRE: 5º nível de caçador
+Você recebe +2 na Defesa e em testes de resistência. Além disso, sempre que acertar um ataque em um vilão que esteja ameaçando pessoas comuns (um bandido assolando camponeses, um nobre tirano, um monstro devorando viajantes...), você recebe 2 PM temporários. Você pode receber um número máximo de PM temporários por cena igual ao seu nível e eles desaparecem no fim da cena.
+-- [cacador] Identificar Presas (p. 61) PRE: null
+Você pode identificar criaturas como uma ação de movimento. Além disso, se passar nesse teste, para cada informação obtida você recebe +1 em rolagens de dano contra criaturas dessa espécie até o fim da cena.
+-- [cacador] Lâminas Guardiãs (p. 61) PRE: Ambidestria, 5° nível de caçador
+Enquanto você estiver empunhando duas armas corpo a corpo, recebe +2 na Defesa e em testes de resistência contra inimigos em seu alcance natural.
+-- [cacador] Lanceiro (p. 61) PRE: null
+Você recebe +2 em testes de ataque e rolagens de dano com lanças (exceto lanças montadas e de justa). Além disso, se estiver empunhando uma dessas armas com as duas mãos, seu dano com ela aumenta em um passo e ela é considerada uma arma alongada.
+-- [cacador] Pega! (p. 61) PRE: Companheiro Animal
+Você pode gastar uma ação de movimento e 1 PM para fazer a manobra agarrar contra uma criatura em alcance curto usando Adestramento em vez de Luta, usando seu companheiro animal para isso. Se o alvo estiver sob efeito de sua Marca da Presa, você soma os dados dessa habilidade como um bônus no teste. A criatura permanece agarrada até vencer um teste de manobra contra seu companheiro animal (como acima) ou até você mandar seu animal soltá-la (uma ação livre).
+-- [cacador] Primeiro Sangue (p. 62) PRE: Emboscar
+Na primeira rodada de cada combate, você recebe +2 em testes de ataque e todos os seus dados de dano aumentam em dois passos.
+-- [cacador] Sequência Dilaceradora (p. 62) PRE: Ambidestria, 11° nível de caçador
+Quando usa Ambidestria, se acertar ambos os ataques, você pode gastar 1 PM para causar +2d8 pontos de dano no segundo ataque.
+-- [cacador] Sequência do Predador (p. 62) PRE: Ambidestria, 8° nível de caçador
+Quando usa Ambidestria com armas que causam tipos de dano diferentes, se acertar ambos os ataques, você pode gastar 1 PM para fazer uma manobra entre desarmar, derrubar ou quebrar contra o mesmo alvo.
+-- [cacador] Sombra dos Ermos (p. 62) PRE: Camuflagem
+Você pode gastar uma ação de movimento e 1 PM para receber camuflagem leve com duração sustentada.
+-- [cacador] Tiro de Abate (p. 62) PRE: Sab 1, Espreitar
+Quando usa a ação mirar, até o fim do turno você recebe +2 em testes de ataque e na margem de ameaça com ataques à distância, e os dados extras de sua habilidade Marca da Presa também são multiplicados em caso de acerto crítico.
+-- [cacador] Tiro Trespassante (p. 62) PRE: Arqueiro
+Quando você faz um ataque à distância com uma arma de disparo e reduz os pontos de vida do alvo a 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura que esteja adiante na mesma linha, usando a mesma arma e munição do ataque original.
+-- [cacador] Tempestade de Lâminas (p. 62) PRE: Chuva de Lâminas, 17º nível de caçador
+Quando usa Chuva de Lâminas, você pode fazer um ataque adicional com sua arma secundária (para um total de quatro ataques na ação).
+-- [cacador] Tocaia Habilidosa (p. 62) PRE: null
+Sua Marca da Presa também fornece +1 na CD de suas habilidades contra a criatura marcada para cada PM gasto. Esse bônus dobra com a habilidade Inimigo.
+-- [cacador] Último Sangue (p. 62) PRE: 5º nível de caçador
+Seus ataques contra criaturas sangrando causam um dado extra de dano do mesmo tipo.
+-- [cavaleiro] Armas da Cavalaria (p. 62) PRE: 5º nível de cavaleiro
+Você recebe +2 em testes de ataque e rolagens de dano com espadas longas e bastardas, escudos leves e pesados, lanças montadas e de justa, maças e alabardas.
+-- [cavaleiro] Cavaleiro das Paixões (p. 62) PRE: um poder de Paixão
+Você recebe +5 em testes de atributo para usar suas Paixões.
+-- [cavaleiro] Cavaleiro Bandido (p. 62) PRE: Código de Honra, Duelo
+Você abandonou sua honra em favor de vitórias fáceis. Você perde as habilidades Código de Honra e Duelo, mas recebe Ataque Furtivo como se fosse um ladino do seu nível de cavaleiro.
+-- [cavaleiro] Cavaleiro Sagrado (p. 62) PRE: treinado em Religião, devoto de uma divindade que aceite paladinos
+Você recebe um poder de paladino cujos pré-requisitos cumpra, usando seu nível de cavaleiro como nível de paladino.
+-- [cavaleiro] Duelista Escudado (p. 62) PRE: null
+Enquanto sua habilidade Duelo estiver ativa e você estiver empunhando um escudo, você recebe RD igual ao bônus concedido pela habilidade.
+-- [cavaleiro] Duelo Irrecusável (p. 62) PRE: null
+Enquanto sua habilidade Duelo estiver ativa, a criatura escolhida sofre uma penalidade em testes de ataque e rolagens de dano contra seus aliados igual ao bônus concedido pela habilidade.
+-- [cavaleiro] Grão-Mestre (p. 62) PRE: 17º nível de cavaleiro
+Você é um cavaleiro lendário. Talvez seja um oficial de alto escalão — ou mesmo o líder — de uma ordem de cavalaria, talvez seja apenas um cavaleiro errante famoso no Reinado e além. Você recebe +5 em testes de Diplomacia e Nobreza e, quando ataca um inimigo contra o qual esteja recebendo os bônus de Duelo, ou quando faz uma investida, você causa dois dados de dano extras do mesmo tipo.
+-- [cavaleiro] Honra Compartilhada (p. 62) PRE: Armadura da Honra
+Quando usa o poder Armadura da Honra, você pode fornecer seu benefício a todos os aliados em alcance curto.
+-- [cavaleiro] Inércia do Aço (p. 63) PRE: 5º nível de cavaleiro
+Quando acerta um ataque com uma arma de duas mãos em uma criatura, você pode gastar 3 PM para causar metade do dano desse ataque a cada inimigo adjacente a essa criatura.
+-- [cavaleiro] Investida Convicta (p. 63) PRE: null
+Quando faz uma investida, você pode gastar 1 PM para somar seu Carisma nos testes de ataque e rolagens de dano dela.
+-- [cavaleiro] Investida Defensiva (p. 63) PRE: null
+Quando faz uma investida, você não sofre a penalidade de –2 na Defesa e seu deslocamento não ativa reações de inimigos (como por Ataque Reflexo).
+-- [cavaleiro] Mestre das Posturas (p. 63) PRE: dois poderes de postura, 11º nível de cavaleiro
+O custo para assumir uma postura de combate diminui em –1 PM e você pode assumir e manter duas posturas ao mesmo tempo.
+-- [cavaleiro] Paixão: Amor (p. 64) PRE: null
+Ao escolher esta Paixão, decida a quem ela vai se aplicar. Pode ser um personagem específico (como um amigo, parente ou interesse romântico) ou um grupo de pessoas (como sua família). Você pode evocar esta Paixão para extrair forças desse amor. Se passar, recupera 2d4 PM por ponto de bônus máximo que sua habilidade Duelo pode fornecer.
+-- [cavaleiro] Paixão: Honra (p. 64) PRE: null
+A principal virtude de um cavaleiro, a honra é o combustível de seus feitos. Você pode evocar esta Paixão para resistir aos mais severos ferimentos. Se passar, recupera 2d12 PV por ponto de bônus máximo que sua habilidade Duelo pode fornecer.
+-- [cavaleiro] Paixão: Hospitalidade (p. 64) PRE: null
+Para um cavaleiro, a hospitalidade vai além do abrigo físico: representa também o papel do cavaleiro como guardião daqueles ao seu redor. Você pode evocar esta Paixão para proteger seus aliados. Se passar, você emana uma aura de 6m de raio; dentro dela, você e seus aliados recebem um bônus na Defesa e em testes de resistência igual ao bônus máximo que sua habilidade Duelo pode fornecer.
+-- [cavaleiro] Paixão: Lealdade (p. 64) PRE: null
+Ao escolher esta Paixão, decida a quem sua lealdade será dedicada. Pode ser um nobre, uma organização, uma região etc. Você pode evocar esta Paixão para buscar forças nesse compromisso de fidelidade. Se passar, você recebe um bônus em testes de ataque e rolagens de dano igual ao bônus máximo que sua habilidade Duelo pode fornecer.
+-- [cavaleiro] Postura de Combate: Armamento Pesado (p. 64) PRE: null
+Para assumir esta postura, você precisa estar empunhando uma arma corpo a corpo de duas mãos. Você recebe +2 em Fortitude e em rolagens de dano com esta arma. Para cada PM adicional que você gastar quando assumir a postura, esse bônus aumenta em +1 (até um limite de +5). Além disso, quando acerta um ataque nesta postura, você pode empurrar o alvo 1,5m. Você precisa atacar todos os turnos para manter esta postura ativa.
+-- [cavaleiro] Postura de Combate: Quebra-Magia (p. 64) PRE: null
+Você recebe resistência a magia +2. Para cada PM adicional que você gastar quando assumir esta postura, esse bônus aumenta em +1. Além disso, uma vez por rodada, quando uma criatura em seu alcance usa uma habilidade mágica, você pode gastar 1 PM para fazer um ataque corpo a corpo contra ela.
+-- [cavaleiro] Postura de Combate: Sequência Blindada (p. 64) PRE: null
+Para assumir esta postura, você precisa estar vestindo armadura pesada. Quando faz a ação agredir, você pode fazer um ataque desarmado além de seus demais ataques.
+-- [cavaleiro] Presença de Muralha (p. 64) PRE: null
+Você pode gastar 1 PM para gerar uma aura com 9m de raio e duração sustentada. Cada inimigo que começar seu turno nessa área deve fazer um teste de Vontade (CD Car). Se falhar, seu deslocamento é reduzido à metade pela duração do efeito. Se passar, não é mais afetado por este efeito nesse dia. Medo.
+-- [clerigo] Acólito Escudeiro (p. 64) PRE: Autoridade Eclesiástica
+Você recebe os serviços de um acólito escudeiro, um parceiro especial que não conta em seu limite de parceiros. Você recebe +2 em Religião e o custo de uma de suas magias de 1º círculo, escolhida ao você receber este poder, diminui em –1 PM. Além disso, você pode gastar 1 PM para receber os efeitos de um esotérico ou catalisador em seu inventário, mesmo que não o esteja empunhando. Caso perca seu acólito, você pode treinar outro com uma semana de trabalho.
+-- [clerigo] Arma Divina (p. 64) PRE: Abençoar Arma, 7º nível de clérigo
+Quando você usa Abençoar Arma, além dos efeitos normais, a sua arma adquire os efeitos do encanto sagrado (se você canalizar energia positiva) ou do encanto profano (se você canalizar energia negativa).
+-- [clerigo] Bênção de Batalha (p. 64) PRE: Bênção
+Bênção passa a afetar também você (em vez de apenas seus aliados). Além disso, na primeira rodada de combate, você pode lançar essa magia como ação de movimento (em vez de padrão).
+-- [clerigo] Canalizar Abençoado (p. 64) PRE: Canalizar Energia Positiva, 11° nível de clérigo
+Quando você usa Canalizar Energia Positiva, pode gastar 1 PM. Se fizer isso, além do normal, as criaturas afetadas recebem 10 PV temporários.
+-- [clerigo] Canalizar Concentrado (p. 64) PRE: Canalizar Energia, 11° nível de clérigo
+Quando usa Canalizar Energia, você pode afetar apenas uma criatura no alcance (em vez de todas). Se fizer isso, a cura ou o dano da habilidade aumenta em +1 por dado e a CD aumenta em +2.
+-- [clerigo] Canalizar Profanado (p. 65) PRE: Canalizar Energia Negativa, 11° nível de clérigo
+Quando você usa Canalizar Energia Negativa, pode gastar 1 PM. Se fizer isso, além do normal, criaturas que falhem na resistência não podem recuperar PV por 1 rodada.
+-- [clerigo] Canalizar Poderoso (p. 65) PRE: Canalizar Amplo, 9° nível de clérigo
+Os dados de seu Canalizar Energia mudam para d10.
+-- [clerigo] Conversão de Fé (p. 65) PRE: Autoridade Eclesiástica
+Uma vez por cena, você pode gastar uma ação completa e 3 PM para pregar sua fé a uma criatura inteligente (Int –3 ou maior) do tipo lacaio em alcance curto. Faça um teste de Religião oposto ao teste de Vontade da criatura (você recebe +5 no teste com devotos de seu deus, mas sofre –5 com devotos de outros deuses). Se você vencer, até o fim da cena a atitude da criatura se torna prestativa com relação a você e ela passa a atuar como um parceiro iniciante de um tipo à escolha do mestre, que não conta no seu limite de parceiros.
+-- [clerigo] Dizimar Infiéis (p. 65) PRE: Abençoar Arma, 5º nível de clérigo
+Se estiver usando uma arma afetada por Abençoar Arma, você pode gastar uma ação padrão e 2 PM para canalizar a punição divina! Faça um ataque corpo a corpo e compare o resultado com a Defesa de cada criatura em alcance curto. Então faça uma rolagem de dano e aplique-a em cada criatura atingida. Cada inimigo atingido fica ofuscado (se você canaliza energia positiva) ou vulnerável (se canaliza energia negativa) por 1 rodada.
+-- [clerigo] Égide da Fé (p. 65) PRE: Escudo da Fé
+Quando você lança Escudo da Fé, a magia também fornece 5 PV temporários para cada +1 na Defesa. Esses PV temporários duram até o fim da cena.
+-- [clerigo] Força da Devoção (p. 65) PRE: 6º nível de clérigo
+Quando você lança uma magia de clérigo, sua CD aumenta em +1 para cada dois poderes concedidos de sua divindade que você possui.
+-- [clerigo] Liturgia Marcial (p. 65) PRE: null
+Você pode gastar uma ação de movimento para executar uma breve liturgia de sua fé. Se fizer isso, você recebe +2 no teste de ataque e na rolagem de dano de seu próximo ataque corpo a corpo nesse turno.
+-- [clerigo] Mestre Celebrante (p. 65) PRE: null
+O poder Mestre Celebrante (Tormenta20, p. 58) dobra os benefícios de Missas celebradas pelo personagem. Abaixo detalhamos como isso se aplica.
+
+- Se a Missa fornece um bônus numérico que se aplica por toda sua duração, como o de Mente Abençoada, esse bônus é dobrado.
+- Se fornece uma quantidade de PV ou PM, como Elevação do Espírito, essa quantidade é dobrada.
+- Se permite usar uma habilidade ou receber um benefício uma vez, como Compartilhar Milagre, esse efeito pode ser usado uma vez adicional pela duração da Missa.
+-- [clerigo] Missa: Compartilhar Milagre (p. 65) PRE: 17° nível de clérigo
+Escolha um dos seus poderes concedidos. Até o fim do dia, cada participante desta Missa pode usar esse poder durante 1 rodada, como se fosse devoto da sua divindade (os demais pré-requisitos do poder ainda devem ser cumpridos).
+-- [clerigo] Missa: Imposição da Vontade (p. 65) PRE: null
+A CD para resistir às habilidades dos participantes aumenta em +1.
+-- [clerigo] Missa: Mente Abençoada (p. 65) PRE: null
+Os participantes recebem +2 em testes de perícias baseadas em Sabedoria.
+-- [clerigo] Presente dos Deuses (p. 65) PRE: 9º nível de clérigo
+Você recebe uma arma superior e mágica, com duas melhorias e um encanto a sua escolha. Normalmente, será a arma preferida de seu deus, mas pode ser outra, de acordo com o mestre. A cada quatro níveis, a arma ganha mais uma melhoria e um encanto a sua escolha. Nas mãos de uma pessoa que não seja devota de sua divindade, a arma se comporta como um item mundano. Se a arma for perdida ou destruída, você pode receber outra fazendo uma penitência (como se tivesse descumprido as Obrigações & Restrições de sua divindade).
+-- [clerigo] Punição Divina (p. 65) PRE: Prece de Combate
+Uma vez por rodada, quando lança uma magia divina com tempo de execução de uma ação de movimento em si mesmo, você pode gastar +2 PM fazer um ataque como ação livre.
+-- [clerigo] Representante Divino (p. 66) PRE: 17º nível de clérigo
+Você fala com a autoridade de seu deus. Escolha uma magia divina que possa lançar com tempo de execução de ação padrão ou completa. Você pode lançar essa magia como uma ação de movimento, sem precisar gesticular ou se concentrar (mas ainda precisa falar).
+-- [clerigo] Solo Profanado (p. 66) PRE: Profanar
+Quando você lança uma magia de dano de trevas dentro de uma área de Profanar, criaturas que falhem no teste de resistência da magia não podem curar PV por um número de rodadas igual ao círculo da magia.
+-- [clerigo] Solo Sagrado (p. 66) PRE: Consagrar
+Quando você lança uma magia de luz dentro de uma área de Consagrar, criaturas a sua escolha nessa área recebem RD igual ao dobro do círculo da magia contra o próximo dano que sofrerem até o início do seu próximo turno.
+-- [druida] Arma Tradicional (p. 66) PRE: druida de Arton, 5º nível de druida
+Quando faz um ataque com uma foice, você pode gastar 2 PM para lançar uma magia de ácido, eletricidade, fogo ou frio com execução de movimento, padrão ou completa como ação livre. Considere que a mão da arma está livre para lançar essa magia.
+-- [druida] Auspício do Crepúsculo (p. 66) PRE: druida de Tenebra
+Você pode gastar 1 PM para cobrir uma de suas armas com sombras até o fim da cena. A arma causa +1d6 pontos de dano de trevas. Se você estiver sob efeito de escuridão, sempre que acertar um ataque com ela em combate, recebe 5 PV temporários cumulativos.
+-- [druida] Auspício da Madrugada (p. 66) PRE: druida de Tenebra
+Você pode gastar 1 PM para impor uma penalidade de –1 em testes de perícia e na CD de habilidades de criaturas a sua escolha em alcance curto por 1 rodada. Se você estiver sob efeito de escuridão, a penalidade se torna –2.
+-- [druida] Auspício da Meia-Noite (p. 66) PRE: druida de Tenebra
+Você pode gastar uma ação de movimento e 2 PM para aumentar a CD das suas habilidades de druida em +1 até o fim da cena. Se você usar este poder sob efeito de escuridão, o bônus na CD se torna +2.
+-- [druida] Banquete Selvagem (p. 66) PRE: druida de Megalokk, Forma Selvagem
+Se você estiver em forma selvagem e gastar uma ação padrão para devorar um pedaço de uma criatura inconsciente que esteja com 0 PV ou menos (exceto construtos e seres incorpóreos), recebe +2 em Força, +5 em Intimidação e 2 PV temporários por nível até o fim da cena. Se a criatura é do tipo lacaio, ela morre.
+-- [druida] Ciclo da Vida (p. 66) PRE: null
+Uma vez por cena, você pode gastar uma ação padrão para fazer um cadáver em alcance curto se decompor instantaneamente. Se fizer isso, você recebe +2 pontos de mana por ND que a criatura tinha em vida. Esses PM adicionais duram até o fim do dia.
+-- [druida] Companheiro Aberrante (p. 66) PRE: druida de Aharadak, Companheiro Animal, 6º nível de druida
+Escolha um de seus companheiros animais. Ele recebe o tipo aberrante, ganhando os bônus de seu nível. Um parceiro aberrante fornece os benefícios a seguir. Iniciante: uma vez por rodada, você pode gastar 1 PM para disparar um pulso mental contra uma criatura em alcance curto; ela sofre 2d6 pontos de dano psíquico ou perde 1d4 PM, a sua escolha. Veterano: você também pode gastar 2 PM para causar 4d6 pontos de dano ou fazer a criatura perder 2d4 PM. Mestre: você também pode gastar 4 PM para causar 6d6 pontos de dano ou fazer a criatura perder 3d4 PM.
+-- [druida] Companheiro Elemental (p. 66) PRE: druida de Arton, Companheiro Animal
+Escolha um de seus companheiros animais. Ele recebe o tipo destruidor, ganhando os bônus de seu nível. Se você possuir o suplemento Ameaças de Arton, em vez disso ele pode se tornar também um parceiro aquin’ne, t’peel, pakk ou terrier (também ganhando o bônus de seu nível).
+-- [druida] Erupção Elemental (p. 66) PRE: Forma Elemental
+Se você estiver em forma elemental, pode gastar uma ação de movimento e 2 PM. Se fizer isso, seu próximo ataque com uma arma natural realizado nessa cena afeta todas as criaturas em um cone de 6m (faça um único ataque corpo a corpo e compare o resultado com a Defesa de cada criatura na área) e causa dois dados de dano extras.
+-- [druida] Força da Natureza (p. 66) PRE: Forma Selvagem Superior, 17º nível de druida
+Se estiver em forma selvagem, você pode gastar 4 PM para se cobrir de terra e raízes, como um elemental da própria terra, até o fim da cena. Nesse estado, você recebe +4 em um atributo a sua escolha.
+-- [druida] Forma Aberrante (p. 67) [M] PRE: druida de Aharadak, Forma Selvagem
+Quando usa Forma Selvagem, você pode gastar +2 PM para assumir uma forma aberrante. Nessa forma, você conta como se tivesse dois poderes da Tormenta adicionais (exceto para perda de Carisma).
+-- [druida] Forma de Cardume (p. 67) [M] PRE: druida de Oceano, Forma Selvagem
+Quando usa Forma Selvagem, você pode gastar +1 PM para assumir a forma de um cardume de criaturas anfíbias com duração sustentada. Você recebe imunidade a manobras de combate, sofre apenas metade do dano de armas, pode entrar nos espaços ocupados por inimigos e criaturas no mesmo espaço que você ficam em condição ruim para lançar magias.
+-- [druida] Forma Elemental (p. 67) [M] PRE: druida de Arton, Forma Selvagem
+Quando usa Forma Selvagem, você pode gastar +2 PM para assumir uma forma elemental. Escolha entre ácido, eletricidade, fogo ou frio. Você recebe imunidade ao tipo de dano escolhido e vulnerabilidade ao tipo oposto. Além disso, o alcance de suas armas naturais aumenta em +1,5m e elas causam dano do tipo escolhido (em vez de seu dano normal).
+-- [druida] Forma Esquelética (p. 67) [M] PRE: druida de Tenebra
+Quando usa Forma Selvagem, você pode gastar +2 PM para assumir uma forma esquelética. Seu tipo muda para morto-vivo e você recebe redução de corte, frio e perfuração 5 e imunidade a efeitos de cansaço, metabólicos e de veneno. Por fim, você sofre dano por efeitos mágicos de cura de luz (Vontade CD do efeito reduz à metade) e recupera PV com dano de trevas.
+-- [druida] Forma Vegetal (p. 67) [M] PRE: druida de Allihanna, Forma Selvagem
+Quando usa Forma Selvagem, você pode gastar +2 PM para assumir uma forma vegetal. Você recebe RD 5/corte ou fogo e Natureza Vegetal (fica imune a atordoamento e metamorfose, mas é afetado por efeitos que afetem plantas monstruosas — se o efeito não tiver um teste de resistência, você tem direito a um teste de Fortitude).
+-- [druida] Instinto Venenoso (p. 67) PRE: Coração da Selva
+Você pode usar Sab como atributo-chave de venenos (em vez de Int). Além disso, em Forma Selvagem, pode aplicar venenos de contato em suas armas naturais como ação livre.
+-- [druida] Metamorfose Instantânea (p. 67) PRE: Forma Selvagem, 11º nível de druida
+Uma vez por rodada, quando usa Forma Selvagem, você pode gastar +2 PM para usar essa habilidade como ação livre.
+-- [druida] Oráculo da Natureza (p. 67) PRE: Xamã Místico, 11º nível de druida
+Você pode gastar uma ação de movimento para se conectar com as energias naturais do mundo. Enquanto você permanecer no mesmo lugar, a CD para resistir a suas magias aumenta em +2 e, sempre que você lança uma magia, recebe 2 PM para gastar em aprimoramentos. Se você estiver em um ambiente urbano, a ação necessária para usar este poder muda para completa.
+-- [druida] Orador dos Elementos (p. 67) PRE: null
+Você aprende e pode lançar uma magia de dano de ácido, eletricidade, fogo ou frio, arcana ou divina, de qualquer círculo que possa lançar. Além disso, você pode aprender magias arcanas de ácido, eletricidade, fogo ou frio como se fossem divinas.
+-- [druida] Proteção Fúngica (p. 67) PRE: Coração da Selva
+Você pode gastar 1 PM para cobrir seu corpo de esporos com duração sustentada. Nesse estado, sempre que você sofrer um ataque corpo a corpo de uma criatura adjacente, ela perde 1d8 PV. A cada quatro níveis acima do 1º, você pode gastar +1 PM quando usa este poder para aumentar a perda de vida em +1d8. Veneno.
+-- [druida] Transformação Repugnante (p. 67) PRE: Forma Aberrante
+Quando usa Forma Selvagem, você pode gastar +2 PM. Se fizer isso, inimigos em alcance curto sofrem 1d6 pontos de dano psíquico para cada poder da Tormenta que você possui e ficam alquebrados e frustrados (Vontade CD Sab reduz à metade e evita as condições).
+-- [druida] Xamã Místico (p. 67) PRE: não possuir Forma Selvagem
+Você recebe +1 PM por nível de druida, pode aprender e lançar magias de uma escola adicional e a CD para resistir a suas magias aumenta em +1.
+-- [guerreiro] Análise Tática (p. 68) PRE: treinado em Guerra
+Você recebe +2 em Guerra e pode fazer testes dessa perícia para identificar criatura contra humanoides (veja Misticismo em Tormenta20, p. 121).
+-- [guerreiro] Arremesso de Investida (p. 68) PRE: null
+Quando faz uma investida, você pode gastar 1 PM para realizar um ataque à distância adicional com uma arma de arremesso contra o alvo da investida.
+-- [guerreiro] Bloqueio Brutal (p. 68) PRE: For 5
+Uma vez por rodada, quando é atingido por um ataque, você pode gastar 2 PM para fazer uma rolagem de dano corpo a corpo e subtrair o resultado dessa rolagem do dano causado pelo ataque.
+-- [guerreiro] Corte Ágil (p. 68) PRE: Des 1
+Uma vez por rodada, quando faz um ataque com uma arma ágil ou leve, você pode gastar 1 PM para se mover até metade do seu deslocamento antes ou depois de fazer o ataque. Esse movimento não ativa reações dos inimigos (como de Ataque Reflexo).
+-- [guerreiro] Criar Oportunidade (p. 68) PRE: Xadrez de Batalha
+Quando você ou um aliado em alcance curto atacar uma criatura sob efeito do seu Xadrez de Batalha, você pode gastar 1 PM para que esse ataque cause +1d10 pontos de dano.
+-- [guerreiro] Defesa Estratégica (p. 68) PRE: null
+Você soma sua Inteligência na Defesa, limitada pelo seu nível. Você não pode usar esta habilidade se estiver imóvel ou usando armadura pesada.
+-- [guerreiro] Determinação Inabalável (p. 68) PRE: 11º nível de guerreiro
+Enquanto estiver com metade dos seus pontos de vida ou menos, você recebe +2 em testes de resistência e o custo de sua habilidade Durão diminui em –1 PM.
+-- [guerreiro] Estrategista Inspirador (p. 68) PRE: treinado em Guerra
+Em seu primeiro turno de um combate, você pode gastar uma ação padrão e fazer um teste de Guerra. Se fizer isso, para cada 10 pontos no resultado do teste, você e seus aliados em alcance curto recebem 1 PM temporário. Esses PM temporários desaparecem no fim da cena.
+-- [guerreiro] Executor (p. 68) PRE: null
+Você recebe +1d6 nas rolagens de dano contra criaturas que estejam com menos da metade dos pontos de vida. A cada quatro níveis além do 1º, esse dano extra aumenta em um passo.
+-- [guerreiro] Fender Defesas (p. 68) PRE: null
+Quando você acerta um ataque usando Ataque Especial, a criatura sofre uma penalidade na Defesa igual ao total de PM gastos nessa habilidade por 1 rodada.
+-- [guerreiro] Inércia do Aço (p. 68) PRE: 5º nível de guerreiro
+Quando acerta um ataque com uma arma de duas mãos em uma criatura, você pode gastar 3 PM para causar metade do dano desse ataque a cada inimigo adjacente a essa criatura.
+-- [guerreiro] Investida Ricochete (p. 68) PRE: Bater e Correr, 5º nível de guerreiro
+Uma vez por rodada, quando faz uma investida e acerta o ataque, você pode gastar 2 PM para atacar outra criatura que você consiga alcançar como parte dessa investida.
+-- [guerreiro] Manobra Dupla (p. 68) PRE: null
+Uma vez por rodada, quando faz uma manobra de combate usando uma arma versátil, você pode pagar 1 PM para executar uma manobra diferente extra.
+-- [guerreiro] Mente Disciplinada (p. 68) PRE: null
+Sempre que você é afetado por uma habilidade de um aliado que fornece um bônus numérico em testes de perícia, rolagens de dano ou na Defesa, para você esse bônus aumenta em +1.
+-- [guerreiro] Operações Combinadas (p. 69) PRE: Ordens de Engajamento, 14º nível de guerreiro
+Quando usa Ordens de Engajamento, você pode gastar +3 PM. Se fizer isso, pode atacar junto do aliado e, se um de vocês usar habilidades com custo em PM que forneçam bônus a esse ataque ou a seu dano, o outro também é afetado (apenas se isso for aplicável ao ataque).
+-- [guerreiro] Ordens de Engajamento (p. 69) PRE: Criar Oportunidade, Xadrez de Batalha, 11º nível de guerreiro
+Uma vez por rodada, quando acerta um ataque em uma criatura sob efeito do seu Xadrez de Batalha, você pode gastar 2 PM para que um aliado em alcance curto possa fazer um ataque contra essa criatura.
+-- [guerreiro] Recuperar Fôlego (p. 69) PRE: null
+Uma vez por cena, se estiver com 0 PM, você pode gastar uma ação de movimento para recuperar 1d8 PM.
+-- [guerreiro] Resiliência Marcial (p. 69) PRE: 4º nível de guerreiro
+Sempre que sofrer dano letal, você recebe redução de dano 1 cumulativa (limitada pelo seu nível). Esse efeito dura até o fim da cena ou até você recuperar pontos de vida de qualquer forma.
+-- [guerreiro] Soldado de Infantaria (p. 69) PRE: null
+Você recebe +3m em seu deslocamento e seu limite de carga aumenta em 6 espaços.
+-- [guerreiro] Velho de Guerra (p. 69) PRE: 17º nível de guerreiro
+Seus olhos já viram muito e você não se abala facilmente. Você recebe +5 em Intimidação e imunidade a medo. Além disso, uma vez por cena pode gastar 5 PM para evitar completamente um efeito qualquer (ataque, magia etc.) usado contra você por outra criatura. Se o efeito for de área ou tiver outros alvos, continua funcionando normalmente contra eles.
+-- [guerreiro] Xadrez de Batalha (p. 69) PRE: treinado em Guerra
+Você pode gastar uma ação de movimento e 1 PM para analisar um oponente em alcance curto. Se fizer isso, você recebe +2 na Defesa e em testes de Reflexos contra essa criatura até o fim da cena. Esse bônus aumenta em +1 para cada outro poder que você possua que tenha Xadrez de Batalha como pré-requisito.
+-- [inventor] Alquimista Exímio (p. 70) PRE: Alquimista Iniciado
+Quando você usa um preparado alquímico ou uma poção, a CD para resistir a ele aumenta em +2 e, se ele causar dano ou recuperar PV ou PM, esse efeito aumenta em +1 por dado.
+-- [inventor] Alterar Programação (p. 70) PRE: treinado em Ofício (artesão)
+Você pode gastar uma ação completa e 3 PM para alterar a programação de um construto não inteligente (Int –4 ou menor) adjacente. Faça um teste de Ofício (artesão) oposto ao teste de Vontade do construto. Se você vencer, ele fica confuso por 1 rodada e vulnerável. Se for um lacaio, em vez disso fica sob seu controle até o fim da aventura (veja Domar Criatura, p. 17). Você só pode controlar um construto dessa forma por vez e cada construto só pode ser alvo deste poder uma vez por cena.
+-- [inventor] Aparato Personalizado (p. 70) PRE: Engenhoqueiro
+O primeiro aparato de cada uma de suas engenhocas não aumenta a CD para ativá-la.
+-- [inventor] Armadura Avançada (p. 70) PRE: Armadura Mecanizada, 7º nível de inventor
+Quando ativa uma engenhoca acoplada, você recebe um bônus no teste de ativação igual ao número de melhorias da armadura. Além disso, você pode gastar 4 PM para ativar uma engenhoca acoplada como ação livre (apenas se sua ativação for ação de movimento, padrão ou completa).
+-- [inventor] Armadura Mecanizada (p. 70) PRE: Engenhoqueiro
+Você pode gastar T$ 100 e 1 dia de trabalho para acoplar uma engenhoca em sua armadura. Armaduras leves podem ter uma engenhoca acoplada e armaduras pesadas podem ter até três. Uma engenhoca acoplada não conta em seu limite de itens vestidos e não precisa ser empunhada.
+-- [inventor] Artesão Criativo (p. 70) PRE: treinado em Ofício (artesão)
+Você pode usar Ofício (artesão) no lugar de qualquer outro Ofício para qualquer fim (como pré-requisitos, por exemplo).
+-- [inventor] Autômato Alquímico (p. 70) PRE: Autômato
+Seu autômato pode armazenar itens alquímicos e poções, com uma capacidade de carga igual à sua Inteligência. Além disso, uma vez por rodada, você pode gastar 1 PM para usar um desses itens como uma ação livre.
+-- [inventor] Autômato Engenhocado (p. 70) PRE: Autômato Prototipado
+Você pode gastar T$ 100 e 1 dia de trabalho para acoplar em seu autômato uma engenhoca que simule uma magia de 1º círculo com alvo 1 criatura ou objeto, ou que afete uma área. Uma vez por rodada, se o autômato estiver em alcance curto, você pode gastar +2 PM para ativar essa engenhoca como uma ação de movimento, tendo como origem o autômato.
+-- [inventor] Catalisador Experimental (p. 70) PRE: Engenhoqueiro, 5º nível de inventor
+Quando ativa uma engenhoca, você pode usar um catalisador e aplicar seus efeitos a ela.
+-- [inventor] Estilista (p. 70) PRE: Car 1, treinado em Ofício (alfaiate)
+Se estiver vestindo um item de vestuário feito por você mesmo, o bônus em perícias fornecido por ele aumenta em +1 e se aplica também a testes de Diplomacia e Enganação com criaturas inteligentes (Int –3 ou maior).
+-- [inventor] Explicação Científica (p. 70) PRE: 5º nível de inventor
+Você pode gastar uma ação de movimento e uma quantidade de PM limitada pela sua Inteligência para receber resistência a magia igual aos PM gastos até o fim da cena.
+-- [inventor] Explorar Fraqueza (p. 70) PRE: Encontrar Fraqueza
+Quando usa Encontrar Fraqueza em um inimigo, você também ignora 5 pontos da redução de dano dele até o fim da cena.
+-- [inventor] Farmácia Mágica (p. 70) PRE: Alquimista Iniciado, Farmacêutico
+Você pode usar Farmacêutico em poções de cura.
+-- [inventor] Forçar a Calibragem (p. 70) PRE: Engenhoqueiro
+Quando faz um teste para ativar uma engenhoca, você pode sofrer uma penalidade de –5 nesse teste para aumentar a CD para resistir à engenhoca em +2.
+-- [inventor] Galvanização (p. 71) PRE: treinado em Ofício (artesão)
+Você pode gastar uma ação padrão para adicionar um material especial a um item adequado (isso não conta no limite de melhorias do item e se acumula com outros materiais especiais). O preço do material é reduzido a 5% do normal e você não precisa fazer o teste de Ofício para aplicá-lo, mas ele só dura até o fim da cena.
+-- [inventor] Gênio Inovador (p. 71) PRE: 17º nível de inventor
+Você entende o mundo de forma diferente, e sua capacidade de inovar é quase ilimitada. Você pode usar Inteligência como atributo-chave de até duas perícias a sua escolha (em vez do atributo normal). Além disso, quando fabrica um item superior, você pode adicionar uma melhoria extra gratuita, que não conta no limite (por exemplo, por T$ +18.000, adiciona cinco melhorias, em vez de quatro). Por fim, os itens que você fabrica podem ter dois materiais especiais diferentes (em vez de apenas um).
+-- [inventor] Golpe de Gênio (p. 71) PRE: 11º nível de inventor
+Uma vez por aventura (ou uma vez por mês, de acordo com o mestre), você pode usar Engenhosidade duas vezes em um mesmo teste, ou pode fabricar um item superior ou mágico com uma semana de trabalho (em vez de um mês).
+-- [inventor] Infusão Distante (p. 71) PRE: Alquimista Iniciado
+Quando usa um item alquímico ou uma poção com alcance de toque, você pode gastar 1 PM para aumentar seu alcance para curto. Se tiver o poder Granadeiro, em vez disso você aumenta seu alcance para médio.
+-- [inventor] Oficina Esotérica (p. 71) PRE: treinado em Misticismo, Oficina de Campo
+Você pode usar Oficina de Campo em itens esotéricos, poções e pergaminhos. Itens esotéricos aumentam o limite de PM para magias em +1, poções rendem duas doses (a segunda dose deve ser consumida até o fim do dia) e pergaminhos permitem gastar +1 PM em aprimoramentos (mesmo que o usuário não conheça a magia).
+-- [inventor] Saraivada Alquímica (p. 71) PRE: Granadeiro, 7º nível de inventor
+Quando usa um preparado alquímico ou uma poção de dano, você pode gastar 2 PM e uma dose extra do mesmo item para aumentar o dano causado em 50%.
+-- [ladino] Ameaça Brutal (p. 71) PRE: null
+Se fizer um teste de Intimidação para assustar uma criatura na qual tenha causado dano desde a última rodada, você recebe +5 no teste e ela fica apavorada se você passar por 5 ou mais (em vez de 10 ou mais).
+-- [ladino] Assassino em Série (p. 71) PRE: 11º nível de ladino
+Você pode gastar 2 PM para usar Ataque Furtivo uma segunda vez na rodada.
+-- [ladino] Ataque Furtivo Letal (p. 71) PRE: 5º nível de ladino
+Quando você faz um ataque furtivo, sempre que rolar o resultado máximo ou um ponto abaixo em um dado da habilidade (por exemplo, um 5 ou 6 ao rolar 1d6), role um dado extra.
+-- [ladino] Bombardeiro Furtivo (p. 71) PRE: treinado em Ofício (alquimista)
+Você pode usar Ataque Furtivo ao utilizar preparados alquímicos de dano.
+-- [ladino] Chefe de Gangue (p. 71) PRE: 5º nível de ladino
+Seus capangas podem usar Ataque Furtivo +1d6 e Evasão, e podem fazer testes de Reflexos usando o seu valor nessa perícia.
+-- [ladino] Conhecimento Anatômico (p. 71) PRE: treinado em Cura
+Contra humanoides, os dados do seu Ataque Furtivo aumentam em um passo.
+-- [ladino] Enganar os Olhos (p. 71) PRE: null
+Quando você faz um teste de Acrobacia para passar por inimigo, a criatura o considera invisível por 1 rodada (Reflexos CD Des evita).
+-- [ladino] Finta Acrobática (p. 71) PRE: treinado em Acrobacia e Enganação
+Você soma sua Destreza em testes de Enganação para fintar.
+-- [ladino] Improvisação Arcana (p. 71) PRE: treinado em Misticismo
+Quando passa em um teste de Misticismo para lançar uma magia arcana que não conhece de um pergaminho, para cada 2 pontos pelos quais seu teste superar a CD, você pode gastar 1 PM em aprimoramentos da magia.
+-- [ladino] Investida Rasteira (p. 72) PRE: null
+Se você acertar um ataque corpo a corpo contra uma criatura que sofreu uma investida desde a última rodada, ela fica desprevenida por 1 rodada e caída (Reflexos CD Des evita).
+-- [ladino] Mestre Assassino (p. 72) PRE: treinado em Cura e Percepção, Assassinar, Ataque Furtivo Letal, 11º nível de ladino
+Quando usa Assassinar, você pode gastar +2 PM para:
+
+- Usar esse poder como uma ação livre.
+- Rolar dois dados no teste de ataque contra a criatura analisada e usar o melhor resultado.
+- Ignorar a imunidade a acertos críticos da criatura analisada.
+
+Você pode usar quantos desses modificadores quiser (desde que pague por eles!). Assim, se gastar +6 PM, você usa Assassinar como ação livre, rola dois dados no teste de ataque e afeta criaturas imunes.
+-- [ladino] Mestre Envenenador (p. 72) PRE: treinado em Cura, Veneno Persistente, 11º nível de ladino
+Quando afeta uma criatura com um veneno, você pode gastar +2 PM para:
+
+- Aumentar quaisquer efeitos do veneno em mais um dado do mesmo tipo.
+- Aumentar a CD para resistir ao veneno em +5.
+- Ignorar a imunidade a venenos da criatura.
+
+Você pode usar quantos desses modificadores quiser.
+-- [ladino] Papo Furado (p. 72) PRE: treinado em Diplomacia e Enganação
+Quando você passa em um teste de Diplomacia contra uma criatura, se passar também em um teste de Enganação contra ela até o fim do seu próximo turno, a atitude da criatura em relação a você melhora em uma categoria.
+-- [ladino] Precisão Furtiva (p. 72) PRE: treinado em Pontaria, Ataque Furtivo
+O alcance do seu Ataque Furtivo aumenta em uma categoria (de curto para médio e de médio para longo). Além disso, quando você ataca uma criatura desprevenida ou que você esteja flanqueando, sua margem de ameaça aumenta em +2.
+-- [ladino] Rei do Crime (p. 72) PRE: Chefe de Gangue, Contatos no Submundo, Mente Criminosa, 17º nível de ladino
+Você é uma lenda dos becos e das tavernas, e todos querem lhe servir para ter uma chance de progredir no submundo. Uma vez por cena, você pode gastar 6 PM para invocar 2d4+2 assassinos capangas em espaços desocupados em alcance curto. Os assassinos possuem deslocamento 9m, Defesa 17, dano 1d6+5 de corte cada e Ataque Furtivo +4d6. Uma vez por rodada, quando você é alvo de um efeito, pode sacrificar um capanga adjacente para ignorar o efeito. Veja “Capangas”, p. 240.
+-- [ladino] Sabotagem Corrosiva (p. 72) PRE: null
+Quando faz um teste de Ladinagem para abrir fechaduras ou sabotar, você pode gastar um ácido para receber um bônus de +5 nesse teste. Além disso, pode gastar uma ação de movimento e um ácido para fazer um teste de Ladinagem oposto ao teste de Reflexos de uma criatura em alcance curto. Se você vencer o teste oposto, a criatura fica desprevenida e sofre –5 em testes de ataque por 1 rodada.
+-- [ladino] Senhor do Submundo (p. 72) PRE: treinado em Intimidação, 17º nível de ladino
+Você é uma figura sombria e sua mera presença incita medo e respeito. Você recebe +5 em Intimidação e imunidade a medo. Além disso, quando você fica adjacente a outra criatura (independente de quem tenha se movido), você pode deixá-la apavorada e desprevenida por 1 rodada. Uma mesma criatura só pode ser afetada por este poder uma vez por cena.
+-- [ladino] Truque de Palco (p. 72) PRE: treinado em Atuação
+Escolha três magias arcanas de 1º círculo que possuam o aprimoramento truque. Você aprende e pode lançar essas magias (atributo-chave Inteligência), mas apenas com esse aprimoramento. Esta não é uma habilidade mágica — os efeitos provêm de prestidigitação (veja “Magias Simuladas”, p. 44).
+-- [ladino] Truque do Chapéu (p. 72) PRE: treinado em Enganação
+Uma vez por rodada, você pode gastar uma ação de movimento para tirar e arremessar um item que esteja vestindo em uma criatura em alcance curto. Se fizer isso, você pode fazer um ataque com uma arma de arremesso, ou arremessar um preparado alquímico ou poção contra ela como parte dessa ação.
+-- [ladino] Vestido para a Ocasião (p. 72) PRE: treinado em Enganação
+Se estiver usando um traje da corte ou de viajante, você pode gastar uma ação completa e 1 PM para transformar esse item em outro item de vestuário mundano até o fim da cena. Isso fornece +5 em testes de Enganação para disfarce, além dos benefícios do novo item.
+-- [lutador] Aquecimento (p. 73) PRE: null
+Na primeira rodada de um combate, você pode gastar uma ação completa para aquecer seus músculos. Você soma sua Constituição em seus testes de ataque desarmado (limitada pelo seu nível) e recebe uma quantidade de PV temporários igual a sua Constituição + seu nível. Ambos os bônus duram até o fim da cena.
+-- [lutador] Caminhar pelas Paredes (p. 73) PRE: treinado em Atletismo
+Você recebe +10 em testes de Atletismo para saltar e pode caminhar por paredes e tetos. Contudo, se terminar seu movimento enquanto caminha em uma parede, você cai (e sofre dano normal pela queda).
+-- [lutador] Caminho Suave (p. 73) PRE: Sab 1
+Quando faz um teste de manobra com um ataque desarmado, você pode gastar uma quantidade de PM a sua escolha (limitada pela sua Sabedoria). Para cada PM que gastar, você recebe +2 no teste.
+-- [lutador] Combinação: Boca do Estômago (p. 73) PRE: null
+Você pode gastar 1 PM para transformar um de seus ataques em um golpe debilitante. Se acertar o ataque, você recebe um bônus na rolagem de dano igual à sua contagem de combinações e o oponente fica fraco e vulnerável até o fim do seu próximo turno.
+-- [lutador] Combinação: Chute Circular (p. 73) PRE: outro poder de Combinação
+Você pode gastar 2 PM para transformar um de seus ataques em um poderoso golpe giratório. Se acertar o ataque, para cada ponto em sua contagem de combinações você causa +1d6 pontos de dano e pode fazer uma manobra empurrar contra o oponente como uma ação livre (use o resultado do ataque como o teste de manobra).
+-- [lutador] Combinação: Chute no Joelho (p. 73) PRE: null
+Você pode gastar 1 PM para transformar um de seus ataques em um chute baixo cruel. Se você acertar o ataque, até o fim do seu próximo turno o oponente fica lento e sofre uma penalidade em testes de ataque e rolagens de dano igual à sua contagem de combinações.
+-- [lutador] Combinação: Esquiva Surpreendente (p. 73) PRE: null
+Quando sofre um ataque corpo a corpo, você pode gastar 2 PM para fazer um teste de Reflexos oposto ao teste de Percepção do atacante. Você recebe um bônus nesse teste igual à sua contagem de combinações. Se vencer o teste oposto, você evita o ataque e recebe +5 em seu próximo teste de ataque desarmado contra o atacante nessa rodada.
+-- [lutador] Combinação: Quebra-Guarda (p. 73) PRE: null
+Você pode gastar 1 PM para transformar um de seus ataques em um golpe que supera as defesas do oponente. Você recebe um bônus no teste de ataque igual à sua contagem de combinações e, se acertar, o oponente não pode gastar nenhuma ação para reduzir esse dano (ou para receber RD adicional contra ele) e fica vulnerável até o fim do seu próximo turno.
+-- [lutador] Combinação: Um-Dois (p. 74) PRE: Jogo de Pernas
+Você pode gastar 1 PM para atacar de vários lados. Em seu próximo ataque nesse turno, você recebe todos os benefícios de estar flanqueando o oponente e, se acertar esse ataque, recebe um bônus na Defesa igual à sua contagem de combinações até o fim do seu próximo turno.
+-- [lutador] Combinação: Técnica de Sacrifício (p. 74) PRE: null
+Você pode gastar 1 PM para transformar um de seus ataques em um movimento de projeção. Faça uma manobra agarrar com um bônus igual à sua contagem de combinações. Se vencer o teste de manobra, além de agarrar o oponente, você se joga no chão com ele. Ambos ficam caídos, mas ele sofre dano como se você tivesse acertado um ataque desarmado nele.
+-- [lutador] Corpo Fechado (p. 74) PRE: null
+Quando faz um teste de resistência, você pode gastar 1 PM para somar sua Constituição ao resultado.
+-- [lutador] Dança Marcial (p. 74) PRE: treinado em Acrobacia e Atuação
+Você pode gastar uma ação de movimento e 2 PM para receber +2 na Defesa, em Acrobacia e em testes de Enganação para fintar. A partir do 6º nível, e a cada cinco níveis seguintes (11º e 16º), você pode gastar +1 PM para aumentar esses bônus em +1. Os bônus duram até o fim da cena ou até você ficar atordoado ou sob alguma condição de movimento.
+-- [lutador] Gingado Elusivo (p. 74) PRE: Dança Marcial, 7º nível de lutador
+Se estiver sob efeito de sua Dança Marcial, uma vez por rodada, quando sofre um efeito hostil, você pode gastar 3 PM para receber +5 na Defesa e em testes de Reflexos contra ele. Após a resolução do efeito, você salta para um espaço adjacente desocupado.
+-- [lutador] Invencível (p. 74) PRE: Nome na Arena, 17º nível de lutador
+Você é um campeão de incontáveis embates, famoso e endurecido por isso. Quando faz um teste de perícia baseada em Carisma, você pode gastar 2 PM para somar a sua Força no teste. Além disso, sempre que é reduzido a 0 ou menos pontos de vida, pode gastar 5 PM para recuperar PV igual à metade dos seus PV máximos.
+-- [lutador] Jogo de Pernas (p. 74) PRE: Des 1
+Uma vez por rodada, quando faz um ataque corpo a corpo, você pode se mover 1,5m em qualquer direção, antes ou depois do ataque. Esse movimento não ativa reações de seus inimigos.
+-- [lutador] Mestre das Combinações (p. 74) PRE: dois poderes de Combinação
+Sua contagem de combinações aumenta em +2 (em vez de +1) para cada ataque de Combinação diferente com o qual você acertar o oponente.
+-- [lutador] Rilhar os Dentes (p. 74) PRE: null
+Quando sofre dano de um ataque corpo a corpo, você pode gastar 1 PM para receber RD igual a 5 + sua Constituição contra esse dano.
+-- [lutador] Rolamento Escapatório (p. 74) PRE: treinado em Acrobacia
+Quando falha em um teste para resistir a uma condição de movimento (incluindo o teste oposto para evitar ser agarrado), você pode gastar 2 PM para repetir esse teste usando Acrobacia.
+-- [lutador] Ruas Furiosas (p. 74) PRE: null
+Quando faz uma manobra quebrar com um ataque desarmado contra um inimigo e quebra o objeto, você recebe uma quantidade de PV temporários igual a 1d6 x sua Constituição.
+-- [lutador] Sequência Defensiva (p. 74) PRE: null
+Para cada ataque desarmado que acertar em uma criatura, você recebe um bônus cumulativo de +2 na Defesa contra essa criatura até o início do seu próximo turno.
+-- [nobre] Agente de Elite (p. 75) PRE: Título, 11º nível de nobre
+Você recebe um agente especial, um parceiro veterano que fornece os benefícios de um parceiro a sua escolha (Tormenta20, pp. 260 e 261) ou um poder de outra classe, cujos pré-requisitos você cumpra (considere que seu nível nessa classe é seu nível de nobre –4). No início de cada aventura, você pode trocar seu agente.
+-- [nobre] Comandante de Campo (p. 75) PRE: 5º nível de nobre
+Seus capangas recebem +2 nas rolagens de dano e um bônus na Defesa igual ao seu Carisma. Além disso, quando contrata ou recebe capangas por qualquer motivo, você recebe um capanga adicional do mesmo tipo.
+-- [nobre] Comitiva (p. 75) PRE: 5º nível de nobre
+Seu limite de parceiros aumenta em +1. A partir do 11º nível, esse limite aumenta em +1 adicional.
+-- [nobre] Discurso de Batalha (p. 75) PRE: null
+Na primeira rodada de um combate, você pode gastar uma ação completa e 3 PM para motivar seus aliados em alcance curto. Faça um teste de Diplomacia ou Intimidação (CD 20). Se passar, todos os aliados recebem 2 PM temporários, mais 1 PM temporário para cada 10 pontos pelos quais o resultado do teste exceder a CD.
+-- [nobre] Fofocas da Corte (p. 75) PRE: treinado em Intuição e Investigação
+Quando chega em um ambiente social (taverna, acampamento militar, praça de vila, salão de castelo etc.), você pode gastar 1 dia para se inteirar das “novidades”. A critério do mestre, você recebe uma informação útil sobre os habitantes ou acontecimentos locais, ou 2d6 dados de bônus que pode adicionar em quaisquer testes de perícias baseadas em Carisma que realizar nesse ambiente.
+-- [nobre] Guarda Pessoal (p. 75) PRE: 5º nível de nobre
+Você recebe um pelotão de infantaria (p. 241) veterano, um parceiro especial que atua como seu guarda-costas. No 11º nível, o grupo se torna um parceiro mestre. Se perder seu grupo de infantaria, você pode arregimentar outro após uma semana.
+-- [nobre] Hedonismo Aristocrático (p. 75) PRE: null
+Uma vez por dia, você pode gastar 1 hora e um valor a sua escolha entre T$ 100, T$ 500 e T$ 2.000 em luxos como comida, bebida e apresentações artísticas. Se tiver gastado T$ 100, você recebe 4 PM temporários por patamar, que duram até o fim do dia. Se tiver gastado T$ 500, o ganho aumenta para 5 PM por patamar e, se tiver gastado T$ 2.000, para 6 PM por patamar.
+-- [nobre] Instigar Violência (p. 75) PRE: treinado em Guerra, 11º nível de nobre
+Uma vez por rodada por aliado, quando um aliado em alcance curto faz um acerto crítico em um inimigo, você pode gastar 3 PM para que esse aliado faça mais um ataque contra o mesmo inimigo.
+-- [nobre] Insuflar Investida (p. 75) PRE: Estrategista
+Quando faz uma investida, você pode gastar 1 PM por aliado a sua escolha em alcance curto. Se fizer isso, a próxima investida que cada um desses aliados fizer até o início do seu próximo turno causa +2d8 pontos de dano.
+-- [nobre] Legado Mágico (p. 75) PRE: 11º nível de nobre
+Você recebe um item mágico menor a sua escolha, como um presente ou uma herança de família. No início de cada aventura, você pode trocar esse item por outro. A partir do 14º nível, quando troca de item pode escolher um item mágico médio e, a partir do 17º nível, um item mágico maior.
+-- [nobre] Líder Enérgico (p. 75) PRE: treinado em Iniciativa
+Você soma seu Carisma em Iniciativa. Se for o primeiro na iniciativa, em sua primeira rodada você pode usar uma habilidade de nobre com execução de ação padrão ou de movimento como ação livre.
+-- [nobre] Líder Impiedoso (p. 75) PRE: 5º nível de nobre
+Sempre que um aliado sob efeito da sua habilidade Gritar Ordens fizer um acerto crítico ou reduzir um inimigo para 0 PV ou menos, você recupera 1 PM.
+-- [nobre] Linhagem Distinta (p. 75) PRE: 17º nível de nobre
+Você descende de uma família ilustre — ou, por suas ações, tornou sua família ilustre. Seja como for, o nome de sua família o inspira a grandes feitos. Quando você usa Orgulho, o custo da habilidade diminui em –1 PM. Além disso, uma vez por cena, quando usa Orgulho, você pode gastar +2 PM. Se fizer isso, o bônus fornecido pela habilidade dobra e, ao fazer o teste de perícia afetado por ela, você rola dois dados e usa o melhor resultado.
+-- [nobre] Ordens Agressivas (p. 76) PRE: 5º nível de nobre
+Quando usa Gritar Ordens, você pode gastar 1 PM. Se fizer isso, aliados afetados somam o bônus em perícia recebido pela habilidade em sua primeira rolagem de dano até o início do seu próximo turno.
+-- [nobre] Ordens Encorajadoras (p. 76) PRE: 5º nível de nobre
+Quando usa Gritar Ordens, você pode gastar 2 PM. Se fizer isso, os aliados afetados recebem 10 PV temporários cumulativos. Esses pontos desaparecem no fim da cena.
+-- [nobre] Palavras de Efeito (p. 76) PRE: 5º nível de nobre
+Você soma seu Carisma no dano de sua habilidade Palavras Afiadas e, quando usa essa habilidade, pode gastar +1 PM para diminuir a ação necessária para usá-la em um passo (de completa para padrão, de padrão para movimento).
+-- [nobre] Palavras Ressonantes (p. 76) PRE: 5º nível de nobre
+Quando você usa Palavras Afiadas, se rolar um dos dois maiores valores em um ou mais dados do dano básico da habilidade, role um dado extra para cada um e adicione ao dano.
+-- [nobre] Protocolo Impecável (p. 76) PRE: treinado em Nobreza, Jogo da Corte
+Quando chega em um ambiente social (veja Fofocas da Corte), você pode gastar 3 PM e fazer um teste de Nobreza (CD 20). Se passar, porta-se da maneira ideal para a situação, o que melhora a atitude de todas as criaturas em relação a você em uma categoria. Se passar por 10 ou mais, a critério do mestre você pode receber possibilidades de interação que normalmente não teria — por exemplo, ao chegar em um acampamento militar ou castelo, pode ser convidado para falar com o general ou o nobre comandante.
+-- [nobre] Senescal (p. 76) PRE: 5º nível de nobre
+Você recebe +2 em testes de perícia para resolver ações de base, domínio ou negócio e, uma vez por turno dessas estruturas, pode executar uma ação de estrutura adicional.
+-- [nobre] Voz Límpida (p. 76) PRE: null
+Quando você usa uma habilidade de nobre que afete um ou mais aliados, o custo dessa habilidade diminui em –1 PM (essa redução não afeta efeitos baseados no custo em PM pago).
+-- [paladino] Arma Juramentada (p. 76) [M] PRE: devoto de uma divindade
+Se você estiver empunhando a arma preferida de sua divindade, ela recebe uma fração do poder divino. Em suas mãos, ela é considerada mágica e recebe os benefícios de uma melhoria a sua escolha (exceto material especial), cujos pré-requisitos ela cumpra. Essa melhoria não conta no limite da arma. Se você descumprir as Obrigações & Restrições da divindade, este efeito deixa de funcionar até você recuperar seus PM.
+-- [paladino] Arma Sacramentada (p. 76) PRE: Arma Juramentada, 11º nível de paladino
+A conexão de sua arma com sua divindade se torna mais forte. Em suas mãos, a arma também recebe os benefícios de um encanto a sua escolha, cujos pré-requisitos ela cumpra. Esse encanto não conta no limite da arma e também deixa de funcionar se você descumprir suas Obrigações & Restrições.
+-- [paladino] Aura Vingadora (p. 76) [M] PRE: 8º nível de paladino
+Enquanto sua aura estiver ativa, você e cada aliado dentro dela recebem +1d6 de luz em uma rolagem de dano corpo a corpo uma vez por rodada.
+-- [paladino] Bloqueio Divino (p. 76) [M] PRE: proficiência com escudos
+Quando sofre um ataque, se estiver empunhando um escudo, você pode gastar 2 PM para receber +5 na Defesa contra esse ataque.
+-- [paladino] Convicção Heroica (p. 76) [M] PRE: 11º nível de paladino
+Uma vez por cena, quando seus pontos de vida forem reduzidos a 0 ou menos, você pode gastar 5 PM para curar 50 PV.
+-- [paladino] Expurgo Sagrado (p. 76) PRE: null
+Quando você usa Golpe Divino contra um abissal ou um morto-vivo, seu custo diminui em –1 PM (cumulativo com outras reduções) e o bônus de dano da habilidade aumenta em +1 dado.
+-- [paladino] Escudo Fraterno (p. 76) PRE: Égide Sagrada
+Se você estiver empunhando um escudo, aliados afetados por sua Égide Sagrada recebem +2 na Defesa.
+-- [paladino] Escudo Sagrado (p. 77) [M] PRE: Bloqueio Divino, 7º nível de paladino
+Se estiver empunhando um escudo, você pode gastar uma ação de movimento e 1 PM para criar um campo sagrado com duração sustentada a partir dele. Você recebe redução de dano igual ao seu Carisma. O campo termina se você largar o escudo.
+-- [paladino] Fulgor Ardente (p. 77) [M] PRE: Fulgor Divino
+Quando usa Golpe Divino, você pode gastar +1 PM. Se fizer isso e acertar o ataque, todos os inimigos em alcance curto do alvo do ataque sofrem dano de luz igual ao dano extra causado por essa habilidade (Vontade CD Car reduz à metade; lacaios falham automaticamente nesse teste).
+-- [paladino] Investida Sagrada (p. 77) PRE: Montaria Sagrada, 10º nível de paladino
+Quando faz uma investida montada, você pode pagar 1 PM para receber deslocamento de voo igual ao seu deslocamento base e causar +1d8 pontos de dano.
+-- [paladino] Julgamento Divino: Desafio (p. 77) PRE: null
+Você pode gastar 2 PM para marcar um inimigo em alcance curto. Sempre que esse inimigo ataca um de seus aliados, ele recebe uma penalidade cumulativa de –1 em testes de ataque até o fim da cena. Essa penalidade acaba se ele atacar você.
+-- [paladino] Julgamento Divino: Proteção (p. 77) PRE: null
+Você pode gastar 2 PM para conceder 10 PV temporários e +2 na Defesa de uma criatura em alcance curto.
+-- [paladino] Julgamento Divino: Redenção (p. 77) [M] PRE: null
+Você pode gastar 3 PM para criar um vínculo espiritual com um aliado em alcance curto. Sempre que esse aliado sofrer dano, sofre apenas metade desse dano e você perde vida em quantidade igual à outra metade. Este efeito termina se você e o aliado se afastarem mais de 9m.
+-- [paladino] Julgamento Divino: Retribuição (p. 77) PRE: null
+Você pode marcar um inimigo em alcance curto. Na próxima vez em que esse inimigo causar dano em você, você pode gastar 1 PM para fazer um ataque corpo a corpo contra ele (desde que ele esteja em seu alcance).
+-- [paladino] Luz Purificadora (p. 77) [M] PRE: null
+Quando usa Golpe Divino, você pode gastar +2 PM para converter todo o dano causado para luz e ignorar 10 pontos de redução de dano do alvo.
+-- [paladino] Manto de Batalha (p. 77) [M] PRE: 5º nível de paladino
+Você aprende e pode lançar Vestimenta da Fé, e pode usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um clérigo de seu nível.
+-- [paladino] Paladino do Reino (p. 77) PRE: treinado em Nobreza
+Você recebe um poder de cavaleiro cujos pré-requisitos cumpra, usando seu nível como nível de cavaleiro.
+-- [paladino] Rajada Divina (p. 77) PRE: Luz Purificadora
+Quando faz um Golpe Divino com Luz Purificadora, você pode gastar +1 PM para aumentar o alcance desse ataque para curto (ele ainda conta como um ataque corpo a corpo).
+-- [paladino] Sacrifício (p. 77) PRE: null
+Uma vez por rodada, quando faz um ataque corpo a corpo, você pode sacrificar 5 PV por patamar para aumentar o dano desse ataque em +1d10 por patamar. Por exemplo, se você for um personagem de 5º nível, pode perder 10 PV para causar +2d10 pontos de dano.
+-- [paladino] Sentença Combinada (p. 77) PRE: null
+Quando profere um julgamento, você pode gastar +1 PM para proferir um segundo julgamento com a mesma ação (pagando o custo de ambos).
+-- [paladino] Virtude Paladinesca: Paciência (p. 77) PRE: null
+A cada rodada de combate em que ainda não tenha executado uma ação (exceto reações), você recebe +2 em testes de perícia e na Defesa.
+== QUADRO Poderes de Brado (p. 57) barbaro
+Poderes de brado compartilham as seguintes regras.
+
+- Emitir um brado gasta uma ação de movimento e 1 PM, a menos que a descrição diga o contrário.
+- Brados têm alcance curto.
+
+A critério do mestre, habilidades raciais baseadas em gritos, como o Rugido Imponente do moreau do leão (Ameaças de Arton, p. 305), podem ser consideradas poderes de brado para um bárbaro.
+== QUADRO Poderes de Paixão (p. 63) cavaleiro
+Paixões são aspectos da vida de um cavaleiro aos quais ele se entrega com dedicação total. São crenças tão importantes que, em nome delas, ele é capaz de se inspirar e sobrepujar quaisquer limitações. Contudo, se um cavaleiro é derrotado enquanto está inspirado por sua Paixão, a vergonha pode abalá-lo profundamente. Esses poderes compartilham as seguintes regras.
+
+- Evocar uma Paixão é uma ação livre.
+- Quando evoca uma Paixão, você faz um teste de Carisma (CD 10 +5 por teste dessa Paixão na mesma aventura). Se passar, recebe o benefício da Paixão. Se falhar, não pode mais usá-la até o fim da aventura.
+- Paixões que não têm um efeito instantâneo duram até o fim da cena.
+- Sempre que rola 20 natural em um teste de Paixão, ou obtém uma vitória significativa em uma cena em que usou uma Paixão com sucesso, você recebe um bônus permanente e cumulativo de +1 nos testes de atributo para ativá-la.
+- Sempre que rola 1 natural em um teste de Paixão, ou sofre uma falha significativa em uma cena em que usou uma Paixão com sucesso, você recebe uma penalidade permanente e cumulativa de –1 nos testes de atributo para ativá-la.
+== QUADRO Paixões e Resultados Significativos (p. 63) cavaleiro
+Sempre que o cavaleiro evoca uma Paixão, está colocando à prova um sentimento que faz parte das fundações de sua alma. Nenhum cavaleiro que tenha uma Paixão ousa tratá-la como uma mera ferramenta, nem espera que o objeto de sua Paixão o defenda. Pelo contrário: ele está disposto a entregar a vida pelo objeto da Paixão.
+
+Assim, uma “vitória significativa” ao usar uma Paixão nunca se refere ao próprio cavaleiro. Para que uma vitória seja significativa, deve beneficiar diretamente o alvo da Paixão e não pode servir a interesses pessoais ou egoístas do cavaleiro. Por exemplo, uma cavaleira que tenha Paixão: Amor (sua esposa) pode obter uma vitória significativa ao salvá-la de um vilão, mas não ao derrotar esse mesmo vilão se ela não estiver sendo ameaçada por ele. Se a mesma cavaleira tiver Paixão: Lealdade (a Ordem da Luz), pode obter uma vitória significativa ao defender o Castelo da Luz contra uma invasão, mas não ao vencer os mesmos inimigos em uma circunstância na qual a Ordem não esteja ameaçada.
+
+Da mesma forma, uma “falha significativa” é uma circunstância em que o cavaleiro não consegue proteger o alvo de sua Paixão e, por omissão ou incompetência, permite que ele seja prejudicado. A mesma cavaleira teria uma falha significativa se sua esposa fosse aprisionada e levada embora pelo vilão, ou se o Castelo da Luz fosse invadido.
+
+O mestre tem a palavra final sobre o que é uma vitória ou uma falha significativas no uso de uma Paixão. Como regra geral, o jogador deve se esforçar ao máximo para proteger e beneficiar o alvo da Paixão. Se negligenciá-la ou colocá-la em segundo plano, atrás de coisas como sua própria segurança, uma recompensa ou o grupo de aventureiros, pode sofrer uma penalidade, como se tivesse rolado 1 natural em um teste de Paixão.
+== QUADRO Novos Efeitos de Golpe Pessoal (p. 68) guerreiro
+Avanço (+1 PM). Você pode percorrer até o seu deslocamento em linha reta antes de desferir o golpe. Brando (+0 PM). Seu golpe causa dano não letal. Carregado (+1 PM). Você pode gastar uma ação padrão para energizar seu ataque. Se você fizer isso e atacar até a próxima rodada, seu ataque causa +2d8 pontos de dano. Sequencial (+2 PM). Seu golpe causa +1d6 pontos de dano. A cada vez que você acerta o golpe na mesma cena, esse bônus aumenta em um passo. Sifão (+2 PM). Você recebe 1 PM temporário para cada 10 pontos da rolagem de dano. Você pode receber um máximo de PM temporários por cena igual ao seu nível e eles desaparecem no fim da cena. Golpe de Abertura (–2 PM). Seu golpe só pode ser usado em seu primeiro turno do combate. Truque Secreto (–2 PM). Seu golpe só pode ser usado uma vez contra cada alvo por cena.
+== QUADRO Combinações Desarmadas (p. 74) lutador
+Poderes de Combinação representam golpes que se aproveitam dos efeitos de ataques anteriores sobre seu oponente. Eles compartilham as seguintes regras.
+
+- Combinações só podem ser usadas com ataques desarmados.
+- Cada Combinação só pode ser usada uma vez por rodada.
+- Quando atinge um oponente com uma Combinação, você começa uma “contagem de combinações” contra esse oponente. A contagem começa em 1 e aumenta em +1 para cada Combinação diferente com a qual você acertá-lo. Você usa sua contagem em certos efeitos de Combinações contra esse oponente. A contagem volta a 0 se você passar uma rodada sem acertar nenhum ataque de Combinação.

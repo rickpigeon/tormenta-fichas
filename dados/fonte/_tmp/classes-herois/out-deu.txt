@@ -1,0 +1,975 @@
+
+== campeoes-dos-deuses (p. 10) 
+{
+ "id": "campeoes-dos-deuses",
+ "nome": "Campeões dos Deuses",
+ "fonte": "deuses",
+ "pagina": 10,
+ "texto": "Aventureiros podem adquirir suas habilidades de várias maneiras, mas muitos o fazem por devoção aos deuses. Por afinidade ou destino, cumprem missões em nome de suas divindades, recebendo grandes poderes em troca.\n\nEssa relação entre mundano e divino pode ser harmoniosa ou tumultuada, plena de dilemas, dúvidas e objeções. Devo confiar totalmente em meu patrono e seguir todas as suas ordens? Deuses são perfeitos? Ou cometem erros e, portanto, devem ser questionados? Quando é sensato violar minhas Obrigações & Restições? Ser devoto não é apenas seguir dogmas para ganhar poderes — é ter uma relação profunda e dramática com algo maior que você, questionar suas próprias atitudes ou confiar que trilha o caminho certo.\n\nEmbora qualquer personagem possa ser devoto, o livro básico Tormenta20 contém três classes mais profundamente ligadas aos deuses: clérigos, druidas e paladinos. Aqui essas classes são descritas em detalhes, diferenciando devotos de cada fé, inclusive sua aparência e vestimentas. Temos ainda suas versões fundamentalistas — devotos ainda mais fervorosos, que podem ser campeões imaculados ou fanáticos perigosos, conforme a divindade a que servem.\n\nEste capítulo também oferece uma nova classe: o frade, um erudito religioso focado em conhecimento, proteção e suporte. Também apresenta novos poderes concedidos e opções para personagens."
+}
+
+== ser-devoto (p. 10) 
+{
+ "id": "ser-devoto",
+ "nome": "Ser Devoto",
+ "fonte": "deuses",
+ "pagina": 10,
+ "texto": "O que significa, afinal, ser devotado a um deus? O que exatamente um personagem jogador precisa fazer para receber benefícios mecânicos por servir a uma divindade?\n\nPraticamente todos os povos de Arton acreditam na existência dos deuses. Rogam nomes de divindades quando acontece algo assombroso, jubiloso ou terrível. Também o fazem para buscar sua atenção e proteção — diz-se que os deuses sempre podem ouvir quando são chamados. Da mesma forma, evita-se pronunciar nomes de deuses malignos para não atrair seu interesse: uma simples menção a Aharadak em uma taverna pode causar pânico, revolta e violência. Reverenciar os deuses na vida diária, como um todo, é hábito comum. “Pelo Panteão” e “Pelos vinte deuses!” são expressões frequentes.\n\nClaro, também há pessoas com afinidade e simpatia maior por esse ou aquele deus. Camponeses pedem bom tempo a Azgher e Allihanna, pescadores rogam por pescado ao Oceano, viajantes suplicam pela proteção de Khalmyr, sentinelas noturnas apagam velas para Tenebra. Aventureiros são gratos a Valkaria por tesouros obtidos, bardos pedem inspiração a Marah e Tanna-Toh, bárbaros urram para Megalokk, arcanistas clamam por mágica a Wynna. Isso, no entanto, é diferente de ser devoto.\n\nÉ raro um deus interferir diretamente no mundo dos mortais — eles não podem ou não querem. Fazem-no através de seus campeões. Deus e devoto têm um pacto: o deus oferece milagres divinos, enquanto o devoto segue seus comandos e propaga sua causa. Enquanto cada um cumpre sua parte, o acordo se mantém. Quando os milagres deixam de acontecer, o devoto pode suportar por algum tempo, talvez acreditando estar sendo testado — mas, caso a ausência seja longa, pode abandonar o patrono. Da mesma forma, se um devoto deixa de seguir suas obrigações ou não se dedica a cumprir os desígnios do patrono, um deus deixará de abençoá-lo.\n\nSer devoto significa almejar harmonia completa com sua divindade, buscar cada oportunidade para aprazê-la, viver e respirar seus propósitos. Não é algo deixado de lado quando conveniente, nem um incômodo para fazer “quando houver tempo”. Todas as suas ações e pensamentos devem ser voltados ao padroeiro. Por isso é impossível ser devotado a mais de uma divindade: para conceder bênçãos, um deus exige todo o seu empenho, dedicação, atenção e zelo. Inclusive atraindo a inimizade potencial dos adversários da divindade.\n\nClaro, os deuses de Arton po
+
+== classes-divinas (p. 11) 
+{
+ "id": "classes-divinas",
+ "nome": "Classes Divinas",
+ "fonte": "deuses",
+ "pagina": 11,
+ "texto": "O livro básico Tormenta20 descreve as classes básicas dedicadas aos deuses (clérigo, druida e paladino) em termos gerais. Aqui você vai encontrar descrições específicas para personagens dessas classes — e também do novo frade — dedicadas para cada divindade.\n\nIndumentária. Vestimenta típica para o devoto. Usar outras vestes não viola as Obrigações & Restrições, mas pode influenciar testes sociais com outros devotos da mesma divindade.\n\nFundamentalistas. Enquanto um devoto normal às vezes questiona sua divindade, até mesmo desafiando-a, o fundamentalista é um seguidor extremo de seus ideais, beirando o fanatismo. Ele acredita que outros devotos são infiéis, que sua igreja tem sido liberal e tolerante demais! Não apenas segue as Obrigações & Restrições padrão à risca, mas também adota dogmas muito mais rígidos. A recompensa divina por tamanha lealdade é maior, assim como o castigo por falhar em cumprir essa doutrina severa.\n\nUm fundamentalista recebe um poder concedido adicional, mas, além das Obrigações & Restrições de sua divindade, deve seguir também seus dogmas. Se violar qualquer deles, perde seus pontos de mana e habilidades de classe divina, só podendo recuperá-los a partir do próximo dia (habilidades são recuperadas após um descanso). Se violar obrigações ou dogmas de novo na mesma aventura, só pode recuperar os PM e habilidades após cumprir uma penitência — que deve ser imposta por outro fundamentalista do mesmo deus. Além disso, fundamentalistas usam apenas a arma favorita de sua divindade. Utilizar qualquer outra arma configura violação de seus dogmas.\n\nNote que alguns dogmas fundamentalistas os tornam inviáveis como personagens jogadores, servindo melhor a NPCs.\n\nOutros Fundamentalistas. Quase todos os fundamentalistas em Arton são clérigos, druidas, frades e paladinos: essas são as classes mais próximas dos deuses. São os “mais devotos dos devotos”, por assim dizer. Por isso, embora existam devotos de outras classes, fundamentalistas são muitíssimo raros — mas não impossíveis. É o proverbial leigo que “ensina o evangelho ao vigário”, considera os clérigos frouxos e tolerantes, acredita saber mais sobre sua religião que o próprio sumo-sacerdote! Quase todos são simples fanfarrões — mas, algumas vezes, os deuses decidem retribuir seu fervor com milagres reais.\n\nUm devoto fundamentalista que não seja clérigo, druida, frade ou paladino p
+
+== posso-servir-a-mais-de-uma-divindade (p. 11) 
+{
+ "id": "posso-servir-a-mais-de-uma-divindade",
+ "nome": "“Posso servir a mais de uma divindade?”",
+ "fonte": "deuses",
+ "pagina": 11,
+ "texto": "**Sim. Mas sem poderes, espertinho!**\n\nSer devoto significa lealdade e devoção totais para com uma divindade. Os poderes concedidos são uma forma de recompensa divina para aqueles que concordam em atuar como servos de um deus. Apenas um.\n\nQualquer personagem pode seguir as Obrigações & Restrições de duas ou mais divindades, simplesmente como demonstração de respeito. No entanto, embora essa atitude tenha alguma chance de atrair simpatia pontual — por parte das próprias divindades ou de seus devotos —, não concede quaisquer poderes concedidos.",
+ "quadro": true
+}
+
+== devocao-ampla (p. 11) 
+{
+ "id": "devocao-ampla",
+ "nome": "Devoção Ampla",
+ "fonte": "deuses",
+ "pagina": 11,
+ "texto": "Clérigos e frades do Panteão, druidas de Arton e paladinos do bem não recebem poderes concedidos. Em compensação, por sua devoção ampla, recebem +2 PM por patamar.",
+ "classes": [
+  "clerigo",
+  "frade",
+  "druida",
+  "paladino"
+ ],
+ "opcional": true,
+ "rotulo": "Nova Regra"
+}
+
+== clerigos-e-frades (p. 12) 
+{
+ "id": "clerigos-e-frades",
+ "nome": "Clérigos & Frades",
+ "fonte": "deuses",
+ "pagina": 12,
+ "texto": "Clérigos e frades — coletivamente chamados de sacerdotes — existem em uma espantosa variedade em Arton. Temos desde o humilde xamã de Allihanna, devotado à proteção de um povoado selvagem, até o exótico clérigo de Nimb, que age e se veste como um louco. Alguns são pacíficos, solenes, enquanto outros são combativos e brutais, dependendo da divindade a que servem.",
+ "classes": [
+  "clerigo",
+  "frade"
+ ]
+}
+
+== sacerdote-de-aharadak (p. 12) aharadak
+{
+ "id": "sacerdote-de-aharadak",
+ "nome": "Sacerdote de Aharadak",
+ "fonte": "deuses",
+ "pagina": 12,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "aharadak",
+ "texto": "Vistos por muitos como cultistas profanos e depravados — quase todos de fato o são —, consideram-se arautos da chegada inevitável da Tormenta. Sua missão é atuar como mediadores entre a Tormenta e Arton, entre os lefeu e os artonianos. A tempestade não vem para destruir, mas para acolher: livrar este mundo de guerras, diferenças, individualidades que levam apenas à mágoa e ao ódio. Na Anticriação, tudo é perfeição e harmonia. Tudo é lefeu.\n\nSacerdotes de Aharadak consideram os povos de Arton como crianças ingênuas, guiadas por deuses falhos. Reagem com medo e violência ao Devorador, quando este se tornou deus apenas para mostrar o caminho. Conduzir Arton a uma era de plenitude, livre de dor ou sofrimento — pois tais coisas são causadas por intolerância, preconceito, conflito. Aharadak aceita tudo e todos. De fato, é a única divindade no Panteão sem qualquer restrição de devotos.\n\nPor ser tão tolerante, Aharadak abençoa até seus opositores. Concede poder divino aos que tentam confrontá-lo, usam recursos da Tormenta para resistir à sua chegada. Vários clérigos e frades de Aharadak unem-se a grupos de aventureiros que combatem a Tormenta, ainda assim mantendo seus dons. Por outro lado, muitos suspeitam ser justamente essa a intenção secreta do Devorador, corromper seus inimigos, seduzi-los com seu poder. Infestar o mundo com sua vermelhidão.\n\nAlguns sacerdotes de Aharadak acolhem refugiados lefou em cultos ou orfanatos, provendo conforto material e espiritual a esses excluídos. Outros são especialmente dedicados à sua proteção, aceitando missões para ajudá-los mesmo sem qualquer recompensa.",
+ "indumentaria": "Muitos desprezam o uso de roupas diferenciadas, que consideram apego fútil à individualidade, vestindo apenas mantos rústicos. Outros glorificam o Devorador com trajes elaborados, invariavelmente em vermelho vivo.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Diferente de outros deuses, Aharadak tem mais fundamentalistas que liberais — são os verdadeiros vilões, cultistas maníacos que aterrorizam aldeias, sacrificam vítimas, invocam aberrações. É impossível para tais depravados perder seus poderes; suas almas já pertencem ao Devorador por completo. São obcecados com espalhar a corrupção da Tormenta, não importando quantos precisem sofrer ou morrer.
+
+== sacerdote-de-allihanna (p. 12) allihanna
+{
+ "id": "sacerdote-de-allihanna",
+ "nome": "Sacerdote de Allihanna",
+ "fonte": "deuses",
+ "pagina": 12,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "allihanna",
+ "texto": "Diferente do solitário druida, que prefere a reclusão ou a companhia de poucos aventureiros chegados, clérigos e frades de Allihanna (também conhecidos como xamãs) desempenham um papel mais semelhante ao de guias espirituais convencionais. São frequentemente encontrados em pequenas comunidades ou tribos, atuando como conselheiros dos chefes e do próprio povo.\n\nNo cotidiano da aldeia, o xamã assume posição de grande importância. Muitas vezes é o único indivíduo dotado de habilidades mágicas, servindo como elo entre os mortais e os deuses. Ele trata doenças, concede bênçãos e realiza adivinhações sobre o futuro, entre outras responsabilidades “espirituais”. Geralmente é um membro respeitado e poderoso da tribo, embora em certas circunstâncias possa ser também temido, obedecido apenas por intimidação.\n\nVários xamãs cultuam Allihanna através de algum animal totêmico que a representa (incluindo os mesmos venerados pelos bárbaros). Assim, tanto a Divina Serpente das voracis quanto o Urso Dourado das Montanhas Sanguinárias são faces da deusa, assim como centenas de outros animais sagrados de Arton.\n\nAo contrário do druida selvagem, o xamã demonstra grande habilidade no trato com pessoas. Em uma comunidade de bárbaros, pode ser considerado o mais adequado para lidar com forasteiros de sociedades urbanizadas. No entanto, ele ainda mantém respeito e apreço pelos animais, muitas vezes recebendo em troca o mesmo tipo de gentileza.",
+ "indumentaria": "O xamã tende a usar trajes cerimoniosos, em tons naturais e sóbrios de verde e marrom, para inspirar respeito entre os seus. Ostenta amuletos, pinturas ritualísticas e símbolos sagrados, cultivando uma aura de mistério.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Totalmente dedicado à proteção e ao bem-estar de sua comunidade, jamais se ausenta em missões ou aventuras, exceto quando essa comunidade está em risco. Mesmo nesses casos, não deve se ausentar por mais de um mês."
+}
+
+== sacerdote-de-arsenal (p. 13) arsenal
+{
+ "id": "sacerdote-de-arsenal",
+ "nome": "Sacerdote de Arsenal",
+ "fonte": "deuses",
+ "pagina": 13,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "arsenal",
+ "texto": "A ainda recente ascensão de Arsenal causou grande tumulto entre os clérigos da Guerra. Para muitos antigos devotos de Keenn, a derrota de sua divindade foi devastadora — uns enlouqueceram, outros se mataram, outros ainda buscaram uma morte digna em combate, na esperança de reencontrar seu deus. Os demais aceitaram o recém-chegado com honras, celebraram sua conquista épica, julgando ser natural seguir o guerreiro mais forte.\n\nClérigos e frades de Arsenal buscam ocupar os mesmos papéis tradicionais antes desempenhados por sacerdotes de Keenn. Atuam como chefes de guerra para aldeias ou conselheiros para regentes. Podem ser vistos em ambos os lados de qualquer grande batalha. Incitam conflitos, mas não fazem guerra pela guerra, como Keenn pregava. Acreditam que guerrear torna os povos mais fortes, é parte fundamental do amadurecimento das civilizações. Preparam Arton para sair vitoriosa contra qualquer adversário.\n\nDe fato, mais que apenas buscar guerra, clérigos de Arsenal buscam vitória. Arsenal odeia perdedores, eles dizem. Como seu patrono fazia em vida, clamam sempre haver um meio para alcançar qualquer objetivo. Obstáculos só existem para serem superados — ou esmagados. Desistir não é opção. Derrota não é opção.\n\nApesar dessa postura impetuosa, o clérigo de Arsenal não é nenhum bárbaro furioso e estúpido — mas um guerreiro perspicaz, pragmático, estratégico. Luta de forma inteligente. Estuda seu inimigo antes de atacar, busca fraquezas. Usa curas e proteções, até recua quando julga necessário. É forte e corajoso, mas não tolo.",
+ "indumentaria": "Buscando emular a forma blindada de seu deus, o sacerdote procura vestir tantas camadas de metal quanto puder, preferencialmente nas cores verde e púrpura.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Qualquer mínima derrota deve ser imediatamente corrigida com uma vitória. Isso vale para qualquer teste de perícia, qualquer disputa, até mesmo algo inofensivo como uma discussão ou um jogo amigável. Deixar de fazê-lo é uma violação das Obrigações & Restrições, mesmo quando não houver meio (nesse caso, crie um meio)."
+}
+
+== sacerdote-de-azgher (p. 13) azgher
+{
+ "id": "sacerdote-de-azgher",
+ "nome": "Sacerdote de Azgher",
+ "fonte": "deuses",
+ "pagina": 13,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "azgher",
+ "texto": "Embora o culto a Azgher seja mais prevalente em Halak-Tûr, também é praticado em numerosos outros pontos de Arton, incluindo o Reinado. Nesses lugares, clérigos e frades do Deus-Sol atuam como guias e líderes espirituais, ajudando suas comunidades a entender e respeitar a natureza exigente de seu deus. Conduzem cerimônias ao nascer e pôr do sol, agradecendo a Azgher por sua luz e seu calor.\n\nNo passado, o culto de Azgher era restrito ao deserto e seus povos originários. Com o tempo, seu aspecto vigilante — aquele que revela verdades e encontra culpados — atraiu novos seguidores entre os que buscam fazer justiça. Sua igreja acabaria se tornando bastante popular no Reinado, agregando os mais variados caçadores de bandidos e monstros. Mesmo membros de raças altamente improváveis, como osteon e trogs, podem acabar como seus devotos.\n\nClérigos e frades de Azgher também glorificam o bom tempo, a beleza, a própria vida que floresce sob o sol. Seu brilho sagrado é uma bênção de conforto e segurança, em contraste à escuridão sinistra de Tenebra. Dias de clima firme são presentes deste deus para Arton.",
+ "indumentaria": "Sacerdotes de Azgher normalmente vestem branco com detalhes em dourado. Sempre escondem o rosto, conforme as exigências de sua crença, usando desde simples lenços a belas máscaras douradas, que podem trazer gravada a figura do sol. Outros exibem o símbolo sagrado como joia, bandeira ou escudo.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Não apenas é proibido de se associar a devotos de Tenebra, mas também deve atacar e destruir todos aqueles que encontrar."
+}
+
+== sacerdote-de-hyninn (p. 14) hyninn
+{
+ "id": "sacerdote-de-hyninn",
+ "nome": "Sacerdote de Hyninn",
+ "fonte": "deuses",
+ "pagina": 14,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "hyninn",
+ "texto": "O Deus da Trapaça tem como principais devotos não os sacerdotes, mas os ladrões, que costumam fazer orações antes de realizar algum “serviço”. Ainda assim, esta divindade também tem clérigos e frades. Estes muitas vezes atuam como conselheiros dos chefes de guildas e quadrilhas, quando não são eles mesmos os chefes. Templos dedicados a Hyninn são considerados sagrados pelos ladrões, sendo proibido realizar atividades criminosas ali.\n\nPor não existir uma ordem constituída de Hyninn, um candidato precisa primeiro encontrar um clérigo desse deus e provar sua devoção para ser aceito como discípulo — tarefa nada fácil, exigindo grande esperteza. Ao final do treinamento, o discípulo recebe seu símbolo sagrado ao passar pela prova final: enganar seu próprio mestre.\n\nO símbolo sagrado de Hyninn é uma adaga atravessando uma máscara. Todos os sacerdotes usam esse emblema na forma de um pequeno medalhão, escondido sob a roupa — Hyninn está entre os poucos deuses do Panteão que permitem a seus seguidores ocultar o símbolo sagrado. Não raro, para evitar problemas com a lei, o sacerdote finge ser devoto de outra divindade, vestindo-se e agindo de acordo com o papel.\n\nSendo Hyninn também um patrono das masmorras, é natural que seus clérigos acabem como parte de grupos aventureiros, atuando como especialistas em seus mistérios e perigos. Por suas habilidades ardilosas, este clérigo muitas vezes ocupa os papéis tradicionais dos ladinos, superando portas trancadas, passagens secretas e armadilhas.",
+ "indumentaria": "Quando não precisa esconder sua devoção real, o clérigo de Hyninn se veste como um sacerdote comum, exibindo seus instrumentos de ofício em cintos e bolsas. Vários ocultam o rosto com lenços e máscaras, como se fossem justiceiros misteriosos.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Proibido de dizer mais de cinco verdades por dia. Além disso, seu ato de furtividade diário deve ter CD mínima 20 + metade de seu nível."
+}
+
+== sacerdote-de-kallyadranoch (p. 14) kallyadranoch
+{
+ "id": "sacerdote-de-kallyadranoch",
+ "nome": "Sacerdote de Kallyadranoch",
+ "fonte": "deuses",
+ "pagina": 14,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "kallyadranoch",
+ "texto": "O Deus dos Dragões é um tirano cruel, sem respeito ou apreço pelos mortais, nem preocupação com seu conforto ou bem-estar. Da mesma forma, para o clérigo de Kallyadranoch, todas as outras criaturas são vermes inferiores, existindo apenas para o prazer de sua divindade.\n\nO maior objetivo do clérigo de Kally é comando, controle e dominação. Para agradar a seu deus, este sacerdote busca aterrorizar ou dominar o maior número possível de vítimas. Diferente dos sszzaazitas, não é sutil e traiçoeiro — dragões não se escondem. Este clérigo age abertamente, orgulhoso, ostentando seu poder e majestade.\n\nA maioria dos outros clérigos tende a se organizar em cultos, mas não o servo de Kally — não há espaço para iguais nesta religião. Assim como os dragões, ele é territorial e intolerante. Caso saiba de outro de mesma fé agindo nas proximidades, buscará expulsá-lo ou destruí-lo. Mas sua atitude em relação aos dragões é bem diferente: tenta ser aceito como servo dos grandes répteis, venerando sua majestade, cumprindo cada ordem ou desejo.\n\nPoucos destes clérigos podem ser encontrados em grupos de aventureiros. Quando se aventuram, buscam enaltecer a grandiosidade dos dragões, assegurar que encontros com essas criaturas acabem bem. Para qual dos lados? Quem sabe?\n\nTambém é interessante notar que estes clérigos odeiam e desprezam a corruptela “Kally”, exigindo que o nome de seu patrono seja sempre pronunciado por inteiro.",
+ "indumentaria": "A vestimenta deste sacerdote costuma ser chamativa e colorida, com motivos dracônicos. Muitos usam armaduras decoradas com escamas, garras e presas artesanais, outros preferem majestosos mantos e robes. O clérigo de Kallyadranoch não quer passar despercebido.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Deve oferecer servidão a um dragão maligno adulto ou maior (muitos perdem a vida fazendo essa tentativa). Caso consiga, deve cumprir ordens e realizar oferendas regulares a esse patrono, mesmo quando envolvem sacrifícios humanos."
+}
+
+== sacerdote-de-khalmyr (p. 14) khalmyr
+{
+ "id": "sacerdote-de-khalmyr",
+ "nome": "Sacerdote de Khalmyr",
+ "fonte": "deuses",
+ "pagina": 14,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "khalmyr",
+ "texto": "Quando o Deus da Justiça liderava o Panteão, seus sacerdotes costumavam ser considerados os mais importantes de Arton. Com sua autoridade e retidão inquestionáveis, atuavam não apenas como conselheiros para regentes, mas também como juízes e autoridades máximas.\n\nMas a Arton de hoje é diferente. Khalmyr não comanda mais os deuses e o Reinado foi quase desintegrado pelas últimas guerras — talvez esses eventos tenham ligação. Muitos acreditam que os devotos de Khalmyr falharam em proteger Arton. Para outros, a ação dos campeões da Justiça é agora mais necessária do que nunca.\n\nNas nações restantes do atual Reinado, além de atuarem como conselheiros espirituais, os sacerdotes de alto escalão de Khalmyr desempenham o papel de magistrados na maioria dos tribunais (é comum ver o símbolo de Khalmyr gravado na tribuna do juiz).\n\nApesar desse importante papel oficial e “burocrático” da ordem de Khalmyr, seus sacerdotes também podem ser aventureiros — empenhados em assegurar que os inocentes sejam salvos e o bem e ordem sempre triunfem. Estes clérigos e frades são valorosos em batalha, mas podem ser tão inflexíveis quanto paladinos ao exigir retidão de seus aliados.",
+ "indumentaria": "Sacerdotes de Khalmyr são facilmente reconhecíveis em seus mantos azul-escuros, exibindo em branco o símbolo sagrado. Poucos escolhem vestimentas diferentes.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Em vez de simplesmente esperar por pedidos de ajuda, deve sempre oferecê-la a qualquer pessoa que encontrar. Se houver várias pessoas na cena, oferece ajuda a quem pareça ter mais necessidade. O devoto deve encontrar e ajudar pelo menos um necessitado por dia."
+}
+
+== sacerdote-de-lena (p. 15) lena
+{
+ "id": "sacerdote-de-lena",
+ "nome": "Sacerdote de Lena",
+ "fonte": "deuses",
+ "pagina": 15,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "lena",
+ "texto": "Sempre se acreditou — ou ainda se acredita, em vários pontos de Arton — que apenas mulheres poderiam ser clérigas de Lena, sendo a maternidade um pré-requisito para tal. Contudo, a recente adesão de raças incapazes de reprodução a essa igreja, como golens e osteon, vem provando que a Deusa da Vida é mais tolerante e generosa do que se pensava. Ela admite não apenas devotas que se tornaram mães de maneira convencional, mas também através de adoção ou até meios mágicos. Ainda assim, as clérigas são muito mais numerosas; em grande parte dos templos, apenas mulheres alcançam posições de liderança.\n\nSacerdotisas de Lena atuam principalmente como curandeiras, seja em povoados remotos ou grandes cidades, em campos de batalha ou masmorras escuras. Seus templos louvam a deusa, mas também são clínicas e casas de saúde. Em tempos de guerra, as clérigas acompanham exércitos e curam feridos; devido a esse papel, existe em Arton um costume ancestral de respeito e não-agressão a clérigos no campo de batalha quando não lutam, apenas curam e fornecem suporte.\n\nComo aventureiras, embora evitem lutar ou causar ferimentos, estas clérigas buscam proteger a saúde dos companheiros — e também de seus adversários, quando possível. Uma sacerdotisa de Lena sempre vai preferir capturar inimigos com vida, considerando-a algo precioso e sagrado.",
+ "indumentaria": "Sacerdotisas de Lena vestem cores brilhantes como verde, amarelo e branco. Dizem que elas têm mania de limpeza: gostam de roupas asseadas e banhos constantes (tal “mania” salvou incontáveis vidas de pacientes sob seus cuidados, livrando-os de infecções).",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "As mais ferrenhas clérigas de Lena não recusam ajudar qualquer vítima de um conflito, em qualquer dos lados. Sempre que existe uma criatura ferida ao alcance de sua cura, seja aliado ou inimigo, não pode realizar qualquer outra ação exceto curá-la."
+}
+
+== sacerdote-de-lin-wu (p. 15) lin-wu
+{
+ "id": "sacerdote-de-lin-wu",
+ "nome": "Sacerdote de Lin-Wu",
+ "fonte": "deuses",
+ "pagina": 15,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "lin-wu",
+ "texto": "Conhecidos como shugenja em sua terra natal, grande parte dos clérigos de Lin-Wu vem concentrando seus esforços na reconstrução de Tamu-ra, após sua destruição e abandono pela Tormenta. Contudo, como agradecimento ao Reinado de Arton por sua ajuda valiosa durante a tragédia, grande parte destes sacerdotes também atua no continente, ajudando seus povos a superar adversidades.\n\nSacerdotes de Lin-Wu se consideram em dívida de honra com o Reinado e seus deuses, mostrando grande respeito perante devotos de outras crenças. Ainda assim, estão sempre dispostos a guiar interessados nos próprios caminhos da honra sagrada — o que fazem por seu próprio exemplo, demonstrando honestidade, coragem e dignidade. Estes sacerdotes também priorizam proteger e resgatar tesouros tamuranianos, salvar o que ainda resta de sua cultura ancestral.\n\nPor sua honra elevada, shugenja são considerados membros da alta nobreza no Império de Jade, a elite suprema dos conjuradores — enquanto samurais são a elite guerreira. Lin-Wu ensina que ambos são perfeitos juntos, combinando o calor da magia e a força do aço. Assim, um shugenja aventureiro buscará unir forças com cavaleiros, guerreiros, paladinos e outros combatentes, muito embora ele próprio também seja treinado no uso de armas tradicionais.\n\nSem muita surpresa, para o shugenja não há mal pior que a Tormenta. Ele acompanhará qualquer missão envolvendo livrar Arton dos odiosos demônios akumushi, como chamam os lefeu.",
+ "indumentaria": "O típico clérigo de Lin-Wu veste trajes de seda com as cores brilhantes de seu Deus Samurai: vermelho, verde e dourado.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Sem tolerância à incivilidade estrangeira, o shugenja não permite que seus aliados recorram a ações que exigem testes de Enganação, Ladinagem ou Furtividade; qualquer desses atos é uma desonra!"
+}
+
+== sacerdote-de-marah (p. 16) marah
+{
+ "id": "sacerdote-de-marah",
+ "nome": "Sacerdote de Marah",
+ "fonte": "deuses",
+ "pagina": 16,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "marah",
+ "texto": "Facilmente identificáveis por suas vestes brancas e pelo símbolo que ostentam — uma pena sobre um coração —, sacerdotes de Marah são defensores convictos da paz. Sua principal missão é impedir a violência, evitar guerras, acalmar conflitos e buscar soluções diplomáticas. Por isso, muitos são escolhidos como conselheiros, diplomatas e embaixadores.\n\nNão é raro aqueles que sofreram desgraças buscarem conforto na Ordem de Marah; sobreviventes de tragédias, guerreiros exaustos ou qualquer vítima de violência. Em tempos passados, tornou-se comum encontrar elfos nesta ordem (rompendo com a tradição de devoção élfica quase exclusiva à antiga deusa Glórienn), particularmente entre fugitivos do terrível ataque a Lenórienn. Mais recentemente, refugiados da Guerra Artoniana que tiveram suas vidas destruídas também buscam conforto no culto a Marah. Até mesmo heróis combalidos, cansados de tantas batalhas, terminam seus dias como devotos da deusa.\n\nMas engana-se quem pensa que estes clérigos e frades são sempre solenes, sérios ou pacatos. Marah ensina que a vida deve ser vivida com alegria e amor; devotos celebram esse aspecto da deusa com grandes festas, cerimônias e casamentos. Seus sacerdotes são treinados em canto e dança (a deusa também é venerada por bardos), sempre buscando oportunidades para festejos. Da mesma forma, amor carnal é aclamado como algo sagrado por Marah.\n\nTodos os templos desta fé são magicamente protegidos pela deusa: em seu interior, é impossível cometer qualquer ato violento, como se a própria Marah estivesse presente. Assim, é comum que pessoas em perigo busquem refúgio nesses locais.",
+ "indumentaria": "Clérigos e frades de Marah vestem branco, mas adotam cores mais festivas em celebrações.\n\nUsam mantos, mas também vestimentas mais insinuantes que os sacerdotes de outros deuses.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Nunca participa de um combate, nem mesmo protegendo ou curando aliados. Jamais lança magias que exigem testes de resistência, pois considera isso uma agressão. Recorre a qualquer meio não violento para encerrar um combate, sacrificando a própria vida se necessário."
+}
+
+== sacerdote-de-megalokk (p. 16) megalokk
+{
+ "id": "sacerdote-de-megalokk",
+ "nome": "Sacerdote de Megalokk",
+ "fonte": "deuses",
+ "pagina": 16,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "megalokk",
+ "texto": "De forma similar ao sacerdote de Allihanna, xamãs de Megalokk assumem a missão de proteger monstros que vivem em bandos ou comunidades. Entre esses, temos não apenas raças monstruosas como orcs, trogs e gigantes, mas também povos humanos e outros que escolhem um modo de vida desumano. Isso ocorre em tribos remotas habitando terras inóspitas, como as Sanguinárias, as Uivantes, Galrasia e outras.\n\nEm tais sociedades, que muitas vezes vivem de saquear e pilhar, o xamã assume a liderança — ou atua como conselheiro para um chefe mais forte, transmitindo o desejo de Megalokk. Ele é uma figura misteriosa e temida, mesmo entre os seus, que não ousam contrariá-lo para evitar a fúria divina. Não raras vezes, o clérigo utiliza esse temor para comandar os monstros em proveito próprio, até mesmo se tornando um tirano: Megalokk não se importa. Basta que sigam sendo monstros, atacando e matando, buscando na violência as respostas para tudo na vida e na morte.\n\nPara ser xamã de Megalokk, o sacerdote deve se comprometer com proteger sua espécie e lutar por supremacia, tornar seus seguidores os predadores mais perigosos, buscar o topo da cadeia alimentar. O xamã se torna guardião da cultura e costumes de sua raça (quando houver), ensinando os filhotes e treinando os jovens. Também intermedia contatos com outros povos — nem sempre violentos, quando trazem alguma grande vantagem para a tribo. Um grupo de aventureiros com uma oferenda generosa pode ser capaz de negociar com um xamã.\n\nAlguns humanos e outras raças escolhem ser clérigos de Megalokk, por razões variadas: desilusão total com a sociedade, afinidade com monstros ou simples busca de poder. Muitos fracassam, acabam devorados por aqueles que desejavam proteger. Os bem-sucedidos, no entanto, adquirem poderes impressionantes. Podem até mesmo acabar como aventureiros, quando encontram um grupo que consideram merecedor.",
+ "indumentaria": "Xamãs de Megalokk quase nunca usam roupas, visto que quase sempre têm pelagem, escamas, carapaça e outras formas de proteção corporal. Quase todos, contudo, ostentam montes de amuletos feitos de ossos e outros “troféus”.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Recusa qualquer aliança ou contato pacífico com membros de outros povos, exceto o tipo de monstro que protege. Todos o
+
+== sacerdote-de-nimb (p. 17) nimb
+{
+ "id": "sacerdote-de-nimb",
+ "nome": "Sacerdote de Nimb",
+ "fonte": "deuses",
+ "pagina": 17,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "nimb",
+ "texto": "“Khalmyr tem o tabuleiro, mas quem move as peças é Nimb”. O antigo provérbio, dos tempos em que o Deus da Justiça liderava o Panteão, ainda é considerado atual e válido por sacerdotes do Deus do Caos. Eles acreditam que Arton foi forjada sob uma ilusão de ordem e harmonia, quando na verdade o mundo é governado por caos, sorte e azar. Apenas ao abraçar esse fato podemos alcançar nossos objetivos. Ou, enfim, libertar-nos deles.\n\nDifícil determinar se clérigos e frades de Nimb enlouquecem devido ao contato com o Deus do Caos ou se o buscam por já serem insanos. De qualquer maneira, seu comportamento é percebido como loucura por todos os outros. Alguns são excêntricos, interessantes, até divertidos, enquanto outros são lunáticos perigosos. Para piorar, aqueles que pertencem ao primeiro tipo podem facilmente mudar para o segundo e vice-versa!\n\nSacerdotes de Nimb pregam que tudo é obra do acaso e, simultaneamente, nada é inevitável. Não acreditam em algum futuro predeterminado, traçado para cada indivíduo: o destino muda a cada instante, pois assim é o Caos. Diferente do que se imagina, tal modo de pensar torna estes clérigos e frades aventureiros muito eficazes, sempre prontos para o inesperado. Para eles, trilhar aventuras com a vida sempre em risco é muito mais natural que sossegar em cidades organizadas e enfadonhas. Servos de Nimb raramente desistem de uma missão, mesmo evitando fazer planos extensos para o futuro.\n\nEmbora quase todos estes devotos sejam extravagantes, existem aqueles de comportamento moderado, contido, até racional. Consideram sua loucura valiosa, reservada para momentos importantes. Estes, claro, são os mais perigosos e imprevisíveis...",
+ "indumentaria": "Como esperado, clérigos e frades de Nimb não têm vestimentas típicas. Alguns escolhem trajes clericais convencionais (o que é raro), outros usam vestes que ninguém mais ousaria. A única constante é que adotam faces de dados, ou outros temas relacionados a jogos, como seu símbolo sagrado.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Como oferenda a Nimb, entrega a própria vida ao aleatório. Uma vez a cada sessão (ou a cada mês, em tempo de jogo), coloca-se em uma situação com pelo menos 5% de chance de morte (1 em 1d20). Por exemplo, misturando um doce envenenado a outros dezenove inofensivos,
+
+== sacerdote-de-oceano (p. 17) oceano
+{
+ "id": "sacerdote-de-oceano",
+ "nome": "Sacerdote de Oceano",
+ "fonte": "deuses",
+ "pagina": 17,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "oceano",
+ "texto": "Piratas dizem que o Oceano está desaparecido, culpam uns aos outros por esse evento. Clérigos e frades do Oceano, quando consultados a respeito, questionam essa verdade: suas magias ainda funcionam, seus augúrios ainda revelam verdades, suas Obrigações & Restrições provam que o Deus dos Mares ainda observa suas ações. Mas por que então, diferente de outros deuses, o Oceano deixou de interferir no mundo dos mortais? Por que não pode ser encontrado em seu reino divino? Por que seu avatar nunca mais foi visto? Sacerdotes e outros devotos do Oceano buscam explicação para esse mistério, enquanto seguem cumprindo seus deveres tradicionais — como embaixadores entre o mundo submarino e o mundo seco.\n\nMuitos clérigos e frades do deus dos mares pertencem a raças aquáticas, como sereias, tritões e elfos-do-mar, assumindo os mesmos papéis protetores dos xamãs de Allihanna e Megalokk em suas comunidades nativas. Mas também existem sacerdotes desta fé entre outras raças, sobretudo em regiões costeiras. Ali eles podem ser vistos orientando e protegendo povoados bárbaros, vilas de pescadores, cidades portuárias e até embarcações — entre os marinheiros, acredita-se que ter um destes clérigos a bordo traz sorte e afasta a fúria do mar. Cabe-lhes guiar os povos do mundo seco através das águas, exaltar suas maravilhas e perigos, ensinar a respeitar sua soberania. Da mesma forma, clérigos e frades do Oceano também zelam por criaturas marinhas que visitam o mundo seco.\n\nUm fato interessante sobre clérigos do Oceano é que muitos podem ser vistos carregando grandes pranchas de madeira ou outro material natural, chamada sagna — aparato tradicional de povos praianos, que permite deslizar sobre as águas. É comum que chefes tribais sejam escolhidos entre os mais habilidosos sagnautas, aqueles capazes de cavalgar as maiores ondas. Poucos sabem, porém, que a sagna é igualmente efetiva em combate, funcionando como escudo.",
+ "indumentaria": "Clérigos do Oceano costumam trajar roupas sumárias, próprias para natação, ou mantos adornados com temas náuticos: âncoras, barcos, peixes, estrelas-do-mar...",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Jamais pisa em solo firme, exceto quando cercado de água visível em pelo menos três direções (barcos, navios, cais, ilhotas...). Quando absolutamente
+
+== sacerdote-de-sszzaas (p. 18) sszzaas
+{
+ "id": "sacerdote-de-sszzaas",
+ "nome": "Sacerdote de Sszzaas",
+ "fonte": "deuses",
+ "pagina": 18,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "sszzaas",
+ "texto": "O Deus da Traição é inquestionavelmente maligno. Também é inquestionavelmente o mais inteligente entre os deuses, tendo sido capaz de iludir todos os outros para retornar ao Panteão após sua expulsão. Aqueles que cultuam Sszzaas não oram por sua compaixão; apenas esperam conquistar parte de sua genialidade poderosa, desvendar seus segredos, ser reconhecidos como dignos pelo manipulador supremo.\n\nO sacerdote de Sszzaas acredita que o mundo pertence aos astutos. Cabe a esses liderar, tomar decisões sensatas, enquanto os demais obedecem e servem — idealmente sem perceber que o fazem. Estes sacerdotes vivem por pura meritocracia: o Grande Corruptor vai abençoá-los apenas enquanto fizerem por merecer, não existe bondade ou piedade em seu coração venenoso. Seu mundo é inclemente, competitivo, sem lugar para erros. Lógica e pragmatismo são tudo. Mente é superior a emoção. Tolice e ingenuidade são os maiores pecados.\n\nConforme essa doutrina, muitos clérigos de Sszzaas são malignos, sem consideração pela dignidade e bem-estar de outros seres. Mas nem todos. Há aqueles que usam inteligência afiada e manipulação engenhosa para combater o mal. Enganam bandidos para frustrar seus crimes, trapaceiam vilões para estragar seus planos, confundem monstros para salvar suas vítimas. Por seus métodos questionáveis, muitas vezes acabam em grupos de aventureiros de mesma índole, como bucaneiros, ladinos e nobres. Os mais ousados até acompanham cavaleiros e paladinos, enganando os aliados assim como os inimigos.\n\nEm oposição total a Tanna-Toh, Sszzaas é também o Deus dos Segredos: quanto mais valiosa uma verdade, mais ela precisa ser escondida e protegida. Assim, seus clérigos e frades são guardiões dos mistérios do mundo, evitando que sejam espalhados ou conhecidos. Guardam segredos até a morte, quando então devem entregá-los ao Corruptor e receber sua admiração.",
+ "indumentaria": "Quando não escondem sua devoção, sacerdotes de Sszzaas usam trajes ornamentados com motivos de serpentes. Em outras situações, vestem o que parecer mais vantajoso para seu disfarce atual.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Conhecidos como sszzaazitas, estes fanáticos são os devotos mais ferrenhos de Sszzaas, não raras vezes traindo e matando seus aliados. Cada vez que sobe de nível, um s
+
+== sacerdote-de-tanna-toh (p. 18) tanna-toh
+{
+ "id": "sacerdote-de-tanna-toh",
+ "nome": "Sacerdote de Tanna-Toh",
+ "fonte": "deuses",
+ "pagina": 18,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "tanna-toh",
+ "texto": "Guardiões da história e conhecimentos, sacerdotes de Tanna-Toh têm como missão educar os povos. Em grandes cidades ou aldeias remotas, assumem o papel de professores, ensinando artes, ciências e especialmente leitura e escrita. Seus templos funcionam como escolas, academias, universidades, bibliotecas e museus. Qualquer pessoa em busca de cultura ou informação será bem recebida ali pelos clérigos e frades, conhecidos por sua paciência.\n\nSacerdotes de Tanna-Toh são basicamente pacifistas, mas é um erro vê-los apenas como professores inofensivos. Clérigos da ordem recebem treinamento em combate para proteger o que tanto valorizam e podem ser encontrados atuando como guardas em bibliotecas e museus, ou participando de aventuras que envolvem buscas por conhecimentos perdidos.\n\nCuriosidade é traço comum entre estes sacerdotes, sempre ansiosos por aprender tanto quanto por ensinar. Diante de uma criatura nova, buscam descobrir tudo sobre ela. Conhecendo uma pessoa interessante, logo enchem-na de perguntas. E, entrando em uma masmorra, fazem questão de explorar cada câmara e aposento, sem deixar nenhum canto ignorado.\n\nPela proibição de faltar com a verdade e recusar-se a responder qualquer pergunta, nem sempre é fácil ser devoto desta divindade. Muitas vezes será preciso desenvoltura para dialogar com estranhos, ou até inimigos, sem revelar informações valiosas. Aventureiros furtivos ou trapaceiros certamente têm problemas para agir com estes clérigos, ainda que sua sabedoria e habilidades sejam sempre bem-vindas.",
+ "indumentaria": "Sacerdotes de Tanna-Toh vestem branco, amarelo e/ou cinza claro, em geral cultivando certa elegância acadêmica. Muitos usam óculos (ou monóculos), boinas, cachecóis, lenços e joias delicadas.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Em vez de esperar perguntas, simplesmente revela tudo que existe para saber, mesmo sem ser perguntado. Também é proibido de fazer testes de Enganação ou Furtividade, ou permitir que sejam feitos em sua presença (caso ocorram, deve revelar a verdade e/ou atrapalhar a ação)."
+}
+
+== sacerdote-de-tenebra (p. 19) tenebra
+{
+ "id": "sacerdote-de-tenebra",
+ "nome": "Sacerdote de Tenebra",
+ "fonte": "deuses",
+ "pagina": 19,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "tenebra",
+ "texto": "A Deusa das Trevas é altamente venerada entre os anões, sendo a segunda divindade mais cultuada pela raça, apesar de sua rivalidade com Khalmyr. No reino oculto de Doherimm, onde não é vista como maligna, Tenebra tem grandes templos e uma ordem bem organizada. Embora alguns anões mais tradicionalistas torçam os grandes narizes para ela, escolhendo acreditar que são filhos apenas de Khalmyr, a maior parte dos membros dessa raça considera a Mãe Noite uma amiga, paixão ocasional e quase rival do Deus da Justiça, uma contraparte esperta, questionadora, inventiva e matreira à retidão justa e inflexível de Khalmyr.\n\nAlém de anões, a Deusa das Trevas tem outros seguidores — sobretudo criaturas noturnas ou subterrâneas, mas também humanos e membros de outros povos. Para alguns, ela é uma figura gentil que conforta seus devotos em tempos perigosos e sombrios. Para tantos outros, uma conquistadora implacável que comanda legiões de criaturas profanas.\n\nClérigos e frades de Tenebra se empenham em demonstrar ao mundo que sua padroeira não é um demônio maligno, mas uma deusa de mistério e esperança, que oferece conforto e força a seus devotos. Consideram seu manto de escuridão, que protege da fúria e do calor do sol, uma dádiva gentil. Tanto aqueles que a veneram quanto aqueles que a temem contam com muitos argumentos para justificar sua predileção ou aversão.\n\nQuando o assunto são mortos-vivos, muitos rejeitam a ideia de que Tenebra os criou, enquanto outros dizem que os monstros existem para testar a bravura de quem desafia a escuridão. Outros ainda acreditam que os mortos-vivos sejam um presente da deusa para seus devotos mais fiéis. De fato, muitos arcanistas são devotos da deusa, utilizando esqueletos e zumbis como servos — na rotina diária ou explorando masmorras.",
+ "indumentaria": "Muitos sacerdotes de Tenebra vestem mantos e armaduras negras, exibindo no peito a estrela da deusa. Existem aqueles que consideram seus trajes escuros como honraria à deusa, não poupando elegância e sofisticação.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Proibido de recorrer a qualquer forma de iluminação natural, artificial ou mágica; pode apenas usar visão no escuro e outros sentidos. Além disso, não apenas é proibido de associar-se a devotos de Azgher, mas também deve atacar
+
+== sacerdote-de-thyatis (p. 19) thyatis
+{
+ "id": "sacerdote-de-thyatis",
+ "nome": "Sacerdote de Thyatis",
+ "fonte": "deuses",
+ "pagina": 19,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "thyatis",
+ "texto": "Para o heroico Thyatis, a vida é uma dádiva valiosa e importante demais para ser interrompida. Cabe a seus sacerdotes assegurar que todos em Arton tenham um futuro. Uma segunda chance.\n\nClérigos e frades de Thyatis são famosos por seus dons de profecia, assegurando que os mortais sigam caminhos corretos e seguros, evitando fatalidades. Ou, quando é tarde demais, revertendo essas fatalidades como ressurreições milagrosas. Graças a seus poderes, são procurados por grupos de aventureiros para ressuscitar amigos mortos em batalha, parentes assassinados e outras vítimas de morte não natural. Acreditam que todos merecem uma nova chance, sejam valorosos paladinos ou assassinos implacáveis. Apenas a morte por causas naturais é tolerada por Thyatis.\n\nUm sacerdote deste deus normalmente não aceita pagamento em ouro por realizar seus milagres. Contudo, quando ressuscita alguém, muitas vezes experimenta visões Sharak-Tur, clérigo de Tenebra, sempre andando pela sombra contendo mensagens de Thyatis, atribuindo uma missão àquele que acaba de salvar. É responsabilidade do sacerdote transmitir a notícia ao ressuscitado, que deve cumprir a tarefa como pagamento pela dádiva recebida. Caso a vítima recuse ou desista da missão, começa a definhar dia a dia até ser reduzida a cinzas. O processo pode ser interrompido através de confissão e pedido de perdão a um clérigo de Thyatis, seguido pela retomada da missão.\n\nPor seu respeito extremo pela vida, clérigos e frades de Thyatis rejeitam a ideia de matar membros de quaisquer povos dos deuses. Aqueles que decidem lutar escolhem armas e táticas que desabilitam seus adversários sem matá-los, como manobras e magias de imobilização. De fato, alguns podem ser extremamente violentos, mas são exceções; heroísmo e piedade são as maiores virtudes destes sacerdotes.",
+ "indumentaria": "Clérigos de Thyatis vestem tons chamativos de laranja, dourado e amarelo, emulando as chamas da ave fênix.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Proibido de matar não apenas seres inteligentes, mas quaisquer seres vivos. Além disso, não pode se recusar a ressuscitar nenhuma criatura ao alcance de seus poderes, incluindo inimigos."
+}
+
+== sacerdote-de-thwor (p. 20) thwor
+{
+ "id": "sacerdote-de-thwor",
+ "nome": "Sacerdote de Thwor",
+ "fonte": "deuses",
+ "pagina": 20,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "thwor",
+ "texto": "No passado, o deus menor Ragnar ascendeu ao Panteão como o Deus da Morte, e também como divindade suprema dos goblinoides. Essa ascensão levou à derrota dos elfos e à conquista do continente de Lamnor pela Aliança Negra. Assim, exceto por um culto humano obscuro (que se referia a ele como “Leen”), Ragnar seria então cultuado exclusivamente por goblinoides. Então veio a Flecha de Fogo, cumprindo uma antiga profecia. Ragnar foi derrotado pelo lendário Imperador Supremo Thwor Khoshkothruk, que então se tornou deus maior. Este, diferente de seu antecessor, acolhe todo aquele que abraça os modos duyshidakk.\n\nA maioria dos sacerdotes de Thwor ainda é goblinoide, mas o culto a este deus ultrapassou as fronteiras de Lamnor; seus devotos podem ser encontrados por toda Arton, podem pertencer a todos os povos. No extremo sul do Reinado, perto das Ruínas de Tyrondir, a influência de Thwor leva aldeias humanas a venerá-lo. Tais comunidades abandonaram os modos humanos, tornaram-se duyshidakk, acabando em conflito com outros povoados. Muitas vezes sequer existe um único goblinoide na aldeia: o líder é um clérigo humano, também conhecido como “profeta de Thwor”. Mesmo sem contato com sacerdotes duyshidakk, sua devoção começa após sonhos e visões, ou após algum evento marcante.\n\nAssim, nos dias de hoje um clérigo de Thwor pode surgir em qualquer parte, emergir de qualquer raça. Muitos buscam “O Mundo Como Deve Ser”, conceito enigmático que faz sentido apenas para os duyshidakk — mas, em termos humanos, significa um mundo de liberdade anárquica. Se existe lugar nesse mundo para humanos e outros, os próprios clérigos talvez não saibam.",
+ "indumentaria": "Sacerdotes de Thwor usam trajes típicos da cultura duyshidakk, muitas vezes coloridos e com vários adornos. Contudo, como essa cultura foi suprimida por séculos, as vestimentas podem variar muito.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Atua como protetor de seu povo, mas é um inimigo do Reinado. Suas “missões divinas” se resumem a ataques contra povoados humanos. Todo ser inteligente que recuse devoção a Thwor deve ser destruído."
+}
+
+== sacerdote-de-valkaria (p. 20) valkaria
+{
+ "id": "sacerdote-de-valkaria",
+ "nome": "Sacerdote de Valkaria",
+ "fonte": "deuses",
+ "pagina": 20,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "valkaria",
+ "texto": "Outros clérigos se aventuram para cumprir os objetivos de seus deuses. Clérigos de Valkaria se aventuram porque sim.\n\nA antiga deusa cativa hoje comanda o Panteão, e os sacerdotes da Deusa da Ambição vivem seu melhor momento. Outrora confinados ao reino de Deheon, impedidos de usar poderes divinos além de suas fronteiras, hoje correm o Reinado e além em regozijo. Não há quem incorpore melhor o papel do clérigo heroico clássico, lutando e protegendo aliados com curas divinas. Um sacerdote de Valkaria explora masmorras, protege inocentes, destrói monstros. Acima de tudo, é leal a seus companheiros — é sua missão sagrada apoiá-los, pois Valkaria ama aventureiros.\n\nMas nem tudo são glórias. A deusa ama bravura e ousadia na mesma medida em que odeia indolência e comodismo. Aqueles que desistem de melhorar e se acomodam, perdem seus favores. Para aprazer Valkaria, o clérigo deve viver em constante movimento, viajando o tempo inteiro, buscando desafios cada vez maiores. Deve evoluir e melhorar, sonhar alto, buscar o impossível, sempre. Se tombar em batalha, a deusa o amará ainda mais, acolhendo sua alma em seu reino divino. Assim eles acreditam.\n\nMuito mais polêmica é a proibição de uniões estáveis entre seus devotos. Diz-se que Valkaria não aprova relações duradouras por ser outra forma de estagnação e conforto — a busca por amor e sua conquista devem ser eternas. O dilema entre coração e dever entre seus clérigos desfez incontáveis relacionamentos. Mas existem histórias sobre devotos apaixonados que desafiaram a deusa, passaram por provas duras, conseguiram sua permissão para unirem-se por toda a vida. Há quem diga: no fundo, Valkaria deseja ser desafiada.\n\nClérigos de Valkaria amam sua padroeira. Mas eles também sabem, o sonho de Valkaria é que os mortais superem os deuses. Arsenal, ajudado por Valkaria, foi o primeiro humano a fazê-lo. Quem serão os próximos?",
+ "indumentaria": "Ainda que a estátua da deusa represente seu tempo de cativeiro, quase todos os devotos trazem essa efígie na veste, escudo ou placa peitoral. Há quem utilize uma miniatura metálica da própria estátua como maça ou martelo de guerra. Suas cores preferidas são vermelho e púrpura.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Nunca permanece mais de uma semana na mesma cidade. Tamb
+
+== sacerdote-de-wynna (p. 21) wynna
+{
+ "id": "sacerdote-de-wynna",
+ "nome": "Sacerdote de Wynna",
+ "fonte": "deuses",
+ "pagina": 21,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": "wynna",
+ "texto": "Do camponês mais simplório ao nobre mais erudito, ninguém em Arton questiona a existência da magia. Seus efeitos maravilhosos podem ser testemunhados por qualquer pessoa, suas técnicas podem ser adquiridas por herança ou aprendidas em livros. Muitos acreditam que a magia existe desde sempre, nasceu com a própria Criação, antes dos deuses. Outros, contudo, estão certos de ser uma dádiva oferecida por Wynna.\n\nAbençoados não apenas com mágica divina, mas também arcana, clérigos de Wynna assumem a missão de espalhar essa verdade, apregoando a generosidade da deusa. Para eles, não há diferença entre magia arcana e divina — toda magia provém de Wynna. Essa doutrina pode fazer com que entrem em desacordo com arcanistas descrentes, acusando-os de desrespeito e ingratidão à deusa quando alegam receber seus poderes de outras fontes. Dos auditórios da Academia Arcana às altas torres de Wynlla, o debate é eterno.\n\nClérigos de Wynna pregam que a magia é tão ou mais preciosa que a vida — e, como esta, não deve ser negada a ninguém. Qualquer grupo de aventureiros em necessidade de um conjurador pode contar com seus serviços. Sempre que utiliza mágica para trazer felicidade e boa fortuna a quem precisa, o sacerdote acredita estar aprazendo a Deusa da Magia.\n\nSacerdotes de Wynna assumem cargos políticos importantes em Wynlla e outros lugares onde arcanistas sejam respeitados. Por vezes, também atuam como consultores para regentes, ocupando o papel tradicional de mago real.",
+ "indumentaria": "Muitos destes clérigos usam mantos como magos, outros escolhem indumentárias mais exóticas, refletindo suas magias preferidas. Como única constante, suas vestes incluem anéis metálicos que constituem o símbolo sagrado de Wynna.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Jamais impede a execução de uma magia, nem promove seu cancelamento, de aliados ou inimigos. É proibido de usar Dissipar Magia, Campo Antimagia e similares (mas ainda pode interromper suas próprias magias sustentadas)."
+}
+
+== sacerdote-do-panteao (p. 21) 
+{
+ "id": "sacerdote-do-panteao",
+ "nome": "Sacerdote do Panteão",
+ "fonte": "deuses",
+ "pagina": 21,
+ "classes": [
+  "clerigo",
+  "frade"
+ ],
+ "divindade": null,
+ "texto": "Nem todos os clérigos e frades de Arton escolhem servir a esta ou aquela divindade específica. Alguns acreditam que devem se devotar aos deuses como um todo, cultuar esta incrível família de entidades conhecida como “o Panteão”.\n\nO clérigo do Panteão reconhece que os deuses não são perfeitos, nem infalíveis; o fato de lutarem entre si, morrerem e serem substituídos prova isso. Ainda assim ele os respeita como criadores de Arton, os grandes responsáveis pelos milagres (e tragédias) no mundo. Sempre se refere aos “deuses” quando fala de sua fé, mas pode invocar seus nomes conforme a situação, orando por justiça a Khalmyr, cura a Lena, sabedoria a Tanna-Toh e assim por diante.\n\nPor sua mente aberta e disposição para aceitar diferenças, o clérigo do Panteão é muito mais compassivo e condescendente que aqueles dedicados a um único deus. É raro que censure isso ou aquilo, sabendo que haverá uma divindade para aprovar qualquer pensamento ou ação. Por outro lado, há quem acuse esses sacerdotes de hipocrisia, pois sempre invocam o deus mais conveniente para justificar cada situação.\n\nDiferente do que se pensa, estes sacerdotes são bastante comuns. Existem especialmente em comunidades distantes e isoladas, longe da influência de cultos específicos. Quando uma vila ou aldeia tem apenas um sacerdote, provavelmente será um destes.",
+ "indumentaria": "Sacerdotes do Panteão se vestem de forma simples, em mantos ou batinas. Quando são aventureiros, usam qualquer tipo de armadura, mas não armas cortantes ou perfurantes — essas derramam sangue, algo que eles consideram proibido.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Acredita com fervor que todo o Panteão deve ser cultuado; favorecer este ou aquele deus acaba atraindo o desfavor dos outros dezenove. Não se associa a devotos de deuses específicos. Além de PM adicionais (p. 11), o sacerdote do Panteão fundamentalista recebe um poder de combate ou de destino a sua escolha.",
+ "devocaoAmpla": true
+}
+
+== autoridades-divinas (p. 22) 
+{
+ "id": "autoridades-divinas",
+ "nome": "Autoridades Divinas",
+ "fonte": "deuses",
+ "pagina": 22,
+ "texto": "Opoder Autoridade Eclesiástica descreve benefícios gerais para personagens com uma posição formal em suas respectivas igrejas. Esta seção apresenta uma versão alternativa desse poder, com efeitos específicos para membros do clero de cada um dos vinte deuses do Panteão.",
+ "classes": [
+  "clerigo",
+  "frade"
+ ]
+}
+
+== druidas (p. 24) 
+{
+ "id": "druidas",
+ "nome": "Druidas",
+ "fonte": "deuses",
+ "pagina": 24,
+ "texto": "Druidas de Arton são reclusos, vivendo isolados em áreas selvagens — ou, às vezes, reunindo-se em pequenos grupos. Por seu contato maior com a natureza, eles sabem sobreviver nos ermos e lidar com animais, mas têm dificuldade em se relacionar com pessoas e agir em grandes centros urbanos. Pouca coisa consegue deixar um druida mais nervoso que uma cidade cheia de gente.\n\nTrês novos druidas apresentados a seguir — Aharadak, Tenebra, Arton — não estão disponíveis no livro básico Tormenta20. Utilize-os em conjunto com as regras vistas no Capítulo 1.",
+ "classes": [
+  "druida"
+ ]
+}
+
+== druida-de-aharadak (p. 24) aharadak
+{
+ "id": "druida-de-aharadak",
+ "nome": "Druida de Aharadak",
+ "fonte": "deuses",
+ "pagina": 24,
+ "classes": [
+  "druida"
+ ],
+ "divindade": "aharadak",
+ "texto": "A tempestade aberrante se infiltrou no Panteão. Aharadak, o Devorador, assassinou Tauron e se tornou o Deus da Tormenta, impactando Arton profundamente. A Tormenta, antes uma força invasora, agora é parte de Arton. Mesmo que algumas áreas tenham sido eliminadas, muitas persistem, e suas criaturas se espalham pelo Reinado. Os lefou, meios-demônios da Tormenta, estão presentes em comunidades humanas, às vezes aceitos. Para muitos, a Tormenta é agora um fato da vida.\n\nIsto é, assim acreditam aqueles que se tornam druidas de Aharadak. Eles assumem a missão de proteger uma suposta harmonia entre Arton e a Tormenta, entre Criação e Anticriação. Demonstram que as criaturas lefeu não diferem tanto das feras de Allihanna, dos monstros de Megalokk ou dos seres do Oceano. Acolhem as aberrações rubras como parceiros. Mais ainda, adotam formas selvagens horrendas com poderes da Tormenta.\n\nDruidas de Aharadak acreditam em uma harmonia entre Arton e a Tormenta, tratando os lefeu como seres naturais. Adotam formas horrendas e são odiados, vistos como traidores que corrompem a natureza. Devotos de Allihanna e Megalokk se unem contra eles, temendo que a Tormenta tenha realmente se tornado parte de Arton.\n\nEmbora tudo na Tormenta seja alienígena, druidas de Aharadak entendem e controlam seus demônios, vendo-os como irmãos em batalha contra inimigos como mortos-vivos e vilões. Sonham com um futuro em que Arton acolherá a Tormenta, formando um ser coletivo supremo. Muitos heróis, contudo, consideram intolerável sua tentativa de apaziguar os lefeu.\n\nGrupos de aventureiros às vezes aceitam este druida, como aceitariam colegas lefou. Contudo, assim como um druida de Allihanna busca apaziguar conflitos com feras naturais, o druida de Aharadak tentará o mesmo em relação aos lefeu. E para muitos heróis isso é intolerável.",
+ "indumentaria": "Invariavelmente, veste vermelho. De preferência trajes rústicos com materiais obtidos em áreas de Tormenta.",
+ "obrigacoes": "Mesmas do devoto de Aharadak.",
+ "consideracoes": "O druida de Aharadak, como outros devotos, tem acesso aos poderes concedidos de sua divindade.",
+ "fundamentalista": "Jamais ataca lefou e criaturas da Tormenta."
+}
+
+== druida-de-allihanna (p. 24) allihanna
+{
+ "id": "druida-de-allihanna",
+ "nome": "Druida de Allihanna",
+ "fonte": "deuses",
+ "pagina": 24,
+ "classes": [
+  "druida"
+ ],
+ "divindade": "allihanna",
+ "texto": "“Se todos os deuses bondosos têm paladinos, por que não Allihanna?\". A Deusa da Natureza tem, sim, seus campeões sagrados. Eles se chamam druidas.\n\nEnquanto o clérigo desta deusa protege comunidades humanoides nos ermos, o druida faz o oposto — vive entre as feras, devotado a sua proteção. De fato, “druida de Allihanna” é praticamente uma redundância; quase todos os druidas amam a natureza, não há druida em Arton sem devoção profunda a esta deusa. Alguns duvidam, inclusive, que Oceano seja o verdadeiro patrono das formas de vida marinhas. Quanto a Megalokk, seus monstros não são aceitos como parte do mundo natural, e seus “druidas” seriam apenas anomalias profanas.\n\nPoucas vezes recebendo educação formal de mestres, druidas adquirem sua devoção e recebem seus poderes através de sonhos com Allihanna, ou outros meios sobrenaturais — não sendo raro algum animal sagrado da deusa, ou ela própria em forma de avatar, se encarregar desse treinamento. Muitos consideram toda a vida natural como algo sagrado, evitando qualquer dano a qualquer ser vivo (sabe-se até mesmo de druidas dahllan que, como as plantas, vivem apenas de água e luz). Outros entendem que toda criatura tem seu lugar no Grande Ciclo, morrendo para que outras possam viver, mas jamais tolerando mortes sem propósito.",
+ "indumentaria": "Muitos druidas vestem apenas trapos. Outros encontram formas criativas de conseguir material para roupas: couro de grandes répteis (que descamam de tempos em tempos), membranas de grandes ovos, seda de casulos, conchas, folhas, flores, plumas. Outros ainda tratam com carinho uma vestimenta obtida em alguma ocasião especial, ou recebida de alguém importante.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Jamais ataca animais ou monstros com Natureza Vegetal, nem permite que seus aliados o façam. Além disso, não apenas é proibido de se associar a devotos de Megalokk, mas também deve atacar e destruir todos aqueles que encontrar."
+}
+
+== druida-de-megalokk (p. 25) megalokk
+{
+ "id": "druida-de-megalokk",
+ "nome": "Druida de Megalokk",
+ "fonte": "deuses",
+ "pagina": 25,
+ "classes": [
+  "druida"
+ ],
+ "divindade": "megalokk",
+ "texto": "Um xamã de Megalokk lidera uma comunidade de algum povo monstruoso, em um arremedo de civilização. Seu druida, pelo contrário, rejeita os próprios conceitos de “civilização” e “povo”. Considera-os absurdos totais, insultos ao Deus dos Monstros. Vários, contudo, adotam monstros variados como parceiros.\n\nO druida de Megalokk busca ser mais monstruoso que os próprios monstros, assumindo uma forma terrível após outra. Ele não vive em “harmonia” com monstros, nem tem qualquer preocupação em protegê-los — pois monstros existem apenas para lutar e matar, até mesmo os seus. Como o louvado Monstro-Pai, ele deseja vingança contra as criações mortiças dos outros deuses, por ousarem confinar os monstros às Sanguinárias e outros pontos remotos, tomando Arton para si.\n\nQuase todo druida do Deus dos Monstros simplesmente odeia todos os outros seres, atacando e matando tudo que encontra. Onde ele habita, histórias de horror abundam, camponeses temem se afastar de suas aldeias. Encontrar e destruir a criatura para restaurar a paz na região acaba se tornando missão comum para aventureiros.\n\nTodo druida de Megalokk busca demonstrar, através da própria violência e selvageria, a grandiosidade de seu patrono. Uns poucos acabam unidos a grupos de aventureiros, cujas missões sempre oferecem oportunidades para lutar e matar; ele será um aliado poderoso, mas difícil (senão impossível)\n\nde ser controlado. Nada enfurece mais este druida que qualquer tentativa de restringir sua liberdade. Contudo, pode ser possível conviver com ele através do reconhecimento constante de sua superioridade, e/ou quantidades fantásticas de comida.",
+ "indumentaria": "Visto que suas formas selvagens monstruosas acabam por destruir qualquer vestimenta, druidas de Megalokk quase nunca se incomodam em vestir algo. No máximo, usam trajes rústicos de pele ou carapaça extraída de presas anteriores.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Jamais se associa a ninguém. Todos os outros seres, incluindo monstros, servem apenas como oferenda a Megalokk. Ou comida."
+}
+
+== druida-do-oceano (p. 25) oceano
+{
+ "id": "druida-do-oceano",
+ "nome": "Druida do Oceano",
+ "fonte": "deuses",
+ "pagina": 25,
+ "classes": [
+  "druida"
+ ],
+ "divindade": "oceano",
+ "texto": "Aliado das criaturas marinhas, este druida se mantém afastado do conflito entre Allihanna e Megalokk. A Deusa da Natureza e o Deus dos Monstros possuem devotos entre os seres do mar, cada um protegendo suas respectivas criaturas. No entanto, o Grande Oceano é imparcial em relação a animais e monstros, acolhendo e resguardando todos que buscam a força de suas águas. Os verdadeiros inimigos deste druida são os habitantes do Mundo Seco, que invadem os mares para saquear, pilhar e matar.\n\nDruidas do Oceano vivem quase sempre na escuridão profunda, vigiando os reinos submarinos e raramente emergindo por qualquer motivo — desde o desaparecimento misterioso da divindade, agem como guardiões ainda mais obstinados. Assim, sereias, tritões, elfos-do-mar e outras raças submarinas são os que mais frequentemente seguem esse caminho — embora eles às vezes apareçam entre humanos e outros povos, sempre com origens exóticas. Sabe-se de osteon que emergem de naufrágios como druidas, assim como golens perdidos no mar e então ressuscitados, suas carcaças cheias de cracas e corais.\n\nUm druida do Oceano atuando com aventureiros será muitíssimo incomum, visto que suas jornadas muitas vezes os levam para longe da água salgada. Ele muito provavelmente será apenas um companheiro ocasional quando percorrem áreas costeiras. Ou vai recorrer a soluções criativas para demonstrar a majestade do Oceano mesmo na aridez do Mundo Seco.",
+ "indumentaria": "É raro que usem qualquer tipo de vestimenta, além de tangas simples ou algas marinhas. Também não costumam usar armas, armaduras, ferramentas ou qualquer objeto que se deteriore em contato prolongado com a água do mar.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Jamais deixa a água, nem por um instante."
+}
+
+== druida-de-tenebra (p. 26) tenebra
+{
+ "id": "druida-de-tenebra",
+ "nome": "Druida de Tenebra",
+ "fonte": "deuses",
+ "pagina": 26,
+ "classes": [
+  "druida"
+ ],
+ "divindade": "tenebra",
+ "texto": "Os druidas de Allihanna, Megalokk e Oceano têm em comum a veneração e proteção de seres vivos, sejam naturais ou não. Porém, nem todos os seres em Arton são desse tipo. Tenebra, a Mãe Noite, dá vida aos mortos que, embora movidos mais por instinto que intelecto, ainda existem e sentem. Desprezados por devotos de outros deuses e usados como servos sem alma por necromantes, os mortos-vivos encontram proteção nos druidas de Tenebra.\n\nEstes druidas escolhem a companhia dos mortos após decepções, banimentos ou por incapacidade de se ajustar à sociedade. Habitam necrópoles, antigos cemitérios, vastidões desoladas e outros locais onde os mortos-vivos podem espalhar seu terror.\n\nEnquanto outros druidas dominam os ermos, habitando florestas e outros terrenos naturais, druidas de Tenebra escolhem lugares assombrados como ruínas e cemitérios — ou aqueles onde ocorreram grandes morticínios, como a Conflagração do Aço e outros campos de batalha. Embora muitos os considerem perigosos para os povos ao redor (e alguns realmente o são), muitas vezes ocorre o contrário; o druida zeloso e vigilante evita que mortos-vivos abandonem seus sítios e que tragam terror às cidades, acabando por proteger tanto os vivos quanto os mortos. Esse tipo de druida se tornou particularmente comum no reino de Aslothia, onde povoados convivem com a ameaça constante de esqueletos, zumbis e coisas muito piores.\n\nManter o equilíbrio entre vida e morte em vida é difícil e solitário. Druidas de Tenebra raramente encontram aliados, exceto entre os mortos-vivos. Alguns se unem a aventureiros para combater necromantes, mas enfrentam conflitos de interesse com devotos de outros deuses. Seus companheiros animais são versões esqueléticas ou zumbis de feras naturais, muitas vezes reanimadas após grandes jornadas em busca da carcaça certa.",
+ "indumentaria": "Como outros devotos de Tenebra, preferem se vestir de negro. Muitos usam armaduras ou ornamentos de ossos, feitos com partes de mortos-vivos destruídos, para honrá-los.",
+ "obrigacoes": "Mesmas do devoto de Tenebra.",
+ "consideracoes": "O druida de Tenebra, como outros devotos, tem acesso aos poderes concedidos de sua divindade.",
+ "fundamentalista": "Jamais ataca mortos-vivos, mesmo que seja atacado por eles."
+}
+
+== druida-de-arton (p. 26) 
+{
+ "id": "druida-de-arton",
+ "nome": "Druida de Arton",
+ "fonte": "deuses",
+ "pagina": 26,
+ "classes": [
+  "druida"
+ ],
+ "divindade": null,
+ "texto": "Enquanto devotos de Allihanna e Megalokk se antagonizam, achando que suas criações têm mais direito a Arton, alguns druidas consideram esse conflito tolo. Para eles, toda forma de vida é sagrada: animais, plantas, feras, monstros, até mesmo a Tormenta.\n\nO druida de Arton não distingue entre seres viventes. Todo ser, incluindo aqueles não considerados vivos, tem o direito de existir. Embora respeitem Lena, estes druidas acreditam que a vida é maior que o Panteão, e que os deuses foram criados pela vida, não o contrário.\n\nPara o druida de Arton, pouco importa se as criaturas nascem de reprodução natural (como a maioria das crias de Allihanna), são formadas por meios fantásticos (a maioria dos monstros de Megalokk) ou trazidas a este mundo artificialmente (quase todos os construtos). Mesmo espíritos e mortos-vivos são ainda considerados seres viventes — vida diferente, exótica, mas ainda vida. Chegam ao cúmulo de respeitar as próprias aberrações da Tormenta, julgando merecerem lugar em Arton tanto quanto quaisquer entidades.\n\n“Se respeitam toda a vida em todas as suas formas, então contra quem lutam?\". Estes druidas lutam contra ameaças à vida, como exterminadores de espécies ou assassinos sem sentido. Desprezam caçadores que matam por glória, fascistas movidos por ódio, cultistas que sacrificam por deuses. No entanto, aceitam matar para subsistência ou autodefesa, seguindo o Grande Ciclo.\n\nO druida de Arton cultiva relação muito especial com as criaturas elementais, estranhos seres não abençoados nem por Allihanna, nem Megalokk. Tais entidades são prova do poder irrestrito da vida pura, capaz de se manifestar mesmo nos componentes mais fundamentais da Criação. O druida não apenas controla esses seres (considerados imprevisíveis e indomáveis por quase quaisquer outros); também compartilha de seus poderes, recorrendo à forma selvagem para transformar partes do corpo — até mesmo o corpo inteiro — em fogo, água, terra e outros.",
+ "indumentaria": "Druidas de Arton vestem apenas materiais que não exigem sacrifícios desnecessários de seres viventes. Lã tosquiada, seda de casulos ou teias, membranas de grandes ovos, couro descamado de répteis...",
+ "obrigacoes": "Nunca matar ou destruir seres que não ameaçam sua própria sobrevivência, ou a de seus aliados.",
+ "consideracoes": "Como o clérigo do Panteão e o p
+
+== paladinos (p. 28) 
+{
+ "id": "paladinos",
+ "nome": "Paladinos",
+ "fonte": "deuses",
+ "pagina": 28,
+ "texto": "Em Arton, os paladinos existem em sua forma mais clássica: guerreiros sagrados, abençoados pelos deuses, defensores do bem e da ordem. Eles são treinados de maneira semelhante aos clérigos: acolhidos em templos e mosteiros desde a infância, são instruídos nos caminhos da justiça e da nobreza, além de serem preparados como guerreiros para combater o mal.\n\nHá casos de indivíduos de valor extraordinário que são escolhidos pelos próprios deuses e recebem o título de paladino por seus méritos, sem qualquer contato com sacerdotes ou templos. No entanto, esses casos são exceções; a maioria dos paladinos atua como soldados de elite em ordens clericais.\n\nEntre os deuses maiores, apenas Azgher, Khalmyr, Lena, Lin-Wu, Marah, Tanna-Toh, Thyatis e Valkaria têm paladinos.",
+ "classes": [
+  "paladino"
+ ]
+}
+
+== paladino-de-azgher (p. 28) azgher
+{
+ "id": "paladino-de-azgher",
+ "nome": "Paladino de Azgher",
+ "fonte": "deuses",
+ "pagina": 28,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": "azgher",
+ "texto": "Os soldados santos do Deus-Sol são ensinados que as piores ameaças se escondem nas sombras, onde devem ser encontradas e exterminadas. Eles avançam escuridão adentro brandindo suas espadas de chamas, levando purificação aos sítios profanos e destruindo o mal que espreita na noite.\n\nPaladinos de Azgher são perseguidores incansáveis dos mortos-vivos, essas abominações de Tenebra que rastejam na noite. Consideram a criação desses seres como profanação antinatural, o crime mais abominável na existência. Mesmo o mais nobre e bem-intencionado osteon terá grande dificuldade em convencer um guerreiro santo de Azgher a poupar sua não vida, sendo alguns dos companheiros mais improváveis em um grupo de aventureiros.\n\nA pior vergonha na história dos devotos de Azgher foi a traição de Raz-Al-Baddinn, seu antigo sumo-sacerdote, como o atual clérigo máximo de Tenebra. Outrora liderando o culto do Deus-Sol ao lado do irmão gêmeo, Al-Baddinn acabaria seduzido e convocado pelas Trevas. Não há paladino de Azgher que não sonhe encontrar e punir o maior infiel na história da ordem.",
+ "indumentaria": "Diferente do paladino clássico, muitas vezes visto como um cavaleiro em armadura brilhante, o soldado santo de Azgher se veste como os povos do deserto. Usa trajes brancos que dispersam calor, com detalhes dourados, muitas vezes exibindo o símbolo sagrado em um escudo pequeno. Traz o rosto oculto, conforme as exigências de seu deus.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Como o sacerdote. Além disso, também é proibido de se associar a necromantes e mortos-vivos (incluindo osteon), devendo atacar e destruir todos que encontrar."
+}
+
+== paladino-de-khalmyr (p. 28) khalmyr
+{
+ "id": "paladino-de-khalmyr",
+ "nome": "Paladino de Khalmyr",
+ "fonte": "deuses",
+ "pagina": 28,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": "khalmyr",
+ "texto": "Não há, em Arton, maiores campeões do bem e da ordem que os paladinos de Khalmyr. Os heróis mais admirados e respeitados pelo povo — e os mais temidos pelos vilões. Como esperado de soldados santos do próprio Deus da Justiça.\n\nPaladinos de Khalmyr fazem cumprir as leis, sejam aquelas prescritas por regentes mortais em seus reinos, sejam os comandos do próprio Khalmyr — e quando elas entram em conflito, obviamente a palavra divina tem precedência. Mesmo um nobre ou regente local pode ser repreendido por um paladino legítimo. Poucas vezes a autoridade do guerreiro sagrado é questionada, todos sabem que podem confiar em seu julgamento — Khalmyr não abençoa os falsos ou mal-intencionados com seu poder. Claro, tamanha confiança vem acompanhada de responsabilidade enorme. Quando o paladino comete uma injustiça, um erro de julgamento, as consequências para toda a ordem são terríveis. A mais absoluta retidão é necessária.\n\nPaladinos da Justiça muitas vezes pertencem a uma das duas grandes ordens devotadas a Khalmyr: a Ordem de Khalmyr, sediada nas Montanhas Lannestul, na costa oeste de Arton; ou a Ordem da Luz, localizada em Norm, no reino de Bielefeld. Alguns atuam de forma independente; esses às vezes são vistos como renegados, precisando se esforçar mais para provar sua autoridade e boa vontade.",
+ "indumentaria": "O paladino da Justiça se veste de azul e branco, exibindo com orgulho o símbolo sagrado de Khalmyr em sua armadura, escudo ou flâmula.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Como o sacerdote."
+}
+
+== paladino-de-lena (p. 29) lena
+{
+ "id": "paladino-de-lena",
+ "nome": "Paladino de Lena",
+ "fonte": "deuses",
+ "pagina": 29,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": "lena",
+ "texto": "Lena tem quase exclusivamente mulheres como clérigas, e essas seguem votos que as impedem de realizar qualquer ato violento contra outras criaturas. Assim, guerreiros sagrados parecem ter pouco em comum com os interesses da deusa. No entanto, eles existem!\n\nPaladinos de Lena estão entre os poucos homens que podem receber poder divino da Deusa da Vida. Sua origem mais comum é quando são filhos de sacerdotisas, então orientados a seguir o caminho do soldado santo — embora pouquíssimos continuem até o final. Contudo, sabe-se de lendas sobre paladinos de procedências muito diferentes, atendendo ao chamado caloroso da deusa em qualquer tribo, aldeia ou palácio.\n\nOutros paladinos combatem e destroem o mal. Paladinos de Lena, em vez disso, protegem a vida — sendo comum que acompanhem as clérigas como seus guarda-costas. Seu poder mágico de cura é superior ao de outros paladinos, mas suas restrições de combate acabam se mostrando mais severas. Proibidos de usar qualquer arma, ataque ou magia capaz de causar ferimentos, suas opções de combate ficam restritas a manobras ou ataques de imobilização, esquiva, desarme e outras.\n\nPaladinos de Lena são mais bondosos, generosos e atenciosos que outros guerreiros sagrados. Devido à natureza matriarcal da ordem, assim como a sua própria deusa, demonstram grande respeito por mulheres. Muito poucos acabam em grupos de aventureiros, visto que esses quase sempre recorrem a soluções violentas. Alguns, no entanto, acreditam ser capazes de proteger seus companheiros e ensinar-lhes o valor da Vida.",
+ "indumentaria": "Como as sacerdotisas, paladinos de Lena vestem verde, amarelo e branco. São reconhecidos por exibir a lua prateada, símbolo da deusa.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Não pode causar nenhum tipo de dano, nem mesmo dano não letal."
+}
+
+== paladino-de-lin-wu (p. 29) lin-wu
+{
+ "id": "paladino-de-lin-wu",
+ "nome": "Paladino de Lin-Wu",
+ "fonte": "deuses",
+ "pagina": 29,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": "lin-wu",
+ "texto": "Embora sejam conhecidos no Reinado por esse título, a cultura de Tamu-ra não tem paladinos. Seus guerreiros santos são os samurais, campeões sagrados de Lin-Wu, guiados pela honra absoluta.\n\nNem todos os samurais manifestam exatamente os mesmos poderes divinos. Aqueles atuando longe de sua terra natal, no entanto, acabam adotando as mesmas habilidades e poderes dos paladinos locais — como forma de respeito aos deuses estrangeiros ou por razões misteriosas que apenas Lin-Wu conhece. Embora, em sua sociedade, “samurai de Lin-Wu” seja uma redundância, alguns adotam o título em outras terras, deixando sua devoção mais clara aos locais.\n\nSamurais são conhecidos por servir a um lorde, que pode ser um senhor feudal, ou mesmo o próprio Imperador. O paladino de Lin-Wu, da mesma forma, adota o próprio Deus da Honra como seu mestre absoluto. Clérigos da ordem, os shugenja, são aceitos como seus representantes e também devem ser obedecidos. A aliança entre samurai e shugenja é sagrada, sendo uma grande infelicidade quando não acontece essa harmonia.\n\nAssim como os clérigos, paladinos de Lin-Wu consideram-se em dívida de honra com o Reinado de Arton, por acolher os refugiados de Tamu-ra em sua capital durante o ataque da Tormenta. É normal vê-los integrando grupos de aventureiros em missões para proteger o povo artoniano, especialmente quando envolve combater a Tormenta.",
+ "indumentaria": "Como os clérigos, vestem vermelho, verde e/ou dourado em tons brilhantes. Preferem a armadura tradicional de seu povo — mas, por serem raras e dispendiosas nestas terras, podem adotar peças locais por praticidade.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Como o sacerdote. Além disso é também proibido de se associar a devotos de Aharadak, também devendo atacar e destruir todos que encontrar."
+}
+
+== paladino-de-marah (p. 30) marah
+{
+ "id": "paladino-de-marah",
+ "nome": "Paladino de Marah",
+ "fonte": "deuses",
+ "pagina": 30,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": "marah",
+ "texto": "Paladinos são guerreiros santos, então é difícil imaginar que a Deusa da Paz recorra a eles. Na verdade, o paladino de Marah é mais eficiente em combate do que o senso comum leva a acreditar.\n\nComo os clérigos, paladinos de Marah buscam apaziguar conflitos da forma mais compassiva possível. Cientes de que seus adversários quase sempre recorrem à violência, atuam como muralhas protetoras vivas para seus aliados, atraindo ataques para si, perseverando, restaurando os próprios ferimentos — até que seus companheiros estejam em segurança ou consigam nulificar a ameaça. Claro, o paladino não concorda que isso seja alcançado por meios agressivos; vai preferir aliar-se a outros que, mesmo não sendo devotos, compartilhem de seus ideais pacifistas. Ele aceita que seus colegas usem violência moderada, apenas em situações de necessidade.\n\nPaladinos de Marah não protegem apenas a paz, mas também a felicidade. São inimigos de todos que buscam causar sofrimento e miséria. Um destes guerreiros santos é capaz de interromper sua viagem e conversar longamente com o ancião amargurado que encontrou no caminho. Ajudar o fazendeiro em dificuldades com a colheita. Aconselhar o jovem bardo apaixonado na conquista da caçadora élfica. Perguntar à criança o motivo de seu choro, então salvar seu cão perdido. Fazer sorrisos retornarem é seu modo de agradar a deusa.\n\nA positividade do paladino de Marah raramente encontra rival. Ele acredita não existir poder maior que o Amor e está sempre disposto a provar.",
+ "indumentaria": "Paladinos de Marah vestem branco. Mas, por seu papel como protetores, tendem a usar as armaduras mais pesadas que conseguem.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Nunca permite que seus aliados causem perda de vida ou dano, nem mesmo dano não letal.",
+ "regraEspecial": "Para representar suas habilidades únicas como um campeão da Deusa da Paz, o paladino de Marah pode substituir Luta por Diplomacia em suas perícias iniciais, e inclui Atuação e Luta em suas perícias de classe. Além disso, ele pode substituir a habilidade Golpe Divino pela seguinte.",
+ "habilidadeAlternativa": {
+  "id": "mensagem-de-paz",
+  "nome": "Mensagem de Paz",
+  "substitui": "golpe-divino",
+  "texto": "Você pode gastar uma ação padrão e 1 PM para diminuir o desejo de violência de uma criatura em alcan
+
+== paladino-de-tanna-toh (p. 30) tanna-toh
+{
+ "id": "paladino-de-tanna-toh",
+ "nome": "Paladino de Tanna-Toh",
+ "fonte": "deuses",
+ "pagina": 30,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": "tanna-toh",
+ "texto": "A Deusa do Conhecimento não é necessariamente pacífica. Conhecimento é um tesouro valioso como outro qualquer. Muitas vezes é preciso lutar para obtê-lo, ou para protegê-lo.\n\nPaladinos de Tanna-Toh são especializados em missões que envolvem resgatar ou salvar tesouros culturais. São treinados para reconhecer e localizar esses itens de forma mais eficiente que outros paladinos, constantemente participando de expedições para encontrar relíquias e artefatos perdidos. Grupos de aventureiros que prestam serviços à Academia Arcana e a outros patronos eruditos muitas vezes contam com um destes entre seus membros.\n\nOutro papel vital destes paladinos é proteger a verdade. Eles lutam para desvendar enigmas, expor mentiras, dissipar intrigas. Em cortes e grandes centros urbanos, impedem que falsidades e boatarias causem a derrocada das instituições. Nem mesmo os paladinos de Khalmyr são guardiões tão ferrenhos da retidão dos poderosos.\n\nAinda que habilidoso em combate, o paladino de Tanna-Toh prefere superar obstáculos com sagacidade e astúcia, honrando as graças de sua deusa. Se houver um meio criativo para vencer um conflito, em vez de simplesmente atacar com sua espada, ele o tentará. Em geral respeita arcanistas e inventores por suas mentes brilhantes — e até ladinos, quando escolhem usar sua perícia para o bem.",
+ "indumentaria": "Um paladino de Tanna-Toh em geral usa armadura mais leve que outros guerreiros santos. Como o clérigo, veste cinza, branco e/ou amarelo.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Como o sacerdote. Além disso, sempre informa sua verdadeira identidade e ocupação antes de iniciar uma conversa."
+}
+
+== paladino-de-thyatis (p. 31) thyatis
+{
+ "id": "paladino-de-thyatis",
+ "nome": "Paladino de Thyatis",
+ "fonte": "deuses",
+ "pagina": 31,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": "thyatis",
+ "texto": "O Deus da Ressurreição e da Profecia tem poucos paladinos. Eles existem para ensinar a Arton que o bem e a justiça nunca morrem. Assim como eles próprios.\n\nMuitos paladinos de Thyatis recebem o dom da imortalidade. Quando morrem, retornam à vida magicamente em poucos dias, independentemente da causa da morte. Se forem queimados, suas cinzas se reúnem para reformar o corpo. Cortados em mil pedaços, seus fragmentos se unem novamente. Mesmo que os pedaços sejam separados e enterrados longe um do outro, um deles regenerará por completo, trazendo o paladino de volta. Não há morte.\n\nEsse dom torna os paladinos de Thyatis muito poderosos, mas não invencíveis. Existe uma forma secreta de matá-los permanentemente, chamada Morte Verdadeira. Pode ser qualquer evento comum que acompanhe uma morte: um gole de vinho élfico, o soco de um ogro, o toque de um dragão, uma gota de chuva no outono... Se esse evento secreto ocorre, o paladino morre instantaneamente e não pode ser ressuscitado. Para descobrir sua Morte Verdadeira antes que ocorra, o paladino pode realizar uma missão especial para Thyatis. A informação valiosa é então revelada por um alto clérigo, pelo sumo-sacerdote ou pelo próprio Thyatis.\n\nComo esperado, um paladino de Thyatis luta para que todos tenham uma segunda chance. Tem poder combativo elevado mas, como os clérigos, é proibido de matar seres inteligentes. Sem temer dor ou morte, não hesita em recorrer à imortalidade para salvar inocentes e proteger seus aliados, “sacrificando-se” sempre que houver vantagem.",
+ "indumentaria": "Prefere armaduras vistosas para atrair ataques inimigos, sempre adornadas com a ave fênix e suas cores: amarelo, laranja, dourado.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Proibido de matar não apenas seres inteligentes, mas quaisquer seres vivos.",
+ "regraEspecial": "Imortais. Paladinos com Dom da Imortalidade que sejam mortos retornam magicamente à vida após algum tempo (em geral, 3d6 dias).\n\nPara representar isso, sempre que um paladino de Thyatis com o Dom da Imortalidade morrer, deve rolar 1d20. Com um resultado 1, aquela foi a Morte Verdadeira dele, e ele estará permanentemente morto. Com qualquer outro resultado, aquela foi só uma morte comum e o paladino voltará. Porém, se morrer novamente e rolar um número já rolado antes, 
+
+== paladino-de-valkaria (p. 31) valkaria
+{
+ "id": "paladino-de-valkaria",
+ "nome": "Paladino de Valkaria",
+ "fonte": "deuses",
+ "pagina": 31,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": "valkaria",
+ "texto": "Lendas falam de tempos antigos em que apenas os humanos podiam ser paladinos. Mais tarde, também seria permitido a membros das raças com sangue humano — como meios-elfos e meios-orcs — serem abençoados como soldados santos. Se essa restrição realmente aconteceu (pois muitos duvidam), é possível que tenha sido Valkaria, e não Khalmyr, a primeira divindade com paladinos. Essa teoria é reforçada pelo fato de que, hoje, quase todos os paladinos são humanos — e as maiores ordens de paladinos são compostas principalmente por humanos.\n\nDepois dos paladinos de Khalmyr, os paladinos de Valkaria são os mais numerosos em Arton — e também os mais obstinados, aqueles que melhor representam a determinação e o espírito aventureiro da raça humana. Buscam aventura com a mesma paixão com que buscam justiça. Quanto maior o desafio, quanto maior a dificuldade da missão, maior será seu empenho em participar.\n\nAté recentemente, como os clérigos, paladinos de Valkaria perdiam parte de seus poderes quando ultrapassavam as fronteiras de Deheon. Assim, demonstravam sua bravura aventurando-se em terras distantes, mesmo quando isso reduzia suas forças. Hoje é diferente: Valkaria não apenas está livre, mas comanda o Panteão, e seus paladinos são mais audaciosos do que nunca.\n\nTalvez devido ao antigo cativeiro da deusa, paladinos de Valkaria são defensores irredutíveis da liberdade. Combatem déspotas, tiranos, escravagistas e todos aqueles que buscam privar outros de seu sagrado livre-arbítrio.",
+ "indumentaria": "Todo paladino de Valkaria traz na placa peitoral, escudo ou flâmula a imagem da estátua de sua deusa.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Deve sempre buscar novas missões e aventuras, jamais recusando uma missão. Sempre que houver um tempo entre aventuras (Tormenta20, p. 276), deve realizar uma busca relacionada a uma aventura. Também é proibido de usar habilidades que causam condições de movimento. Apenas humanos podem ser paladinos fundamentalistas de Valkaria."
+}
+
+== paladino-do-bem (p. 32) 
+{
+ "id": "paladino-do-bem",
+ "nome": "Paladino do Bem",
+ "fonte": "deuses",
+ "pagina": 32,
+ "classes": [
+  "paladino"
+ ],
+ "divindade": null,
+ "texto": "Da mesma forma que ocorre com o clérigo do Panteão, nem todo paladino decide servir a esta ou aquela divindade. O paladino do bem reconhece a existência e soberania de todos os vinte deuses — e, humildemente, não acredita ser digno de escolher apenas um entre eles. Guiado apenas por sua fé e princípios morais, serve “aos deuses” sem se prender a nenhum.\n\nO paladino do bem jamais coloca uma crença acima de outra. Demonstra respeito perante todos os outros clérigos e paladinos que encontra. No entanto, ainda é um campeão sagrado do bem e ordem. Quando seus opositores são sszzaazitas ou outros devotos de deuses malignos, não hesita em destruí-los. Mesmo respeitando todos os vinte, um paladino do bem acredita na soberania dos deuses bondosos sobre os malignos, ele próprio atuando como instrumento para esse equilíbrio.\n\nPaladinos são especiais, por vezes atraindo o interesse pessoal dos deuses. Este paladino pode acabar abordado por uma divindade maior, pedindo (ou exigindo) sua devoção exclusiva. Nesse momento dramático ele pode aceitar servir ao novo patrono ou — que ousadia! — preferir manter sua independência. É uma situação delicada, mesmo os deuses mais bondosos não lidam bem com orgulho ferido. Muito mais complicado é quando dois ou mais deuses cobiçam o guerreiro santo!\n\nSeguindo o código dos paladinos, mas sem Obrigações & Restrições, o paladino do bem costuma ser um excelente aliado e companheiro em grupos de aventureiros.",
+ "indumentaria": "Segue o estilo clássico dos paladinos, usando armaduras brilhantes, embora possa se vestir como quiser. Alguns ostentam diferentes símbolos sagrados dos deuses bondosos.",
+ "obrigacoes": null,
+ "consideracoes": null,
+ "fundamentalista": "Como o sacerdote do Panteão.\n\nNOVA CLASSE",
+ "devocaoAmpla": true
+}
+
+== linhagem-abencoada (p. 33) 
+{
+ "id": "linhagem-abencoada",
+ "nome": "Linhagem Abençoada",
+ "fonte": "deuses",
+ "pagina": 33,
+ "classes": [
+  "arcanista"
+ ],
+ "tipo": "linhagem",
+ "texto": "É consenso que devotos têm pactos sagrados com seus deuses. Recebem poderes miraculosos em troca de servir a seus objetivos com grande esforço e dedicação. Certos indivíduos, contudo, parecem violar essa regra suprema. São contemplados com dons divinos sem a necessidade de praticar nenhuma devoção. Já nascem com a centelha divina em seu sangue.\n\nFeiticeiros de linhagem abençoada são muito diferentes de sacerdotes e druidas. Manifestam suas conjurações de forma natural, sem necessidade de orações ou ritos a uma divindade — sequer precisam seguir suas crenças e objetivos, ou obedecer a suas Obrigações & Restrições.\n\nComo isso acontece é um mistério. Alguns acreditam que estes feiticeiros descendem de seres celestiais que se apaixonaram por mortais no passado. Outros dizem que são peões em alguma guerra cósmica. E, para outros, são criações casuais de deuses entediados. Feiticeiros abençoados podem surgir a qualquer momento e em qualquer lugar, da mais humilde família camponesa à mais rica casa nobre. É curioso como sua índole ou passado não parecem influenciar qual deus os abençoa. Um lutador violento pode ser tocado por pode receber a bênção de Thwor.\n\nOstentar tais poderes divinos pode ser tanto bênção quanto maldição — abençoados frequentemente se veem envolvidos em aventuras e desafios inesperados. Um jovem abençoado por um deus benevolente pode se tornar um herói admirado, maligna, pode ser confundido com um cultista e mesmos círculos. Por fim, pode aprender magias forçado a fugir. Mesmo alguém que apenas busca uma vida tranquila pode se transformar em um campeão poderoso, lançando tempestades de fogo sobre seus inimigos.\n\nEmbora abençoados sejam geralmente bem recebidos por outros aventureiros, essa bênção pode gerar inveja. Sacerdotes podem se sentir ultrajados, especialmente se o feiticeiro recebeu seus poderes do mesmo deus que ele venera. A presença de um abençoado traz uma mistura de admiração e ciúmes.\n\nA relação dos abençoados com a fé pode variar. Alguns se dedicam ao deus que lhes concedeu poder, enquanto outros se ressentem por receber um dom indesejado e inconveniente. Em qualquer caso, abençoados costumam ter profunda conexão com o divino, seja em forma de adoração, seja de aversão.",
+ "basica": "Escolha um deus maior. Uma vez feita, essa escolha não pode ser mudada. Você 
+
+== AUTORIDADE
+{
+ "classe": "clerigo",
+ "id": "autoridade-eclesiastica-deuses",
+ "nome": "Autoridade Eclesiástica",
+ "fonte": "deuses",
+ "pagina": 22,
+ "texto": "Você possui uma posição formal e reconhecida em uma igreja. Você recebe +5 em testes de Diplomacia e Intimidação ao lidar com devotos de sua divindade, além do benefício específico de sua divindade, apresentado a seguir.\n\n- **Aharadak.** Você aprende e pode lançar Sussurros Insanos (Tormenta20, p. 207) como uma magia divina. Além disso, se estiver em um templo de Aharadak, ou com pelo menos 5 outros devotos do Deus da Tormenta, pode gastar 1 hora para executar um ritual que o aproxima da Anticriação. Se fizer isso, você recebe um embrião rubro, uma larva que se aloja em seu corpo e ocupa 1 espaço. Até o fim da aventura, ou até executar esse ritual novamente, você pode despertar essa larva para receber 1 poder da Tormenta a sua escolha, cujos pré-requisitos cumpra, até o fim da cena. Ao fim da cena, a larva se desaloja e cai no chão como uma pequena poça de visco rubro.\n- **Allihanna.** Você recebe +5 em Adestramento e Cavalgar, e pode usar essas perícias com animais mesmo sem ser treinado. Além disso, quando descansa em terreno natural, recebe uma bênção dos espíritos locais. Para cada patamar, você recebe 1d4 de auxílio que pode ser adicionado como um bônus em um teste de perícia feito até o fim do dia.\n- **Arsenal.** Quando visita um templo do Deus da Guerra, você pode orar para que ele abençoe seu… arsenal. Escolha uma arma, armadura ou escudo; o item recebe uma melhoria a sua escolha (exceto material especial) cujos pré-requisitos ele cumpra. Essa melhoria não conta no limite de melhorias do item. Se tiver o poder Conjurar Arma, você pode aplicar esse benefício às armas ou munições conjuradas com ele. Esses efeitos duram até o fim da aventura ou até você orar por outra melhoria.\n- **Azgher.** Você recebe +5 em Sobrevivência. Além disso, uma vez por aventura, se visitar um templo de Azgher, você pode medir o peso de sua alma. Faça um teste de Religião com CD definida pelo mestre: 15 se você seguiu os preceitos de Azgher à risca durante o último mês; 20 se seguiu-os, mas não perfeitamente; 25 se quebrou suas Obrigações & Restrições. Você recebe 1 TO por patamar para cada ponto do resultado acima da CD.\n- **Hyninn.** Quando chega a uma comunidade, você pode fazer um teste de Sabedoria (CD 10). Se passar, faz contato com ladrões locais; até partir desse lugar, você recebe +5 em testes de Diplomacia para barganha e de Investigação para interrogar. Além disso, uma vez durante sua estadia pode ganhar a ajuda de um parceiro veterano de um tipo a sua escolha entre ajudante (Enganação, Furtividade e Ladinagem), assassino, fortão, perseguidor ou vigilante, que não conta em seu limite de parceiros.\n- **Kallyadranoch.** Você recebe +5 em Intimidação. Além disso, se visitar um templo de Kallyadranoch, você recebe uma fração da energia dominante do Deus dos Dragões. Durante uma cena a sua escolha, sempre que aplicar uma condição de medo em um ou mais inimigos, você recupera 1d4 PM.\n- **Khalmyr.** Você recebe +5 em testes de Diplomacia e Intimidação com agentes da lei (cavaleiros, paladinos, guardas e outros, a critério do mestre). Além disso, uma vez por aventura, se estiver em um templo de Khalmyr, você pode solicitar uma escolta: até dois parceiros iniciantes, cada um de um tipo a sua escolha entre combatente, guardião ou médico. Eles o acompanham até o fim da aventura.\n- **Lena.** Você recebe o poder Aparência Inofensiva (se já possuí-lo, a CD para resistir a ele aumenta em +2). Além disso, quando passa um dia descansando em um templo da Deusa da Vida, recebe +1 em testes de resistência e +1 PV por nível até o fim da aventura. A seu critério, aliados que façam o mesmo podem receber esses benefícios.\n- **Lin-Wu.** Você recebe +2 em testes de perícia e na CD de suas habilidades contra criaturas treinadas em ao menos uma perícia desonrada (Enganação, Furtividade e Ladinagem) ou que possuam a habilidade Ataque Furtivo.\n- **Marah.** Você é um conduíte para a beleza de Marah e recebe +1 em Carisma. Além disso, quando usa uma habilidade que cause uma condição entre enfeitiçado, fascinado ou pasmo, pode gastar 2 PM para fazer com que as criaturas afetadas rolem dois dados para seus testes de resistência e usem o pior resultado.\n- **Megalokk.** Você tem autoridade até mesmo sobre monstros irracionais. A atitude de qualquer monstro com Int –3 ou menor em relação a você aumenta em uma categoria. Se mesmo assim o monstro atacá-lo, você recebe +1 em testes de ataque e rolagens de dano contra ele.\n- **Nimb.** Essa conversa de autoridade não tem muito a ver com Nimb. Você está fora! Uma vez por dia, você pode conferir o status de autoridade de Nimb a outra criatura em alcance curto, que não seja devota do Deus do Caos. A vítima faz um teste de Vontade (CD Sab). Se ela passar, você fica confuso. Contudo, se ela falhar, fica sob efeito das Obrigações & Restrições de Nimb. Além disso, devotos do Deus do Caos procuram a vítima instintivamente, pedindo conselhos, infernizando sua vida e criando caos generalizado. Esse efeito dura um dia e, durante esse tempo, você fica livre das Obrigações & Restrições de Nimb. Conveniente, não?\n- **Oceano.** Você tem autoridade sobre as águas. Seu deslocamento nadando é dobrado. Além disso, uma vez por dia, se estiver em uma extensão de água natural, como um mar, lago ou rio, pode gastar 1 PM para convocar um animal anfíbio ou aquático, um parceiro iniciante a sua escolha entre combatente, fortão ou guardião, que não conta no seu limite de parceiros. O animal o acompanha até o fim do dia.\n- **Sszzaas.** Você pode conduzir uma cerimônia especial com devotos do Deus da Traição. Você precisa de no mínimo 3 outros devotos para essa cerimônia, ela dura 1 hora e precisa ser realizada num local totalmente escondido (envolve cânticos profanos e exaltações a Sszzaas). Se fizer isso, para cada outro devoto na cerimônia seu total de PM aumenta em +1 até o fim da aventura e você recebe +1 em Enganação (ambos limitados pelo seu nível). O bônus em Enganação dura indefinidamente, mas diminui em 1 sempre que você fizer um teste dessa perícia.\n- **Tanna-Toh.** Você recebe +5 em Conhecimento e em testes de perícia para identificar criatura, item e magia (veja Misticismo em Tormenta20, p. 121). Além disso, se visitar um templo da Deusa do Conhecimento, tem acesso a todo o conteúdo de sua biblioteca. Escolha uma perícia em que não seja treinado. Até o fim da aventura, ou até usar esse benefício novamente, você recebe os benefícios de ser treinado na perícia escolhida.\n- **Tenebra.** Se estiver em um templo de Tenebra à noite, você pode conduzir uma cerimônia especial: Súplica à Deusa das Trevas. Isso é uma Missa (veja Tormenta20, p. 57), mas seus efeitos duram uma semana. Os participantes recebem redução de luz e fogo 5 e seus efeitos de trevas causam um dado extra de dano. À noite, esses benefícios são dobrados.\n- **Thwor.** Você recebe +5 em qualquer teste de perícias baseadas em Carisma feito para convencer alguém a ajudar a causa duyshidakk (o mestre tem a palavra final sobre as situações em que esse bônus se aplica). Além disso, se visitar um templo de Thwor ou um local qualquer em que haja um diagrama do Akzath como parte da arquitetura, você e quaisquer aliados a sua escolha podem escolher se colocar mais próximos a um lado do Akzath. Escolha entre +10 PV e +1 em testes de perícias, exceto ataques (Vida, Início, Continuidade...) ou +1 em testes de ataque e rolagens de dano (Morte, Fim, Mudança...). Esse benefício dura até o fim da aventura, ou até ser trocado.\n- **Thyatis.** Você recebe um ícone da fênix, um item esotérico especial que reduz o custo de magias de adivinhação e de fogo em –1 PM (cumulativo com outras reduções) e que conta como um símbolo sagrado de Thyatis. Se perder esse ícone, você pode receber outro visitando um templo do Deus da Ressurreição e da Profecia e fazendo uma doação de T$ 100.\n- **Valkaria.** Você pode permanecer por uma aventura inteira em um mesmo local, desde que haja um templo de Valkaria a no máximo um dia de distância. Além disso, ao visitar um templo de Valkaria, pode decretar que está em uma “demanda”, uma missão envolvendo viagens com um objetivo definido, como recuperar um tesouro ou capturar um vilão. Em uma demanda, você recebe +1 PV por nível e dormir ao relento conta como uma condição de descanso confortável para você, mas dormir sob um teto conta como condição ruim. Esse efeito dura até que a demanda seja cumprida. Se você abandonar a demanda, fica alquebrado até fazer uma penitência.\n- **Wynna.** Você paga metade do preço por pergaminhos, poções e serviços em templos de Wynna. Além disso, se passar um dia meditando em um templo da Deusa da Magia, recebe uma fração de seu conhecimento místico. Escolha uma magia que você não conheça, arcana ou divina, de até 2º círculo. Até o fim da aventura, ou até usar esse benefício novamente, você pode lançar essa magia pagando seu custo normal.",
+ "preRequisito": "5º nível de clérigo ou frade, devoto de um deus maior",
+ "versaoAlternativaDe": "autoridade-eclesiastica",
+ "tambemFrade": true,
+ "porDivindade": {
+  "aharadak": "Você aprende e pode lançar Sussurros Insanos (Tormenta20, p. 207) como uma magia divina. Além disso, se estiver em um templo de Aharadak, ou com pelo menos 5 outros devotos do Deus da Tormenta, pode gastar 1 hora para executar um ritual que o aproxima da Anticriação. Se fizer isso, você recebe um embrião rubro, uma larva que se aloja em seu corpo e ocupa 1 espaço. Até o fim da aventura, ou até executar esse ritual novamente, você pode despertar essa larva para receber 1 poder da Tormenta a sua escolha, cujos pré-requisitos cumpra, até o fim da cena. Ao fim da cena, a larva se desaloja e cai no chão como uma pequena poça de visco rubro.",
+  "allihanna": "Você recebe +5 em Adestramento e Cavalgar, e pode usar essas perícias com animais mesmo sem ser treinado. Além disso, quando descansa em terreno natural, recebe uma bênção dos espíritos locais. Para cada patamar, você recebe 1d4 de auxílio que pode ser adicionado como um bônus em um teste de perícia feito até o fim do dia.",
+  "arsenal": "Quando visita um templo do Deus da Guerra, você pode orar para que ele abençoe seu… arsenal. Escolha uma arma, armadura ou escudo; o item recebe uma melhoria a sua escolha (exceto material especial) cujos pré-requisitos ele cumpra. Essa melhoria não conta no limite de melhorias do item. Se tiver o poder Conjurar Arma, você pode aplicar esse benefício às armas ou munições conjuradas com ele. Esses efeitos duram até o fim da aventura ou até você orar por outra melhoria.",
+  "azgher": "Você recebe +5 em Sobrevivência. Além disso, uma vez por aventura, se visitar um templo de Azgher, você pode medir o peso de sua alma. Faça um teste de Religião com CD definida pelo mestre: 15 se você seguiu os preceitos de Azgher à risca durante o último mês; 20 se seguiu-os, mas não perfeitamente; 25 se quebrou suas Obrigações & Restrições. Você recebe 1 TO por patamar para cada ponto do resultado acima da CD.",
+  "hyninn": "Quando chega a uma comunidade, você pode fazer um teste de Sabedoria (CD 10). Se passar, faz contato com ladrões locais; até partir desse lugar, você recebe +5 em testes de Diplomacia para barganha e de Investigação para interrogar. Além disso, uma vez durante sua estadia pode ganhar a ajuda de um parceiro veterano de um tipo a sua escolha entre ajudante (Enganação, Furtividade e Ladinagem), assassino, fortão, perseguidor ou vigilante, que não conta em seu limite de parceiros.",
+  "kallyadranoch": "Você recebe +5 em Intimidação. Além disso, se visitar um templo de Kallyadranoch, você recebe uma fração da energia dominante do Deus dos Dragões. Durante uma cena a sua escolha, sempre que aplicar uma condição de medo em um ou mais inimigos, você recupera 1d4 PM.",
+  "khalmyr": "Você recebe +5 em testes de Diplomacia e Intimidação com agentes da lei (cavaleiros, paladinos, guardas e outros, a critério do mestre). Além disso, uma vez por aventura, se estiver em um templo de Khalmyr, você pode solicitar uma escolta: até dois parceiros iniciantes, cada um de um tipo a sua escolha entre combatente, guardião ou médico. Eles o acompanham até o fim da aventura.",
+  "lena": "Você recebe o poder Aparência Inofensiva (se já possuí-lo, a CD para resistir a ele aumenta em +2). Além disso, quando passa um dia descansando em um templo da Deusa da Vida, recebe +1 em testes de resistência e +1 PV por nível até o fim da aventura. A seu critério, aliados que façam o mesmo podem receber esses benefícios.",
+  "lin-wu": "Você recebe +2 em testes de perícia e na CD de suas habilidades contra criaturas treinadas em ao menos uma perícia desonrada (Enganação, Furtividade e Ladinagem) ou que possuam a habilidade Ataque Furtivo.",
+  "marah": "Você é um conduíte para a beleza de Marah e recebe +1 em Carisma. Além disso, quando usa uma habilidade que cause uma condição entre enfeitiçado, fascinado ou pasmo, pode gastar 2 PM para fazer com que as criaturas afetadas rolem dois dados para seus testes de resistência e usem o pior resultado.",
+  "megalokk": "Você tem autoridade até mesmo sobre monstros irracionais. A atitude de qualquer monstro com Int –3 ou menor em relação a você aumenta em uma categoria. Se mesmo assim o monstro atacá-lo, você recebe +1 em testes de ataque e rolagens de dano contra ele.",
+  "nimb": "Essa conversa de autoridade não tem muito a ver com Nimb. Você está fora! Uma vez por dia, você pode conferir o status de autoridade de Nimb a outra criatura em alcance curto, que não seja devota do Deus do Caos. A vítima faz um teste de Vontade (CD Sab). Se ela passar, você fica confuso. Contudo, se ela falhar, fica sob efeito das Obrigações & Restrições de Nimb. Além disso, devotos do Deus do Caos procuram a vítima instintivamente, pedindo conselhos, infernizando sua vida e criando caos generalizado. Esse efeito dura um dia e, durante esse tempo, você fica livre das Obrigações & Restrições de Nimb. Conveniente, não?",
+  "oceano": "Você tem autoridade sobre as águas. Seu deslocamento nadando é dobrado. Além disso, uma vez por dia, se estiver em uma extensão de água natural, como um mar, lago ou rio, pode gastar 1 PM para convocar um animal anfíbio ou aquático, um parceiro iniciante a sua escolha entre combatente, fortão ou guardião, que não conta no seu limite de parceiros. O animal o acompanha até o fim do dia.",
+  "sszzaas": "Você pode conduzir uma cerimônia especial com devotos do Deus da Traição. Você precisa de no mínimo 3 outros devotos para essa cerimônia, ela dura 1 hora e precisa ser realizada num local totalmente escondido (envolve cânticos profanos e exaltações a Sszzaas). Se fizer isso, para cada outro devoto na cerimônia seu total de PM aumenta em +1 até o fim da aventura e você recebe +1 em Enganação (ambos limitados pelo seu nível). O bônus em Enganação dura indefinidamente, mas diminui em 1 sempre que você fizer um teste dessa perícia.",
+  "tanna-toh": "Você recebe +5 em Conhecimento e em testes de perícia para identificar criatura, item e magia (veja Misticismo em Tormenta20, p. 121). Além disso, se visitar um templo da Deusa do Conhecimento, tem acesso a todo o conteúdo de sua biblioteca. Escolha uma perícia em que não seja treinado. Até o fim da aventura, ou até usar esse benefício novamente, você recebe os benefícios de ser treinado na perícia escolhida.",
+  "tenebra": "Se estiver em um templo de Tenebra à noite, você pode conduzir uma cerimônia especial: Súplica à Deusa das Trevas. Isso é uma Missa (veja Tormenta20, p. 57), mas seus efeitos duram uma semana. Os participantes recebem redução de luz e fogo 5 e seus efeitos de trevas causam um dado extra de dano. À noite, esses benefícios são dobrados.",
+  "thwor": "Você recebe +5 em qualquer teste de perícias baseadas em Carisma feito para convencer alguém a ajudar a causa duyshidakk (o mestre tem a palavra final sobre as situações em que esse bônus se aplica). Além disso, se visitar um templo de Thwor ou um local qualquer em que haja um diagrama do Akzath como parte da arquitetura, você e quaisquer aliados a sua escolha podem escolher se colocar mais próximos a um lado do Akzath. Escolha entre +10 PV e +1 em testes de perícias, exceto ataques (Vida, Início, Continuidade...) ou +1 em testes de ataque e rolagens de dano (Morte, Fim, Mudança...). Esse benefício dura até o fim da aventura, ou até ser trocado.",
+  "thyatis": "Você recebe um ícone da fênix, um item esotérico especial que reduz o custo de magias de adivinhação e de fogo em –1 PM (cumulativo com outras reduções) e que conta como um símbolo sagrado de Thyatis. Se perder esse ícone, você pode receber outro visitando um templo do Deus da Ressurreição e da Profecia e fazendo uma doação de T$ 100.",
+  "valkaria": "Você pode permanecer por uma aventura inteira em um mesmo local, desde que haja um templo de Valkaria a no máximo um dia de distância. Além disso, ao visitar um templo de Valkaria, pode decretar que está em uma “demanda”, uma missão envolvendo viagens com um objetivo definido, como recuperar um tesouro ou capturar um vilão. Em uma demanda, você recebe +1 PV por nível e dormir ao relento conta como uma condição de descanso confortável para você, mas dormir sob um teto conta como condição ruim. Esse efeito dura até que a demanda seja cumprida. Se você abandonar a demanda, fica alquebrado até fazer uma penitência.",
+  "wynna": "Você paga metade do preço por pergaminhos, poções e serviços em templos de Wynna. Além disso, se passar um dia meditando em um templo da Deusa da Magia, recebe uma fração de seu conhecimento místico. Escolha uma magia que você não conheça, arcana ou divina, de até 2º círculo. Até o fim da aventura, ou até usar esse benefício novamente, você pode lançar essa magia pagando seu custo normal."
+ }
+}
+
+== FRADE
+{
+ "id": "frade",
+ "nome": "Frade",
+ "fonte": "deuses",
+ "pagina": 38,
+ "descricao": "Um tipo de sacerdote, o frade é um conjurador divino focado em suporte, cura e conhecimento. É similar ao clérigo, mas enquanto este é mais combativo, valendo-se de armas e armaduras, o frade prefere mantos esvoaçantes e ostenta poder mágico superior. Como se fosse um tipo de arcanista divino, costuma ser conhecido em alguns círculos como “mago sagrado”.\n\nClérigos e frades servem aos mesmos deuses, mas agem de formas diferentes — na verdade, eles se complementam. O clérigo de Arsenal abençoa soldados no campo de batalha e luta a seu lado, enquanto o frade do Deus da Guerra atua no templo-quartel analisando mapas e criando estratégias militares. Um clérigo de Khalmyr persegue criminosos para levá-los à justiça; o frade do mesmo deus trava suas batalhas nos tribunais, defendendo inocentes e punindo culpados.\n\nEm suas respectivas igrejas e cultos, frades alcançam posições de liderança com mais frequência que clérigos. Também é comum encontrá-los como líderes de comunidades; seu vasto conhecimento e sabedoria costumam ser mais valiosos nessa função que habilidades de combate. O xamã de Allihanna que comanda uma pequena aldeia de bárbaros muito provavelmente será um frade, em vez de um clérigo. O mesmo vale para a professora de Tanna-Toh que ensina escrita e aritmética às crianças do povoado, bem como o capelão do Oceano conduzindo serviços religiosos a bordo da nau capitânia de uma frota pirata.\n\nAssim, é pouco comum que frades sejam aventureiros — mas não impossível. Apesar de sua maior afinidade com funções burocráticas, frades também podem ser compelidos a grandes missões. Em vez de lutar na linha de frente, juntam-se aos arcanistas na retaguarda, provendo suporte e proteção — não apenas com seu acervo superior de magias, mas também com astúcia e estratégia. O frade é, além disso, um investigador ferrenho, tendo na solução de mistérios uma frequente motivação para se aventurar. É valioso decifrando escrituras e identificando maldições.\n\nAlém de suas habilidades milagrosas, frades são conhecidos por sua grande erudição. São dedicados ao estudo das artes, da história e da filosofia, que consideram tão essencial quanto a prática de magias. Acumulam conhecimento sobre civilizações antigas, tradições culturais e segredos místicos, tornando-se conselheiros valiosos, diplomatas hábeis e sábios estrategistas. São procurados por regentes e líderes, que valorizam sua sabedoria, perspicácia e perícia em negociação.\n\nEmbora sejam encontrados servindo a todo o Panteão, frades têm mais afinidade com certas divindades. Por valorizarem a magia acima do combate, muitos são devotados a Lena, Marah e Thyatis. Um grande número também serve a Tanna-Toh, buscando seu conhecimento sagrado. Muitos oram pela esperteza de Hyninn e pela sagacidade de Sszzaas, perseverando através de trapaça e traição. Wynna também é bem servida por frades — esses talvez estejam entre os conjuradores mais versáteis de Arton, igualmente dominando magia arcana e divina. De fato, mesmo entre devotos de deuses combativos ou violentos, sempre haverá aqueles buscando superar desafios não com armas, mas com magia e inteligência.\n\nFrades Famosos. Belinda Arting, Khorr’benn An-ug’atz, Nekapeth, Nichaela, Tella Andoren.",
+ "atributoChave": "Sabedoria",
+ "pvInicial": 12,
+ "pvNivel": 3,
+ "pmNivel": 6,
+ "pvTexto": "Um frade começa com 12 pontos de vida (+ Constituição) e ganha 3 PV (+ Constituição) por nível.",
+ "pmTexto": "6 PM por nível.",
+ "periciasTexto": "Religião (Sab) e Vontade (Sab), mais 4 a sua escolha entre Adestramento (Car), Atuação (Car), Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Misticismo (Int), Ofício (Int), Percepção (Sab) e Nobreza (Int).",
+ "proficienciasTexto": "Nenhuma.",
+ "tabela": [
+  {
+   "nivel": 1,
+   "habilidades": "Devoto fiel, erudição, magias (1º círculo)"
+  },
+  {
+   "nivel": 2,
+   "habilidades": "Poder de frade, versiculário"
+  },
+  {
+   "nivel": 3,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 4,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 5,
+   "habilidades": "Dádiva da fé, magias (2º círculo), poder de frade"
+  },
+  {
+   "nivel": 6,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 7,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 8,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 9,
+   "habilidades": "Magias (3º círculo), poder de frade"
+  },
+  {
+   "nivel": 10,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 11,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 12,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 13,
+   "habilidades": "Magias (4º círculo), poder de frade"
+  },
+  {
+   "nivel": 14,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 15,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 16,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 17,
+   "habilidades": "Magias (5º círculo), poder de frade"
+  },
+  {
+   "nivel": 18,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 19,
+   "habilidades": "Poder de frade"
+  },
+  {
+   "nivel": 20,
+   "habilidades": "Poder de frade, solo santificado"
+  }
+ ],
+ "quadros": [
+  {
+   "id": "sacrarios",
+   "nome": "Sacrários",
+   "pagina": 39,
+   "texto": "Alguns poderes de frade são sacrários — uma área consagrada pelo poder divino. Esses poderes compartilham das seguintes regras.\n\n- Criar um sacrário gasta uma ação padrão e 3 PM.\n- Um sacrário ocupa uma esfera de 3m de raio em alcance curto.\n- Um sacrário dura até o fim da cena, a menos que sua descrição diga o contrário.\n- Você pode ter um número de sacrários ativos simultâneos igual à sua Sabedoria.\n- Um sacrário não pode ser criado em uma área afetada por outro sacrário ou onde haja um símbolo visível de uma divindade diferente da sua.\n- Para ser afetada, uma criatura precisa estar inteiramente dentro da área do sacrário."
+  },
+  {
+   "id": "dom-da-ressurreicao-e-frades",
+   "nome": "Dom da Ressurreição e Frades",
+   "pagina": 41,
+   "texto": "O poder concedido Dom da Ressurreição (Tormenta20, p. 133), originalmente limitado a clérigos, também pode ser escolhido por frades de Thyatis."
+  }
+ ]
+}
+-- Devoto Fiel (p. 39)
+Você se torna devoto de um deus maior. Veja as regras de devotos em Tormenta20, p. 96. Ao contrário de devotos normais, você recebe dois poderes concedidos por se tornar devoto, em vez de apenas um.
+
+Como alternativa, você pode cultuar o Panteão como um todo. Não recebe nenhum Poder Concedido, mas sua única obrigação e restrição é não usar armas cortantes ou perfurantes (porque derramam sangue, algo que frades do Panteão consideram proibido). Sua arma preferida é a maça e você pode canalizar energia positiva ou negativa a sua escolha (uma vez feita, essa escolha não pode ser mudada). Cultuar o Panteão conta como sua devoção.
+-- Erudição (p. 39)
+Quando faz um teste de perícia (exceto de ataque), você pode gastar uma quantidade de PM a sua escolha (limitada pela sua Inteligência). Para cada PM que gastar, recebe +2 no teste.
+-- Magias (p. 39)
+Você pode lançar magias divinas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).
+
+Você começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar. Você pode lançar essas magias vestindo armaduras leves mas, se estiver usando armadura pesada, precisará fazer um teste de Misticismo como se fosse um conjurador arcano (veja “Armaduras e Magia Arcana”, em Tormenta20, p. 171).
+
+Seu atributo-chave para lançar magias é Sabedoria e você soma sua Sabedoria no seu total de PM. Veja o Capítulo 4 de Tormenta20 para as regras de magia.
+-- Versiculário (p. 39)
+No 2º nível, você recebe um versiculário, um livro de anotações religiosas pessoais. Uma vez por dia, você pode gastar 1 hora estudando suas anotações no versiculário. Quando faz isso, escolha uma quantidade de magias igual à sua Inteligência (limitada pelo seu nível). Até o próximo dia, quando lança uma dessas magias, você recebe +1 PM para gastar em aprimoramentos. Se perder seu versiculário, você pode escrever outro com 1 semana de trabalho e o gasto de T$ 100.
+-- Poder de Frade (p. 39)
+No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.
+-- Dádiva da Fé (p. 41)
+No 5º nível, você recebe Proteção Sagrada (se sua divindade canaliza energia positiva) ou Cólera Divina (se canaliza energia negativa).
+
+- Proteção Sagrada. Você pode gastar uma ação de movimento e até 2 PM por círculo de magia a que tem acesso para energizar seu símbolo sagrado até o fim da cena. Enquanto você estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Criaturas a sua escolha dentro dessa aura recebem redução de dano igual à metade do total de PM gastos.
+- Cólera Divina. Você pode gastar uma ação de movimento e até 2 PM por círculo de magia a que tem acesso para energizar seu símbolo sagrado até o fim da cena. Enquanto você estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Criaturas a sua escolha dentro dessa aura recebem um bônus em suas rolagens de dano igual à metade do total de PM gastos.
+-- Solo Santificado (p. 41)
+No 20º nível, o raio de sua Dádiva da Fé muda para 30m e criaturas afetadas por ela também somam o bônus concedido pela habilidade na CD de suas próprias habilidades.
+-- P Acelerar Sacrário (p. 39) PRE: 5º nível de frade
+Quando cria um sacrário, você pode gastar +2 PM para criá-lo como uma ação de movimento (em vez de uma ação padrão).
+-- P Ampliar Sacrário (p. 39) PRE: 10º nível de frade
+Você pode criar sacrários em alcance médio e eles passam a ocupar uma esfera de 6m de raio.
+-- P Aumento de Atributo (p. 39) PRE: null
+Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.
+-- P Autoridade Eclesiástica (p. 39) PRE: 5º nível de frade, devoto de um deus maior
+Você possui uma posição formal em uma igreja reconhecida pelos outros membros de sua fé. Os efeitos deste poder variam de acordo com sua divindade (veja a p. 22).
+-- P Bênção Fortalecedora (p. 40) PRE: Bênção
+Quando você lança Bênção, os aliados abençoados recebem uma quantidade de PV temporários igual a 5 vezes o bônus em testes de ataque fornecido pela magia. Esses PV temporários duram enquanto a magia durar.
+-- P Canto Monástico (p. 40) PRE: treinado em Atuação
+Você pode gastar uma ação padrão e 1 PM para entoar um cântico religioso. Faça um teste de Atuação para ajudar (Tormenta20, p. 221). Seus aliados em alcance curto recebem um bônus igual ao bônus de ajuda em um teste de perícia feito até o fim da cena ou na CD para resistir a uma de suas habilidades usada até o fim da cena.
+-- P Comunhão Vital (p. 40) [M] PRE: null
+Quando lança uma magia que cure uma criatura, você pode pagar +2 PM para que outra criatura em alcance curto (incluindo você mesmo) recupere uma quantidade de pontos de vida igual à metade dos PV da cura original.
+-- P Copista (p. 40) PRE: treinado em Ofício (escriba)
+Você pode criar pergaminhos, como se tivesse o poder Escrever Pergaminho. Se tiver ambos, pode fabricar o dobro de pergaminhos ao mesmo tempo (pagando o custo de matéria-prima de ambos).
+-- P Conhecimento Mágico (p. 40) PRE: null
+Você aprende duas magias de qualquer círculo que possa lançar. Você pode escolher este poder quantas vezes quiser.
+-- P Cozinheiro da Abadia (p. 40) PRE: treinado em Ofício (cozinheiro)
+Quando prepara um prato especial, você pode combinar os efeitos de dois pratos. Você faz apenas um teste de Ofício, mas paga o custo de ambos.
+-- P Estudante Diligente (p. 40) PRE: null
+No começo do dia você pode escolher uma perícia em que não seja treinado. Se fizer isso, até o fim do dia você sofre uma penalidade de –2 PM, mas pode fazer testes da perícia escolhida como se fosse treinado nela.
+-- P Fé e Razão (p. 40) PRE: null
+Quando usa uma habilidade de frade, você pode gastar uma quantidade de PM limitada por sua Inteligência. Se fizer isso, a CD dessa habilidade aumenta em +1 por PM gasto.
+-- P Mago Branco (p. 40) PRE: 3º nível de frade
+Suas magias de cura de luz custam –1 PM e curam +1 PV por dado de cura.
+-- P Memorizar Liturgia (p. 40) PRE: Copista, 8º nível de frade
+Uma vez por dia, você pode gastar 1 hora de estudo e um número de pergaminhos que contenham magias divinas igual ou menor que sua Inteligência. Até o fim do dia, você pode lançar as magias contidas nesses pergaminhos como se as conhecesse ou, se já conhecia a magia, você soma sua Inteligência no limite de PM para lançá-la.
+-- P Ofício do Mosteiro (p. 40) PRE: treinado em Ofício (artesão)
+Você pode fabricar itens de vestuário com Ofício (artesão) e pode usar essa perícia para fabricar itens com uma melhoria.
+-- P Psicografia (p. 40) PRE: Copista, 5º nível de frade
+Seus textos recebem inspiração divina. Você pode fabricar pergaminhos de qualquer magia divina (mesmo uma que não conheça) de quaisquer círculos a que tenha acesso. A CD para fabricar um desses pergaminhos aumenta em +5.
+-- P Sacrário da Erudição (p. 40) [M] PRE: null
+Quando lançam magias a partir de pergaminhos, você e seus aliados dentro do sacrário recebem +1 PM para gastar em aprimoramentos (mesmo que não conheçam a magia).
+-- P Sacrário da Misericórdia (p. 40) [M] PRE: 5º nível de frade
+No início dos seus turnos, cada criatura a sua escolha dentro do sacrário recupera uma quantidade de PV igual a 5 + sua Sabedoria. Este sacrário tem duração sustentada.
+-- P Sacrário da Resiliência (p. 41) [M] PRE: 5º nível de frade
+Você e seus aliados dentro do sacrário recebem +2 em testes de resistência e na Defesa. Quando cria este sacrário, você pode gastar mais PM para fortalecer seu efeito; para cada 2 PM adicionais gastos, o bônus concedido pelo sacrário aumenta em +1 (bônus máximo limitado pelo círculo máximo de magias que você pode lançar).
+-- P Sacrário da Solenidade (p. 41) [M] PRE: null
+Criaturas dentro da área ficam sob condição terrível para lançar magias e sofrem –2 na Defesa. Quando cria este sacrário você pode gastar mais PM para fortalecer seu efeito; para cada 2 PM adicionais gastos, a penalidade causada pelo sacrário aumenta em 1 (penalidade máxima limitada pelo círculo máximo de magias que você pode lançar).
+-- P Sacrário da Verdade (p. 41) [M] PRE: null
+Sempre que uma criatura na área passa em um teste de Acrobacia, Enganação, Furtividade ou Ladinagem, ou acerta um ataque contra uma criatura sob efeito de uma ou mais condições, ela sofre 2d6 pontos de dano psíquico por círculo de magia a que você tem acesso.
+-- P Sacrário das Sombras (p. 41) [M] PRE: null
+A área do sacrário é coberta por sombras; criaturas dentro dela recebem camuflagem leve e, se forem mortos-vivos, também recebem +2 na Defesa e em testes de perícia.
+-- P Sacrário do Compartilhamento (p. 41) PRE: 7º nível de frade
+Este sacrário tem duração sustentada. Quando lança uma magia de 1º ou 2º círculo que tenha apenas você como alvo, se estiver em alcance curto deste sacrário você pode gastar 2 PM para que um aliado dentro dele receba o efeito básico dessa magia.
+-- P Sacrário do Ocaso (p. 41) [M] PRE: null
+Este sacrário é criado com 60 pontos de ocaso. No início de seus turnos, o sacrário perde 1d10 pontos de ocaso, e cada criatura dentro dele perde esse valor em PV. A perda de PV aumenta em +1d10 para cada círculo de magia que você possa lançar além do 1º. Quando cria o sacrário, você pode gastar mais PM para fortalecer seu efeito; para cada PM adicional gasto, o sacrário é criado com +20 pontos de ocaso. O sacrário desaparece quando seus pontos de ocaso terminam.
+-- P Sermão da Celeridade (p. 41) [M] PRE: 8º nível de frade
+Uma vez por rodada, você pode gastar 5 PM para fazer um aliado em alcance curto ganhar uma ação padrão adicional no próximo turno dele. Você só pode usar esta habilidade uma vez por cena em cada aliado.
+-- P Sermão da Égide (p. 41) [M] PRE: null
+Você pode gastar uma ação padrão e 3 PM para orar por proteção para uma criatura em alcance curto. Até o seu próximo turno, quando essa criatura sofrer dano, ela pode gastar essa proteção para reduzir esse dano à metade.
+-- P Teologia Aplicada (p. 41) PRE: null
+Escolha duas perícias. Quando faz um teste de uma dessas perícias (exceto testes de ataque), você pode gastar 1 PM para rolar novamente esse teste, usando Religião. Você pode escolher este poder outras vezes para perícias diferentes.
+-- P Transferir Sacrário (p. 41) PRE: null
+Você pode gastar uma ação de movimento e 1 PM para transferir um de seus sacrários no alcance em que você pode criá-lo para outro ponto no mesmo alcance.
+-- P Zelador dos Vinhedos (p. 41) PRE: treinado em Ofício (cozinheiro)
+Você pode usar Ofício (cozinheiro) para preparar poções de magias que você conheça e cujo alvo seja 1 criatura. As poções tomam a forma de bebidas e seguem as regras desses itens (Heróis de Arton, Capítulo 3), exceto que ingeri-las é uma ação padrão. A bebida pode ser comum ou especial. No segundo caso, a CD para fabricá-la aumenta em +5 e o custo aumenta conforme a bebida especial, mas consumi-la gera ambos os efeitos (da poção e da bebida especial).

@@ -1,0 +1,320 @@
+54 | Novos Poderes de Classe
+54 | Arcanista
+54 | Agrilhoar os Mortos
+54 | Alquimia Arcana
+54 | Apoteose Celestial
+54 | Apoteose Dracônica
+54 | Apoteose Feérica
+54 | Apoteose Rubra
+54 | Arcanista de Linha de Frente
+54 | Asas de Sapo
+54 | Contingência Arcana
+54 | Contramágica Superior
+55 | Especialista em Invocações
+55 | Familiar Aprimorado
+55 | Ingrediente Especial
+55 | Magia Performática
+55 | Memória Súbita
+55 | O Próprio Sangue
+56 | Raio Dividido
+56 | Sifão de Mana
+56 | Trama Célere
+56 | Transliteração Impossível
+56 | Bárbaro
+56 | Alma Inabalável
+56 | Ampliar Brado
+56 | Arremesso Violento
+56 | Beberrão Selvagem
+56 | Brado: Assombroso
+56 | Brado: Retardante
+56 | Brado: Sísmico
+56 | Brado: Vitorioso
+56 | Enigma do Aço
+56 | Espiritualista
+56 | Fúria Bestial
+57 | Fúria Elemental
+57 | Impiedoso
+57 | Invocar os Ancestrais
+57 | Manifestar Totem
+57 | Recuperação Gutural
+57 | Regeneração Sobrenatural
+57 | Revide
+57 | Poderes de Brado
+57 | Rigidez Selvagem
+57 | Sede Sanguinária
+57 | Bardo
+57 | Acorde Místico
+57 | Acorde Poderoso
+57 | Adereço Musical
+58 | Apresentação Impactante
+58 | Balada do Atirador
+58 | Celebridade Artoniana
+58 | Dança Acrobática
+58 | Espada Encantada
+58 | História de Acampamento
+58 | Inspiração Espirituosa
+58 | Inspiração Resoluta
+58 | Inspiração Revigorante
+58 | Magia Performática
+58 | Mago Vermelho
+58 | Música: Marcha Vitoriosa
+58 | Música: Réquiem Sombrio
+58 | Música: Sonata da Distração
+58 | Portas da Fama
+58 | Ressoar
+59 | Triunfo do Amor
+59 | Bucaneiro
+59 | Ardil Afiado
+59 | Bloqueio Desconcertante
+59 | Bom de Trago
+59 | Charme Cafajeste
+59 | Cobrir de Pólvora
+59 | Cortejo de Espadas
+59 | Dançar nas Cordas
+59 | Entrada Triunfal
+59 | Esgrima Sambur
+59 | Estampido Ensurdecedor
+59 | Estocada no Flanco
+59 | Gole da Coragem
+59 | Golpe Humilhante
+60 | Tabela 1-17: Introdução Calorosa
+60 | Ação
+60 | Benefício
+60 | Livre
+60 | Movimento +2 em perícias baseadas em Carisma
+60 | Declarar uma ligação pessoal
+60 | Padrão
+60 | Revelar seu objetivo na cena Completa
+60 | Exemplo “Olá!”
+60 | “Eu vim aqui para puni-los!”
+60 | Introdução Calorosa
+60 | Lorotas da Terra e do Mar
+60 | Lobo do Mar
+60 | Onda de Sangue
+60 | Passo Das Ondas
+60 | Pirouette
+60 | Remise
+61 | Sucesso Atrai Sucesso
+61 | Caçador
+61 | Armadilha Alquímica
+61 | Avanço do Predador
+61 | Batedor Marcial
+61 | Curandeiro dos Ermos
+61 | Elo Com a Natureza Maior
+61 | Explorador Viajado
+61 | Flecheiro
+61 | Golpe do Predador
+61 | Herói do Povo
+61 | Identificar Presas
+61 | Lâminas Guardiãs
+61 | Lanceiro
+61 | Pega!
+62 | Primeiro Sangue
+62 | Sequência Dilaceradora
+62 | Sequência do Predador
+62 | Sombra dos Ermos
+62 | Tiro de Abate
+62 | Tiro Trespassante
+62 | Tempestade de Lâminas
+62 | Tocaia Habilidosa
+62 | Último Sangue
+62 | Cavaleiro
+62 | Armas da Cavalaria
+62 | Cavaleiro das Paixões
+62 | Cavaleiro Bandido
+62 | Cavaleiro Sagrado
+62 | Duelista Escudado
+62 | Duelo Irrecusável
+62 | Grão-Mestre
+62 | Honra Compartilhada
+63 | Poderes de Paixão
+63 | Paixões e Resultados Significativos
+63 | Inércia do Aço
+63 | Investida Convicta
+63 | Investida Defensiva
+63 | Mestre das Posturas
+64 | Paixão: Amor
+64 | Paixão: Honra
+64 | Paixão: Hospitalidade
+64 | Paixão: Lealdade
+64 | Postura de Combate: Armamento Pesado
+64 | Postura de Combate: QUEBRA-MAGIA
+64 | Postura de Combate: Sequência Blindada
+64 | Presença de Muralha
+64 | Clérigo
+64 | Acólito Escudeiro
+64 | Arma Divina
+64 | Bênção de Batalha
+64 | Canalizar Abençoado
+64 | Canalizar Concentrado
+65 | Canalizar Profanado
+65 | Canalizar Poderoso
+65 | Conversão de Fé
+65 | Dizimar INFIÉIS
+65 | Égide da Fé
+65 | Força da Devoção
+65 | Liturgia Marcial
+65 | Mestre Celebrante
+65 | Missa: Compartilhar Milagre
+65 | Missa: Imposição da Vontade
+65 | Missa: Mente Abençoada
+65 | Presente dos Deuses
+65 | Punição Divina
+66 | Representante Divino
+66 | Solo Profanado
+66 | Solo Sagrado
+66 | Druida
+66 | Arma Tradicional
+66 | Auspício do Crepúsculo
+66 | Auspício DA MADRUGADA
+66 | Auspício DA Meia-Noite
+66 | Banquete selvagem
+66 | Ciclo da Vida
+66 | Companheiro Aberrante
+66 | Companheiro Elemental
+66 | Erupção Elemental
+66 | Força da Natureza
+67 | Forma Aberrante
+67 | Forma de Cardume
+67 | Forma Elemental
+67 | Forma Esquelética
+67 | Forma Vegetal
+67 | Instinto Venenoso
+67 | Metamorfose Instantânea
+67 | Oráculo da Natureza
+67 | Orador dos Elementos
+67 | Proteção Fúngica
+67 | Transformação Repugnante
+67 | Xamã Místico
+68 | Novos Efeitos de Golpe Pessoal
+68 | Guerreiro
+68 | Análise Tática
+68 | Arremesso de Investida
+68 | Bloqueio Brutal
+68 | Corte Ágil
+68 | Criar Oportunidade
+68 | Defesa Estratégica
+68 | Determinação Inabalável
+68 | Estrategista Inspirador
+68 | Executor
+68 | Fender Defesas
+68 | Inércia do Aço
+68 | Investida Ricochete
+68 | Manobra Dupla
+68 | Mente Disciplinada
+69 | Operações Combinadas
+69 | Ordens de Engajamento
+69 | Recuperar Fôlego
+69 | Resiliência Marcial
+69 | Soldado de Infantaria
+69 | Velho de Guerra
+69 | Xadrez de Batalha
+69 | O Império de Tauron quer VOCÊ
+70 | Inventor
+70 | Alquimista Exímio
+70 | Alterar Programação
+70 | Aparato Personalizado
+70 | Armadura Avançada
+70 | Armadura Mecanizada
+70 | Artesão Criativo
+70 | Autômato Alquímico
+70 | Autômato Engenhocado
+70 | Catalisador Experimental
+70 | Estilista
+70 | Explicação Científica
+70 | Explorar Fraqueza
+70 | Farmácia Mágica
+70 | Forçar a Calibragem
+71 | Galvanização
+71 | Gênio Inovador
+71 | Golpe de Gênio
+71 | Infusão Distante
+71 | Oficina Esotérica
+71 | Saraivada Alquímica
+71 | Ladino
+71 | Ameaça Brutal
+71 | Assassino em Série
+71 | Ataque Furtivo Letal
+71 | Bombardeiro Furtivo
+71 | Chefe de Gangue
+71 | Conhecimento Anatômico
+71 | Enganar os Olhos
+71 | Finta Acrobática
+71 | Improvisação Arcana
+72 | Investida Rasteira
+72 | Mestre Assassino
+72 | Mestre Envenenador
+72 | Papo Furado
+72 | Precisão Furtiva
+72 | Rei do Crime
+72 | Sabotagem Corrosiva
+72 | Senhor do Submundo
+72 | Truque de Palco
+72 | Truque do Chapéu
+72 | Vestido Para a Ocasião
+73 | Lutador
+73 | Aquecimento
+73 | Caminhar pelas Paredes
+73 | Caminho Suave
+73 | Combinação: Boca do Estômago
+73 | Combinação: Chute Circular
+73 | Combinação: Chute no Joelho
+73 | Combinação: Esquiva Surpreendente
+73 | Combinação: Quebra-guarda
+73 | C.H.O.O. e sua cabeleira maneira!
+74 | Combinações Desarmadas
+74 | Combinação: Um-Dois
+74 | Combinação: Técnica de Sacrifício
+74 | Corpo Fechado
+74 | Dança Marcial
+74 | Gingado Elusivo
+74 | Invencível
+74 | Jogo de Pernas
+74 | Mestre das Combinações
+74 | Rilhar os Dentes
+74 | Rolamento Escapatório
+74 | Ruas Furiosas
+74 | Sequência Defensiva
+75 | Nobre
+75 | Agente de Elite
+75 | Comandante de Campo
+75 | Comitiva
+75 | Discurso de Batalha
+75 | Fofocas da Corte
+75 | Guarda Pessoal
+75 | Hedonismo Aristocrático
+75 | Instigar Violência
+75 | Insuflar Investida
+75 | Legado Mágico
+75 | Líder Enérgico
+75 | Líder Impiedoso
+75 | Linhagem Distinta
+76 | Ordens Agressivas
+76 | Ordens Encorajadoras
+76 | Palavras de Efeito
+76 | Palavras Ressonantes
+76 | Protocolo Impecável
+76 | Senescal
+76 | Voz Límpida
+76 | Paladino
+76 | Arma Juramentada
+76 | Arma Sacramentada
+76 | Aura Vingadora
+76 | Bloqueio Divino
+76 | Convicção Heroica
+76 | Expurgo Sagrado
+76 | Escudo Fraterno
+77 | Escudo Sagrado
+77 | Fulgor Ardente
+77 | Investida Sagrada
+77 | Julgamento Divino: Desafio
+77 | Julgamento Divino: Proteção
+77 | Julgamento Divino: Redenção
+77 | Julgamento Divino: Retribuição
+77 | Luz Purificadora
+77 | Manto de Batalha
+77 | Paladino do Reino
+77 | Rajada Divina
+77 | Sacrifício
+77 | Sentença Combinada
+77 | Virtude Paladinesca: Paciência
