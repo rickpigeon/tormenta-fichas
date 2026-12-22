@@ -467,6 +467,7 @@
   // e, com Deuses de Arton ligado, a Abençoada, Deuses p. 33) e as do Skyfall (p. 32). Escolhas em trilha.herdeiro-ancestral:<id>;
   // as magias da linhagem usam Carisma, como as do feiticeiro. ctx.ativo(fonte) vem do motor (livros ligados).
   const HA = 'herdeiro-ancestral';
+  const maiuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
   const lst = (x) => [].concat(x == null ? [] : x);
   const TIPOS_DRACO = { ácido: 'acido', eletricidade: 'eletricidade', fogo: 'fogo', frio: 'frio' };
   const ESC_ENC_ILU = ['encantamento', 'ilusao'];
@@ -478,14 +479,18 @@
     if (g && g.opath) lst(g.opath.deuses).forEach((id) => lst((d.divindadesPorId[id] || {}).poderes).forEach((p) => { if (!ids.includes(p)) ids.push(p); }));
     return ids;
   };
+  // as escolhas de cada linhagem ficam separadas (trilha.herdeiro-ancestral:feerica-magia…): trocar de linhagem não leva
+  // a magia ou o poder de uma para a outra
+  const slugLin = (op) => String(op).normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const escL = (E, op, id) => escTri(E, HA, slugLin(op) + '-' + id);
   const LIN_T20 = {
     'dracônica': {
       basica: {
-        resumo: (E) => `Dracônica (básica): soma Car nos PV iniciais e redução 5 contra ${escTri(E, HA, 'tipo') || 'o tipo escolhido'}`,
+        resumo: (E) => `Dracônica (básica): soma Car nos PV iniciais e redução 5 contra ${escL(E, 'dracônica', 'tipo') || 'o tipo escolhido'}`,
         escolhas: () => [{ id: 'tipo', tipo: 'opcao', opcoes: Object.keys(TIPOS_DRACO), rotulo: 'Linhagem Dracônica: tipo de dano' }],
-        efeitos: (E) => { const t = TIPOS_DRACO[escTri(E, HA, 'tipo')]; return [{ t: 'pvAtr', a: 'car' }, ...(t ? [{ t: 'rd', v: 5, tipo: t }] : [])]; },
+        efeitos: (E) => { const t = TIPOS_DRACO[escL(E, 'dracônica', 'tipo')]; return [{ t: 'pvAtr', a: 'car' }, ...(t ? [{ t: 'rd', v: 5, tipo: t }] : [])]; },
       },
-      aprimorada: { resumo: (E) => `Dracônica (aprimorada): magias de ${escTri(E, HA, 'tipo') || 'dano do tipo escolhido'} custam –1 PM e causam +1 ponto de dano por dado` },
+      aprimorada: { resumo: (E) => `Dracônica (aprimorada): magias de ${escL(E, 'dracônica', 'tipo') || 'dano do tipo escolhido'} custam –1 PM e causam +1 ponto de dano por dado` },
     },
     'feérica': {
       basica: {
@@ -509,10 +514,10 @@
     'abençoada': {
       livro: 'deuses',
       basica: {
-        resumo: (E) => `Abençoada (básica): ${escTri(E, HA, 'deus') || 'um deus maior (escolha permanente)'}; uma magia divina de 1º círculo e um poder concedido dele, sem precisar ser devoto`,
+        resumo: (E) => `Abençoada (básica): ${escL(E, 'abençoada', 'deus') || 'um deus maior (escolha permanente)'}; uma magia divina de 1º círculo e um poder concedido dele, sem precisar ser devoto`,
         escolhas: (E) => {
           const deuses = deusesMaiores();
-          const g = deuses.find((x) => x.nome === escTri(E, HA, 'deus'));
+          const g = deuses.find((x) => x.nome === escL(E, 'abençoada', 'deus'));
           return [{ id: 'deus', tipo: 'opcao', opcoes: deuses.map((x) => x.nome), rotulo: 'Linhagem Abençoada: deus maior (permanente)' },
             { id: 'magia', tipo: 'magia', circulo: 1, tipoMagia: 'divina', atributos: ['car'], rotulo: 'Linhagem Abençoada: magia divina de 1º círculo' }]
             .concat(g ? [{ id: 'poder', tipo: 'poder', lista: concedidosDoDeus(g), semDevocao: true, rotulo: `Linhagem Abençoada: poder concedido de ${g.nome}` }] : []);
@@ -522,19 +527,31 @@
     },
   };
   const ORDEM_T20 = ['dracônica', 'feérica', 'rubra', 'abençoada'];
+  const CARTA_T20 = {
+    'dracônica': { fonte: 'lb', pagina: 39, resumo: 'Soma Car nos PV iniciais e redução 5 a um tipo de dano (ácido, eletricidade, fogo ou frio)' },
+    'feérica': { fonte: 'lb', pagina: 39, resumo: 'Treinado em Enganação e uma magia de 1º círculo de encantamento ou ilusão' },
+    'rubra': { fonte: 'lb', pagina: 39, resumo: 'Um poder da Tormenta' },
+    'abençoada': { fonte: 'deuses', pagina: 33, resumo: 'Um deus maior: uma magia divina de 1º círculo e um poder concedido dele, sem ser devoto' },
+  };
+  const cartasLinhagem = (ctx) => opcoesLinhagem(ctx).map((op) => {
+    if (CARTA_T20[op]) return { v: op, nome: 'Linhagem ' + maiuscula(op), grupo: 'Tormenta20', ...CARTA_T20[op] };
+    const [lid, l] = Object.entries(M.linhagensFeiticeiro).find(([, x]) => x.opcao === op);
+    const txt = ((T.dados || {}).linhagensFeiticeiroTexto || []).find((x) => x.id === lid) || {};
+    return { v: op, nome: txt.nome || 'Linhagem ' + maiuscula(op), grupo: 'Skyfall', fonte: 'skyfall', pagina: txt.pagina || 32, ancora: lid, resumo: (l.basica || {}).resumo || '' };
+  });
   const opcoesLinhagem = (ctx) => ORDEM_T20.filter((op) => !LIN_T20[op].livro || !ctx || !ctx.ativo || ctx.ativo(LIN_T20[op].livro))
     .concat(Object.values(M.linhagensFeiticeiro).map((l) => l.opcao));
-  const maiuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
   /** A linhagem do herdeiro no formato { basica: {resumo, escolhas, efeitos}, aprimorada: {resumo, efeitos} }, ou null. */
   const linhagemHerdeiro = (n, E, ctx) => {
     const op = escTri(E, HA, 'linhagem');
     if (!op || !opcoesLinhagem(ctx).includes(op)) return null;
-    if (LIN_T20[op]) return LIN_T20[op];
+    const comId = (es) => lst(es).map((e) => ({ ...e, id: slugLin(op) + '-' + e.id }));
+    if (LIN_T20[op]) { const l = LIN_T20[op]; return { ...l, basica: { ...l.basica, escolhas: (E2) => comId(l.basica.escolhas ? l.basica.escolhas(E2) : []) } }; }
     const sky = Object.values(M.linhagensFeiticeiro).find((l) => l.opcao === op);
     const b = sky.basica || {};
     const cd = b.cdEscolas ? lst(b.cdEscolas.escolas).map((escola) => ({ t: 'cdMagiaEscola', escola, v: b.cdEscolas.v })) : [];
     return {
-      basica: { resumo: () => `${maiuscula(op)} (básica): ${b.resumo}`, escolhas: (E2) => lst(typeof b.escolhas === 'function' ? b.escolhas(n, E2) : b.escolhas), efeitos: (E2) => lst(typeof b.efeitos === 'function' ? b.efeitos(n, E2) : b.efeitos).concat(cd) },
+      basica: { resumo: () => `${maiuscula(op)} (básica): ${b.resumo}`, escolhas: (E2) => comId(typeof b.escolhas === 'function' ? b.escolhas(n, E2) : b.escolhas), efeitos: (E2) => lst(typeof b.efeitos === 'function' ? b.efeitos(n, E2) : b.efeitos).concat(cd) },
       aprimorada: { resumo: () => `${maiuscula(op)} (aprimorada): ${(sky.aprimorada || {}).resumo || ''}` },
     };
   };
@@ -693,7 +710,7 @@
       proficiencias: [], pericia: { p: 'fortitude' },
       habilidade: {
         resumo: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return `${l ? l.basica.resumo(E) : 'Uma linhagem de feiticeiro à escolha (benefício básico)'}; movimento + 1 PM: +2 em testes de perícia no turno`; },
-        escolhas: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return [{ id: 'linhagem', tipo: 'opcao', opcoes: opcoesLinhagem(ctx), rotulo: 'Herdeiro Ancestral: linhagem de feiticeiro (T20 ou Skyfall)' }].concat(l && l.basica.escolhas ? l.basica.escolhas(E) : []); },
+        escolhas: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return [{ id: 'linhagem', tipo: 'opcao', opcoes: opcoesLinhagem(ctx), cartas: cartasLinhagem(ctx), rotulo: 'Herdeiro Ancestral: linhagem de feiticeiro (Tormenta20 ou Skyfall)' }].concat(l && l.basica.escolhas ? l.basica.escolhas(E) : []); },
         efeitos: (n, E, ctx) => { const l = linhagemHerdeiro(n, E, ctx); return l && l.basica.efeitos ? l.basica.efeitos(E) : []; },
       },
       avancado: {

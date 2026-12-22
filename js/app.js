@@ -356,6 +356,11 @@
         return `<h3>${rotulo || 'Ofício'}</h3><label class="campo" style="max-width:320px"><span>Especialidade</span><input type="text" list="lista-oficios" value="${esc(String(v || '').replace(/^oficio:/, ''))}" placeholder="armeiro, alquimista, escriba…" data-mudar="escolha-texto" data-chave="${e.chave}" data-foco="${e.chave}"></label>`;
       }
       case 'opcao':
+        // opções com cartas (linhagens do herdeiro): cartão com livro, página e o que dá, separados por livro
+        if (Array.isArray(e.cartas) && e.cartas.length) {
+          const grupos = [...new Set(e.cartas.map((c) => c.grupo))];
+          return `<h3>${rotulo}</h3>${grupos.map((g) => `<p class="grupo-lista">${esc(g)}</p><div class="radio-cartas">${e.cartas.filter((c) => c.grupo === g).map((c) => `<button class="radio-carta" data-acao="escolha" data-chave="${e.chave}" data-v="${esc(c.v)}" aria-pressed="${v === c.v}" data-foco="${e.chave}|${esc(c.v)}"><b>${esc(c.nome)}</b><span>${esc(textoPag(c.fonte, c.pagina))} · ${esc(c.resumo || '')}</span></button>`).join('')}</div>`).join('')}`;
+        }
         return `<h3>${rotulo}</h3>${chipsUma(e.chave, (e.opcoes || []).map((o) => ({ v: o, n: primeiraMaiuscula(o) })), v)}`;
       case 'magia': {
         const val = v || {};
@@ -1243,7 +1248,8 @@
       let es = [];
       try { es = [].concat((typeof h.escolhas === 'function' ? h.escolhas(2, {}, { ativo: (fonte) => R.livroAtivo(estado, fonte) }) : h.escolhas) || []); } catch (e) { es = []; }
       const ops = es.filter((e) => e && e.tipo === 'opcao' && (e.opcoes || []).length);
-      return ops.length ? `<p class="dica">No 2º nível você escolhe aqui. ${ops.map((e) => `<b>${esc(e.rotulo || 'Escolha')}:</b> ${esc(e.opcoes.map(primeiraMaiuscula).join(', '))}.`).join(' ')}</p>` : '';
+      const porLivro = (e) => [...new Set(e.cartas.map((c) => c.grupo))].map((g) => `${esc(g)}: ${esc(e.cartas.filter((c) => c.grupo === g).map((c) => `${c.nome.replace(/^Linhagem /, '')} (${textoPag(c.fonte, c.pagina)})`).join(', '))}`).join('; ');
+      return ops.length ? `<p class="dica">No 2º nível você escolhe aqui. ${ops.map((e) => `<b>${esc(e.rotulo || 'Escolha')}:</b> ${Array.isArray(e.cartas) && e.cartas.length ? porLivro(e) : esc(e.opcoes.map(primeiraMaiuscula).join(', '))}.`).join(' ')}</p>` : '';
     };
     const previa = (t) => `<div class="detalhe sem-anim" style="margin-top:12px"><h3>${esc(t.nome)} ${pag('skyfall', t.pagina, t.id)}</h3><div class="desc regra">${md(t.descricao)}</div>
         <dl class="fatos">${t.proficienciasTexto ? `<div><dt>Proficiências</dt><dd>${esc(t.proficienciasTexto)}</dd></div>` : ''}${t.periciaTexto ? `<div><dt>Perícia</dt><dd>${esc(t.periciaTexto)}</dd></div>` : ''}</dl>
