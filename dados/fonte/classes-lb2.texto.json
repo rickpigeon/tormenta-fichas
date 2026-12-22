@@ -1,0 +1,1822 @@
+{
+ "classes": [
+  {
+   "id": "guerreiro",
+   "nome": "Guerreiro",
+   "fonte": "lb",
+   "pagina": 64,
+   "descricao": "Quando a primeira criatura inteligente ficou de pé sobre duas pernas e procurou algo para comer ou uma caverna onde se abrigar, existiu uma certeza: havia outra criatura tentando matá-la. Onde há vida, há luta. Em qualquer lugar de Arton, todos sempre precisarão de guerreiros.\n\nO guerreiro é o mais simples, direto e comum dos aventureiros. Em muitos aspectos, também é o mais importante. Nenhum grupo está completo sem alguém especializado em combate, nenhum reino está seguro sem soldados. Nem mesmo uma aldeia tem chance de sobreviver sem alguns tipos corajosos dispostos a empunhar uma arma para defender seus conterrâneos. Mais cedo ou mais tarde, todos os conflitos acabarão em combate. Então não haverá esperteza, palavras bonitas ou mesmo truques mágicos que possam funcionar sem o bom e velho aço.\n\nLonge de ser apenas um capanga com uma arma, o guerreiro possui disciplina e força de vontade para treinar continuamente. Seu amplo conhecimento sobre armas e armaduras pode não parecer profundo ou filosófico, mas é fundamental e utilizado todos os dias. Guerreiros se dedicam à batalha, praticam técnicas para vencer seus inimigos acima de todo o resto. Não se iludem sobre a melhor maneira de derrotar o mal ou conquistar glória e riquezas: sempre será preciso combater.\n\nExistem guerreiros em toda parte. Muitos são soldados em exércitos ou guardas em grandes cidades. Outros são mercenários, gladiadores, senhores de terras, salteadores... Qualquer taverna em Arton tem pelo menos um ou dois guerreiros como fregueses ou atrás do balcão. Qualquer fazenda tem alguém que aprendeu a usar uma lança para afastar bandidos. Qualquer corte tem um instrutor de combate para os filhos da família nobre. Qualquer profissão ou estilo de vida pode atrair guerreiros. Até mesmo os mais sisudos eruditos podem ter aprendido a se defender.\n\nGuerreiros experientes muitas vezes se tornam generais, conselheiros de reis ou conquistadores. Contudo, muitos também preferem uma existência pacata em algum lugar tranquilo, deixando a espada enferrujar em algum baú esquecido. Alguns dizem que guerreiros nunca se aposentam — sempre há uma última batalha a ser travada e, se não houver, é porque o guerreiro morreu na batalha anterior.\n\nNão existe uma mentalidade ou personalidade comum à maioria dos guerreiros. É fácil encontrar neles a postura fatalista, bem-humorada e um pouco cínica dos soldados — acostumados a marchar sob sol e chuva durante semanas, ouvindo ordens de aristocratas mimados ou oficiais ambiciosos, muitos guerreiros sabem que é melhor rir dos absurdos de uma vida de batalhas. Contudo, também há incontáveis guerreiros idealistas e ingênuos, cruéis e frios, loucos e inconsequentes...\n\nSe existe uma característica comum a todos os guerreiros é a versatilidade. Eles sabem se virar com espadas, machados, arcos, porretes... Não se apegam a um só estilo, não valorizam uma doutrina acima das outras. Usam as técnicas, ferramentas e estratégias necessárias para sobreviver e lutar outro dia. Porque sempre haverá mais uma luta. Sempre alguém precisará de mais um guerreiro.\n\nGuerreiros Famosos. Christian Pryde, Katabrok, Ledd, Loriane, Vallen Allond, Sandro Galtran, Val, Verônica.",
+   "atributoChave": "Força ou Destreza",
+   "pvInicial": 20,
+   "pvNivel": 5,
+   "pmNivel": 3,
+   "periciasTexto": "Luta (For) ou Pontaria (Des), Fortitude (Con), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Guerra (Int), Iniciativa (Des), Intimidação (Car), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des).",
+   "proficienciasTexto": "Armas marciais, armaduras pesadas e escudos.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Ataque especial +4"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Durão, poder de guerreiro"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Ataque especial +8, poder de guerreiro"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Ataque extra, poder de guerreiro"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Ataque especial +12, poder de guerreiro"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Ataque especial +16, poder de guerreiro"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Ataque especial +20, poder de guerreiro"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de guerreiro"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Campeão, poder de guerreiro"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "ataque-especial",
+     "nome": "Ataque Especial",
+     "pagina": 65,
+     "texto": "Quando faz um ataque, você pode gastar 1 PM para receber +4 no teste de ataque ou na rolagem de dano. A cada quatro níveis, pode gastar +1 PM para aumentar o bônus em +4. Você pode dividir os bônus igualmente. Por exemplo, no 17º nível, pode gastar 5 PM para receber +20 no ataque, +20 no dano ou +10 no ataque e +10 no dano."
+    },
+    {
+     "id": "poder-de-guerreiro",
+     "nome": "Poder de Guerreiro",
+     "pagina": 65,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "durao",
+     "nome": "Durão",
+     "pagina": 66,
+     "texto": "A partir do 3ª nível, sua rijeza muscular permite que você absorva ferimentos. Sempre que sofre dano, você pode gastar 3 PM para reduzir esse dano à metade."
+    },
+    {
+     "id": "ataque-extra",
+     "nome": "Ataque Extra",
+     "pagina": 66,
+     "texto": "A partir do 6º nível, quando usa a ação agredir, você pode gastar 2 PM para realizar um ataque adicional uma vez por rodada."
+    },
+    {
+     "id": "campeao",
+     "nome": "Campeão",
+     "pagina": 66,
+     "texto": "No 20º nível, o dano de todos os seus ataques aumenta em um passo. Além disso, sempre que você faz um Ataque Especial ou um Golpe Pessoal e acerta o ataque, recupera metade dos PM gastos nele. Por exemplo, se fizer um Ataque Especial gastando 5 PM para ganhar +20 nas rolagens de dano e acertar o ataque, recupera 2 PM."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "ambidestria",
+     "nome": "Ambidestria",
+     "pagina": 65,
+     "texto": "Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação agredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno.",
+     "preRequisito": "Des 2"
+    },
+    {
+     "id": "arqueiro",
+     "nome": "Arqueiro",
+     "pagina": 65,
+     "texto": "Se estiver usando uma arma de ataque à distância, você soma sua Sabedoria em rolagens de dano (limitado pelo seu nível).",
+     "preRequisito": "Sab 1"
+    },
+    {
+     "id": "ataque-reflexo",
+     "nome": "Ataque Reflexo",
+     "pagina": 65,
+     "texto": "Se um alvo em alcance de seus ataques corpo a corpo ficar desprevenido ou se mover voluntariamente para fora do seu alcance, você pode gastar 1 PM para fazer um ataque corpo a corpo contra esse alvo (apenas uma vez por alvo a cada rodada).",
+     "preRequisito": "Des 1"
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 65,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "bater-e-correr",
+     "nome": "Bater e Correr",
+     "pagina": 65,
+     "texto": "Quando faz uma investida, você pode continuar se movendo após o ataque, até o limite de seu deslocamento. Se gastar 2 PM, pode fazer uma investida sobre terreno difícil e sem sofrer a penalidade de Defesa.",
+     "preRequisito": null
+    },
+    {
+     "id": "destruidor",
+     "nome": "Destruidor",
+     "pagina": 65,
+     "texto": "Quando causa dano com uma arma corpo a corpo de duas mãos, você pode rolar novamente qualquer resultado 1 ou 2 da rolagem de dano da arma.",
+     "preRequisito": "For 1"
+    },
+    {
+     "id": "esgrimista",
+     "nome": "Esgrimista",
+     "pagina": 65,
+     "texto": "Quando usa uma arma corpo a corpo leve ou ágil, você soma sua Inteligência em rolagens de dano (limitado pelo seu nível).",
+     "preRequisito": "Int 1"
+    },
+    {
+     "id": "especializacao-em-arma",
+     "nome": "Especialização em Arma",
+     "pagina": 65,
+     "texto": "Escolha uma arma. Você recebe +2 em rolagens de dano com essa arma. Você pode escolher este poder outras vezes para armas diferentes.",
+     "preRequisito": null
+    },
+    {
+     "id": "especializacao-em-armadura",
+     "nome": "Especialização em Armadura",
+     "pagina": 65,
+     "texto": "Você recebe redução de dano 5 se estiver usando uma armadura pesada.",
+     "preRequisito": "12º nível de guerreiro"
+    },
+    {
+     "id": "golpe-de-raspao",
+     "nome": "Golpe de Raspão",
+     "pagina": 65,
+     "texto": "Uma vez por rodada, quando erra um ataque, você pode gastar 2 PM. Se fizer isso, causa metade do dano que causaria (ignorando efeitos que se aplicariam caso o ataque acertasse).",
+     "preRequisito": null
+    },
+    {
+     "id": "golpe-demolidor",
+     "nome": "Golpe Demolidor",
+     "pagina": 65,
+     "texto": "Quando usa a manobra quebrar ou ataca um objeto, você pode gastar 2 PM para ignorar a redução de dano dele.",
+     "preRequisito": null
+    },
+    {
+     "id": "golpe-pessoal",
+     "nome": "Golpe Pessoal",
+     "pagina": 65,
+     "texto": "Quando faz um ataque, você pode desferir seu Golpe Pessoal, uma técnica única, com efeitos determinados por você. Você constrói seu Golpe Pessoal escolhendo efeitos da lista a seguir. Cada efeito possui um custo; a soma deles será o custo do Golpe Pessoal (mínimo 1 PM). O Golpe Pessoal só pode ser usado com uma arma específica (por exemplo, apenas espadas longas). Quando sobe de nível, você pode reconstruir seu Golpe Pessoal e alterar a arma que ele usa. Você pode escolher este poder outras vezes para golpes diferentes e não pode gastar mais PM em golpes pessoais em uma mesma rodada do que seu limite de PM.\n\n**Quadro: Efeitos do Golpe Pessoal** (p. 66)\n\n**Amplo (+3 PM).** Seu ataque atinge todas as criaturas em alcance curto (incluindo aliados, mas não você mesmo). Faça um único teste de ataque e compare com a Defesa de cada criatura.\n\n**Atordoante (+2 PM).** Uma criatura que sofra dano do ataque fica atordoada por uma rodada (apenas uma vez por cena; Fortitude CD For anula).\n\n**Brutal (+1 PM).** Fornece um dado extra de dano do mesmo tipo.\n\n**Conjurador (Custo da Magia + 1 PM).** Escolha uma magia de 1º ou 2º círculos que tenha como alvo uma criatura ou que afete uma área. Se acertar seu golpe, você lança a magia como uma ação livre, tendo como alvo a criatura atingida ou como centro de sua área o ponto atingido pelo ataque (atributo-chave é um mental a sua escolha). Considere que a mão da arma está livre para lançar esta magia. *(Habilidade mágica.)*\n\n**Destruidor (+2 PM).** Aumenta o multiplicador de crítico em +1.\n\n**Distante (+1 PM).** Aumenta o alcance em um passo (de corpo a corpo para curto, médio e longo). Outras características não mudam (um ataque corpo a corpo com alcance curto continua usando Luta e somando sua Força no dano).\n\n**Elemental (+2 PM).** Causa +2d6 pontos de dano de ácido, eletricidade, fogo ou frio. Você pode escolher este efeito mais vezes para aumentar o dano em +2d6 (do mesmo tipo ou de outro), por +2 PM a cada vez. *(Habilidade mágica.)*\n\n**Impactante (+1 PM).** Empurra o alvo 1,5m para cada 10 pontos de dano causado (arredondado para baixo). Por exemplo, 3m para 22 pontos de dano.\n\n**Letal (+2 PM).** Aumenta a margem de ameaça em +2. Você pode escolher este efeito duas vezes para aumentar a margem de ameaça em +5.\n\n**Penetrante (+1 PM).** Ignora 10 pontos de RD.\n\n**Preciso (+1 PM).** Quando faz o teste de ataque, você rola dois dados e usa o melhor resultado.\n\n**Qualquer Arma (+1 PM).** Você pode usar seu Golpe Pessoal com qualquer tipo de arma.\n\n**Ricocheteante (+1 PM).** A arma volta pra você após o ataque. Só pode ser usado com armas de arremesso.\n\n**Teleguiado (+1 PM).** Ignora penalidades por camuflagem ou cobertura leves.\n\n**Lento (–2 PM).** Seu ataque exige uma ação completa para ser usado.\n\n**Perto da Morte (–2 PM).** O ataque só pode ser usado se você estiver com um quarto de seus PV ou menos.\n\n**Sacrifício (–2 PM).** Sempre que usa seu Golpe Pessoal, você perde 10 PV.",
+     "preRequisito": "5º nível de guerreiro"
+    },
+    {
+     "id": "impeto",
+     "nome": "Ímpeto",
+     "pagina": 66,
+     "texto": "Você pode gastar 1 PM para aumentar seu deslocamento em +6m por uma rodada.",
+     "preRequisito": null
+    },
+    {
+     "id": "mestre-em-arma",
+     "nome": "Mestre em Arma",
+     "pagina": 66,
+     "texto": "Escolha uma arma. Com esta arma, seu dano aumenta em um passo e quando faz um teste de ataque você pode gastar 2 PM para rolá-lo novamente.",
+     "preRequisito": "Especialização em Arma com a arma escolhida, 12º nível de guerreiro"
+    },
+    {
+     "id": "planejamento-marcial",
+     "nome": "Planejamento Marcial",
+     "pagina": 66,
+     "texto": "Uma vez por dia, você pode gastar uma hora e 3 PM para escolher um poder de guerreiro ou de combate cujos pré-requisitos cumpra. Você recebe os benefícios desse poder até o próximo dia.",
+     "preRequisito": "treinado em Guerra, 10º nível de guerreiro"
+    },
+    {
+     "id": "romper-resistencias",
+     "nome": "Romper Resistências",
+     "pagina": 66,
+     "texto": "Quando faz um Ataque Especial, você pode gastar 1 PM adicional para ignorar 10 pontos de redução de dano.",
+     "preRequisito": null
+    },
+    {
+     "id": "solidez",
+     "nome": "Solidez",
+     "pagina": 66,
+     "texto": "Se estiver usando um escudo, você aplica o bônus na Defesa recebido pelo escudo em testes de resistência.",
+     "preRequisito": null
+    },
+    {
+     "id": "tornado-de-dor",
+     "nome": "Tornado de Dor",
+     "pagina": 66,
+     "texto": "Você pode gastar uma ação padrão e 2 PM para desferir uma série de golpes giratórios. Faça um ataque corpo a corpo e compare-o com a Defesa de cada inimigo em seu alcance natural. Então faça uma rolagem de dano com um bônus cumulativo de +2 para cada acerto e aplique-a em cada inimigo atingido.",
+     "preRequisito": "6º nível de guerreiro"
+    },
+    {
+     "id": "valentao",
+     "nome": "Valentão",
+     "pagina": 66,
+     "texto": "Você recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "inventor",
+   "nome": "Inventor",
+   "fonte": "lb",
+   "pagina": 67,
+   "descricao": "Mais cedo ou mais tarde, as tradições devem dar lugar a algo novo. Enquanto segredos mágicos estão ocultos em tomos empoeirados dentro de torres antigas e a bênção divina depende do favor de entidades caprichosas e imprevisíveis, a ciência está disponível para todos. Aos poucos, gênios espalham conhecimento e avanços por todo o mundo de Arton, por meio de alquimia, mecânica e engenharia. São os inventores.\n\nO inventor é um dos mais raros tipos de aventureiros. Enquanto outros se preocupam com glória, riquezas e missões divinas, o inventor almeja testar e aprimorar suas criações mirabolantes. Enquanto outros contam com força bruta, fé ou mistérios ancestrais, o inventor confia em si mesmo e olha para o futuro. Criatividade, otimismo, paciência e trabalho duro: estas são as armas do inventor.\n\nPoucas pessoas compreendem o papel da ciência na vida dos aventureiros ou no progresso de Arton, vendo os aparatos dos inventores como engenhocas perigosas e instáveis que podem se desmantelar ou explodir a qualquer momento. Nos lugares mais ignorantes, um inventor pode ser tratado como um herege ou um louco imprevisível. Mas mesmo os supersticiosos e desconfiados usam todos os dias as criações de inventores do passado: desde moinhos até armaduras de placas, tudo que hoje em dia é comum já foi uma inovação impressionante.\n\nA maioria dos inventores está sempre insatisfeita. Podem ser irritantes, pois não aceitam passivamente quase nada. Se a noite é escura, o inventor imagina um sistema de lampiões automáticos. Se um abismo é intransponível, o inventor idealiza uma máquina voadora. Se todos ficam velhos e morrem, o inventor especula se algum remédio mirabolante não pode reverter esse processo. Às vezes estes heróis tentam modificar ou aprimorar objetos comuns apenas por tédio ou porque podem: uma espada funciona bem do jeito como é, mas e se colocássemos algumas engrenagens e roldanas para torná-la mais dinâmica? Leis e dogmas que limitam o progresso não fazem sentido para os inventores — muitos deles trabalham com pólvora, dissecam cadáveres ou pesquisam sobre a Tormenta sem se importar com normas ditadas por aristocratas antiquados.\n\nNuma vida de aventuras, muitos inventores não têm tempo para estudar todos os campos científicos e precisam se focar em uma área. Contudo, um inventor veterano é um exemplo do triunfo do intelecto: capaz de imbuir objetos com energia arcana e construir inventos que vão modificar o mundo, facilmente escreve seu nome para sempre na história de Arton.\n\nInventores são exploradores de lugares desconhecidos, cobaias de seus próprios testes e grandes ajudantes de seus aliados. Sua postura inconformada e temerária pode incomodar alguns, mas um inventor não se importa. Ele pertence ao futuro e sabe que nada detém o progresso.\n\nInventores Famosos. Dok, Ingram Brassbones, Marlin, Lorde Niebling.",
+   "atributoChave": "Inteligência",
+   "pvInicial": 12,
+   "pvNivel": 3,
+   "pmNivel": 4,
+   "periciasTexto": "Ofício (Int) e Vontade (Sab), mais 4 a sua escolha entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Investigação (Int), Luta (For), Misticismo (Int), Ofício (Int), Pilotagem (Des), Percepção (Sab) e Pontaria (Des).",
+   "proficienciasTexto": "Nenhuma.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Engenhosidade, protótipo"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Fabricar item superior (1 melhoria), poder de inventor"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Comerciante, poder de inventor"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de inventor"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Fabricar item superior (2 melhorias), poder de inventor"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Poder de inventor"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Encontrar fraqueza, poder de inventor"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Fabricar item superior (3 melhorias), poder de inventor"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Fabricar item mágico (menor), poder de inventor"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Olho do dragão, poder de inventor"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Fabricar item superior (4 melhorias), poder de inventor"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de inventor"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Fabricar item mágico (médio), poder de inventor"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de inventor"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Poder de inventor"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de inventor"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Fabricar item mágico (maior), poder de inventor"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de inventor"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de inventor"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Obra-prima, poder de inventor"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "engenhosidade",
+     "nome": "Engenhosidade",
+     "pagina": 68,
+     "texto": "Quando faz um teste de perícia, você pode gastar 2 PM para somar a sua Inteligência no teste. Você não pode usar esta habilidade em testes de ataque."
+    },
+    {
+     "id": "prototipo",
+     "nome": "Protótipo",
+     "pagina": 68,
+     "texto": "Você começa o jogo com um item superior, ou com 10 itens alquímicos, com preço total de até T$ 500. Veja o Capítulo 3: Equipamento para a lista de itens."
+    },
+    {
+     "id": "fabricar-item-superior",
+     "nome": "Fabricar Item Superior",
+     "pagina": 68,
+     "texto": "No 2º nível, você recebe um item superior com preço de até T$ 2.000 e passa a poder fabricar itens superiores com uma melhoria. Veja o Capítulo 3: Equipamento para a lista de melhorias.\n\nNos níveis 5, 8 e 11, você pode substituir esse item por um item superior com duas, três e quatro melhorias, respectivamente, e passa a poder fabricar itens superiores com essa quantidade de melhorias. Considera-se que você estava trabalhando nos itens e você não gasta dinheiro ou tempo neles (mas gasta em itens que fabricar futuramente)."
+    },
+    {
+     "id": "poder-de-inventor",
+     "nome": "Poder de Inventor",
+     "pagina": 68,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "comerciante",
+     "nome": "Comerciante",
+     "pagina": 70,
+     "texto": "No 3º nível, você pode vender itens 10% mais caro (não cumulativo com barganha)."
+    },
+    {
+     "id": "encontrar-fraqueza",
+     "nome": "Encontrar Fraqueza",
+     "pagina": 70,
+     "texto": "A partir do 7º nível, você pode gastar uma ação de movimento e 2 PM para analisar um objeto em alcance curto. Se fizer isso, ignora a redução de dano dele. Você também pode usar esta habilidade para encontrar uma fraqueza em um inimigo. Se ele estiver de armadura ou for um construto, você recebe +2 em seus testes de ataque contra ele. Os benefícios desta habilidade duram até o fim da cena."
+    },
+    {
+     "id": "fabricar-item-magico",
+     "nome": "Fabricar Item Mágico",
+     "pagina": 70,
+     "texto": "No 9º nível, você recebe um item mágico menor e passa a poder fabricar itens mágicos menores. Veja o Capítulo 8: Recompensas para as regras de itens mágicos.\n\nNos níveis 13 e 17, você pode substituir esse item por um item mágico médio e maior, respectivamente, e passa a poder fabricar itens mágicos dessas categorias. Considera-se que você estava trabalhando nos itens que recebe e você não gasta dinheiro, tempo ou pontos de mana neles (mas gasta em itens que fabricar futuramente).",
+     "magica": true
+    },
+    {
+     "id": "olho-do-dragao",
+     "nome": "Olho do Dragão",
+     "pagina": 70,
+     "texto": "A partir do 10º nível, você pode gastar uma ação completa para analisar um item. Você automaticamente descobre se o item é mágico, suas propriedades e como utilizá-las."
+    },
+    {
+     "id": "obra-prima",
+     "nome": "Obra-Prima",
+     "pagina": 70,
+     "texto": "No 20º nível, você fabrica sua obra-prima, aquela pela qual seu nome será lembrado em eras futuras. Você é livre para criar as regras do item, mas ele deve ser aprovado pelo mestre. Como linha geral, ele pode ter benefícios equivalentes a de um item com cinco melhorias e quatro encantos. Considera-se que você estava trabalhando no item e você não gasta dinheiro, tempo ou PM nele."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "agite-antes-de-usar",
+     "nome": "Agite Antes de Usar",
+     "pagina": 68,
+     "texto": "Quando usa um preparado alquímico que cause dano, você pode gastar uma quantidade de PM a sua escolha (limitado por sua Inteligência). Para cada PM que gastar, o item causa um dado extra de dano do mesmo tipo.",
+     "preRequisito": "treinado em Ofício (alquimista)"
+    },
+    {
+     "id": "ajuste-de-mira",
+     "nome": "Ajuste de Mira",
+     "pagina": 68,
+     "texto": "Você pode gastar uma ação padrão e uma quantidade de PM a sua escolha (limitado pela sua Inteligência) para aprimorar uma arma de ataque à distância. Para cada PM que gastar, você recebe +1 em rolagens de dano com a arma até o final da cena.",
+     "preRequisito": "Balística"
+    },
+    {
+     "id": "alquimista-de-batalha",
+     "nome": "Alquimista de Batalha",
+     "pagina": 68,
+     "texto": "Quando usa um preparado alquímico ou poção que cause dano, você soma sua Inteligência na rolagem de dano.",
+     "preRequisito": "Alquimista Iniciado"
+    },
+    {
+     "id": "alquimista-iniciado",
+     "nome": "Alquimista Iniciado",
+     "pagina": 68,
+     "texto": "Você recebe um livro de fórmulas e pode fabricar poções com fórmulas que conheça de 1º e 2º círculos. Veja as páginas 333 e 341 para as regras de poções.\n\n**Quadro: Livro de Fórmulas** (p. 70)\n\nQuando adquire o poder Alquimista Iniciado, você recebe um livro de fórmulas. Uma “fórmula” é uma magia divina ou arcana (atributo-chave Inteligência) que serve para cumprir os pré-requisitos de fabricação de poções.\n\nVocê começa com três fórmulas de 1º círculo. A cada nível além do 1º, aprende uma fórmula adicional. A partir do 6º nível, pode aprender fórmulas de 2º círculo e, se possuir o poder Mestre Alquimista, a cada quatro níveis (10º, 14º e 18º) pode aprender fórmulas de um círculo maior.\n\nSe não tiver seu livro de fórmulas, você não pode fabricar poções. Se perder seu livro, você pode preparar outro com uma semana de trabalho e o gasto de T$ 100.",
+     "preRequisito": "Int 1, Sab 1, treinado em Ofício (alquimista)"
+    },
+    {
+     "id": "armeiro",
+     "nome": "Armeiro",
+     "pagina": 68,
+     "texto": "Você recebe proficiência com armas marciais corpo a corpo. Quando empunha uma arma corpo a corpo, pode usar sua Inteligência em vez de Força nos testes de ataque e rolagens de dano.",
+     "preRequisito": "treinado em Luta e Ofício (armeiro)"
+    },
+    {
+     "id": "ativacao-rapida",
+     "nome": "Ativação Rápida",
+     "pagina": 68,
+     "texto": "Ao ativar uma engenhoca com ação padrão, você pode pagar 2 PM para ativá-la com uma ação de movimento, em vez disto.",
+     "preRequisito": "Engenhoqueiro, 7º nível de inventor"
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 68,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "automato",
+     "nome": "Autômato",
+     "pagina": 69,
+     "texto": "Você fabrica um autômato, um construto que obedece a seus comandos. Ele é um parceiro iniciante de um tipo a sua escolha entre ajudante, assassino, atirador, combatente, guardião, montaria ou vigilante. No 7º nível, ele muda para veterano e, no 15º nível, para mestre. Se o autômato for destruído, você pode fabricar um novo com uma semana de trabalho e T$ 100.",
+     "preRequisito": "Engenhoqueiro"
+    },
+    {
+     "id": "automato-prototipado",
+     "nome": "Autômato Prototipado",
+     "pagina": 69,
+     "texto": "Você pode gastar uma ação padrão e 2 PM para ativar uma melhoria experimental em seu autômato. Role 1d6. Em um resultado 2 a 6, você aumenta o nível de parceiro do autômato em um passo (até mestre), ou concede a ele a habilidade iniciante de outro de seus tipos, até o fim da cena. Em um resultado 1, o autômato enguiça como uma engenhoca.",
+     "preRequisito": "Autômato"
+    },
+    {
+     "id": "balistica",
+     "nome": "Balística",
+     "pagina": 69,
+     "texto": "Você recebe proficiência com armas marciais de ataque à distância ou com armas de fogo. Quando usa uma arma de ataque à distância, pode usar sua Inteligência em vez de Destreza nos testes de ataque (e, caso possua o poder Estilo de Disparo, nas rolagens de dano).",
+     "preRequisito": "treinado em Pontaria e Ofício (armeiro)"
+    },
+    {
+     "id": "blindagem",
+     "nome": "Blindagem",
+     "pagina": 69,
+     "texto": "Você pode usar sua Inteligência na Defesa quando usa armadura pesada. Se fizer isso, não pode somar sua Destreza, mesmo que outras habilidades ou efeitos permitam isso.",
+     "preRequisito": "Couraceiro, 8º nível de inventor"
+    },
+    {
+     "id": "cano-raiado",
+     "nome": "Cano Raiado",
+     "pagina": 69,
+     "texto": "Quando usa uma arma de disparo feita por você mesmo, ela recebe +1 na margem de ameaça.",
+     "preRequisito": "Balística, 5º nível de inventor"
+    },
+    {
+     "id": "catalisador-instavel",
+     "nome": "Catalisador Instável",
+     "pagina": 69,
+     "texto": "Você pode gastar uma ação completa e 3 PM para fabricar um preparado alquímico ou poção cuja fórmula conheça instantaneamente. O custo do item é reduzido à metade e você não precisa fazer o teste de Ofício (alquimista), mas ele só dura até o fim da cena.",
+     "preRequisito": "Alquimista Iniciado"
+    },
+    {
+     "id": "chutes-e-palavroes",
+     "nome": "Chutes e Palavrões",
+     "pagina": 69,
+     "texto": "Uma vez por rodada, quando faz um teste de Ofício (engenhoqueiro) para ativar uma engenhoca, você pode gastar 1 PM para rolá-lo novamente.",
+     "preRequisito": "Engenhoqueiro"
+    },
+    {
+     "id": "conhecimento-de-formulas",
+     "nome": "Conhecimento de Fórmulas",
+     "pagina": 69,
+     "texto": "Você aprende três fórmulas de quaisquer círculos que possa aprender. Você pode escolher este poder quantas vezes quiser.",
+     "preRequisito": "Alquimista Iniciado"
+    },
+    {
+     "id": "couraceiro",
+     "nome": "Couraceiro",
+     "pagina": 69,
+     "texto": "Você recebe proficiência com armaduras pesadas e escudos. Quando usa armadura, pode usar sua Inteligência em vez de Destreza na Defesa (mas continua não podendo somar um atributo na Defesa quando usa armadura pesada).",
+     "preRequisito": "treinado em Ofício (armeiro)"
+    },
+    {
+     "id": "engenhoqueiro",
+     "nome": "Engenhoqueiro",
+     "pagina": 69,
+     "texto": "Você pode fabricar engenhocas. Veja as regras para isso na página 70.\n\n**Quadro: Engenhocas** (p. 70)\n\nUma engenhoca é uma invenção que simula o efeito de uma magia. Exemplos incluem um canhão (simula o efeito da magia Bola de Fogo), uma arma de raios (Relâmpago), um casaco blindado (Armadura Arcana), um emplastro curativo (Curar Ferimentos), um guarda-costas mecânico (Conjurar Monstro), um projetor de imagens (Criar Ilusão), um veículo a vapor (Montaria Arcana) etc.\n\nUma engenhoca é um item mundano Minúsculo que ocupa 1 espaço e possui Defesa 15, pontos de vida iguais à metade dos PV de seu fabricante e RD 5. Quando é fabricada, escolha se ela será empunhada (precisa estar na sua mão para ser ativada) ou vestida (precisa estar vestida para ser ativada, conta para seu limite de itens vestidos). Ao ser ativada, uma engenhoca pode assumir outra forma. Por exemplo, uma engenhoca que simula Montaria Arcana pode ser uma caixinha de engrenagens que se desdobra na forma de uma moto de madeira. Suas estatísticas não mudam.\n\n**Fabricação.** Para fabricar uma engenhoca, escolha uma magia arcana ou divina de 1º círculo. Essa será a magia que a engenhoca irá simular. A partir do 6º nível, você pode criar engenhocas com magias de 2º círculo e, a cada quatro níveis, pode criar engenhocas de um círculo maior.\n\nO custo de fabricação da engenhoca é T$ 100 x o custo em PM da magia que ela simula e a CD do teste é 20 + o custo em PM da magia. Assim, para fabricar uma engenhoca que simula o efeito de uma magia de 2º círculo (3 PM) você precisa gastar T$ 300 e passar em um teste de Ofício (engenhoqueiro) contra CD 23. O tempo de fabricação é uma semana.\n\n**Limite de Engenhocas.** Engenhocas são itens complexos e delicados, que exigem manutenção constante. O máximo de engenhocas que você pode ter ao mesmo tempo é igual a sua Inteligência.\n\n**Ativação.** Apenas o fabricante de uma engenhoca pode ativá-la. Ativar uma engenhoca exige uma ação padrão (ou a execução da magia, o que for maior) e um teste de Ofício (engenhoqueiro) contra CD 15 + custo em PM da magia. Se você passar, a engenhoca gera o efeito da magia (atributo-chave Int). Se falhar, ela enguiça e não pode ser utilizada até ser consertada, o que exige uma hora de trabalho. Cada nova ativação da engenhoca no mesmo dia aumenta a CD do teste de Ofício em +5.\n\nQuando ativa uma engenhoca, você pode usar quaisquer aprimoramentos da magia que ela simula, até um custo igual a sua Inteligência. A CD para ativar a engenhoca aumenta em +1 por PM e você paga o custo em PM dos aprimoramentos.\n\nSe a engenhoca simula o efeito de uma magia com custo especial, esse custo deve ser pago a cada ativação. Para outros custos e limitações, o efeito gerado pela engenhoca funciona como uma magia. Por exemplo, para manter um efeito com duração sustentada gerado por uma engenhoca, o inventor deve pagar 1 PM no início de cada um de seus turnos. Da mesma forma, só pode manter um efeito sustentado de engenhoca por vez. Se a magia simulada exigir um teste de Misticismo, use Ofício (engenhoqueiro) em seu lugar.\n\n**Efeito Mundano.** O efeito de uma engenhoca não é mágico. Isso significa que ele não pode ser dissipado, funciona em áreas de antimagia etc.\n\n**Penalidade de Armadura.** A ativação de uma engenhoca exige movimentos rápidos e precisos. Por isso, o teste de Ofício (engenhoqueiro) para ativar engenhocas sofre penalidade de armadura. Porém, você pode ativar engenhocas que geram magias arcanas enquanto usa armadura sem precisar fazer testes de Misticismo.\n\n**Efeitos que Impedem Conjuração.** Um efeito que especificamente impeça um personagem de lançar magias (como a Fúria de um bárbaro ou a magia Transformação de Guerra) também impede um inventor de ativar engenhocas.",
+     "preRequisito": "Int 3, treinado em Ofício (engenhoqueiro)"
+    },
+    {
+     "id": "farmaceutico",
+     "nome": "Farmacêutico",
+     "pagina": 69,
+     "texto": "Quando usa um item alquímico que cure pontos de vida, você pode gastar uma quantidade de PM a sua escolha (limitado por sua Inteligência). Para cada PM que gastar, o item cura um dado extra do mesmo tipo.",
+     "preRequisito": "Sab 1, treinado em Ofício (alquimista)"
+    },
+    {
+     "id": "ferreiro",
+     "nome": "Ferreiro",
+     "pagina": 69,
+     "texto": "Quando usa uma arma corpo a corpo feita por você mesmo, o dano dela aumenta em um passo.",
+     "preRequisito": "Armeiro, 5º nível de inventor"
+    },
+    {
+     "id": "granadeiro",
+     "nome": "Granadeiro",
+     "pagina": 69,
+     "texto": "Você pode arremessar itens alquímicos e poções em alcance médio. Você pode usar sua Inteligência em vez de Destreza para calcular a CD do teste de resistência desses itens.",
+     "preRequisito": "Alquimista de Batalha"
+    },
+    {
+     "id": "homunculo",
+     "nome": "Homúnculo",
+     "pagina": 69,
+     "texto": "Você possui um homúnculo, uma criatura Minúscula feita de alquimia. Vocês podem se comunicar telepaticamente em alcance longo e ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de seu tamanho pode fazer. Um homúnculo é um parceiro ajudante iniciante. Você pode perder 1d6 pontos de vida para seu homúnculo assumir uma forma capaz de protegê-lo e se tornar também um parceiro guardião iniciante até o fim da cena.",
+     "preRequisito": "Alquimista Iniciado"
+    },
+    {
+     "id": "invencao-potente",
+     "nome": "Invenção Potente",
+     "pagina": 69,
+     "texto": "Quando usa um item ou engenhoca fabricado por você mesmo, você pode pagar 1 PM para aumentar em +2 a CD para resistir a ele.",
+     "preRequisito": null
+    },
+    {
+     "id": "maestria-em-pericia",
+     "nome": "Maestria em Perícia",
+     "pagina": 69,
+     "texto": "Escolha um número de perícias treinadas igual a sua Inteligência, exceto bônus temporários. Quando faz um teste dessas perícias, você pode gastar 1 PM para escolher 10 em qualquer situação, exceto testes de ataque.",
+     "preRequisito": null
+    },
+    {
+     "id": "manutencao-eficiente",
+     "nome": "Manutenção Eficiente",
+     "pagina": 69,
+     "texto": "A quantidade de engenhocas que você pode manter aumenta em +3. Além disso, cada engenhoca passa a ocupar meio espaço.",
+     "preRequisito": "Engenhoqueiro, 5º nível de inventor"
+    },
+    {
+     "id": "mestre-alquimista",
+     "nome": "Mestre Alquimista",
+     "pagina": 69,
+     "texto": "Você pode fabricar poções com fórmulas que conheça de qualquer círculo.",
+     "preRequisito": "Int 3, Sab 3, Alquimista Iniciado, 10º nível de inventor"
+    },
+    {
+     "id": "mestre-cuca",
+     "nome": "Mestre Cuca",
+     "pagina": 69,
+     "texto": "Todas as comidas que você cozinha têm seu bônus numérico aumentado em +1.",
+     "preRequisito": "treinado em Ofício (cozinheiro)"
+    },
+    {
+     "id": "mistura-fervilhante",
+     "nome": "Mistura Fervilhante",
+     "pagina": 69,
+     "texto": "Quando usa um item alquímico ou poção, você pode gastar 2 PM para dobrar a área de efeito dele.",
+     "preRequisito": "Alquimista Iniciado, 5º nível de inventor"
+    },
+    {
+     "id": "oficina-de-campo",
+     "nome": "Oficina de Campo",
+     "pagina": 70,
+     "texto": "Você pode gastar uma hora e 2 PM para fazer a manutenção do equipamento de seu grupo. Cada membro do grupo escolhe uma arma, armadura ou escudo para manutenção. Armas recebem +1 em testes de ataque, armaduras e escudos aumentam seu bônus na Defesa em +1. Os benefícios duram um dia.",
+     "preRequisito": "treinado em Ofício (armeiro)"
+    },
+    {
+     "id": "pedra-de-amolar",
+     "nome": "Pedra de Amolar",
+     "pagina": 70,
+     "texto": "Você pode gastar uma ação de movimento e uma quantidade de PM a sua escolha (limitado por sua Inteligência) para aprimorar uma arma corpo a corpo que esteja empunhando. Para cada PM que gastar, você recebe +1 em rolagens de dano com a arma até o final da cena.",
+     "preRequisito": "Armeiro"
+    },
+    {
+     "id": "sintese-rapida",
+     "nome": "Síntese Rápida",
+     "pagina": 70,
+     "texto": "Quando fabrica um item alquímico ou poção, você pode fabricar o dobro de doses no mesmo tempo (pagando o custo de matéria-prima de cada uma).",
+     "preRequisito": "Alquimista Iniciado"
+    }
+   ]
+  },
+  {
+   "id": "ladino",
+   "nome": "Ladino",
+   "fonte": "lb",
+   "pagina": 72,
+   "descricao": "A maior parte dos perigos pode ser evitada com um pouco de furtividade. A maior parte das dificuldades pode ser superada com um pouco de ouro subtraído de outra pessoa. A maior parte dos vilões pode ser vencida com uma boa mentira. E, quando nada disso dá certo, uma adaga nas costas resolve o problema.\n\nO ladino é o mais esperto, discreto, silencioso e malandro de todos os heróis. Um aventureiro que usa táticas que muitos consideram desleais, mas que para ele são apenas pragmáticas e lógicas. Ladinos se especializam em arrombar portas, esgueirar-se pelas sombras, desarmar armadilhas, roubar itens valiosos... Enfim, fazer tudo que “heróis de bem” nunca fariam.\n\nIsto não quer dizer que ladinos sejam traidores ou covardes. Pelo contrário: um ladino conhece bem o valor de um grupo coeso de aventureiros, em que cada um faz sua parte. Ele apenas sabe que, em qualquer grande missão, existe um lado sombrio que exige menos gritos de guerra e mais infiltrações silenciosas. Há ladinos que fazem parte de grandes guildas de criminosos, mas muitos são malandros solitários, confiando apenas em si mesmos e num pequeno grupo de amigos para sobreviver.\n\nQualquer tipo de atividade escusa ou discreta atrai ladinos. Muitos são mesmo ladrões, furtando bolsas ou entrando em mansões à noite nas ruas escuras das metrópoles. Outros são espiões a serviço de grandes reinos ou mesmo igrejas. Também há muitos ladinos nas cortes, malandros que se especializam em espalhar boatos, descobrir segredos, seduzir alvos e, quando necessário, envenenar algum aristocrata inconveniente. Ladinos podem até mesmo ser assassinos: suas habilidades de furtividade e precisão podem ser mais mortais que a investida tresloucada de um brutamontes enfurecido.\n\nO típico ladino aventureiro tem um pouco de cada uma destas “profissões”. Um grupo de exploradores de masmorras dura pouco se não houver alguém para procurar armadilhas, escutar atrás de portas, abrir trancas e se esconder de guardas. Muitas vezes o ladino é o herói que realmente resolve a missão: enquanto o resto do grupo está enfrentando o dragão vermelho, o ladino encontra e surrupia o artefato que o monstro estava guardando.\n\nLadinos podem ter qualquer tipo de personalidade, mas poucos são espalhafatosos ou arrogantes. A maioria dos ladinos prefere ficar na sombra dos outros heróis, sem grande reconhecimento, sendo subestimada pelos inimigos. Muitos ladinos adquirem suas habilidades por falta de opção: tendo crescido nas áreas mais pobres de uma cidade, precisaram aprender a roubar e fugir para sobreviver. Outros sempre tiveram vidas confortáveis e acham que a maneira mais fácil de preservá-las é se manter escondidos. Alguns foram treinados especificamente para isto por exércitos ou famílias criminosas. De qualquer forma, quase nenhum ladino consegue se manter do lado da lei por muito tempo. Mesmo que sua intenção seja boa, precisam cometer algum crime para atingir seus objetivos.\n\nLadinos Famosos. Andrus o Aranha, Ashlen Ironsmith, o Camaleão, Drikka, Leon Galtran.",
+   "atributoChave": "Destreza ou Inteligência",
+   "pvInicial": 12,
+   "pvNivel": 3,
+   "pmNivel": 4,
+   "periciasTexto": "Ladinagem (Des) e Reflexos (Des), mais 8 a sua escolha entre Acrobacia (Des), Atletismo (For), Atuação (Car), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Jogatina (Car), Luta (For), Ofício (Int), Percepção (Sab), Pilotagem (Des) e Pontaria (Des).",
+   "proficienciasTexto": "Nenhuma.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Ataque furtivo +1d6, especialista"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Evasão, poder de ladino"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Ataque furtivo +2d6, poder de ladino"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Esquiva sobrenatural, poder de ladino"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Ataque furtivo +3d6, poder de ladino"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Poder de ladino"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Ataque furtivo +4d6, poder de ladino"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Olhos nas costas, poder de ladino"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Ataque furtivo +5d6, poder de ladino"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Evasão aprimorada, poder de ladino"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Ataque furtivo +6d6, poder de ladino"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de ladino"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Ataque furtivo +7d6, poder de ladino"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de ladino"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Ataque furtivo +8d6, poder de ladino"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de ladino"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Ataque furtivo +9d6, poder de ladino"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de ladino"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Ataque furtivo +10d6, poder de ladino"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "A pessoa certa para o trabalho, poder de ladino"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "ataque-furtivo",
+     "nome": "Ataque Furtivo",
+     "pagina": 73,
+     "texto": "Você sabe atingir os pontos vitais de inimigos distraídos. Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, você causa 1d6 pontos de dano extra. A cada dois níveis, esse dano extra aumenta em +1d6. Uma criatura imune a acertos críticos também é imune a ataques furtivos."
+    },
+    {
+     "id": "especialista",
+     "nome": "Especialista",
+     "pagina": 73,
+     "texto": "Escolha um número de perícias treinadas igual a sua Inteligência, exceto bônus temporários (mínimo 1). Ao fazer um teste de uma dessas perícias, você pode gastar 1 PM para dobrar seu bônus de treinamento. Você não pode usar esta habilidade em testes de ataque."
+    },
+    {
+     "id": "evasao",
+     "nome": "Evasão",
+     "pagina": 73,
+     "texto": "A partir do 2º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar. Você ainda sofre dano normal se falhar no teste de Reflexos. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel."
+    },
+    {
+     "id": "poder-de-ladino",
+     "nome": "Poder de Ladino",
+     "pagina": 73,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "esquiva-sobrenatural",
+     "nome": "Esquiva Sobrenatural",
+     "pagina": 74,
+     "texto": "No 4º nível, seus instintos são tão apurados que você consegue reagir ao perigo antes que seus sentidos percebam. Você nunca fica surpreendido."
+    },
+    {
+     "id": "olhos-nas-costas",
+     "nome": "Olhos nas Costas",
+     "pagina": 74,
+     "texto": "A partir do 8º nível, você consegue lutar contra diversos inimigos como se fossem apenas um. Você não pode ser flanqueado."
+    },
+    {
+     "id": "evasao-aprimorada",
+     "nome": "Evasão Aprimorada",
+     "pagina": 74,
+     "texto": "No 10º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar e sofre apenas metade do dano se falhar. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel."
+    },
+    {
+     "id": "a-pessoa-certa-para-o-trabalho",
+     "nome": "A Pessoa Certa para o Trabalho",
+     "pagina": 74,
+     "texto": "No 20º nível, você se torna um mestre da ladinagem. Ao fazer um ataque furtivo ou usar uma perícia da lista de ladino, você pode gastar 5 PM para receber +10 no teste."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "assassinar",
+     "nome": "Assassinar",
+     "pagina": 73,
+     "texto": "Você pode gastar uma ação de movimento e 3 PM para analisar uma criatura em alcance curto. Até o fim de seu próximo turno, seu primeiro Ataque Furtivo que causar dano a ela tem seus dados de dano extras dessa habilidade dobrados.",
+     "preRequisito": "5º nível de ladino"
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 73,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "contatos-no-submundo",
+     "nome": "Contatos no Submundo",
+     "pagina": 73,
+     "texto": "Quando chega em uma comunidade equivalente a uma vila ou maior, você pode gastar 2 PM para fazer um teste de Carisma (CD 10). Se passar, enquanto estiver nessa comunidade, recebe +5 em testes de Investigação para interrogar, pode comprar itens mundanos, poções e pergaminhos com 20% de desconto (não cumulativo com barganha e outros descontos) e, de acordo com o mestre, tem acesso a itens e serviços proibidos (como armas de pólvora e venenos).",
+     "preRequisito": null
+    },
+    {
+     "id": "emboscar",
+     "nome": "Emboscar",
+     "pagina": 73,
+     "texto": "Na primeira rodada de cada combate, você pode gastar 2 PM para executar uma ação padrão adicional em seu turno.",
+     "preRequisito": "treinado em Furtividade"
+    },
+    {
+     "id": "escapista",
+     "nome": "Escapista",
+     "pagina": 73,
+     "texto": "Você recebe +5 em testes de Acrobacia para escapar, passar por espaço apertado e passar por inimigo e em testes para resistir a efeitos de movimento.",
+     "preRequisito": null
+    },
+    {
+     "id": "fuga-formidavel",
+     "nome": "Fuga Formidável",
+     "pagina": 73,
+     "texto": "Você pode gastar uma ação completa e 1 PM para analisar o lugar no qual está (um castelo, um porto, a praça de uma cidade...). Até o fim da cena, recebe +3m em seu deslocamento, +5 em Acrobacia e Atletismo e ignora penalidades em movimento por terreno difícil. Você perde esses benefícios se fizer uma ação que não seja diretamente relacionada a fugir. Por exemplo, você só pode atacar um inimigo se ele estiver bloqueando seu caminho, agarrando-o etc. Você pode fazer ações para ajudar seus aliados, mas apenas se eles estiverem tentando escapar.",
+     "preRequisito": "Int 1"
+    },
+    {
+     "id": "gatuno",
+     "nome": "Gatuno",
+     "pagina": 74,
+     "texto": "Você recebe +2 em Atletismo. Quando escala, não fica desprevenido e avança seu deslocamento normal, em vez de metade dele.",
+     "preRequisito": null
+    },
+    {
+     "id": "ladrao-arcano",
+     "nome": "Ladrão Arcano",
+     "pagina": 74,
+     "texto": "Quando causa dano com um ataque furtivo em uma criatura capaz de lançar magias, você pode “roubar” uma magia que já a tenha visto lançar. Você precisa pagar 1 PM por círculo da magia e pode roubar magias de até 4º círculo. Até o fim da cena, você pode lançar a magia roubada (atributo-chave Inteligência).",
+     "preRequisito": "Roubo de Mana, 13º nível de ladino",
+     "magica": true
+    },
+    {
+     "id": "mao-na-boca",
+     "nome": "Mão na Boca",
+     "pagina": 74,
+     "texto": "Você recebe +2 em testes de agarrar. Quando acerta um ataque furtivo contra uma criatura desprevenida, você pode fazer um teste de agarrar como uma ação livre. Se agarrar a criatura, ela não poderá falar enquanto estiver agarrada.",
+     "preRequisito": "treinado em Luta"
+    },
+    {
+     "id": "maos-rapidas",
+     "nome": "Mãos Rápidas",
+     "pagina": 74,
+     "texto": "Uma vez por rodada, ao fazer um teste de Ladinagem para abrir fechaduras, ocultar item, punga ou sabotar, você pode pagar 1 PM para fazê-lo como uma ação livre.",
+     "preRequisito": "Des 2, treinado em Ladinagem"
+    },
+    {
+     "id": "mente-criminosa",
+     "nome": "Mente Criminosa",
+     "pagina": 74,
+     "texto": "Você soma sua Inteligência em Ladinagem e Furtividade.",
+     "preRequisito": "Int 1"
+    },
+    {
+     "id": "oportunismo",
+     "nome": "Oportunismo",
+     "pagina": 74,
+     "texto": "Uma vez por rodada, quando um inimigo adjacente sofre dano de um de seus aliados, você pode gastar 2 PM para fazer um ataque corpo a corpo contra este inimigo.",
+     "preRequisito": "6º nível de ladino"
+    },
+    {
+     "id": "rolamento-defensivo",
+     "nome": "Rolamento Defensivo",
+     "pagina": 74,
+     "texto": "Sempre que sofre dano, você pode gastar 2 PM para reduzir esse dano à metade. Após usar este poder, você fica caído.",
+     "preRequisito": "treinado em Reflexos"
+    },
+    {
+     "id": "roubo-de-mana",
+     "nome": "Roubo de Mana",
+     "pagina": 74,
+     "texto": "Quando você causa dano com um ataque furtivo, para cada 1d6 de dano de seu ataque furtivo, você recebe 1 PM temporário e a criatura perde 1 ponto de mana (se tiver). Você só pode usar este poder uma vez por cena contra uma mesma criatura.",
+     "preRequisito": "Truque Mágico, 7º nível de ladino",
+     "magica": true
+    },
+    {
+     "id": "saqueador-de-tumbas",
+     "nome": "Saqueador de Tumbas",
+     "pagina": 74,
+     "texto": "Você recebe +5 em testes de Investigação para encontrar armadilhas e em testes de resistência contra elas. Além disso, gasta uma ação padrão para desabilitar mecanismos, em vez de 1d4 rodadas (veja a perícia Ladinagem).",
+     "preRequisito": null
+    },
+    {
+     "id": "sombra",
+     "nome": "Sombra",
+     "pagina": 74,
+     "texto": "Você recebe +2 em Furtividade, não sofre penalidade em testes de Furtividade por se mover no seu deslocamento normal e reduz a penalidade por atacar e fazer outras ações chamativas para –10.",
+     "preRequisito": "treinado em Furtividade"
+    },
+    {
+     "id": "truque-magico",
+     "nome": "Truque Mágico",
+     "pagina": 74,
+     "texto": "Você aprende e pode lançar uma magia arcana de 1º círculo a sua escolha, pagando seu custo normal em PM. Seu atributo-chave para esta magia é Inteligência. Você pode escolher este poder quantas vezes quiser.",
+     "preRequisito": "Int 1",
+     "magica": true
+    },
+    {
+     "id": "velocidade-ladina",
+     "nome": "Velocidade Ladina",
+     "pagina": 74,
+     "texto": "Uma vez por rodada, você pode gastar 2 PM para realizar uma ação de movimento adicional em seu turno.",
+     "preRequisito": "Des 2, treinado em Iniciativa"
+    },
+    {
+     "id": "veneno-persistente",
+     "nome": "Veneno Persistente",
+     "pagina": 74,
+     "texto": "Quando aplica uma dose de veneno a uma arma, este veneno dura por três ataques (em vez de apenas um).",
+     "preRequisito": "Veneno Potente, 8º nível de ladino"
+    },
+    {
+     "id": "veneno-potente",
+     "nome": "Veneno Potente",
+     "pagina": 74,
+     "texto": "A CD para resistir aos venenos que você usa aumenta em +5.",
+     "preRequisito": "treinado em Ofício (alquimista)"
+    }
+   ]
+  },
+  {
+   "id": "lutador",
+   "nome": "Lutador",
+   "fonte": "lb",
+   "pagina": 75,
+   "descricao": "Perigo verdadeiro não é enfrentar a morte com segredos místicos, ou mesmo com armas e armaduras. Perigo verdadeiro é encarar a morte com as mãos nuas, sem proteção e sem treinamento. Apenas alguns heróis triunfam desta forma. São os lutadores.\n\nLutadores são especialistas em todas as formas de combate desarmado, desde simples socos e chutes até complexas chaves e técnicas de chão. Alguns estudam com mestres, seguindo disciplinas codificadas ao longo de muitas gerações. Outros são apenas desesperados que precisaram aprender a brigar para ficar vivos nos becos escuros ou nos ermos selvagens. Algumas culturas artonianas têm tradições de combate desarmado: Tamu-ra é a mais famosa, mas os minotauros de Tapista também desenvolveram seus próprios métodos de luta esportiva.\n\nEmbora pessoas de todo tipo comecem algum tipo de aprendizado em luta desarmada, quem avança no treinamento o suficiente para se tornar um herói costuma ter uma personalidade bem específica. Lutadores devem ser muito perseverantes e resistentes. Não há como dominar sua disciplina sem longas horas de repetição, prática e exercícios. Também não há como aprender a lutar sem ser derrotado inúmeras vezes, sem se ferir muito e conviver com dores todos os dias. Quase todos os lutadores são determinados e teimosos. Com outros lutadores ou com pessoas que precisaram se esforçar muito para triunfar, são humildes e amistosos. Contudo, podem ser vaidosos e arrogantes, principalmente com gente preguiçosa ou privilegiada. Lutadores acostumados a campeonatos e plateias costumam se tornar fanfarrões convencidos.\n\nÉ raro ver lutadores em cargos de prestígio ou refinamento. A maioria dos lutadores iniciantes se emprega como capanga, leão de chácara ou criminoso comum. Os mais corretos rejeitam usar sua força para intimidar, geralmente sofrendo por causa disso. Um dos únicos caminhos de glória para os lutadores é a competição em arenas. Muitos deles se tornam gladiadores ou competidores em rinhas obscuras e até mesmo ilegais. Nos buracos mais sinistros, esses jogos sangrentos podem envolver lutadores contra mortos-vivos, monstros e até mesmo demônios.\n\nA vida de aventuras é a maior saída da pobreza e do crime para os lutadores. Mesmo que não tenham estudo, fé ou um posto militar, eles têm poder de combate e coragem — coisas muito valorizadas por qualquer grupo de aventureiros. É raro o lutador que não esteja disposto a largar tudo num instante para embarcar em uma missão que possa render ouro e fama. Na verdade, alguns deles rondam tavernas movimentadas em cidades com tradição aventureira, esperando por grupos que precisem de um combatente a mais. A chance de conquistar riqueza através de batalhas e ao mesmo tempo fazer o bem parece um conto de fadas para muitos lutadores com origem miserável.\n\nPoucos heróis são tão focados, confiáveis e prestativos quanto os lutadores. Num campo de batalha sangrento, numa ruela imunda ou numa grande luta de arena, a nobre arte de socar e chutar sempre é útil. E um combatente acostumado a trabalhar duro e apanhar sem reclamar sempre é um companheiro bem-vindo.\n\nLutadores Famosos. Maquius, Rexthor, Syrion.",
+   "atributoChave": "Força",
+   "pvInicial": 20,
+   "pvNivel": 5,
+   "pmNivel": 3,
+   "periciasTexto": "Fortitude (Con) e Luta (For), mais 4 a sua escolha entre Acrobacia (Des), Adestramento (Car), Atletismo (For), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des).",
+   "proficienciasTexto": "Nenhuma.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Briga (1d6), golpe relâmpago"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Casca grossa (Con), poder de lutador"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Briga (1d8), golpe cruel, poder de lutador"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Casca grossa (Con+1), poder de lutador"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Briga (1d10), golpe violento, poder de lutador"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Casca grossa (Con+2), poder de lutador"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Briga (2d6), poder de lutador"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Casca grossa (Con+3), poder de lutador"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Briga (2d8), poder de lutador"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de lutador"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Casca grossa (Con+4), poder de lutador"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Dono da rua (2d10), poder de lutador"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "briga",
+     "nome": "Briga",
+     "pagina": 76,
+     "texto": "Seus ataques desarmados causam 1d6 pontos de dano e podem causar dano letal ou não letal (sem penalidades). A cada quatro níveis, seu dano desarmado aumenta, conforme a tabela.\n\nO dano na tabela é para criaturas Pequenas e Médias. Criaturas Minúsculas diminuem esse dano em um passo, Grandes e Enormes aumentam em um passo e Colossais aumentam em dois passos."
+    },
+    {
+     "id": "golpe-relampago",
+     "nome": "Golpe Relâmpago",
+     "pagina": 76,
+     "texto": "Quando usa a ação agredir para fazer um ataque desarmado, você pode gastar 1 PM para realizar um ataque desarmado adicional."
+    },
+    {
+     "id": "poder-de-lutador",
+     "nome": "Poder de Lutador",
+     "pagina": 76,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "casca-grossa",
+     "nome": "Casca Grossa",
+     "pagina": 77,
+     "texto": "No 3º nível, você soma sua Constituição na Defesa, limitado pelo seu nível e apenas se não estiver usando armadura pesada. Além disso, no 7º nível, e a cada quatro níveis, você recebe +1 na Defesa."
+    },
+    {
+     "id": "golpe-cruel",
+     "nome": "Golpe Cruel",
+     "pagina": 77,
+     "texto": "No 5º nível, você acerta onde dói. Sua margem de ameaça com ataques desarmados aumenta em +1."
+    },
+    {
+     "id": "golpe-violento",
+     "nome": "Golpe Violento",
+     "pagina": 77,
+     "texto": "No 9º nível, você bate com muita força. Seu multiplicador de crítico com ataques desarmados aumenta em +1."
+    },
+    {
+     "id": "dono-da-rua",
+     "nome": "Dono da Rua",
+     "pagina": 77,
+     "texto": "No 20º nível, seu dano desarmado aumenta para 2d10 (para criaturas Médias). Além disso, quando usa a ação agredir para fazer um ataque desarmado, você pode fazer dois ataques, em vez de um (podendo usar Golpe Relâmpago para fazer um terceiro)."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "arma-improvisada",
+     "nome": "Arma Improvisada",
+     "pagina": 76,
+     "texto": "Para você, atacar com armas improvisadas conta como fazer um ataque desarmado, mas seu dano aumenta em um passo. Você pode gastar uma ação de movimento para procurar uma pedra, cadeira, garrafa ou qualquer coisa que possa usar como arma. Faça um teste de Percepção (CD 20). Se você passar, encontra uma arma improvisada. Armas improvisadas são frágeis; se você errar um ataque e o resultado do d20 for um número ímpar, a arma quebra.",
+     "preRequisito": null
+    },
+    {
+     "id": "ate-acertar",
+     "nome": "Até Acertar",
+     "pagina": 76,
+     "texto": "Se você errar um ataque desarmado, recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano desarmado contra o mesmo oponente. Os bônus terminam quando você acertar um ataque ou no fim da cena, o que acontecer primeiro.",
+     "preRequisito": null
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 76,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "bracos-calejados",
+     "nome": "Braços Calejados",
+     "pagina": 76,
+     "texto": "Se você não estiver usando armadura, soma sua Força na Defesa, limitado pelo seu nível.",
+     "preRequisito": null
+    },
+    {
+     "id": "cabecada",
+     "nome": "Cabeçada",
+     "pagina": 76,
+     "texto": "Quando faz um ataque desarmado, você pode gastar 2 PM. Se fizer isso, o oponente fica desprevenido contra este ataque. Você só pode usar este poder uma vez por cena contra um mesmo alvo.",
+     "preRequisito": null
+    },
+    {
+     "id": "chave",
+     "nome": "Chave",
+     "pagina": 76,
+     "texto": "Se estiver agarrando uma criatura e fizer um teste de manobra contra ela para causar dano, o dano desarmado aumenta em um passo.",
+     "preRequisito": "Int 1, Lutador de Chão, 4º nível de lutador"
+    },
+    {
+     "id": "confianca-dos-ringues",
+     "nome": "Confiança dos Ringues",
+     "pagina": 76,
+     "texto": "Quando um inimigo erra um ataque corpo a corpo contra você, você recebe 2 PM temporários (cumulativos). Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. Esses pontos temporários desaparecem no final da cena.",
+     "preRequisito": "8º nível de lutador"
+    },
+    {
+     "id": "convencido",
+     "nome": "Convencido",
+     "pagina": 76,
+     "texto": "Acostumado a contar apenas com seus músculos, você adquiriu certo desdém por artes mais sofisticadas. Você recebe resistência a medo e mental +5.",
+     "preRequisito": null
+    },
+    {
+     "id": "golpe-baixo",
+     "nome": "Golpe Baixo",
+     "pagina": 76,
+     "texto": "Quando faz um ataque desarmado, você pode gastar 2 PM. Se fizer isso e acertar o ataque, o oponente deve fazer um teste de Fortitude (CD For). Se ele falhar, fica atordoado por uma rodada (apenas uma vez por cena).",
+     "preRequisito": null
+    },
+    {
+     "id": "golpe-imprudente",
+     "nome": "Golpe Imprudente",
+     "pagina": 77,
+     "texto": "Quando usa Golpe Relâmpago, você pode atacar de forma impulsiva. Se fizer isso, seus ataques desarmados recebem um dado de dano extra do mesmo tipo (por exemplo, se o seu dano é 2d6, você causa 3d6), mas você sofre –5 na Defesa até o início de seu próximo turno.",
+     "preRequisito": null
+    },
+    {
+     "id": "imobilizacao",
+     "nome": "Imobilização",
+     "pagina": 77,
+     "texto": "Se estiver agarrando uma criatura, você pode gastar uma ação completa para imobilizá-la. Faça um teste de manobra contra ela. Se você passar, imobiliza a criatura — ela fica indefesa e não pode realizar nenhuma ação, exceto tentar se soltar (o que exige um teste de manobra). Se a criatura se soltar da imobilização, ainda fica agarrada. Enquanto estiver imobilizando uma criatura, você sofre as penalidades de agarrar.",
+     "preRequisito": "Chave, 8º nível de lutador"
+    },
+    {
+     "id": "lingua-dos-becos",
+     "nome": "Língua dos Becos",
+     "pagina": 77,
+     "texto": "Quando faz um teste de perícia baseada em Carisma, você pode pagar 1 PM para usar sua Força no lugar deste atributo.",
+     "preRequisito": "For 1, treinado em Intimidação"
+    },
+    {
+     "id": "lutador-de-chao",
+     "nome": "Lutador de Chão",
+     "pagina": 77,
+     "texto": "Você recebe +2 em testes de ataque para agarrar e derrubar. Quando agarra uma criatura, pode gastar 1 PM para fazer uma manobra derrubar contra ela como uma ação livre.",
+     "preRequisito": null
+    },
+    {
+     "id": "nome-na-arena",
+     "nome": "Nome na Arena",
+     "pagina": 77,
+     "texto": "Você construiu uma reputação no circuito de lutas de Arton. Uma vez por cena, pode gastar uma ação completa para fazer um teste de Luta (CD 10) e impressionar os presentes. Se passar, você recebe +2 em todos os seus testes de perícias originalmente baseadas em Carisma até o fim da cena e a atitude de qualquer pessoa que seja fã de lutas aumenta em uma categoria em relação a você (veja a página 259). Esse bônus aumenta em +2 para cada 10 pontos pelos quais o resultado do teste exceder a CD (+4 para um resultado 20, +6 para 30 e assim por diante).",
+     "preRequisito": "11º nível de lutador"
+    },
+    {
+     "id": "punhos-de-adamante",
+     "nome": "Punhos de Adamante",
+     "pagina": 77,
+     "texto": "Seus ataques desarmados ignoram 10 pontos de redução de dano do alvo, se houver.",
+     "preRequisito": "8º nível de lutador"
+    },
+    {
+     "id": "rasteira",
+     "nome": "Rasteira",
+     "pagina": 77,
+     "texto": "Quando faz um ataque desarmado contra uma criatura até uma categoria de tamanho maior que a sua, você pode gastar 2 PM. Se fizer isso e acertar o ataque, a criatura fica caída.",
+     "preRequisito": null
+    },
+    {
+     "id": "sarado",
+     "nome": "Sarado",
+     "pagina": 77,
+     "texto": "Você soma sua Força no seu total de pontos de vida e em Fortitude. Você pode usar Força em vez de Carisma em testes de Diplomacia com pessoas que se atraiam por físicos bem definidos.",
+     "preRequisito": "For 3"
+    },
+    {
+     "id": "sequencia-destruidora",
+     "nome": "Sequência Destruidora",
+     "pagina": 77,
+     "texto": "No início do seu turno, você pode gastar 2 PM para dizer um número (no mínimo 2). Se fizer e acertar uma quantidade de ataques igual ao número dito, o último recebe um bônus cumulativo de +4 na rolagem de dano por ataque feito. Por exemplo, se você falar “três” e fizer e acertar três ataques, o último ataque (o terceiro) receberá +12 na rolagem de dano.",
+     "preRequisito": "Trocação, 12º nível de lutador"
+    },
+    {
+     "id": "trincado",
+     "nome": "Trincado",
+     "pagina": 77,
+     "texto": "Esculpido à exaustão, seu corpo se tornou uma máquina. Você soma sua Constituição nas rolagens de dano desarmado.",
+     "preRequisito": "Con 3, Sarado, 10º nível de lutador"
+    },
+    {
+     "id": "trocacao",
+     "nome": "Trocação",
+     "pagina": 77,
+     "texto": "Quando você começa a bater, não para mais. Ao acertar um ataque desarmado, pode fazer outro ataque desarmado contra o mesmo alvo, pagando uma quantidade de PM igual à quantidade de ataques já realizados por você na rodada. Ou seja, pode fazer o primeiro ataque extra gastando 1 PM, um segundo ataque extra gastando mais 2 PM e assim por diante, até errar um ataque ou não ter mais pontos de mana.",
+     "preRequisito": "6º nível de lutador"
+    },
+    {
+     "id": "trocacao-tumultuosa",
+     "nome": "Trocação Tumultuosa",
+     "pagina": 77,
+     "texto": "Quando usa a ação agredir para fazer um ataque desarmado, você pode gastar 2 PM para atingir todas as criaturas adjacentes — incluindo aliados! Você deve usar este poder antes de rolar o ataque e compara o resultado de seu teste contra a Defesa de cada criatura.",
+     "preRequisito": "Trocação, 8º nível de lutador"
+    },
+    {
+     "id": "valentao",
+     "nome": "Valentão",
+     "pagina": 77,
+     "texto": "Você recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos.",
+     "preRequisito": null
+    },
+    {
+     "id": "voadora",
+     "nome": "Voadora",
+     "pagina": 77,
+     "texto": "Quando faz uma investida desarmada, você pode gastar 2 PM. Se fizer isso, recebe +1d6 no dano para cada 3m que se deslocar até chegar ao oponente, limitado pelo seu nível.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "nobre",
+   "nome": "Nobre",
+   "fonte": "lb",
+   "pagina": 78,
+   "descricao": "Todos precisam de um líder. Sem hierarquia, há anarquia. Sem uma ordem estabelecida, só o que existe é a lei do mais forte. Algumas dinastias tomam para si a responsabilidade e o privilégio de governar, servindo aos plebeus enquanto recebem deles obediência e tributo.\n\nO aventureiro nobre é mais do que alguém que nasceu nas circunstâncias certas. É um herói que reconhece o valor de um bom líder e se considera ligado à terra, ao povo, a seus aliados. Um burguês, um aventureiro ou mesmo um plebeu comum podem todos mudar de casa e de vida, ir atrás de suas próprias ambições. Mas o nobre não tem escolha. Se ele abandonar seu posto, toda uma sociedade pode ruir, pessoas vão ficar sem trabalho e sem destino, conquistadores inescrupulosos podem invadir. O nobre é rico, mas não é livre.\n\nNem todo nobre é um aristocrata ou um governante por nascença. Muitos são donos ou herdeiros de grandes impérios mercantes, líderes de guildas poderosas, governadores eleitos, senadores ou mesmo diplomatas treinados em escolas especiais. O que une todos os nobres é sua capacidade de organizar os outros, dando ordens, conselhos e palavras de encorajamento. Um nobre também usa seus recursos, contatos e notoriedade para vencer desafios, abrindo portas que estariam fechadas de outra forma.\n\nA posição do nobre pode não parecer muito adequada a uma vida de aventuras, mas muitas vezes o nobre é o único que tem verdadeira obrigação de se aventurar. Um destes heróis parte em grandes buscas e missões perigosas para combater os inimigos de sua terra, para encontrar artefatos que garantam a continuidade de sua linhagem, para defender o povo comum. Quando há uma ameaça, todos têm a opção de fugir, menos os soldados e os nobres.\n\nMuitos nobres aventureiros não têm grandes responsabilidades. Estão justamente tentando escapar de um destino que já foi decidido em seu nascimento, aventurando-se por rebeldia e sede de experiências. Contudo, mais cedo ou mais tarde todo nobre precisa encarar seu fardo.\n\nNobres se destacam em situações sociais e como suporte para o resto do grupo. Contudo, muitas vezes precisam provar seu valor mais do que qualquer outro herói. Aventureiros mais humildes pensam que todo nobre é um almofadinha mimado, acostumado a que todos façam tudo por ele. Isto às vezes é verdade, mas esse tipo de desocupado raramente sobrevive a mais de uma ou duas aventuras.\n\nNobres têm personalidades variadas, mas sempre marcadas por sua posição social e seus deveres. Alguns são extremamente sérios, nunca se permitindo um instante de descanso ou alegria. Outros têm um otimismo totalmente fantasioso, acreditando que tudo vai dar certo — porque, para eles, tudo sempre deu certo! Alguns ficam pasmos com pequenas realidades da vida dos plebeus, como a necessidade de economizar ou acordar cedo. Outros vivem cheios de culpa por sua posição privilegiada.\n\nDe qualquer forma, nenhum nobre pode negar que é diferente dos plebeus. Para o bem ou para o mal, ele sempre será algo além de uma pessoa comum.\n\nNobres Famosos. Arius Gorgonius Dubitatius, General Supremo Hermann Von Krauser, Lady Ayleth Karst, Rainha-Imperatriz Shivara.",
+   "atributoChave": "Carisma",
+   "pvInicial": 16,
+   "pvNivel": 4,
+   "pmNivel": 4,
+   "periciasTexto": "Diplomacia (Car) ou Intimidação (Car), Vontade (Sab), mais 4 a sua escolha entre Adestramento (Car), Atuação (Car), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Jogatina (Car), Luta (For), Nobreza (Int), Ofício (Int), Percepção (Sab) e Pontaria (Des).",
+   "proficienciasTexto": "Armas marciais, armaduras pesadas e escudos.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Autoconfiança, espólio, orgulho"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Palavras afiadas (2d6), poder de nobre"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Poder de nobre, riqueza"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Gritar ordens, poder de nobre"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Poder de nobre, presença aristocrática"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Palavras afiadas (4d6), poder de nobre"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Palavras afiadas (6d6), poder de nobre"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Palavras afiadas (8d6), poder de nobre"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Palavras afiadas (10d6), poder de nobre"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de nobre"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Realeza, poder de nobre"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "autoconfianca",
+     "nome": "Autoconfiança",
+     "pagina": 79,
+     "texto": "Você pode usar seu Carisma em vez de Destreza na Defesa (mas continua não podendo somar um atributo na Defesa quando usa armadura pesada)."
+    },
+    {
+     "id": "espolio",
+     "nome": "Espólio",
+     "pagina": 79,
+     "texto": "Você recebe um item a sua escolha com preço de até T$ 2.000."
+    },
+    {
+     "id": "orgulho",
+     "nome": "Orgulho",
+     "pagina": 79,
+     "texto": "Quando faz um teste de perícia, você pode gastar uma quantidade de PM a sua escolha (limitado pelo seu Carisma). Para cada PM que gastar, recebe +2 no teste."
+    },
+    {
+     "id": "poder-de-nobre",
+     "nome": "Poder de Nobre",
+     "pagina": 79,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "palavras-afiadas",
+     "nome": "Palavras Afiadas",
+     "pagina": 80,
+     "texto": "No 2º nível, você pode gastar uma ação padrão e 1 PM para fazer um teste de Diplomacia ou Intimidação oposto ao teste de Vontade de uma criatura inteligente (Int –3 ou maior) em alcance curto. Se vencer, você causa 2d6 pontos de dano psíquico não letal à criatura. Se perder, causa metade deste dano. Se a criatura for reduzida a 0 ou menos PV, em vez de cair inconsciente, ela se rende (se você usou Diplomacia) ou fica apavorada e foge de você da maneira mais eficiente possível (se usou Intimidação). A cada quatro níveis, você pode gastar +1 PM para aumentar o dano (veja a tabela da classe)."
+    },
+    {
+     "id": "riqueza",
+     "nome": "Riqueza",
+     "pagina": 80,
+     "texto": "No 3º nível, você passa a receber dinheiro de sua família, patrono ou negócios. Uma vez por aventura, pode fazer um teste de Carisma com um bônus igual ao seu nível de nobre. Você recebe um número de Tibares de ouro igual ao resultado do teste. Assim, um nobre de 5º nível com Carisma 4 que role 13 no dado recebe 22 TO. O uso desta habilidade é condicionado a sua relação com sua família, patrono ou negócios e a onde você está. Por exemplo, um nobre viajando pelos ermos, isolado da civilização, dificilmente teria como receber dinheiro."
+    },
+    {
+     "id": "gritar-ordens",
+     "nome": "Gritar Ordens",
+     "pagina": 80,
+     "texto": "A partir do 4º nível, você pode gastar uma quantidade de PM a sua escolha (limitado pelo seu Carisma). Até o início de seu próximo turno, todos os seus aliados em alcance curto recebem um bônus nos testes de perícia igual à quantidade de PM que você gastou."
+    },
+    {
+     "id": "presenca-aristocratica",
+     "nome": "Presença Aristocrática",
+     "pagina": 80,
+     "texto": "A partir do 5º nível, sempre que uma criatura inteligente tentar machucá-lo (causar dano com um ataque, magia ou habilidade) você pode gastar 2 PM. Se fizer isso, a criatura deve fazer um teste de Vontade (CD Car). Se falhar, não conseguirá machucá-lo e perderá a ação. Você só pode usar esta habilidade uma vez por cena contra cada criatura."
+    },
+    {
+     "id": "realeza",
+     "nome": "Realeza",
+     "pagina": 80,
+     "texto": "No 20º nível, a CD para resistir a sua Presença Aristocrática aumenta em +5 e uma criatura que falhe no teste de Vontade por 10 ou mais se arrepende tanto de ter tentado machucá-lo que passa a lutar ao seu lado (e seguir suas ordens, se puder entendê-lo) pelo resto da cena. Além disso, uma criatura que seja reduzida a 0 PV por Palavras Afiadas não sofre este dano; em vez disso, passa a lutar ao seu lado pelo resto da cena."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "armadura-brilhante",
+     "nome": "Armadura Brilhante",
+     "pagina": 79,
+     "texto": "Você pode usar seu Carisma na Defesa quando usa armadura pesada. Se fizer isso, não pode somar sua Destreza, mesmo que outras habilidades ou efeitos permitam isso.",
+     "preRequisito": "8º nível de nobre"
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 79,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "autoridade-feudal",
+     "nome": "Autoridade Feudal",
+     "pagina": 79,
+     "texto": "Você pode gastar uma hora e 2 PM para conclamar o povo a ajudá-lo (qualquer pessoa sem um título de nobreza ou uma posição numa igreja reconhecida pelo seu reino). Em termos de jogo, essas pessoas contam como um parceiro iniciante de um tipo a sua escolha (aprovado pelo mestre) que lhe acompanha até o fim da aventura. Esta habilidade só pode ser usada em locais onde sua posição carregue alguma influência (a critério do mestre).",
+     "preRequisito": "6º nível de nobre"
+    },
+    {
+     "id": "educacao-privilegiada",
+     "nome": "Educação Privilegiada",
+     "pagina": 79,
+     "texto": "Você se torna treinado em duas perícias de nobre a sua escolha.",
+     "preRequisito": null
+    },
+    {
+     "id": "estrategista",
+     "nome": "Estrategista",
+     "pagina": 79,
+     "texto": "Você pode direcionar aliados em alcance curto. Gaste uma ação padrão e 1 PM por aliado que quiser direcionar (limitado pelo seu Carisma). No próximo turno do aliado, ele ganha uma ação de movimento.",
+     "preRequisito": "Int 1, treinado em Guerra, 6º nível de nobre"
+    },
+    {
+     "id": "favor",
+     "nome": "Favor",
+     "pagina": 79,
+     "texto": "Você pode usar sua influência para pedir favores a pessoas poderosas. Isso gasta 5 PM e uma hora de conversa e bajulação, ou mais, de acordo com o mestre, e funciona como o uso persuasão de Diplomacia (veja a página 118). Porém, você pode pedir favores ainda mais caros, difíceis ou perigosos — um convite para uma festa particular, uma carona de barco até Galrasia ou mesmo acesso aos planos militares do reino. Se você falhar, não pode pedir o mesmo favor por pelo menos uma semana.",
+     "preRequisito": null
+    },
+    {
+     "id": "general",
+     "nome": "General",
+     "pagina": 79,
+     "texto": "Quando você usa o poder Estrategista, aliados direcionados recebem 1d4 PM temporários. Esses PM duram até o fim do turno do aliado e não podem ser usados em efeitos que concedam PM.",
+     "preRequisito": "Estrategista, 12º nível de nobre"
+    },
+    {
+     "id": "grito-tiranico",
+     "nome": "Grito Tirânico",
+     "pagina": 80,
+     "texto": "Você pode usar Palavras Afiadas como uma ação completa, em vez de padrão. Se fizer isso, seus dados de dano aumentam para d8 e você atinge todos os inimigos em alcance curto.",
+     "preRequisito": "8º nível de nobre"
+    },
+    {
+     "id": "inspirar-confianca",
+     "nome": "Inspirar Confiança",
+     "pagina": 80,
+     "texto": "Sua presença faz as pessoas darem o melhor de si. Quando um aliado em alcance curto faz um teste, você pode gastar 2 PM para fazer com que ele possa rolar esse teste novamente.",
+     "preRequisito": null
+    },
+    {
+     "id": "inspirar-gloria",
+     "nome": "Inspirar Glória",
+     "pagina": 80,
+     "texto": "A presença de um nobre motiva as pessoas a realizarem grandes façanhas. Uma vez por rodada, você pode gastar 5 PM para fazer um aliado em alcance curto ganhar uma ação padrão adicional no próximo turno dele. Você só pode usar esta habilidade uma vez por cena em cada aliado.",
+     "preRequisito": "Inspirar Confiança, 8º nível de nobre"
+    },
+    {
+     "id": "jogo-da-corte",
+     "nome": "Jogo da Corte",
+     "pagina": 80,
+     "texto": "Quando faz um teste de Diplomacia, Intuição ou Nobreza, você pode gastar 1 PM para rolá-lo novamente.",
+     "preRequisito": null
+    },
+    {
+     "id": "liderar-pelo-exemplo",
+     "nome": "Liderar pelo Exemplo",
+     "pagina": 80,
+     "texto": "Você pode gastar 2 PM para servir de inspiração. Até o início de seu próximo turno, sempre que você passar em um teste de perícia, aliados em alcance curto que fizerem um teste da mesma perícia podem usar o resultado do seu teste em vez de fazer o seu próprio.",
+     "preRequisito": "6º nível de nobre"
+    },
+    {
+     "id": "lingua-de-ouro",
+     "nome": "Língua de Ouro",
+     "pagina": 80,
+     "texto": "Você pode gastar uma ação padrão e 4 PM para gerar o efeito da magia Enfeitiçar com os aprimoramentos de sugerir ação e afetar todas as criaturas dentro do alcance (CD Car). Esta não é uma habilidade mágica e provém de sua capacidade de influenciar outras pessoas.",
+     "preRequisito": "Língua de Prata, 8º nível de nobre"
+    },
+    {
+     "id": "lingua-de-prata",
+     "nome": "Língua de Prata",
+     "pagina": 80,
+     "texto": "Quando faz um teste de perícia baseada em Carisma, você pode gastar 2 PM para receber um bônus no teste igual a metade do seu nível.",
+     "preRequisito": null
+    },
+    {
+     "id": "lingua-rapida",
+     "nome": "Língua Rápida",
+     "pagina": 80,
+     "texto": "Quando faz um teste de Diplomacia para mudar atitude como uma ação completa, você sofre uma penalidade de –5, em vez de –10.",
+     "preRequisito": null
+    },
+    {
+     "id": "presenca-majestosa",
+     "nome": "Presença Majestosa",
+     "pagina": 80,
+     "texto": "Sua Presença Aristocrática passa a funcionar contra qualquer criatura com valor de Inteligência (passa a afetar até mesmo animais, embora continue não funcionando contra criaturas sem Int). Além disso, você pode usá-la mais de uma vez contra uma mesma criatura na mesma cena.",
+     "preRequisito": "16º nível de nobre"
+    },
+    {
+     "id": "titulo",
+     "nome": "Título",
+     "pagina": 80,
+     "texto": "Você adquire um título de nobreza. Converse com o mestre para definir os benefícios exatos de seu título. Como regra geral, no início de cada aventura você recebe 20 TO por nível de nobre (rendimentos dos impostos) ou a ajuda de um parceiro veterano (um membro de sua corte).",
+     "preRequisito": "Autoridade Feudal, 10º nível de nobre, ter conquistado terras ou realizado um serviço para um nobre que possa se tornar seu suserano"
+    },
+    {
+     "id": "voz-poderosa",
+     "nome": "Voz Poderosa",
+     "pagina": 80,
+     "texto": "Você recebe +2 em Diplomacia e Intimidação. Suas habilidades de nobre com alcance curto passam para alcance médio.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "paladino",
+   "nome": "Paladino",
+   "fonte": "lb",
+   "pagina": 81,
+   "descricao": "As forças do mal são uma horda interminável de monstros e degenerados que não hesitam em causar sofrimento só porque é o caminho mais fácil. Enquanto isso, o bem conta com um pequeno número de campeões de elite, combatentes sagrados incansáveis que personificam tudo que um herói deve ser. São os paladinos.\n\nO paladino é um soldado a serviço do bem e da justiça. Não há meio-termo, não há desculpas: paladinos são falhos como todos os mortais, mas devem defender os inocentes, cumprir as leis, obedecer a seus superiores, servir de exemplo e resistir a todas as tentações. É um caminho de muito sacrifício e poucas recompensas, mas alguém deve trilhá-lo.\n\nPaladinos servem a um deus bondoso. Alguns não são devotos de uma divindade específica, mas da bondade divina como um todo. Embora muitos jovens sonhem em ser paladinos e treinem para isso, a maior parte desses heróis é escolhida pelos deuses. São mulheres e homens que lutam pelo bem espontaneamente, que combatem o mal apenas porque isto está em seu caráter e que um dia são iluminados com poderes e bênçãos. Algumas igrejas treinam soldados em estudos religiosos, esperando formar paladinos, mas poucos surgem desta forma. Um candidato a paladino deve fazer o bem sempre que possível e rezar para ser agraciado com o toque divino.\n\nPaladinos têm personalidades diversas, mas muitas vezes são bastante influenciados por seus deuses padroeiros. Podem variar em termos de humor, desejos, interesses etc., mas em certo nível são ferramentas da vontade do deus. Paladinos sentem um ímpeto natural de servir às divindades — assim, quase todos são vistos como certinhos demais. Mas, para um paladino, isso não é um insulto.\n\nMuitos desconfiam de paladinos. Afinal, algumas pessoas fundamentalmente egoístas e mesquinhas não conseguem aceitar a ideia de alguém que faça o bem só porque é o certo a fazer. Todo paladino deve aprender a lidar com esses ataques gratuitos. Um paladino não é intolerante, opressor ou hipócrita. Embora cumpra as leis, não exige que os outros tenham o mesmo comportamento estrito. Paladinos perdoam, ajudam, curam e conversam antes de julgar. E são eles mesmos os maiores alvos de seu próprio julgamento.\n\nA imagem clássica dos paladinos em Arton é a de um combatente montado, trajado em armadura completa. Embora muitos desses heróis sejam ligados a ordens de cavalaria, existem inúmeros paladinos de origem humilde, sem linhagem nobre. Às vezes, aldeias que nunca viram outro aventureiro contam com um paladino, um protetor escolhido pelos deuses para defender aquele povo simples.\n\nTodo paladino encontra algum grande dilema moral mais cedo ou mais tarde. Talvez precise escolher entre cumprir a lei ou fazer o bem. Talvez precise dar as costas a seus amigos para salvar um grande número de pessoas. Muitas vezes não há solução — o paladino deve conciliar os dois lados e rezar para tomar a decisão certa. Ele pode inclusive ser punido por seu deus, mesmo com a melhor das intenções.\n\nMas o verdadeiro paladino continua em frente. Porque ele sabe que alguém precisa fazer o bem, custe o que custar.\n\nPaladinos Famosos. Gregor Vahn, Ignis Crae, Lothar Algherulff, o Paladino de Jallar, Titus Lomatubarius.",
+   "atributoChave": "Força e Carisma",
+   "pvInicial": 20,
+   "pvNivel": 5,
+   "pmNivel": 3,
+   "periciasTexto": "Luta (For) e Vontade (Sab) mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Cura (Sab), Diplomacia (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intuição (Sab), Nobreza (Int), Percepção (Sab) e Religião (Sab).",
+   "proficienciasTexto": "Armas marciais, armaduras pesadas e escudos.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Abençoado, código do herói, golpe divino (+1d8)"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Cura pelas mãos (1d8+1 PV), poder de paladino"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Aura sagrada, poder de paladino"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de paladino"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Bênção da justiça, golpe divino (+2d8), poder de paladino"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Cura pelas mãos (2d8+2 PV), poder de paladino"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Poder de paladino"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de paladino"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Golpe divino (+3d8), poder de paladino"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Cura pelas mãos (3d8+3 PV), poder de paladino"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Poder de paladino"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de paladino"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Golpe divino (+4d8), poder de paladino"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Cura pelas mãos (4d8+4 PV), poder de paladino"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Poder de paladino"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de paladino"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Golpe divino (+5d8), poder de paladino"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Cura pelas mãos (5d8+5 PV), poder de paladino"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de paladino"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Poder de paladino, vingador sagrado"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "abencoado",
+     "nome": "Abençoado",
+     "pagina": 82,
+     "texto": "Você soma seu Carisma no seu total de pontos de mana no 1º nível. Além disso, torna-se devoto de um deus disponível para paladinos (Azgher, Khalmyr, Lena, Lin-Wu, Marah, Tanna-Toh, Thyatis, Valkaria). Veja as regras de devotos na página 96. Ao contrário de devotos normais, você recebe dois poderes concedidos por se tornar devoto, em vez de apenas um.\n\nComo alternativa, você pode ser um paladino do bem, lutando em prol da bondade e da justiça como um todo. Não recebe nenhum Poder Concedido, mas não precisa seguir nenhuma Obrigação & Restrição (além do Código do Herói, abaixo). Cultuar o bem conta como sua devoção."
+    },
+    {
+     "id": "codigo-do-heroi",
+     "nome": "Código do Herói",
+     "pagina": 82,
+     "texto": "Você deve sempre manter sua palavra e nunca pode recusar um pedido de ajuda de alguém inocente. Além disso, nunca pode mentir, trapacear ou roubar. Se violar o código, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia."
+    },
+    {
+     "id": "golpe-divino",
+     "nome": "Golpe Divino",
+     "pagina": 82,
+     "texto": "Quando faz um ataque corpo a corpo, você pode gastar 2 PM para desferir um golpe destruidor. Você soma seu Carisma no teste de ataque e +1d8 na rolagem de dano. A cada quatro níveis, pode gastar +1 PM para aumentar o dano em +1d8.",
+     "magica": true
+    },
+    {
+     "id": "cura-pelas-maos",
+     "nome": "Cura pelas Mãos",
+     "pagina": 82,
+     "texto": "A partir do 2º nível, você pode gastar uma ação de movimento e 1 PM para curar 1d8+1 pontos de vida por luz em um alvo em alcance corpo a corpo (incluindo você). A cada quatro níveis, você pode gastar +1 PM para aumentar os PV curados em +1d8+1. Esta habilidade causa dano de luz a mortos-vivos (CD Car).\n\nA partir do 6º nível, você pode gastar +1 PM quando usa Cura pelas Mãos para anular uma condição afetando o alvo, entre abalado, apavorado, atordoado, cego, doente, exausto, fatigado ou surdo.",
+     "magica": true
+    },
+    {
+     "id": "poder-de-paladino",
+     "nome": "Poder de Paladino",
+     "pagina": 82,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "aura-sagrada",
+     "nome": "Aura Sagrada",
+     "pagina": 84,
+     "texto": "No 3º nível, você pode gastar 1 PM para gerar uma aura com 9m de raio a partir de você e duração sustentada. A aura emite uma luz dourada e agradável. Além disso, você e os aliados dentro da aura somam seu Carisma nos testes de resistência.",
+     "magica": true
+    },
+    {
+     "id": "bencao-da-justica",
+     "nome": "Bênção da Justiça",
+     "pagina": 84,
+     "texto": "No 5º nível, escolha entre égide sagrada e montaria sagrada. Uma vez feita, esta escolha não pode ser mudada.\n\n- **Égide Sagrada.** Você pode gastar uma ação de movimento e 2 PM para recobrir de energia seu escudo ou símbolo sagrado. Até o fim da cena, você e todos os aliados adjacentes somam seu Carisma na Defesa (cumulativo com outros efeitos). A partir do 11º nível, quando faz um teste de resistência contra uma magia lançada contra você, você pode gastar 5 PM para rolá-lo novamente. Se você passar no teste de resistência e a magia tiver você como único alvo, ela é revertida de volta ao conjurador (que se torna o novo alvo da magia; todas as demais características da magia, incluindo CD do teste de resistência, se mantêm).\n\n- **Montaria Sagrada.** Você pode gastar uma ação de movimento e 2 PM para invocar uma montaria sagrada. Veja o quadro para mais detalhes.\n\n**Quadro: Montaria Sagrada** (p. 84)\n\nUm paladino de 5º nível pode receber uma montaria sagrada, designada pelos deuses. Este animal vai atuar como um fiel companheiro de batalhas. Normalmente será um cavalo de guerra para paladinos de tamanho Médio ou um pônei para Pequenos, mas suplementos futuros trarão outras opções de montarias.\n\nPara invocar sua montaria você gasta uma ação de movimento e 2 PM. Ela aparece com um brilho de luz dourada ao seu lado e fica até o fim da cena, quando desaparece de volta para o mundo divino de onde veio.\n\nComo opção para campanhas mais realistas, a montaria sagrada pode ser um animal mundano, em vez de invocado. Neste caso, você nunca precisa gastar uma ação ou PM para ter a montaria — que já estará com você. Por outro lado, o animal pode não ser capaz de acompanhá-lo em todos os lugares (um cavalo, por exemplo, não conseguirá entrar num túnel apertado ou escalar uma montanha).\n\nVocê e sua montaria têm um vínculo mental, sendo sempre capazes de entender um ao outro (não é preciso fazer testes de Adestramento). Ela fornece os benefícios de um parceiro veterano de seu tipo. No 11º nível, passa a fornecer os benefícios de um parceiro mestre. Veja a lista de parceiros na página 260. Uma montaria cumpre qualquer ordem sua, mesmo que signifique arriscar a vida. Se a montaria sagrada morrer, você fica atordoado por uma rodada. Você pode invocar uma nova montaria após um dia de prece e meditação.",
+     "magica": true
+    },
+    {
+     "id": "vingador-sagrado",
+     "nome": "Vingador Sagrado",
+     "pagina": 84,
+     "texto": "No 20º nível, você pode gastar uma ação completa e 10 PM para se cobrir de energia divina, assumindo a forma de um vingador sagrado até o fim da cena. Nesta forma, você recebe deslocamento de voo 18m e redução de dano 20. Além disso, seu Golpe Divino tem seu custo reduzido à metade e causa mais dois dados de dano.",
+     "magica": true
+    }
+   ],
+   "poderes": [
+    {
+     "id": "arma-sagrada",
+     "nome": "Arma Sagrada",
+     "pagina": 82,
+     "texto": "Quando usa Golpe Divino para atacar com a arma preferida de sua divindade, o dado de dano que você rola por Golpe Divino aumenta para d12.",
+     "preRequisito": "devoto de uma divindade (exceto Lena e Marah)",
+     "magica": true
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 82,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "aura-antimagia",
+     "nome": "Aura Antimagia",
+     "pagina": 82,
+     "texto": "Enquanto sua aura estiver ativa, você e os aliados dentro da aura podem rolar novamente qualquer teste de resistência contra magia recém realizado.",
+     "preRequisito": "14º nível de paladino",
+     "magica": true
+    },
+    {
+     "id": "aura-ardente",
+     "nome": "Aura Ardente",
+     "pagina": 83,
+     "texto": "Enquanto sua aura estiver ativa, no início de cada um de seus turnos, espíritos e mortos-vivos a sua escolha dentro dela sofrem dano de luz igual a 5 + seu Carisma.",
+     "preRequisito": "10º nível de paladino",
+     "magica": true
+    },
+    {
+     "id": "aura-de-cura",
+     "nome": "Aura de Cura",
+     "pagina": 83,
+     "texto": "Enquanto sua aura estiver ativa, no início de seus turnos, você e os aliados a sua escolha dentro dela curam um número de PV igual a 5 + seu Carisma.",
+     "preRequisito": "6º nível de paladino",
+     "magica": true
+    },
+    {
+     "id": "aura-de-invencibilidade",
+     "nome": "Aura de Invencibilidade",
+     "pagina": 83,
+     "texto": "Enquanto sua aura estiver ativa, você ignora o primeiro dano que sofrer na cena. O mesmo se aplica a seus aliados dentro da aura.",
+     "preRequisito": "18º nível de paladino",
+     "magica": true
+    },
+    {
+     "id": "aura-poderosa",
+     "nome": "Aura Poderosa",
+     "pagina": 83,
+     "texto": "O raio da sua aura aumenta para 30m.",
+     "preRequisito": "6º nível de paladino",
+     "magica": true
+    },
+    {
+     "id": "fulgor-divino",
+     "nome": "Fulgor Divino",
+     "pagina": 83,
+     "texto": "Quando usa Golpe Divino, todos os inimigos em alcance curto ficam ofuscados até o início do seu próximo turno.",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "julgamento-divino-arrependimento",
+     "nome": "Julgamento Divino: Arrependimento",
+     "pagina": 83,
+     "texto": "Você pode gastar 2 PM para marcar um inimigo em alcance curto. Na próxima vez que esse inimigo acertar um ataque em você ou em um de seus aliados, deve fazer um teste de Vontade (CD Car). Se falhar, fica atordoado no próximo turno dele (apenas uma vez por cena).\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "julgamento-divino-autoridade",
+     "nome": "Julgamento Divino: Autoridade",
+     "pagina": 83,
+     "texto": "Você pode gastar 1 PM para comandar uma criatura em alcance curto. Faça um teste de Diplomacia oposto pelo teste de Vontade do alvo. Se você vencer, ele obedece a um comando simples, como “pare” ou “largue a arma” (apenas uma vez por cena). Mental.\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "julgamento-divino-coragem",
+     "nome": "Julgamento Divino: Coragem",
+     "pagina": 83,
+     "texto": "Você pode gastar 2 PM para inspirar coragem em uma criatura em alcance curto, incluindo você mesmo. A criatura fica imune a efeitos de medo e recebe +2 em testes de ataque contra o inimigo com maior ND na cena.\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "julgamento-divino-iluminacao",
+     "nome": "Julgamento Divino: Iluminação",
+     "pagina": 83,
+     "texto": "Você pode marcar um inimigo em alcance curto. Quando acerta um ataque corpo a corpo nesse inimigo, você recebe 2 PM temporários. Você só pode proferir este julgamento uma vez por cena.\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "julgamento-divino-justica",
+     "nome": "Julgamento Divino: Justiça",
+     "pagina": 83,
+     "texto": "Você pode gastar 2 PM para marcar um inimigo em alcance curto. A próxima vez que esse inimigo causar dano em você ou em um de seus aliados, deve fazer um teste de Vontade (CD Car). Se falhar, sofre dano de luz igual à metade do dano que causou.\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "julgamento-divino-libertacao",
+     "nome": "Julgamento Divino: Libertação",
+     "pagina": 83,
+     "texto": "Você pode gastar 5 PM para cancelar uma condição negativa qualquer (como abalado, paralisado etc.) que esteja afetando uma criatura em alcance curto.\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "julgamento-divino-salvacao",
+     "nome": "Julgamento Divino: Salvação",
+     "pagina": 83,
+     "texto": "Você pode gastar 2 PM para marcar um inimigo em alcance curto. Até o fim da cena, quando você acerta um ataque corpo a corpo nesse inimigo, recupera 5 pontos de vida.\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "julgamento-divino-vindicacao",
+     "nome": "Julgamento Divino: Vindicação",
+     "pagina": 83,
+     "texto": "Você pode gastar 2 PM para marcar um inimigo que tenha causado dano a você ou a seus aliados na cena. Você recebe +1 em testes de ataque e +1d8 em rolagens de dano contra o inimigo escolhido, mas sofre –5 em testes de ataque contra quaisquer outros alvos. No 5º nível, e a cada cinco níveis seguintes, você pode pagar +1 PM para aumentar o bônus de ataque em +1 e o bônus de dano em +1d8. O efeito termina caso o alvo fique inconsciente.\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "julgamento-divino-zelo",
+     "nome": "Julgamento Divino: Zelo",
+     "pagina": 83,
+     "texto": "Você pode gastar 1 PM para marcar um alvo em alcance longo. Pelo restante da cena, sempre que se mover na direção desse alvo, você se move com o dobro de seu deslocamento.\n\n**Quadro: Julgamentos Divinos** (p. 83)\n\nAlguns poderes do paladino são Julgamentos Divinos. Esses poderes compartilham as seguintes regras.\n\n- Proferir um julgamento gasta uma ação de movimento, a menos que a descrição diga o contrário.\n\n- Julgamentos que não têm um efeito instantâneo duram até o fim da cena.\n\n- Uma mesma criatura pode ser alvo de vários julgamentos diferentes, mas efeitos do mesmo julgamento não se acumulam.",
+     "preRequisito": null
+    },
+    {
+     "id": "orar",
+     "nome": "Orar",
+     "pagina": 83,
+     "texto": "Você aprende e pode lançar uma magia divina de 1º círculo a sua escolha. Seu atributo-chave para esta magia é Sabedoria. Você pode escolher este poder quantas vezes quiser.",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "virtude-paladinesca-caridade",
+     "nome": "Virtude Paladinesca: Caridade",
+     "pagina": 83,
+     "texto": "O custo de suas habilidades de paladino que tenham um aliado como alvo é reduzido em –1 PM.\n\n**Quadro: Virtudes Paladinescas** (p. 84)\n\nEste conjunto de poderes representa obediência veemente a um comportamento específico. Você recebe um bônus progressivo em seu total de pontos de mana de acordo com a quantidade de poderes desse tipo que possui: +1 PM para uma Virtude, +3 PM para duas, +6 PM para três, +10 PM para quatro e +15 PM para cinco Virtudes.\n\nVirtudes Paladinescas são poderosas, mas possuem uma contrapartida — você deve se comportar de acordo com quaisquer Virtudes que possuir. Um paladino caridoso, por exemplo, deve sempre ajudar os necessitados, enquanto um casto nunca pode cair em tentação. Não seguir uma Virtude Paladinesca que você possua conta como uma violação do Código do Herói. O mestre tem a palavra final sobre o que exatamente constitui uma violação.",
+     "preRequisito": null
+    },
+    {
+     "id": "virtude-paladinesca-castidade",
+     "nome": "Virtude Paladinesca: Castidade",
+     "pagina": 83,
+     "texto": "Você se torna imune a efeitos de encantamento e recebe +5 em testes de Intuição para perceber blefes.\n\n**Quadro: Virtudes Paladinescas** (p. 84)\n\nEste conjunto de poderes representa obediência veemente a um comportamento específico. Você recebe um bônus progressivo em seu total de pontos de mana de acordo com a quantidade de poderes desse tipo que possui: +1 PM para uma Virtude, +3 PM para duas, +6 PM para três, +10 PM para quatro e +15 PM para cinco Virtudes.\n\nVirtudes Paladinescas são poderosas, mas possuem uma contrapartida — você deve se comportar de acordo com quaisquer Virtudes que possuir. Um paladino caridoso, por exemplo, deve sempre ajudar os necessitados, enquanto um casto nunca pode cair em tentação. Não seguir uma Virtude Paladinesca que você possua conta como uma violação do Código do Herói. O mestre tem a palavra final sobre o que exatamente constitui uma violação.",
+     "preRequisito": null
+    },
+    {
+     "id": "virtude-paladinesca-compaixao",
+     "nome": "Virtude Paladinesca: Compaixão",
+     "pagina": 83,
+     "texto": "Você pode usar Cura pelas Mãos em alcance curto e, para cada PM que gastar, cura 2d6+1 (em vez de 1d8+1).\n\n**Quadro: Virtudes Paladinescas** (p. 84)\n\nEste conjunto de poderes representa obediência veemente a um comportamento específico. Você recebe um bônus progressivo em seu total de pontos de mana de acordo com a quantidade de poderes desse tipo que possui: +1 PM para uma Virtude, +3 PM para duas, +6 PM para três, +10 PM para quatro e +15 PM para cinco Virtudes.\n\nVirtudes Paladinescas são poderosas, mas possuem uma contrapartida — você deve se comportar de acordo com quaisquer Virtudes que possuir. Um paladino caridoso, por exemplo, deve sempre ajudar os necessitados, enquanto um casto nunca pode cair em tentação. Não seguir uma Virtude Paladinesca que você possua conta como uma violação do Código do Herói. O mestre tem a palavra final sobre o que exatamente constitui uma violação.",
+     "preRequisito": null
+    },
+    {
+     "id": "virtude-paladinesca-humildade",
+     "nome": "Virtude Paladinesca: Humildade",
+     "pagina": 83,
+     "texto": "Na primeira rodada de um combate, você pode gastar uma ação completa para rezar e pedir orientação. Você recebe uma quantidade de PM temporários igual ao seu Carisma (duram até o fim da cena).\n\n**Quadro: Virtudes Paladinescas** (p. 84)\n\nEste conjunto de poderes representa obediência veemente a um comportamento específico. Você recebe um bônus progressivo em seu total de pontos de mana de acordo com a quantidade de poderes desse tipo que possui: +1 PM para uma Virtude, +3 PM para duas, +6 PM para três, +10 PM para quatro e +15 PM para cinco Virtudes.\n\nVirtudes Paladinescas são poderosas, mas possuem uma contrapartida — você deve se comportar de acordo com quaisquer Virtudes que possuir. Um paladino caridoso, por exemplo, deve sempre ajudar os necessitados, enquanto um casto nunca pode cair em tentação. Não seguir uma Virtude Paladinesca que você possua conta como uma violação do Código do Herói. O mestre tem a palavra final sobre o que exatamente constitui uma violação.",
+     "preRequisito": null
+    },
+    {
+     "id": "virtude-paladinesca-temperanca",
+     "nome": "Virtude Paladinesca: Temperança",
+     "pagina": 84,
+     "texto": "Quando ingere um alimento, item alquímico ou poção, você consome apenas metade do item. Na prática, cada item desses rende duas “doses” para você.\n\n**Quadro: Virtudes Paladinescas** (p. 84)\n\nEste conjunto de poderes representa obediência veemente a um comportamento específico. Você recebe um bônus progressivo em seu total de pontos de mana de acordo com a quantidade de poderes desse tipo que possui: +1 PM para uma Virtude, +3 PM para duas, +6 PM para três, +10 PM para quatro e +15 PM para cinco Virtudes.\n\nVirtudes Paladinescas são poderosas, mas possuem uma contrapartida — você deve se comportar de acordo com quaisquer Virtudes que possuir. Um paladino caridoso, por exemplo, deve sempre ajudar os necessitados, enquanto um casto nunca pode cair em tentação. Não seguir uma Virtude Paladinesca que você possua conta como uma violação do Código do Herói. O mestre tem a palavra final sobre o que exatamente constitui uma violação.",
+     "preRequisito": null
+    }
+   ]
+  }
+ ]
+}

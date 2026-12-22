@@ -1,0 +1,3932 @@
+{
+ "regrasSkyfall": {
+  "skyfallET20": {
+   "nome": "Skyfall e T20",
+   "pagina": 5,
+   "texto": "O cenário de Skyfall RPG tem como base o conceito de um jogo trágico fantástico. Isso significa que as situações dramáticas de jogo vão sempre apontar para uma catástrofe, seja ela pessoal ou não. Os jogadores são incentivados a colocar seus personagens em situações complicadas, aumentando o nível de tensão da mesa, para serem recompensados com “Pontos de Catarse”, que podem ser usados durante o jogo para realizar efeitos fantásticos.\n\nEsse tipo de jogo se difere um pouco daquele proposto por T20. Jogadores mais experientes nesse sistema vão perceber imediatamente duas coisas ao usar esse material em suas mesas:\n\n- Os personagens são ligeiramente mais fortes no início de suas carreiras.\n- Os personagens duram menos tempo na campanha por conta das mecânicas de Pontos de Sombra e Corredor da Morte.\n\n**Isso é proposital.**\n\nSkyfall RPG é menos heroico que T20, e mais dramático. A morte pode acontecer mais rápido e os personagens carregam consigo traumas dessas experiências.\n\nO nível de poder máximo conhecido em Opath é o 13º. Porém, o sistema de T20 concede ferramentas para chegar até o 20º nível. Embora as regras desse suplemento levem em consideração essa possibilidade e tenham uma progressão dos níveis um ao vinte, isso seria um evento extremamente raro. Caso alcancem este nível de experiência, os personagens estarão se afastando da tragédia, alcançando um patamar mais heroico e realizando feitos considerados impossíveis no continente antes de seu advento. Mestres devem considerar com muito cuidado se desejam levar uma campanha acima do 13º nível. Alternativamente, um personagem que avance acima do 13º nível pode ser obrigado a se aposentar (ver capítulo 3).\n\nÉ importante que todos os jogadores entendam essa proposta de jogo para não gerar frustrações desnecessárias. O jeito mais simples de abordar esse material é, portanto, de modo colaborativo: *estamos todos reunidos para contar a mesma história e os personagens são os principais elementos dramáticos dessa narrativa trágica.*",
+   "nivelMaximoConhecido": 13
+  },
+  "passoAPasso": {
+   "nome": "Passo a Passo",
+   "pagina": 6,
+   "texto": "Para criar personagens usando essas regras, você deve seguir o mesmo passo a passo presente no manual de T20. Você continua usando as mesmas classes, os mesmos poderes, os mesmos atributos e as mesmas origens. Ainda assim, existem algumas diferenças e considerações, apresentadas a seguir."
+  },
+  "legadosEMaldicoes": {
+   "nome": "Legados e Maldições",
+   "pagina": 6,
+   "texto": "Skyfall trabalha com um conceito diferente de construção de personagem. Os jogadores não escolhem a raça de seu personagem: eles escolhem seu **legado**.\n\nCada **legado** representa um grupo de criaturas que foi abraçado por uma **Deusa** ou **Titã** e desenvolveu uma **melancolia** para lidar com a ausência da Deusa Maior (A Vida). Isso significa que jogadores estão escolhendo tipos de personagens também pelos seus defeitos, o que é algo necessário em tragédias. Além disso, cada legado possui uma lista de **Poderes de Legado**. Eles podem ser escolhidos de maneira similar aos Poderes de Classe e Poderes Gerais em T20.\n\nVocê pode escolher que seu personagem seja **amaldiçoado**. Uma maldição é algo que é adicionado ao seu legado. Ao escolher uma maldição você recebe duas características, uma positiva e outra negativa. Além disso, você ganha acesso a uma lista de **Poderes de Maldição**. Sempre que puder escolher um **Poder de Legado** você pode optar por escolher um **Poder de Maldição** em vez disso."
+  },
+  "idiomas": {
+   "nome": "Idiomas",
+   "pagina": 6,
+   "texto": "Existem diversos idiomas falados em Opath. Muitos carregam nomes vinculados aos legados, apesar de não serem relacionados diretamente com os mesmos. Todos são falados por diferentes legados em diferentes regiões do continente.\n\nTodo personagem inicia sua carreira falando o idioma comum e um número adicional igual a 1 + Inteligência. Esses idiomas adicionais estão relacionados com a experiência e origem do personagem. Pode ser que fale o idioma dos pais ou que tenha aprendido algo durante suas viagens. Consulte a caixa “Idiomas” para escolher seus idiomas adicionais.",
+   "idiomasAdicionais": "1 + Inteligência",
+   "idiomaInicial": "comum"
+  },
+  "melancoliaECatarse": {
+   "nome": "Melancolia e Catarse",
+   "pagina": 7,
+   "texto": "No momento que A Vida morreu e abandonou seus filhos no continente de Opath, as criaturas começaram a ceder a um delírio coletivo perante o abismo infinito que é o fim. As outras Deusas e os Titãs intervieram na esperança de salvar suas criações e as criações da Deusa Maior. Foi assim que surgiram as melancolias.\n\nMelancolias são forças que se aplicam sobre a vida dos legados e servem como ferramenta narrativa potente para criar situações trágicas.\n\n**Tensionar a Melancolia**\n\nCada legado tem uma frase que determina como é sua melancolia. Pode ser algo direto ou mais aberto e poético.\n\nA interpretação da melancolia é tarefa do mestre e dos jogadores, que podem a qualquer momento criar uma situação para “Tensionar a Melancolia” de uma personagem (jogadores só podem fazer isso com suas próprias personagens). Isso significa que a melancolia gerou uma **cena dramaticamente interessante**, com a personagem sendo colocada em risco ou simplesmente criando algo interessante para todos os jogadores.\n\nQuando isso acontecer, o jogador recebe um **“Ponto de Catarse” (PC)** que pode ser utilizado de algumas formas (descritas a seguir). Todo jogador inicia as aventuras de seu personagem com 0 PC (e uma sessão de jogo com os PC que tinha na sessão passada) e pode ter um máximo de PC igual à sua reserva de **Pontos de Sombra** (PS; falaremos de Pontos de Sombra mais adiante).",
+   "pcIniciais": 0,
+   "pcMaximo": "igual à reserva de Pontos de Sombra"
+  },
+  "pontosDeCatarse": {
+   "nome": "Pontos de Catarse",
+   "pagina": 7,
+   "texto": "**Pontos de Catarse (PC)** são utilizados para criar situações interessantes e épicas durante o jogo. Tragédias possuem sempre momentos e situações onde os personagens superam expectativas que criaturas mundanas não conseguiriam. A qualquer momento, como uma ação livre, um jogador pode gastar 1 PC para:\n\n- **Intervir em jogadas de dados:** jogar 1d6 e usar o resultado para aumentar ou reduzir o resultado final de jogadas de testes e jogadas de dano de qualquer personagem envolvido na cena.\n- **Ganhar PM Temporários:** jogar 1d6 e receber PM temporários igual ao resultado do dado. Esses PM temporários duram até o final do seu turno."
+  },
+  "aSombra": {
+   "nome": "A Sombra",
+   "pagina": 7,
+   "texto": "Sem dúvidas, a entidade mais poderosa de Skyfall RPG é “A Sombra”. Apesar de, por vezes, ser retratada como uma divindade, A Sombra é muito mais que isso. Ela é o desejo latente no coração de todos aqueles que almejam algo maior do que a vida. Normalmente ela é, também, o motivo de sua queda.\n\nEnquanto entidade, A Sombra existe fora das limitações de tempo e espaço e atua de maneira onipresente e praticamente onipotente. Ela é A Grande Negociadora, Aquela Que Concede Desejos e A Dama do Coração Ardente. Personagens em situações desafiadoras podem pedir auxílio d’A Sombra, mas isso vem com um preço."
+  },
+  "pontosDeSombra": {
+   "nome": "Pontos de Sombra",
+   "pagina": 7,
+   "texto": "Toda personagem recém criada começa sua jornada com uma reserva de **5 Pontos de Sombra (PS)**. Essa é uma reserva **finita** que representa o quão pura está a alma de uma criatura e não existem formas naturais de recuperar PS. Quanto mais pontos você tem na sua reserva, mais pura é sua alma e isso é visível. A sombra que seu personagem projeta no chão fica menor de acordo com a quantidade de PS que ainda tem em sua reserva. Quanto menos pontos você tem, menor é a sua sombra, até o momento em que você não tem mais PS e sua sombra desaparece.\n\nA qualquer momento, um personagem pode usar uma ação livre (mesmo inconsciente) para pedir auxílio d’A Sombra.\n\nA Sombra pode conceder alguns desejos e favores às custas de um ou mais PS. O desejo mais comum é a chamada “Segunda Chance”, onde um personagem pode refazer um teste que acabou de realizar, mas deve ficar com o segundo resultado. A Sombra também pode dar uma segunda chance em testes de segunda chance, o que é realmente útil em situações que o personagem está no Corredor da Morte.\n\nIncentivamos que jogadores sejam criativos no uso da Sombra e que usem a tabela abaixo como guia para seus desejos.",
+   "psIniciais": 5
+  },
+  "consumindoSuaSombra": {
+   "nome": "Consumindo Sua Sombra",
+   "pagina": 8,
+   "texto": "Além da sua reserva de PS ser limitada, o consumo deste recurso tem consequências severas.\n\n- Os **primeiros dois pontos** não possuem consequência imediata a não ser ter sua sombra ligeiramente menor que das pessoas à sua volta;\n- O **terceiro ponto** gasto causa um impacto grande em sua vida de aventureiro. A partir desse momento você recupera apenas metade dos PV através de qualquer recurso que não seja o descanso.\n- O **último ponto** é ainda mais severo, onde você não recupera mais PV com qualquer recurso que não seja o descanso.",
+   "tabela": {
+    "nome": "Tabela 1-1: Pedidos à Sombra",
+    "pagina": 8,
+    "linhas": [
+     {
+      "custo": 1,
+      "pedido": "Refazer um teste que acabou de realizar."
+     },
+     {
+      "custo": 1,
+      "pedido": "Forçar um personagem envolvido na mesma cena a refazer uma rolagem."
+     },
+     {
+      "custo": 2,
+      "pedido": "Agir fora da sua vez na iniciativa, agindo em um turno completo. Isso não substitui seu turno nesse combate (podendo agir, essencialmente, duas vezes em uma rodada)."
+     },
+     {
+      "custo": 3,
+      "pedido": "Duplicar o efeito de uma magia, seja ela conhecida ou não, sem gastar PM. Você ainda pode gastar PM adicionais para aprimorar a magia. Você também não precisa usar uma ação, pois quem conjura é a sombra. O círculo da magia depende do seu nível de personagem: 1º para nível 1; 2º para nível 5, 3ª para nível 9, 4º para nível 13 e 5º para nível 17."
+     }
+    ],
+    "texto": "**Tabela 1-1: Pedidos à Sombra**\n\n| Custo em PS | Pedido |\n|---|---|\n| 1 | Refazer um teste que acabou de realizar. |\n| 1 | Forçar um personagem envolvido na mesma cena a refazer uma rolagem. |\n| 2 | Agir fora da sua vez na iniciativa, agindo em um turno completo. Isso não substitui seu turno nesse combate (podendo agir, essencialmente, duas vezes em uma rodada). |\n| 3 | Duplicar o efeito de uma magia, seja ela conhecida ou não, sem gastar PM. Você ainda pode gastar PM adicionais para aprimorar a magia. Você também não precisa usar uma ação, pois quem conjura é a sombra. O círculo da magia depende do seu nível de personagem: 1º para nível 1; 2º para nível 5, 3ª para nível 9, 4º para nível 13 e 5º para nível 17. |"
+   }
+  },
+  "substituindoRacasPorLegados": {
+   "nome": "Substituindo Raças por Legados",
+   "pagina": 8,
+   "texto": "Em algumas situações, alguns legados de Skyfall são análogos a raças de T20. Como lidar com essa diferença de regra?\n\nA primeira forma, e a mais direta, é escolher apenas um dos dois para usar, ignorando as regras presentes no outro manual. Caso isso aconteça, é importante que a melancolia seja respeitada, uma vez que ela é a forma como as personagens ganham Pontos de Catarse.\n\nOutra forma é usar como base as regras de Skyfall presentes neste manual e considerar as habilidades da raça em T20 como Poderes de Legado."
+  },
+  "corredorDaMorte": {
+   "nome": "Corredor da Morte",
+   "pagina": 8,
+   "texto": "Em Skyfall, testes para estabilizar são feitos apenas com o d20 e têm CD 10. Os personagens ainda perdem PV por sangramento enquanto não conseguem se estabilizar. Mais importante que isso, narrativamente, quando um personagem chega a 0 PV e começa a fazer testes para estabilizar, algo místico acontece.\n\nO personagem percebe-se em um enorme corredor, repleto das mais diversas criaturas enfileiradas. No final do corredor, existe A Morte – uma entidade atemporal, com um pesado livro de couro e uma pena dourada nas mãos.\n\nQuando **o personagem falha no primeiro teste** para se estabilizar, ele se percebe de frente para A Morte, que agora encontrou o nome do personagem no seu livro da vida. **O personagem descobre seu nome verdadeiro em abissal.**\n\nQuando **o personagem falha no segundo teste para se estabilizar,** A Morte anuncia o grilhão do personagem. O grilhão é um conceito sobrenatural de algo que prende a alma da personagem a Opath. Pode ser algo como “O Amor”, “A Verdade” ou “Duas Adagas”.\n\nQuando o personagem falha no terceiro teste para se estabilizar, A Morte encontra no livro o horário, local e a causa da morte da personagem. Com isso, ela encaminha a personagem para a porta do pós-vida. **Não tem volta, ela morreu e não pode ser ressuscitada**.",
+   "cdEstabilizar": 10
+  },
+  "donsEPoderes": {
+   "nome": "Dons e Poderes",
+   "pagina": 8,
+   "texto": "Em Skyfall RPG, ao escolher seu legado, você recebe uma **melancolia** e um **dom**.\n\nDons são habilidades que todos os membros daquele legado desenvolvem, e representam a conexão daquele legado com uma Deusa ou Titã que abraçou aquele grupo de criaturas. Os **poderes de legado** são algo um pouco diferente. **Ao criar um personagem, você escolhe dois entre os poderes de legado listados**. Exceto por essa condição, poderes de legado seguem as regras normais de T20.",
+   "poderesDeLegadoNaCriacao": 2
+  },
+  "magiasDeLegadoEMaldicao": {
+   "nome": "Magias de Legado e Maldição",
+   "pagina": 8,
+   "texto": "Sempre que um legado ou maldição te concede a possibilidade de conjurar alguma magia você deve escolher Carisma, Inteligência ou Sabedoria como seu atributo-chave para lançar magias. Essa escolha é feita na criação do personagem e não pode ser mudada. Muitos legados já informam qual atributo é usado automaticamente; converse com seu mestre caso deseje trocar por outro atributo entre Carisma, Inteligência ou Sabedoria.",
+   "atributosPossiveis": [
+    "car",
+    "int",
+    "sab"
+   ]
+  },
+  "bonusDeAtributo": {
+   "nome": "Bônus de Atributo, Tipo, Tamanho e Deslocamento",
+   "pagina": 9,
+   "texto": "Ao criar um personagem e escolher um legado, o personagem recebe um bônus em seus atributos, podendo optar por:\n\n- +1 em três atributos diferentes, ou;\n- +2 em um atributo, +1 em outro e -1 em um terceiro.\n\nAlém disso, é importante anotar algumas características como tamanho e deslocamento. Essas informações estão organizadas em uma tabela, para facilitar a consulta. Todos os legados são do tipo humanoide.\n\n**Legados: tamanho e deslocamento**\n\n| Legado | Tamanho | Deslocamento |\n|---|---|---|\n| Anuro | Pequeno ou Médio | 6m ou 9m |\n| Draco | Médio | 9m |\n| Elfe (Elfo) | Médio | 9m |\n| Gnomo | Pequeno | 6m |\n| Humani | Médio | 9m |\n| Kishin | Médio | 9m |\n| Sanguir | Médio | 9m |\n| Tatsunoko | Pequeno | 6m |\n| Tôra | Médio | 9m |\n| Urodelo | Pequeno | 6m |\n| Walshie | Pequeno | 6m |",
+   "tabela": [
+    {
+     "legado": "Anuro",
+     "tamanho": "Pequeno ou Médio",
+     "deslocamento": "6m ou 9m"
+    },
+    {
+     "legado": "Draco",
+     "tamanho": "Médio",
+     "deslocamento": "9m"
+    },
+    {
+     "legado": "Elfe (Elfo)",
+     "tamanho": "Médio",
+     "deslocamento": "9m"
+    },
+    {
+     "legado": "Gnomo",
+     "tamanho": "Pequeno",
+     "deslocamento": "6m"
+    },
+    {
+     "legado": "Humani",
+     "tamanho": "Médio",
+     "deslocamento": "9m"
+    },
+    {
+     "legado": "Kishin",
+     "tamanho": "Médio",
+     "deslocamento": "9m"
+    },
+    {
+     "legado": "Sanguir",
+     "tamanho": "Médio",
+     "deslocamento": "9m"
+    },
+    {
+     "legado": "Tatsunoko",
+     "tamanho": "Pequeno",
+     "deslocamento": "6m"
+    },
+    {
+     "legado": "Tôra",
+     "tamanho": "Médio",
+     "deslocamento": "9m"
+    },
+    {
+     "legado": "Urodelo",
+     "tamanho": "Pequeno",
+     "deslocamento": "6m"
+    },
+    {
+     "legado": "Walshie",
+     "tamanho": "Pequeno",
+     "deslocamento": "6m"
+    }
+   ]
+  },
+  "habilidadesEPoderesMagicos": {
+   "nome": "Habilidades e Poderes Mágicos",
+   "pagina": 9,
+   "texto": "Alguns efeitos são considerados mágicos (conforme descrito em “Efeitos” em T20). Quando for o caso, o poder estará identificado com o símbolo “Efeito mágico”.",
+   "marcador": "**[mágico]**"
+  },
+  "legados": {
+   "nome": "Legados",
+   "pagina": 9,
+   "texto": "Existem diversos tipos de criaturas morando no continente de Opath. Houve um período em que todas elas viviam em completa harmonia, sob a proteção da Deusa Vida. Contam os bardos que a Vida morreu, e nesse momento as criaturas começaram a ceder a delírios. Algumas tornaram-se agressivas, com corpo e mente sendo deturpados, transformando-se em perigos para si e outros à sua volta. Outras buscaram auxílio em poderes maiores.\n\nAs Deusas e os titãs que observavam o continente de Opath ouviram o chamado dessas criaturas e algumas delas escolheram abraçar criações d’A Vida. Assim nascem os legados: **criaturas que foram escolhidas por uma força maior.**\n\nQuando isso aconteceu, esses legados começaram a desenvolver uma característica única, chamada de **melancolia**. Estudiosos da história do continente dizem que essa melancolia também está presente na Deusa ou titã que abraçou o legado, sendo uma forma de lamentar a perda da Vida.\n\nHoje em dia, os legados vivem espalhados pelo continente, compartilhando características próprias de suas especificidades físicas e também sua melancolia. Duas criaturas do mesmo legado sempre possuem a mesma melancolia, mas a forma como ela se manifesta em cada uma pode ser única. Você nunca encontrará uma dupla de elfes com a exata mesma Compulsão pelo Belo, por exemplo."
+  },
+  "duasMelancolias": {
+   "nome": "Duas Melancolias",
+   "pagina": 14,
+   "texto": "Com a morte d’A Vida, algo curioso acontece com os humanis. Todos aqueles que ainda estavam no continente de Opath foram abraçados pel’A Morte, manifestando sua melancolia. Já aqueles que ainda estavam abrigados dentro da Garoa foram abraçados pel’A Maré. Dessa forma, os humani são o único legado que pode manifestar duas melancolias diferentes.\n\nQuando uma criança humani começa a tornar-se adulta, também começa a manifestar sua melancolia, que pode ser uma ou outra. Ninguém sabe o que leva uma ou outra entidade a escolher o humani, mas a verdade, como sempre, pouco importa."
+  },
+  "maldicoes": {
+   "nome": "Maldições",
+   "pagina": 22,
+   "texto": "Algumas criaturas em Opath foram amaldiçoadas e têm seu destino traçado. Essas maldições manifestam-se na própria essência da criatura, modificando sua aparência, habilidades e a forma como percebem o mundo.\n\nAo criar uma personagem em Mundo das Quedas, você tem a opção de torná-lo um amaldiçoado. Essas maldições são um enorme peso, pois são acompanhadas de características que tornam a vida da personagem muito mais difícil (e, por vezes, mais breve). Ao mesmo tempo, cada maldição apresenta algumas habilidades poderosas. Cada personagem só pode ter uma maldição.\n\nConsidere com cuidado se deseja usar uma das maldições apresentadas a seguir. Ao ser amaldiçoado, você recebe duas habilidades da maldição. Além disso, conforme ganha níveis, você pode escolher poderes de maldição.",
+   "maximo": 1
+  },
+  "trilhas": {
+   "nome": "Trilhas",
+   "pagina": 24,
+   "texto": "Skyfall RPG é um jogo que busca dar opções de customização de personagem para os jogadores e isso fica mais evidente nas mecânicas de trilhas. A partir do 2º nível você pode escolher uma trilha para seu personagem. Ao escolher a trilha, você recebe alguns benefícios imediatos. Além disso, adiciona a lista de poderes daquela trilha aos poderes que você pode escolher a partir do 2º nível.\n\nToda trilha tem a mesma estrutura:\n\n- **Proficiências.** Algumas trilhas dão proficiência com armas, armaduras e escudos.\n- **Perícia.** Toda trilha dá treinamento em uma perícia, ou um bônus de +2 caso você já seja treinado nela.\n- **Habilidade de Trilha.** Este é um poder inicial que você recebe assim que escolhe seguir nessa trilha. Esse poder tem o mesmo nome da trilha, facilitando sua identificação.\n- **Poderes de Trilha.** Estes poderes são adicionados à lista de poderes que você pode escolher a cada nível.\n- **Magias.** Alguns poderes de trilha podem conceder a habilidade de lançar uma ou mais magias. Caso já seja capaz de lançar magias, você usar seu atributo-chave de magias em vez do atributo designado pela trilha.",
+   "nivelTrilha": 2,
+   "nivelEscolhaNova": 5
+  },
+  "escolhendoNovasTrilhas": {
+   "nome": "Escolhendo Novas Trilhas",
+   "pagina": 24,
+   "texto": "Você deverá fazer uma escolha importante no 5º nível: continuar na mesma trilha ou trocar para uma trilha diferente. Se você optar por trocar de trilha, você ainda mantém todas as habilidades da trilha anterior e poderá continuar escolhendo poderes dela. A diferença é que agora você receberá os benefícios da nova trilha.\n\nSe optar por continuar na mesma trilha, você se torna um membro avançado daquela trilha, recebendo um benefício especial."
+  },
+  "deusas": {
+   "nome": "Deusas",
+   "pagina": 39,
+   "texto": "Em Skyfall RPG as deusas são apresentadas da seguinte maneira:\n\n- **Ritos de Devoção.** Exemplos de ritos e práticas que os devotos devem realizar em adoração à entidade.\n- **Símbolo Sagrado.** Objeto que pode ser usado como canalizador para conjuração de magias e outros efeitos.\n- **Canalizar Energia.** Tipo de energia que a entidade canaliza (pode ser positiva ou negativa). Isso vai definir o tipo de dano (luz para positiva e trevas para negativa) e alguns outros efeitos e habilidades de trilhas.\n- **Arma Preferida.** Arma típica de devotos da entidade, importante para algumas habilidades, poderes e magias.\n- **Dogmas.** Frases que determinam comportamentos que a entidade espera de seus devotos. Toda entidade apresenta três dogmas (relacionados com os três poderes concedidos). Falhar em cumprir com um dogma faz com que o devoto perca o poder concedido até realizar a expiação.\n- **Expiação.** Ação que o devoto deve realizar para recuperar seu poder concedido. O poder retorna sempre ao amanhecer.\n- **Poderes Concedidos.** Lista de poderes concedidos pela entidade. Alguns poderes de classe (como Devoto Fiel, do clérigo) concedem acesso a esses poderes, bem como a trilha Devoto Verdadeiro. Além disso, sempre que um personagem puder escolher um poder ele pode decidir seguir um dogma e receber um poder concedido da divindade (ao invés de pegar um poder de arquétipo, legado ou trilha). Ele só pode fazer isso uma vez.\n\nEssas regras modificam e substituem as regras de devoção de Tormenta20.",
+   "substituiDevocaoT20": true
+  },
+  "equipamento": {
+   "nome": "Equipamento",
+   "pagina": 45,
+   "texto": "Todo personagem precisa de equipamento para sobreviver aos perigos de Opath. Itens não encontrados em Tormenta20 serão descritos aqui."
+  },
+  "riquezaEMoedas": {
+   "nome": "Riqueza e Moedas",
+   "pagina": 45,
+   "texto": "O sistema monetário de Opath foi unificado quando aconteceu o Firmamento - importante evento que culminou na fundação da cidade de Alberich. As diversas regiões passaram por um período de adaptação necessário, mas hoje todas as vilas, vilarejos e cidades utilizam as mesmas moedas.\n\nA única diferença está nas ilustrações das mesmas. Um trocado de Alberich tem um “T” em uma das faces e uma luva do outro, representando a divindade A Arquiteta; enquanto que um trocado de Sodori tem um “T” de um lado de uma flor de cerejeira do outro.\n\nDe maneira geral, todos seguem o mesmo padrão: a moeda mais utilizada pelo povo comum é o Trocado, uma moeda de prata de 1,5 cm, representado sempre por um “T” (T$) em uma de suas faces. Dez trocados formam um Pilar, ou “pila” (P$) uma moeda de ouro grande, com 2,5 cm de diâmetro e com uma coluna e ramos de oliveira em uma de suas faces.\n\nComo dito anteriormente, cada região tem sua própria representação dessas moedas, modificando uma das faces de acordo com sua cultura e história. Além disso, cada região também criou uma moeda de valor mais alto, usado para transações de grande valor. Essa moeda vale 1.000 P$ e tem um nome diferente em cada região, mas é sempre feita de ouro, com um formato triangular e representada por “K$”, por conta de Kurmac, o elephu responsável pela fundação do Banco Intercontinental de Alberich, local que unificou as moedas e passou a guardar e proteger as riquezas dos moradores de Opath. Cotidianamente, essa moeda é chamada simplesmente de “K”, mas normalmente está fora do alcance do povo comum.\n\nA tabela 2-1: Dinheiro de Opath apresenta como as moedas são representadas nas diferentes regiões, além de reforçar o valor de cada uma delas. Abaixo de cada moeda está a descrição de sua outra face, enquanto que o K$ mostra como essa moeda é representada por completo naquela região.\n\n**Tabela 2-1: Dinheiro de Opath**\n\n| Região | T$ | P$ | K$ |\n|---|---|---|---|\n| Alberich | Luva. | Um “P”. | O perfil de Kurmac. |\n| At’Ui | Perfil de lobo. | Perfil de águia. | Perfil de um urso. |\n| Foice | Um grilhão quebrado. | Um navio. | Um trovão caindo na água. |\n| Kravokia | Uma rosa. | Um jaguar. | Duas mãos se cumprimentando. |\n| Nambowa | Um girino. | Uma libélula. | Um tronco na água. |\n| Maruma | Varmah e Lapis. | Um baú aberto com riquezas. | Representação da noite em Opath. |\n| Salim | Varmah e Lapis. | Um baú aberto com riquezas. | Representação da noite em Opath. |\n| Sarfo | Uma folha caída no chão. | Uma árvore durante as quatro estações. | A coroa das estações. |\n| Sodori | Flor de cerejeira | O perfil do imperador. | O leão Kuma Ryu. |",
+   "moedas": [
+    {
+     "sigla": "T$",
+     "nome": "Trocado",
+     "valorEmT": 1
+    },
+    {
+     "sigla": "P$",
+     "nome": "Pilar",
+     "valorEmT": 10
+    },
+    {
+     "sigla": "K$",
+     "nome": "K",
+     "valorEmT": 10000
+    }
+   ]
+  },
+  "armas": {
+   "nome": "Armas",
+   "pagina": 46,
+   "texto": "Espadas, lanças, machados, bestas, revólveres e arcos de caça: apenas alguns exemplos de armas que aventureiros precisam utilizar para desbravar os perigos de Opath. A seguir, apresentamos novas armas.\n\nSubstitua as armas de fogo de Tormenta20 pelas armas de fogo a seguir, mas use a mesma munição.",
+   "substituiArmasDeFogoT20": [
+    "pistola",
+    "mosquete"
+   ]
+  },
+  "materiaisEspeciais": {
+   "nome": "Materiais Especiais",
+   "pagina": 47,
+   "texto": "Os seguintes materiais especiais podem ser aplicados a equipamentos de acordo com as regras normais de melhorias. Use-os em vez dos materiais especiais de Tormenta20.",
+   "substituiMateriaisT20": true,
+   "tabela": "**Tabela 2-4: Materiais Especiais**\n\n|  | Aço-Índigo | Estofamento | Ferro Varmahniano | Nácar | Magmatita | Ossada de Sauros |\n|---|---|---|---|---|---|---|\n| Arma | +T$1.000 | - | +T$1.500 | +T$500 | +T$1.000 | +T$1.000 |\n| Armadura Leve | +T$1.000 | +T$500 | +T$1.500 | +T$1.000 | +T$500 | +T$1.000 |\n| Armadura Pesada | +T$4.000 | +T$1.000 | +T$7.000 | - | +T$1.000 | +T$4.000 |\n| Escudo | - | - | +T$1.500 | +T$1.000 | +T$500 | +T$1.000 |\n| Esotéricos | +T$1.000 | - | - | - | T$1.000 | - |"
+  },
+  "aposentadoria": {
+   "nome": "Aposentadoria",
+   "pagina": 48,
+   "texto": "Alguém que se aventura pelo continente de Opath é uma criatura que aceita que o fim chega para todos, mas sabe que existem maneiras de controlá-lo. Aposentar-se é uma forma de chegar ao fim das aventuras, mas manter-se eterno na história do continente.\n\nQuando você aposenta seu personagem, ele sai da mesa e deixa algum benefício para o grupo. O personagem aposentado deve ficar com seu dinheiro e equipamento e escolher um curso de ação para sua vida de aposentado. Em seguida, escolha um Benefício de Aposentadoria da lista abaixo.\n\nSe aposentar é um processo que causa impacto no recém aposentado e no seu antigo grupo de aventureiros. Ao se aposentar, um personagem escolhe um dos benefícios para conceder para seu grupo. Alguns benefícios impactam o grupo de aventureiros como um todo e enquanto outros são destinados a apenas um personagem. Um jogador que decida aposentar seu personagem e criar outro em seguida pode receber o benefício de aposentadoria do seu personagem recém-aposentado. Isso deve incentivar jogadores a aposentar mais personagens durante a campanha.\n\nAlguns benefícios de aposentadoria fazem referência ao patamar de poder do personagem aposentado. Aposentar um personagem de nível mais alto concede maiores benefícios para o grupo.\n\nUm personagem só pode receber um benefício de aposentadoria individual por vez. Um grupo não tem limite de quantos benefícios de aposentadoria pode ter ativos ao mesmo tempo. Benefícios de aposentadoria são uma fonte de efeitos."
+  }
+ },
+ "regraAtributosLegado": {
+  "id": "regra-atributos-legado",
+  "nome": "Bônus de atributo dos legados",
+  "fonte": "skyfall",
+  "pagina": 9,
+  "texto": "Ao criar um personagem e escolher um legado, o personagem recebe um bônus em seus atributos, podendo optar por:\n\n- +1 em três atributos diferentes, ou;\n- +2 em um atributo, +1 em outro e -1 em um terceiro.",
+  "opcoes": [
+   {
+    "id": "tres-mais-um",
+    "nome": "+1 em três atributos diferentes",
+    "bonus": [
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "mais-dois-mais-um-menos-um",
+    "nome": "+2 em um atributo, +1 em outro e –1 em um terceiro",
+    "bonus": [
+     2,
+     1,
+     -1
+    ]
+   }
+  ]
+ },
+ "legados": [
+  {
+   "id": "anuro",
+   "nome": "Anuro",
+   "fonte": "skyfall",
+   "pagina": 10,
+   "descricao": "O recluso povo-sapo da região pantanosa ao leste do continente foi abraçada pela Caridade — a Deusa benevolente padroeira das boas ações. Inicialmente, ficavam restritos ao reino de Blurgh’ta, mas com a chegada das Quedas começaram a explorar o continente para trazer recursos importantes para a Monarquia da Tora Furada. Esses exploradores foram deixando descendentes que não se sentiam leais e devotos de uma monarquia que não os representava e passaram a adotar os modos e cultura das regiões que cresceram.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Pequeno ou Médio",
+   "deslocamento": null,
+   "deslocamentoTexto": "6m ou 9m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "O Peso do Coração",
+    "pagina": 10,
+    "citacao": "“Você não consegue entender o valor material das coisas. Para você, tudo se resume ao seus sentimentos e percepções.”",
+    "texto": "Anuros não conseguem compreender que as coisas têm valor material. Para eles, tudo se resume à história, narrativa e ao peso emocional das coisas. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "lingua-versatil"
+   ],
+   "habilidades": [
+    {
+     "id": "lingua-versatil",
+     "nome": "Língua Versátil",
+     "pagina": 10,
+     "texto": "Você pode usar sua língua para realizar as ações de Sacar ou Guardar um Item e Manipular um Item como uma ação livre uma vez por turno. Além disso, escolha seu tamanho (Pequeno ou Médio). Se for Pequeno, seu deslocamento é 6m, e recebe +2 em Acrobacia. Se for Médio, seu deslocamento é 9m."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "alma-caridosa",
+     "nome": "Alma Caridosa",
+     "pagina": 10,
+     "texto": "Uma vez por cena, você pode gastar uma ação de movimento e 1 PM para tocar uma criatura adjacente que esteja com menos PM que você no momento. Esta criatura ganha 1 PM temporário. Depois disso, escolha uma perícia; você é presenteado pel’A Caridade e recebe +2 nela até o final da cena. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "coaxada",
+     "nome": "Coaxada",
+     "pagina": 10,
+     "texto": "Você consegue coaxar para se comunicar com sapos e pode utilizar Adestramento para mudar atitudes e pedir favores (veja Diplomacia, em T20). Além disso, pode gastar uma ação de movimento e 1 PM para inflar até o final da cena. Enquanto estiver inflado, recebe +2 em testes de manobra e em Intimidação.",
+     "preRequisito": null
+    },
+    {
+     "id": "escambo",
+     "nome": "Escambo",
+     "pagina": 10,
+     "texto": "Você recebe +2 em Diplomacia e Intuição. Quando iniciar uma situação de escambo, melhore a atitude inicial dos personagens envolvidos em uma categoria.",
+     "preRequisito": null
+    },
+    {
+     "id": "pele-toxica",
+     "nome": "Pele Tóxica",
+     "pagina": 10,
+     "texto": "Você recebe redução de ácido 5 e resistência a veneno +2. Além disso, qualquer criatura que você agarrar ou te agarrar sofre 1d10 de dano de ácido.",
+     "preRequisito": null
+    },
+    {
+     "id": "pernas-fortes",
+     "nome": "Pernas Fortes",
+     "pagina": 10,
+     "texto": "Você recebe +2 em Atletismo e ignora a necessidade de correr 6m antes de saltar.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "draco",
+   "nome": "Draco",
+   "fonte": "skyfall",
+   "pagina": 11,
+   "descricao": "Dracos sonham constantemente com coisas grandiosas. Eles possuem uma sede por poder e riquezas que os consome por inteiro. Isso faz com que muitos dracos tentem a sorte como aventureiros. Você pode ser um desses aventureiros, em busca de algo que alimente sua ganância insaciável. Mas agora, cabe perguntar: o que você está disposto a sacrificar para isso?",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Médio",
+   "deslocamento": 9,
+   "deslocamentoTexto": "9m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Sede por Poder",
+    "pagina": 11,
+    "citacao": "“Você é ganancioso. Pode ser ouro, status social ou… não importa. Você precisa ter aquilo para si, custe o que custar.”",
+    "texto": "A ganância dos dracos é resultado de seu sangue dracônico. Eles sonham com algo que desejam e, por vezes, farão o que for necessário para atingir esse objetivo. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "heranca-cromatica"
+   ],
+   "habilidades": [
+    {
+     "id": "heranca-cromatica",
+     "nome": "Herança Cromática",
+     "pagina": 11,
+     "texto": "Escolha uma cor para suas escamas. Você recebe +1 em Defesa e também redução de dano ou resistência a um tipo de dano ou efeito associado.\n\n**Tabela 1-3: Herança Cromática**\n\n| Cor | Efeito |\n|---|---|\n| Vermelhas | Redução de fogo 10 |\n| Brancas | Redução de frio 10 |\n| Azuis | Redução de eletricidade 10 |\n| Verdes | Resistência a veneno +5 |\n| Pretas | Redução de ácido 10 |"
+    }
+   ],
+   "poderes": [
+    {
+     "id": "aprendizado-onirico",
+     "nome": "Aprendizado Onírico",
+     "pagina": 11,
+     "texto": "Após completar um descanso, você pode escolher uma perícia. Você se torna treinado nessa perícia até utilizar esse poder novamente. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "ganancia-arcana",
+     "nome": "Ganância Arcana",
+     "pagina": 11,
+     "texto": "Sempre que você gastar uma quantidade de PM igual ou maior que metade do seu nível de personagem, recebe +2 na próxima rolagem de dano feita até o final da cena. Você pode escolher esse poder novamente para aumentar esse bônus para +5. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "grito-aterrorizante",
+     "nome": "Grito Aterrorizante",
+     "pagina": 11,
+     "texto": "Você se torna treinado em Intimidação. Você pode gastar 1 PM para fazer a ação de assustar como uma ação de movimento em vez de ação padrão.",
+     "preRequisito": null
+    },
+    {
+     "id": "mordida",
+     "nome": "Mordida",
+     "pagina": 11,
+     "texto": "Você possui uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com sua mordida.",
+     "preRequisito": null
+    },
+    {
+     "id": "sopro-draconico",
+     "nome": "Sopro Dracônico",
+     "pagina": 11,
+     "texto": "Você pode gastar uma ação de movimento e 2 PM para fazer um sopro elemental. Todas as criaturas em cone de alcance curto sofrem 2d6 de dano (ou 1d6 de perda de vida, para os verdes) de acordo com sua Herança Cromática (Reflexos reduz à metade, CD Con). Você só pode usar essa habilidade uma vez por cena. Você pode gastar +1 PM para aumentar o dano em +1d6. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    }
+   ]
+  },
+  {
+   "id": "elfe",
+   "nome": "Elfe",
+   "fonte": "skyfall",
+   "pagina": 12,
+   "descricao": "Elfes são criaturas humanoides extremamente diversas em formatos, cores e características físicas. Isso se torna ainda mais evidente caso façam parte de uma das Quatro Cortes das Estações, o que faz com que manifestem características físicas muito fortes de sua corte. Elfes estão por toda Opath, formando o grupo humanóide mais populoso do continente.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Médio",
+   "deslocamento": 9,
+   "deslocamentoTexto": "9m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Capricho Compulsivo",
+    "pagina": 12,
+    "citacao": "“Existe algo, seja físico, seja um conceito, que você considera o belo acima de tudo e precisa consumir.”",
+    "texto": "O belo é algo que precisa ser consumido por elfes. Flores, sonhos, ouro, lágrimas ou o último suspiro de vida de alguém são exemplos de coisas belas que eles precisam consumir. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "adaptavel"
+   ],
+   "habilidades": [
+    {
+     "id": "adaptavel",
+     "nome": "Adaptável",
+     "pagina": 12,
+     "texto": "Escolha treinamento em duas perícias a sua escolha."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "graca-titanica",
+     "nome": "Graça Titânica",
+     "pagina": 12,
+     "texto": "Você recebe +2 nas perícias Acrobacia e Iniciativa.",
+     "preRequisito": null
+    },
+    {
+     "id": "corte-do-inverno",
+     "nome": "Corte do Inverno",
+     "pagina": 12,
+     "texto": "Você pode gastar uma ação de movimento e 1 PM para comandar um aliado a se movimentar metade de seu deslocamento. Se ele o fizer, você também se movimenta metade do seu deslocamento como parte da mesma ação.",
+     "preRequisito": null
+    },
+    {
+     "id": "corte-do-outono",
+     "nome": "Corte do Outono",
+     "pagina": 12,
+     "texto": "Você possui deslocamento de natação igual ao seu deslocamento em terra e pode segurar o fôlego pelo dobro de tempo. Além disso, não sofre penalidades em testes de Luta por combater debaixo da água.",
+     "preRequisito": null
+    },
+    {
+     "id": "corte-da-primavera",
+     "nome": "Corte da Primavera",
+     "pagina": 12,
+     "texto": "Sua pele é dura como a casca das árvores. Você recebe +1 de Defesa e, enquanto descansar em florestas ou bosques, melhora a condição do descanso do seu grupo em uma categoria.",
+     "preRequisito": null
+    },
+    {
+     "id": "corte-do-verao",
+     "nome": "Corte do Verão",
+     "pagina": 12,
+     "texto": "Escolha duas magias de 1º círculo de encantamento e/ou adivinhação. Você aprende e pode lançar essas magias (atributo-chave Car). Caso aprenda essas magias novamente, seu custo diminui em -1 PM. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "encanto-elfico",
+     "nome": "Encanto Élfico",
+     "pagina": 12,
+     "texto": "Você recebe +2 em Diplomacia e Enganação e pode lançar a magia *Enfeitiçar* (atributo-chave Car). Caso aprenda essa magia novamente, seu custo diminui em -1 PM. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "passos-de-sa-al",
+     "nome": "Passos de Sa’Al",
+     "pagina": 12,
+     "texto": "Seu deslocamento aumenta em +3m. Além disso, você ignora terreno difícil por vegetação.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "gnomo",
+   "nome": "Gnomo",
+   "fonte": "skyfall",
+   "pagina": 13,
+   "descricao": "Gnomos fazem parte dos legados que vieram junto das Cortes Élfica de Sa’Al e popularam Opath. São criaturas pequenas e extremamente diversas, manifestando características físicas de animais mamíferos de Opath. É muito comum ver gnomos com rabos, orelhas peludas, focinhos e até mesmo garras andando por aí.\n\nEssas características, entretanto, estão conectadas com uma qualidade muito especial que os gnomos adquirem quando nascem — a visita de um espírito animal. Esse pequeno mamífero espiritual se torna uma espécie de familiar para o recém-nascido e os dois desenvolvem um laço muito único. Esse espírito é chamado de ânima e está profundamente conectado com a melancolia dos gnomos.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Pequeno",
+   "deslocamento": 6,
+   "deslocamentoTexto": "6m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Gula Fútil",
+    "pagina": 13,
+    "citacao": "“Você tem uma compulsão por acumular e esconder algo muito específico. Essa compulsão pode levá-lo a esquecer do mundo exterior e lentamente transformá-lo em um animal. Ceder aos impulsos animalescos é, também, abandonar aquilo que o faz ser quem é.”",
+    "texto": "Gnomos precisam catar e esconder ou enterrar objetos, além de assumirem ações próprias de um animal. Sempre que cederem ao seu impulso, ganham mais uma característica física de seu ânima, até o momento que deixam de ser humanoides para transformarem-se por completo em animais. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "conexao-com-o-anima",
+    "empatia-selvagem"
+   ],
+   "habilidades": [
+    {
+     "id": "conexao-com-o-anima",
+     "nome": "Conexão com o Ânima",
+     "pagina": 13,
+     "texto": "Você é acompanhado de um animal espectral (incapaz de interagir com o mundo físico e ficar a mais de 1,5m de distância de você) que determina parte de suas características físicas. Além disso, ele te concede +2 em uma perícia a sua escolha (exceto Luta e Pontaria)."
+    },
+    {
+     "id": "empatia-selvagem",
+     "nome": "Empatia Selvagem",
+     "pagina": 13,
+     "texto": "Você pode se comunicar com animais por meio de linguagem corporal e vocalizações. Você pode usar Adestramento para mudar atitude e pedir favores de animais (veja Diplomacia em T20). Caso receba esta habilidade novamente, recebe +2 em Adestramento."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "aspecto-agil",
+     "nome": "Aspecto Ágil",
+     "pagina": 13,
+     "texto": "Seu deslocamento aumenta em +6m. Além disso, você recebe +2 em Reflexos.",
+     "preRequisito": null
+    },
+    {
+     "id": "aspecto-astuto",
+     "nome": "Aspecto Astuto",
+     "pagina": 13,
+     "texto": "Você se torna treinado em duas perícias a sua escolha com atributo-chave dentre Car, Int ou Sab.",
+     "preRequisito": null
+    },
+    {
+     "id": "aspecto-cacador",
+     "nome": "Aspecto Caçador",
+     "pagina": 13,
+     "texto": "Você recebe +2 em Furtividade e causa 1d6 de dano adicional contra inimigos desprevenidos ou flanqueados. Você pode escolher esse poder novamente para causar +1d6 de dano (até um máximo de +2d6).",
+     "preRequisito": null
+    },
+    {
+     "id": "aspecto-robusto",
+     "nome": "Aspecto Robusto",
+     "pagina": 13,
+     "texto": "Você recebe +1 PV por nível e +2 em Fortitude.",
+     "preRequisito": null
+    },
+    {
+     "id": "conexao-espiritual",
+     "nome": "Conexão Espiritual",
+     "pagina": 13,
+     "texto": "Você recebe +1 PM por nível e +2 em Vontade.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "humani-maresia",
+   "nome": "Humani Maresia",
+   "fonte": "skyfall",
+   "pagina": 15,
+   "descricao": "As criaturas humanoides que habitavam o Arquipélago de Huma eram chamadas de “humanis”. Dividiam-se em povos diferentes, com suas próprias culturas e idiomas, e viviam em uma disputa por território e recursos. Um desses povos, os centuri, foram longe demais e libertaram uma entidade dúbia chamada apenas de A Sombra. Com ela vieram também os diabos e demônios da Armada Sulfúrica, que começaram a destruir os povos humani de Huma.\n\nUm grupo de humanis conseguiu migrar para o continente e começou a povoar a região que hoje é conhecida como República de Wam’Mawina. Outro grupo conseguiu abrigo dentro da Garoa, a chuva mágica que separa o continente de Opath do resto do planeta.\n\nAs marcas d’A Maré percorrem seu corpo, deixando evidente para tudo e todos que foi Ela quem o escolheu.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Médio",
+   "deslocamento": 9,
+   "deslocamentoTexto": "9m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Como a Maré",
+    "pagina": 15,
+    "citacao": "“Você é como as ondas do oceano e as brisas do mar: está em constante fluxo e movimento. Se ficar parado ou preso estagnado por muito tempo você começa a se transformar em coral.”",
+    "texto": "Estagnação é o começo do fim para os humani escolhidos pel’A Maré. Isso pode ser algo físico, como viver muito tempo na mesma casa, ou algo metafórico, como ficar muito tempo atrelado ao mesmo grupo de heróis. De uma forma ou de outra, eles buscam provocar mudanças em seu entorno. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "tradicao-oral",
+    "em-constante-movimento"
+   ],
+   "habilidades": [
+    {
+     "id": "tradicao-oral",
+     "nome": "Tradição Oral",
+     "pagina": 14,
+     "texto": "Você é capaz de reter uma quantidade infinita de informação, desde que ela tenha sido transmitida oralmente para outra criatura. Você recebe +2 em todos os testes relacionados a lembrar de fatos ou informações. Caso tenha sucesso no teste, significa que já repassou essa informação para outra criatura."
+    },
+    {
+     "id": "em-constante-movimento",
+     "nome": "Em Constante Movimento",
+     "pagina": 15,
+     "texto": "Você é imune à condição enredado e sua velocidade nunca pode ser menor que 3m. Além disso, pode gastar 1 PM para ignorar terreno difícil até o final da cena."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "mauna-caravela",
+     "nome": "Maúna Caravela",
+     "pagina": 15,
+     "texto": "Você recebe resistência e veneno +2 e redução de eletricidade 5. Além disso, aprende e pode lançar a magia *Toque Chocante* (atributo-chave Sabedoria). Caso aprenda essa magia, seu custo diminui em -1 PM. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "mauna-iguana",
+     "nome": "Maúna Iguana",
+     "pagina": 15,
+     "texto": "Você recebe deslocamento de escalada igual ao seu deslocamento terrestre. Além disso, você aprende e pode lançar a magia *Aviso* (atributo-chave Sabedoria). Caso aprenda novamente essa magia, seu custo diminui em -1 PM. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "mauna-polvo",
+     "nome": "Maúna Polvo",
+     "pagina": 15,
+     "texto": "Você pode sacar ou guardar itens como uma ação livre uma vez por turno. Além disso, você aprende e pode lançar a magia *Névoa* (atributo-chave Sabedoria). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "mauna-tubarao",
+     "nome": "Maúna Tubarão",
+     "pagina": 15,
+     "texto": "Você recebe +2 em Percepção e faro. Além disso, aprende e pode lançar a magia *Alarme* (atributo-chave Sabedoria). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "mauna-tartaruga",
+     "nome": "Maúna Tartaruga",
+     "pagina": 15,
+     "texto": "Você recebe +1 em Defesa. Além disso, aprende e pode lançar a magia *Proteção Divina* (atributo-chave Sabedoria). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    }
+   ],
+   "variante": {
+    "de": "humani",
+    "nome": "Humani",
+    "pagina": 14
+   }
+  },
+  {
+   "id": "humani-mortalha",
+   "nome": "Humani Mortalha",
+   "fonte": "skyfall",
+   "pagina": 15,
+   "descricao": "As criaturas humanoides que habitavam o Arquipélago de Huma eram chamadas de “humanis”. Dividiam-se em povos diferentes, com suas próprias culturas e idiomas, e viviam em uma disputa por território e recursos. Um desses povos, os centuri, foram longe demais e libertaram uma entidade dúbia chamada apenas de A Sombra. Com ela vieram também os diabos e demônios da Armada Sulfúrica, que começaram a destruir os povos humani de Huma.\n\nUm grupo de humanis conseguiu migrar para o continente e começou a povoar a região que hoje é conhecida como República de Wam’Mawina. Outro grupo conseguiu abrigo dentro da Garoa, a chuva mágica que separa o continente de Opath do resto do planeta.\n\nA inexorável Morte escolheu-o para conceder seu abraço gélido.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Médio",
+   "deslocamento": 9,
+   "deslocamentoTexto": "9m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Inexorável",
+    "pagina": 15,
+    "citacao": "“Para você, o fim é necessário. Assim como a vida, todo ciclo tem um fim. Sua missão em vida é garantir o fim dos ciclos.”",
+    "texto": "Tudo é um ciclo e todo ciclo tem um fim. Você busca finalizar aquilo que começou. Isso significa que não existe missão inacabada ou acordo não cumprido. O fim precisa chegar. Por vezes, pode ser a vida de alguém. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "tradicao-oral",
+    "a-morte-e-minha-companheira"
+   ],
+   "habilidades": [
+    {
+     "id": "tradicao-oral",
+     "nome": "Tradição Oral",
+     "pagina": 14,
+     "texto": "Você é capaz de reter uma quantidade infinita de informação, desde que ela tenha sido transmitida oralmente para outra criatura. Você recebe +2 em todos os testes relacionados a lembrar de fatos ou informações. Caso tenha sucesso no teste, significa que já repassou essa informação para outra criatura."
+    },
+    {
+     "id": "a-morte-e-minha-companheira",
+     "nome": "A Morte é Minha Companheira",
+     "pagina": 15,
+     "texto": "Quando criar sua personagem, jogue um d20 e anote o resultado. Repita esse processo até ter três resultados abaixo de 10. Quando for reduzido a 0 pontos de vida ou menos e fizer um teste de Constituição para estabilizar, use esses resultados, na ordem anotada em vez de rolar um d20 para seu teste. Nenhuma característica, habilidade ou uso de Pontos de Sombra podem modificar esses resultados.\n\nAlém disso, uma vez por cena, quando uma criatura morre no seu alcance curto, você recebe 1 PM temporário por nível."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "compreensao-do-fim",
+     "nome": "Compreensão do Fim",
+     "pagina": 15,
+     "texto": "Você conhece e entende A Morte. Você recebe +2 em testes de Cura. Sempre que fizer um teste de Cura para analisar o que causou a morte de uma criatura, role dois dados e escolha o melhor resultado.",
+     "preRequisito": null
+    },
+    {
+     "id": "findavel",
+     "nome": "Findável",
+     "pagina": 15,
+     "texto": "Ao realizar um ataque ou conjurar uma magia, você pode gastar 1 PM para ignorar 10 pontos de redução de dano.",
+     "preRequisito": null
+    },
+    {
+     "id": "mortalha",
+     "nome": "Mortalha",
+     "pagina": 15,
+     "texto": "Quando você matar uma criatura, você pode usar 1 PM para adquirir uma mortalha usando o espírito dela. Até o final da cena, você pode consumir a mortalha como uma ação livre para receber +4 no seu próximo teste. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "ritualista",
+     "nome": "Ritualista",
+     "pagina": 15,
+     "texto": "Você recebe +2 em Misticismo e Religião. Ao alcançar o 8º nível, caso seja treinado em Misticismo ou Religião, recebe o poder de magia Celebrar Ritual. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "visao-do-fim",
+     "nome": "Visão do Fim",
+     "pagina": 15,
+     "texto": "Você pode gastar 2 PM e 10 minutos para realizar um cântico. Assim que terminar, pode tocar uma criatura que morreu em até um Ciclo (15 dias) para ver os últimos 6 segundos de sua vida sob seu ponto de vista. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    }
+   ],
+   "variante": {
+    "de": "humani",
+    "nome": "Humani",
+    "pagina": 14
+   }
+  },
+  {
+   "id": "kishin",
+   "nome": "Kishin",
+   "fonte": "skyfall",
+   "pagina": 16,
+   "descricao": "O povo kishin é um legado de origem complexa e com relação profunda com diversas entidades de grande poder em Opath. Acredita-se que foram criados pela própria deusa Ordem, com a tarefa de rivalizar o poder dracônico na região sul do continente. Os diferentes assentamentos kishi começaram a se organizar em clãs e famílias, criando uma hierarquia de poder social que permanece até hoje na cidade de Sodori.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Médio",
+   "deslocamento": 9,
+   "deslocamentoTexto": "9m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Fúria Primal",
+    "pagina": 16,
+    "citacao": "“Você é cria da Fúria, a Deusa engolfada em chamas. Por vezes, seu temperamento poderá te trair, fazendo com que você seja tomado pelo mesmo fogo que consome tudo a sua volta.”",
+    "texto": "Kishins são como uma bomba relógio: prontos para explodir em chamas furiosas a qualquer momento.\n\nDe fato, o temperamento de um kishin é seu ponto fraco e uma provocação precisa ou momento de tensão pode fazer com que eles entrem em fúria. Dizem que um kishin consegue se controlar apenas duas vezes por dia e que na terceira eles são veículos da vontade da Deusa Fúria. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "colera-ardente"
+   ],
+   "habilidades": [
+    {
+     "id": "colera-ardente",
+     "nome": "Cólera Ardente",
+     "pagina": 16,
+     "texto": "Você causa +2 de dano enquanto não estiver com seus PV máximos. A partir do 7ª nível, esse dano aumenta para +4, e no 15º para +6."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "armas-da-furia",
+     "nome": "Armas da Fúria",
+     "pagina": 16,
+     "texto": "Você recebe proficiência com uma arma marcial à sua escolha e causa +2 nas rolagens de dano com ela.",
+     "preRequisito": null
+    },
+    {
+     "id": "a-pratica-leva-a-perfeicao",
+     "nome": "A Prática Leva à Perfeição",
+     "pagina": 16,
+     "texto": "Ao fazer um teste de uma perícia na qual já tenha falhado no turno anterior, você pode gastar 1 PM para rolar dois dados e usar o melhor resultado.",
+     "preRequisito": null
+    },
+    {
+     "id": "conhecimento-arcano-refinado",
+     "nome": "Conhecimento Arcano Refinado",
+     "pagina": 16,
+     "texto": "Você recebe +2 em Misticismo e Conhecimento. Além disso, escolha uma magia de 1º círculo. Você aprende e pode lançar essa magia (atributo-chave Int). Caso aprenda novamente essa magia, seu custo diminui em –1 PM. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "mente-analitica-skyfall",
+     "nome": "Mente Analítica",
+     "pagina": 16,
+     "texto": "Você pode usar seu modificador de Inteligência no lugar de Carisma em testes de Diplomacia e Intimidação. Além disso, você recebe +2 em testes de Intuição.",
+     "preRequisito": null
+    },
+    {
+     "id": "olho-por-olho",
+     "nome": "Olho por Olho",
+     "pagina": 16,
+     "texto": "Quando for alvo de um ataque de uma criatura em alcance curto, você pode escolher reduzir sua Defesa a 0. Após a rolagem de dano, você pode usar uma reação e 1 PM para fazer um ataque contra o mesmo oponente, contanto que tenha meios para atingi-lo.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "sanguir",
+   "nome": "Sanguir",
+   "fonte": "skyfall",
+   "pagina": 17,
+   "descricao": "“Aqueles que vieram de Além-mar”, esses são os sanguir. Sua origem é incerta, mas sabe-se que chegaram no continente de Opath fugindo de seu titã criador: Warpinier, o Seco. Quando chegaram ao norte, no Deserto de Mirmir, o povo sanguir se refugiou na cidade de Kravokia e rapidamente desenvolveram seus laboratórios alquímicos e fábricas magitec.\n\nBoa parte do desenvolvimento tecnológico em Opath se dá por conta do conhecimento que trouxeram de Além-mar. Ainda assim, nenhuma criatura em Opath é tão habilidosa e cuidadosa com a alquimia quanto os sanguir. O motivo é simples: vitae.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Médio",
+   "deslocamento": 9,
+   "deslocamentoTexto": "9m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Persona Non Grata",
+    "pagina": 17,
+    "citacao": "“Você precisa ser convidado para entrar em qualquer propriedade que não lhe pertença a menos que você tenha deixado algum objeto pessoal seu lá dentro sob o cuidado de outra pessoa do local.”",
+    "texto": "Essa melancolia pode ser interpretada de duas formas: enquanto estiver do lado de fora de um local particular alguém precisa te convidar para entrar; e você precisa ser convidado para “entrar em um espaço particular”. Essa segunda forma de interpretar é o que faz com que sanguirs sejam mais raros em alguns locais. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "meia-vida"
+   ],
+   "habilidades": [
+    {
+     "id": "meia-vida",
+     "nome": "Meia-Vida",
+     "pagina": 17,
+     "texto": "Você é considerado um morto-vivo para critérios de efeitos, mas retém seu tipo humanoide. Além disso, recebe redução de trevas 10. Finalmente, você pode usar 1 minuto para beber sangue de um humanoide vivo, deixando-o debilitado até completar o próximo descanso. Caso o faça e descanse no mesmo dia, sua recuperação de PV e PM aumenta em uma categoria."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "alquimia-de-vitae",
+     "nome": "Alquimia de Vitae",
+     "pagina": 17,
+     "texto": "Você pode usar uma ação de movimento e 1 PM para modificar suas armas com energia do seu sangue. Adicione uma melhoria a uma arma que está segurando até final da cena. Você só pode usar essa habilidade uma vez por cena. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "aptidao-magica",
+     "nome": "Aptidão Mágica",
+     "pagina": 17,
+     "texto": "Escolha uma magia de 1º círculo de necromancia ou transmutação. Você aprende e pode lançar essa magia (atributo-chave Carisma). Caso aprenda novamente a magia escolhida, seu custo diminui em –1 PM. Você pode escolher este poder novamente para aprender outra magia. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "cheiro-de-sangue",
+     "nome": "Cheiro de Sangue",
+     "pagina": 17,
+     "texto": "Você recebe +2 em rolagens de dano contra qualquer personagem que esteja com menos da metade dos pontos de vida. Esse bônus aumenta para +4 no 5º nível e para +6 no 9º.",
+     "preRequisito": null
+    },
+    {
+     "id": "exilado",
+     "nome": "Exilado",
+     "pagina": 17,
+     "texto": "Você carrega o sangue dos ancestrais exilados do berço de Warpinier e está acostumado a viajar. Suas condições descanso nunca caem abaixo de normal e você recebe +2 em testes estendidos.",
+     "preRequisito": null
+    },
+    {
+     "id": "sangue-bestial",
+     "nome": "Sangue Bestial",
+     "pagina": 17,
+     "texto": "Você recebe +2 em Percepção e Sobrevivência. Além disso, se torne imune à condição desprevenido. Finalmente, sempre que erra um ataque devido a camuflagem, você pode rolar mais uma vez o dado da chance de falha.",
+     "preRequisito": null
+    }
+   ],
+   "titulo": "Sanguirs"
+  },
+  {
+   "id": "tora",
+   "nome": "Tôra",
+   "fonte": "skyfall",
+   "pagina": 18,
+   "descricao": "Tôras foram criados pel’A Terra e desde então sofreram com a destruição de suas duas grandes cidades. O povo torânico passou a vagar pelo continente, manifestando sua melancolia como uma verdadeira sina de fracasso. Esses humanoides corpulentos têm grande dificuldade de formar laços afetivos, uma vez que tudo que amam se tornará pó.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Médio",
+   "deslocamento": 9,
+   "deslocamentoTexto": "9m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Do Pó ao Pó",
+    "pagina": 18,
+    "citacao": "“Tudo que você cultiva, constrói e se orgulha se tornará pó”.",
+    "texto": "A melancolia dos tôras faz com que tudo que eles criem fatalmente seja destruído. Isso pode envolver desde uma propriedade até uma família, laços de amizade ou mesmo sua reputação. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "resiliencia-da-mae-terra"
+   ],
+   "habilidades": [
+    {
+     "id": "resiliencia-da-mae-terra",
+     "nome": "Resiliência da Mãe Terra",
+     "pagina": 18,
+     "texto": "Você recebe +3 pontos de vida no 1º nível e +1 por nível seguinte. Além disso, recebe +2 em testes de manobra para se defender."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "ate-as-ultimas-consequencias",
+     "nome": "Até Às Últimas Consequências",
+     "pagina": 18,
+     "texto": "Você não sabe quando parar. Quando é reduzido a 0 ou menos PV, você pode gastar 1 PM para fazer um ataque corpo a corpo contra um alvo.",
+     "preRequisito": null
+    },
+    {
+     "id": "caminho-das-pedras",
+     "nome": "Caminho das Pedras",
+     "pagina": 18,
+     "texto": "Seu deslocamento não é reduzido por armadura, excesso de carga ou terrenos difíceis em ambientes rochosos.",
+     "preRequisito": null
+    },
+    {
+     "id": "quebradas-e-improvisadas",
+     "nome": "Quebradas e Improvisadas",
+     "pagina": 18,
+     "texto": "Quando usa uma arma improvisada, você aumenta seu dano em um passo e sua margem de crítico em um.",
+     "preRequisito": null
+    },
+    {
+     "id": "resiliencia-da-mae-terra",
+     "nome": "Resiliência da Mãe Terra",
+     "pagina": 18,
+     "texto": "Você pode gastar 3 PM para rolar novamente um teste de resistência.",
+     "preRequisito": null
+    },
+    {
+     "id": "toque-da-ruina",
+     "nome": "Toque da Ruína",
+     "pagina": 18,
+     "texto": "Seus ataques corpo a corpo contra objetos recebem um bônus de dano igual ao seu nível de personagem. Além disso, você pode gastar 2 PM para ignorar a resistência a dano do objeto atacado. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    }
+   ]
+  },
+  {
+   "id": "urodelo",
+   "nome": "Urodelo",
+   "fonte": "skyfall",
+   "pagina": 19,
+   "descricao": "Essas pequenas lagartixas elementais aparecem em Alberich, maior cidade de Opath, por um engano. Ruedim, titã criador dos urodelos, estava em um duelo milenar com outra entidade cósmica. No meio da batalha, Ruedim colocou seus urodelos em perigo e não viu outra alternativa a não ser jogá-los em Opath. Ele abriu um portal para a capital e fez com que seus seguidores escapassem com vida.\n\nO portal, entretanto, se fechou, e agora os urodelos estão presos em Opath. Por conta de sua conexão com Ruedim, os urodelos juram proteger algo ou alguém e cumprem com sua promessa custe o que custar.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Pequeno",
+   "deslocamento": 6,
+   "deslocamentoTexto": "6m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Guarda Eterna",
+    "pagina": 19,
+    "citacao": "“Você dedica sua breve vida a proteger algo ou alguém. Enquanto estiver desviando seu caminho deste objetivo seu corpo começa a secar lentamente... até sua inevitável morte”.",
+    "texto": "Todo urodelo faz um juramento de proteção a algo. Pode ser um ideal ou algo físico e farão de tudo ao seu alcance para protegê-lo. Sua melancolia é tensionada em momentos de decisões difíceis ou escolhas impossíveis."
+   },
+   "dom": [
+    "coracao-elemental"
+   ],
+   "habilidades": [
+    {
+     "id": "coracao-elemental",
+     "nome": "Coração Elemental",
+     "pagina": 19,
+     "texto": "Você tem o sangue encantado com magia elemental. Você tem redução ou resistência de acordo com as cores de suas pintinhas. Além disso, você recebe +2 em Misticismo.\n\n**Tabela 1-2: Coração Elemental**\n\n| Cor | Efeito |\n|---|---|\n| Vermelhas | Redução de fogo 10 |\n| Brancas | Redução de frio 10 |\n| Azuis | Redução de eletricidade 10 |\n| Verdes | Resistência a veneno +5 |\n| Pretas | Redução de ácido 10 |"
+    }
+   ],
+   "poderes": [
+    {
+     "id": "armas-elementais",
+     "nome": "Armas Elementais",
+     "pagina": 19,
+     "texto": "Você recebe +2 em Pontaria e proficiência com armas de fogo. Além disso, você pode usar uma ação livre para mudar o tipo de dano de ataques a distância para a mesma do poder Coração Elemental.",
+     "preRequisito": null
+    },
+    {
+     "id": "conexao-elemental",
+     "nome": "Conexão Elemental",
+     "pagina": 19,
+     "texto": "Escolha uma magia entre *Conjurar Monstro* ou *Resistência a Energia*. Você aprende e pode lançar a magia escolhida (atributo-chave Sab). Caso aprenda novamente a magia escolhida, reduza seu custo em -1 PM. Você pode escolher esse poder duas vezes para aprender ambas as magias. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "guarda-elemental",
+     "nome": "Guarda Elemental",
+     "pagina": 19,
+     "texto": "O sangue de Ruedim pulsa pelo seu corpo. Enquanto não estiver usando armadura, você pode somar sua Sabedoria na Defesa (limitado pelo seu nível).",
+     "preRequisito": null
+    },
+    {
+     "id": "protecao",
+     "nome": "Proteção",
+     "pagina": 19,
+     "texto": "Ao amanhecer, você pode gastar 10 minutos e 1 PM para fazer um vínculo de proteção com um aliado. Esse vínculo dura até o próximo amanhecer. Enquanto o vínculo estiver ativo, quando este aliado estiver no seu alcance curto e for alvo de um ataque, você pode gastar 2 PM para fazer uma ação padrão como uma reação. Você não pode gastar PM nessa ação.",
+     "preRequisito": null
+    },
+    {
+     "id": "sempre-alerta",
+     "nome": "Sempre Alerta",
+     "pagina": 19,
+     "texto": "Você recebe +2 em Iniciativa e fica imune à condição desprevenido.",
+     "preRequisito": null
+    }
+   ],
+   "titulo": "Urodelos"
+  },
+  {
+   "id": "walshie",
+   "nome": "Walshie",
+   "fonte": "skyfall",
+   "pagina": 20,
+   "descricao": "A chegada dos walshies em Opath foi uma grande surpresa e até hoje é tida como um mistério entre os estudiosos. Durante a Guerra do Firmamento, uma porta na cidade de Alberich foi aberta e com isso abriu-se um portal direto para o pequeno planeta verde chamado Walsh. De lá, saíram uma dezena de criaturas humanóides pequenas, que dali para frente seriam conhecidos como “walshies”.\n\nCriados pel’A Sorte, os walshies são um povo curioso, que prefere viver no pequeno planeta Walsh e continuar as maquinações políticas de sua complexa organização social. Aqueles que se aventuram pela Porta para a cidade de Alberich são tão diversos quanto possível.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Pequeno",
+   "deslocamento": 6,
+   "deslocamentoTexto": "6m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "Prisioneiro de Si",
+    "pagina": 20,
+    "citacao": "“Você não consegue abrir portas pelo lado de dentro. Algumas portas são físicas, outras um pouco mais complexas.”",
+    "texto": "Walshies não conseguem abrir portas pelo lado de dentro. Nem sequer conseguem conceber a ideia de pedir para que alguém abra a porta pelo lado de fora, nem mesmo sair pela janela. Isso pode ser algo físico, como estar trancado do lado de dentro de um quarto, mas pode ser algo conceitual, como estar preso muito tempo em um ideal.\n\nUma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "acredite-e-minha-sorte"
+   ],
+   "habilidades": [
+    {
+     "id": "acredite-e-minha-sorte",
+     "nome": "Acredite, é minha sorte!",
+     "pagina": 20,
+     "texto": "Uma vez por rodada, você pode refazer um teste se o resultado do dado for 1."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "alpacuspe",
+     "nome": "Alpacuspe",
+     "pagina": 20,
+     "texto": "Uma vez por cena, você pode usar uma ação de movimento e 1 PM para cuspir em um inimigo em alcance curto. Você causa 1d6 pontos de dano de impacto e o alvo fica desprevenido até o começo do seu próximo turno (Reflexos CD Des evita o dano e a condição).",
+     "preRequisito": null
+    },
+    {
+     "id": "alpaqueiro",
+     "nome": "Alpaqueiro",
+     "pagina": 20,
+     "texto": "Você recebe uma alpaca para servir de montaria (equivalente a uma montaria cavalo). Além disso, recebe +2 em Adestramento e Cavalgar. Finalmente, sempre que estiver montado em uma alpaca você recebe +2 em rolagens de dano. Esse bônus aumenta para +4 no 5º nível e para +6 no 9º.",
+     "preRequisito": null
+    },
+    {
+     "id": "comer-dormir-repetir",
+     "nome": "Comer, Dormir, Repetir",
+     "pagina": 20,
+     "texto": "Se você descansar em condições confortáveis (ou melhor) você ganha 3 Pontos de Catarse temporários até o final do dia.",
+     "preRequisito": null
+    },
+    {
+     "id": "pequeno-e-agil",
+     "nome": "Pequeno e Ágil",
+     "pagina": 20,
+     "texto": "Seu deslocamento aumenta em +3m. Além disso, você pode ocupar o mesmo espaço que uma criatura média para receber +2 em Defesa.",
+     "preRequisito": null
+    },
+    {
+     "id": "sortudo-ou-azarado",
+     "nome": "Sortudo (ou Azarado)",
+     "pagina": 20,
+     "texto": "Você pode pagar 3 PM para rolar novamente um teste recém-realizado. Se ainda assim falhar no teste, você perde 1 PM adicional.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "tatsunoko",
+   "nome": "Tatsunoko",
+   "fonte": "skyfall",
+   "pagina": 21,
+   "descricao": "Os Grandes Dragões da Nova Alvorada são criaturas com poder inimaginável e além da compreensão de mortais comuns — mas eles já foram derrotados por pequenas criaturas ignoradas por praticamente todos os outros legados: os Tatsunokos.",
+   "atributosTexto": "+1 em três atributos diferentes ou +2 em um atributo, +1 em outro e –1 em um terceiro",
+   "tamanho": "Pequeno",
+   "deslocamento": 6,
+   "deslocamentoTexto": "6m",
+   "tipo": "humanoide",
+   "longevidade": null,
+   "melancolia": {
+    "nome": "O Dever Nunca Reconhecido",
+    "pagina": 21,
+    "citacao": "“Você tem um senso de dever não cabe em seu coração. A servidão é o único caminho possível.”",
+    "texto": "Servir é o caminho de vida para tatsunokos e eles fazem isso da melhor forma possível. Tatsunokos heróis também são convocados para participar de uma organização secreta chamada “Kobo” que é exclusiva para tatsunokos. Seu verdadeiro objetivo é um mistério, mas eles pedem missões para seus membros de tempos em tempos. Uma vez por cena, você ganha um ponto de catarse sempre que essa característica gerar um momento dramático interessante ou colocá-lo em perigo."
+   },
+   "dom": [
+    "invisibilidade-social"
+   ],
+   "habilidades": [
+    {
+     "id": "invisibilidade-social",
+     "nome": "Invisibilidade Social",
+     "pagina": 21,
+     "texto": "Sua posição social de serventia pode te conceder invisibilidade condicional. Após realizar uma ação clara de serventia por pelo menos 10 minutos, você pode gastar 1 PM para se tornar socialmente invisível enquanto continuar realizando a mesma atividade.\n\nEssa invisibilidade é somente social, ou seja, outros continuam te vendo mas esquecem que você está lá, como se você fosse irrelevante. A ação de serventia precisa fazer sentido com aquele espaço e criaturas envolvidas. Se realizar qualquer tipo de ação ofensiva contra outra criatura, a invisibilidade é quebrada."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "um-oitavo-de-forma-draconica",
+     "nome": "Um Oitavo de Forma Dracônica",
+     "pagina": 21,
+     "texto": "Você manifesta raros traços dracônicos. Você recebe redução 5 a um tipo de dano a sua escolha entre ácido, eletricidade, fogo, frio e trevas. Além disso, você é imune à condição abalado e recebe +2 em testes de resistência contra efeitos de medo.",
+     "preRequisito": null
+    },
+    {
+     "id": "a-ferramenta-certa-skyfall",
+     "nome": "A Ferramenta Certa",
+     "pagina": 21,
+     "texto": "Você pode gastar uma ação completa e 1 PM para encontrar nos seus equipamentos um item no valor de T$ 1d10 + seu nível. Você também pode encontrar componentes (mágicos, alquímicos ou culinários) da mesma forma, mas no valor de T$ 1d6 + seu nível. Você só pode usar esse poder uma vez por sessão de jogo.",
+     "preRequisito": null
+    },
+    {
+     "id": "agilidade-maior",
+     "nome": "Agilidade Maior",
+     "pagina": 21,
+     "texto": "Você aumenta seu deslocamento em +6m. Além disso, você pode se levantar como uma ação livre em vez de uma ação de movimento.",
+     "preRequisito": null
+    },
+    {
+     "id": "investigador-do-kobo",
+     "nome": "Investigador do Kobo",
+     "pagina": 21,
+     "texto": "Você é um investigador nato. Você recebe +2 em testes de Percepção, Investigação e Intuição.",
+     "preRequisito": null
+    },
+    {
+     "id": "o-escudo",
+     "nome": "O Escudo",
+     "pagina": 21,
+     "texto": "Você é proficiente com escudos leves e pesados. Além disso, quando faz um ataque com escudo, você aumenta o dano em um passo e recebe +2 em testes de manobra.",
+     "preRequisito": null
+    }
+   ],
+   "titulo": "Tatsunokos"
+  }
+ ],
+ "maldicoes": [
+  {
+   "id": "aetherideo",
+   "nome": "Aetherídeo",
+   "fonte": "skyfall",
+   "pagina": 22,
+   "descricao": "A chegada do minério aetherium transformou Opath, trazendo avanços tecnológicos e mágicos, mas também consequências graves. Aqueles expostos a grandes quantidades desse minério, como sua personagem, foram modificados, com cristais azulados instáveis crescendo em seus corpos, tornando-os voláteis ao usar magia, amplificando tanto os efeitos positivos quanto os negativos. Esses aetherídeos desenvolvem maior força e resistência, mas são caçados por alquimistas e criaturas mágicas que buscam explorar o poder dos cristais, vivendo como amaldiçoados por aquilo que é cobiçado em Opath.",
+   "habilidades": [
+    {
+     "id": "sangue-contaminado",
+     "nome": "Sangue Contaminado",
+     "pagina": 22,
+     "texto": "Seu sangue está contaminado com aetherium e você se torna extremamente suscetível a efeitos mágicos. Você tem uma penalidade de -1 em testes de resistência contra efeitos mágicos. Essa penalidade aumenta em -1 para cada poder de aetherídeo que tiver."
+    },
+    {
+     "id": "natureza-volatil",
+     "nome": "Natureza Volátil",
+     "pagina": 22,
+     "texto": "Seu sangue contaminado pode te conceder alguns benefícios. Você aumenta em +1 qualquer bônus para perícias, rolagens de dano ou cura, aumento de atributo ou de Defesa que receber de magias. Essa habilidade conta como um poder de atherídeo."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "manifestacao-arcana",
+     "nome": "Manifestação Arcana",
+     "pagina": 22,
+     "texto": "Seu sangue manifesta poderes similares a magia. Você aprende uma magia de 1º nível a sua escolha. Você recebe uma magia adicional para cada dois outros poderes de aetherídeo que você tiver (podendo escolher a mesma magia novamente). Se aprender uma dessas magias novamente você diminui seu custo em -1 PM.",
+     "preRequisito": null
+    },
+    {
+     "id": "protuberancias-cristalizadas",
+     "nome": "Protuberâncias Cristalizadas",
+     "pagina": 22,
+     "texto": "Você causa +1d4 pontos de dano de perfuração com ataques desarmados. Você aumenta esse dano em +1d4 para cada dois outros poderes de aetherídeo que você tiver.",
+     "preRequisito": null
+    },
+    {
+     "id": "sinapses-naturais",
+     "nome": "Sinapses Naturais",
+     "pagina": 22,
+     "texto": "Escolha um poder geral de magia. Você recebe os benefícios daquele poder. Você pode escolher esse poder até duas vezes.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "gorgon",
+   "nome": "Górgon",
+   "fonte": "skyfall",
+   "pagina": 23,
+   "descricao": "Górgons têm uma origem marcada pela proteção de uma Erínea, um espírito em forma de serpente que surge quando uma criatura, ao proteger uma cria em gestação, enfrenta grande perigo. Esse espírito fortalece o cuidador e, em seguida, se conecta com o bebê no ventre ou ovo, acompanhando-o pela vida. Assim nascem os górgons, com uma serpente na cabeça, que aumentam em número conforme enfrentam perigos. A origem das Eríneas vem da titã Thyesba, cujo amor com a deusa Maré gerou caos e separação. Enguias abandonadas após a partida de Thyesba foram salvas por Slah’yer, Lorde Elemental da Terra, e transformadas em serpentes protetoras. Embora esses espíritos tragam proteção, tanto as Eríneas quanto os górgons são perturbadores para quem os encara.",
+   "habilidades": [
+    {
+     "id": "cria-das-erinias",
+     "nome": "Cria das Erínias",
+     "pagina": 23,
+     "texto": "Você é uma criatura do tipo monstro, incapaz de se olhar nos próprios olhos. Se isso acontecer você fica atordoada por uma rodada. Caso fique atordoada dessa forma, uma nova serpente cresce em sua cabeça."
+    },
+    {
+     "id": "olhar-atordoante",
+     "nome": "Olhar Atordoante",
+     "pagina": 23,
+     "texto": "Você pode gastar uma ação de movimento e 1 PM para tentar atordoar um alvo em alcance curto. O alvo faz um teste de Fortitude (CD Car). Se falhar, a criatura fica atordoada por 1 rodada. Uma criatura afetada por essa habilidade fica imune a ela por um dia."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "quebradora-de-cardumes",
+     "nome": "Quebradora de Cardumes",
+     "pagina": 23,
+     "texto": "Enquanto estiver lutando em menor número, você recebe +2 de Defesa, +2 em Luta e Pontaria e causa 2 pontos de dano adicionais.",
+     "preRequisito": null
+    },
+    {
+     "id": "natureza-venenosa",
+     "nome": "Natureza Venenosa",
+     "pagina": 23,
+     "texto": "Você recebe resistência a veneno +5 e pode gastar uma ação de movimento e 1 PM para envenenar uma arma que esteja usando. A arma causa perda de 1d12 pontos de vida. O veneno dura até você acertar um ataque ou até o fim da cena (o que acontecer primeiro).",
+     "preRequisito": null
+    },
+    {
+     "id": "linhagem-elemental-da-terra",
+     "nome": "Linhagem Elemental da Terra",
+     "pagina": 23,
+     "texto": "Você aprende e pode lançar a magia *Conjurar Monstro*. Caso aprenda essa magia novamente, seu custo diminui em –1 PM.",
+     "preRequisito": null
+    }
+   ]
+  },
+  {
+   "id": "sombrio",
+   "nome": "Sombrio",
+   "fonte": "skyfall",
+   "pagina": 23,
+   "descricao": "Quando o povo humani do Arquipélago de Huma estava à beira da derrota para os demônios da Armada Sulfúrica, fizeram um pacto desesperado com uma entidade dormente no vulcão Tief, conhecida depois como A Sombra. Em troca de afastar os demônios, eles sacrificaram suas almas e as de seus descendentes. A Sombra cumpriu sua parte, libertando o arquipélago e aprisionando os demônios na Lua Vermelha, Varmah. Como consequência, todos os nascidos sob a sombra do vulcão tornaram-se Sombrios, criaturas com traços demoníacos como chifres e olhos de bode, cuja alma está destinada a servir à Sombra após a morte.",
+   "habilidades": [
+    {
+     "id": "quebrador-de-correntes",
+     "nome": "Quebrador de Correntes",
+     "pagina": 23,
+     "texto": "Você já começa o jogo a um passo da morte (duas falhas em testes de estabilizar), o que significa que você já sabe seu nome verdadeiro e seu grilhão.\n\nSombrios são as únicas criaturas que podem quebrar seus grilhões com A Morte. Ao fazer isso, você volta um passo, ficando a dois passos d’A Morte novamente."
+    },
+    {
+     "id": "distante-da-morte",
+     "nome": "Distante da Morte",
+     "pagina": 23,
+     "texto": "Seus testes para estabilizar têm CD 7."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "cauda-funcional",
+     "nome": "Cauda Funcional",
+     "pagina": 23,
+     "texto": "Sua cauda pode ser usada para sacar um item uma vez por turno. Além disso, você pode usá-la para segurar um escudo leve (mas não pode usá-la para fazer ataques com o escudo ou usar habilidades que concedem seu bônus de escudo para outros personagens).",
+     "preRequisito": null
+    },
+    {
+     "id": "manto-da-mae-sombra",
+     "nome": "Manto da Mãe Sombra",
+     "pagina": 23,
+     "texto": "Sempre que uma criatura em alcance médio de você gastar um Ponto de Sombra, você se sente inspirado, podendo rolar dois dados no seu próximo teste e escolher qual resultado quer usar. Além disso, você recebe +2 em Furtividade e Intimidação.",
+     "preRequisito": null
+    },
+    {
+     "id": "pacto-com-o-diabo",
+     "nome": "Pacto com o Diabo",
+     "pagina": 23,
+     "texto": "Você pode gastar 1 PM e realizar um ritual de 5 minutos envolvendo outra criatura. No final do ritual, a outra criatura envolvida precisa determinar um curso de ação (proteger a vila, salvar Douglas...) e gastar 1 Ponto de Sombra. Se o fizer, você recebe 1 Ponto de Sombra temporário para usar em prol do curso de ação. Você só pode ter um Ponto de Sombra temporário por vez.",
+     "preRequisito": null
+    }
+   ]
+  }
+ ],
+ "trilhas": [
+  {
+   "id": "agente-de-organizacao-secreta",
+   "nome": "Agente de Organização Secreta",
+   "fonte": "skyfall",
+   "pagina": 25,
+   "descricao": "Seu treinamento te tornou alguém furtivo e ardiloso, capaz de enganar mesmo os mais atentos.",
+   "proficienciasTexto": "Armas marciais e escudos.",
+   "periciaTexto": "Você se torna treinado em Ladinagem (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "agente-de-organizacao-secreta",
+    "nome": "Agente de Organização Secreta",
+    "pagina": 25,
+    "texto": "Você pode gastar 1 PM para rolar novamente qualquer teste que envolva as perícias de Enganação, Furtividade e Ladinagem. Além disso, também tem acesso a uma vasta rede de informantes espalhados pelo continente e sempre que usar a ação de Obter Informações gasta apenas metade do dinheiro e do tempo."
+   },
+   "poderes": [
+    {
+     "id": "contatinhos",
+     "nome": "Contatinhos",
+     "pagina": 25,
+     "texto": "Ao chegar em uma cidade você pode gastar 1 PM para ativar um contato dentro de sua organização. Esse contato é um parceiro iniciante de um tipo a sua escolha e fica disponível por uma cena. A partir do 5º nível, você pode gastar +1 PM para para que seu contato seja um parceiro veterano, em vez de iniciante. Você só pode ter um contatinho por vez, mas ele não conta para o seu limite de parceiros.",
+     "preRequisito": null
+    },
+    {
+     "id": "equipamento-secreto",
+     "nome": "Equipamento Secreto",
+     "pagina": 25,
+     "texto": "Ao chegar em uma cidade, você pode gastar 1 PM para requisitar um equipamento especial de sua organização secreta. Escolha duas magias de 1º círculo com o aprimoramento truque. Você pode lançar essas magias através do equipamento, apenas como truques, mas não sofre penalidades por lançá-las usando armadura ou em condições adversas. Você pode gastar 1 PM no começo do dia para manter o equipamento funcionando; caso contrário, ele se torna inútil e sem valor.",
+     "preRequisito": null
+    },
+    {
+     "id": "finesse-social",
+     "nome": "Finesse Social",
+     "pagina": 25,
+     "texto": "Enquanto estiver interagindo em um ambiente com muitas pessoas conversando (festa, baile, corte...) você pode substituir testes de Conhecimento, Diplomacia e Enganação por testes de Intuição.",
+     "preRequisito": null
+    },
+    {
+     "id": "investida-acrobatica",
+     "nome": "Investida Acrobática",
+     "pagina": 25,
+     "texto": "Quando realizar uma investida, você pode fazer um teste de Acrobacia contra Reflexos do alvo. Se passar, causa 1d8 de dano adicional e pode se movimentar o resto do seu deslocamento.",
+     "preRequisito": null
+    },
+    {
+     "id": "muitas-faces",
+     "nome": "Muitas Faces",
+     "pagina": 25,
+     "texto": "Você possui algumas identidades secretas e usa kits de disfarce e magia para ocultar sua verdadeira face. Você pode gastar 2 PM e 10 minutos de preparação para mudar sua aparência. Você assume uma de suas identidades secretas, recebendo +10 em testes de Enganação para se passar por outra pessoa. Para todos os efeitos, você interage com outras criaturas como se fosse outra pessoa.",
+     "preRequisito": null
+    },
+    {
+     "id": "sexto-sentido",
+     "nome": "Sexto Sentido",
+     "pagina": 25,
+     "texto": "Quando faz um teste de Investigação, você pode rolar dois dados e escolher um resultado.",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Agente de Organização Secreta Avançado",
+    "pagina": 25,
+    "texto": "Você recebe +2 em Diplomacia e Enganação. Além disso, uma vez por rodada, você pode gastar 1 PM para rolar de novo um teste de Diplomacia ou Enganação. Finalmente, você recebe um equipamento especial de sua organização secreta no valor de T$ 2.000. Sempre que chegar em um centro urbano você pode trocar seu equipamento por outro de mesmo valor.",
+    "poderes": []
+   }
+  },
+  {
+   "id": "artesao-de-guilda",
+   "nome": "Artesão de Guilda",
+   "fonte": "skyfall",
+   "pagina": 26,
+   "descricao": "Você é um artesão prestigiado e requisitado por guildas por conta de seu talento.",
+   "proficienciasTexto": null,
+   "periciaTexto": "Escolha um Ofício entre: armeiro, artesão ou alfaiate. Você se torna treinado no Ofício escolhido (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "artesao-de-guilda",
+    "nome": "Artesão de Guilda",
+    "pagina": 26,
+    "texto": "A perícia escolhida nessa trilha se torna seu Talento Prestigiado. Você recebe os benefícios e ações específicas para seu Talento Prestigiado no nível Básico (ver no final dessa trilha)."
+   },
+   "poderes": [
+    {
+     "id": "arremesso-inteligente",
+     "nome": "Arremesso Inteligente",
+     "pagina": 26,
+     "texto": "Você soma sua Inteligência no dano de preparados alquímicos.",
+     "preRequisito": null
+    },
+    {
+     "id": "armamento-elemental",
+     "nome": "Armamento Elemental",
+     "pagina": 26,
+     "texto": "Você aprende e pode lançar a magia *Arma Mágica* (atributo-chave ou Inteligência). Se estiver empunhando um item superior feito por você, a execução da magia muda para uma ação de movimento.",
+     "preRequisito": null
+    },
+    {
+     "id": "barganha",
+     "nome": "Barganha",
+     "pagina": 26,
+     "texto": "Você vende itens 10% mais caros. Além disso, você tem 20% de desconto ao comprar itens.",
+     "preRequisito": null
+    },
+    {
+     "id": "confia-em-mim-que-confio-em-voce",
+     "nome": "Confia em Mim que Confio em Você",
+     "pagina": 26,
+     "texto": "Você pode usar uma ação de movimento e 1 PM para enfatizar a qualidade dos seus itens. Todas as criaturas que puderem ouvir aumentam em +1 qualquer bônus de equipamento recebido de itens fabricados por você (apenas um item por criatura).",
+     "preRequisito": null
+    },
+    {
+     "id": "especialista-em-kits",
+     "nome": "Especialista em Kits",
+     "pagina": 26,
+     "texto": "Você pode sacar e usar um kit de perícias como parte da mesma ação padrão. Além disso, qualquer bônus concedido pelo kit aumenta em +2.",
+     "preRequisito": null
+    },
+    {
+     "id": "improvisar-solucao",
+     "nome": "Improvisar Solução",
+     "pagina": 26,
+     "texto": "Você pode usar 2 PM e uma ação completa para se deslocar até o seu deslocamento, coletar recursos no local e improvisar uma arma. Você confecciona uma arma simples e aumenta seu dano em um passo. A arma dura até o final da cena.",
+     "preRequisito": null
+    },
+    {
+     "id": "reparo-de-combate",
+     "nome": "Reparo de Combate",
+     "pagina": 26,
+     "texto": "Você pode usar 1 PM e uma ação de movimento para reparar um item relacionado ao seu Talento Prestigiado. O item recupera 2d8 PV. Você pode gastar mais PM para recuperar mais PV (limitado pela sua Inteligência); cada PM adicional cura +2d8.",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Artesão de Guilda Avançado",
+    "pagina": 26,
+    "texto": "Você passa a receber os benefícios aprimorados de seu Talento Prestigiado e recebe +2 em testes do Ofício escolhido. Além disso, você recebe o poder “Identificação”.",
+    "poderes": [
+     {
+      "id": "identificacao",
+      "nome": "Identificação",
+      "pagina": 26,
+      "texto": "Você pode usar Ofício para identificar itens mágicos, em vez de Misticismo."
+     }
+    ]
+   },
+   "talentoPrestigiado": {
+    "nome": "Talento Prestigiado",
+    "pagina": 26,
+    "texto": "Você recebe os benefícios do ofício escolhido.",
+    "talentos": [
+     {
+      "id": "armeiro-prestigiado",
+      "nome": "Armeiro Prestigiado",
+      "pagina": 26,
+      "oficio": "oficio:armeiro",
+      "texto": "Você é um mestre na fabricação de armas, armaduras e escudos.",
+      "basico": "Você se torna proficiente com armas marciais, armaduras pesadas e escudos. Se já é proficiente com armas marciais você recebe proficiência com uma arma exótica à sua escolha.",
+      "avancado": "Você pode sofrer uma penalidade de –5 no teste para diminuir pela metade o tempo para fabricar um item."
+     },
+     {
+      "id": "artesao-prestigiado",
+      "nome": "Artesão Prestigiado",
+      "pagina": 26,
+      "oficio": "oficio:artesao",
+      "texto": "Você é um mestre na fabricação de equipamento diverso, como kits de perícia e instrumentos musicais.",
+      "basico": "Você aprende e pode lançar a magia *Transmutar Objetos* (atributo-chave Inteligência). Caso esteja empunhando um item superior criado por você, o custo da magia diminui em -1 PM.",
+      "avancado": "Você pode sofrer uma penalidade de –5 no teste para diminuir pela metade o tempo para fabricar um item."
+     },
+     {
+      "id": "alfaiate-prestigiado",
+      "nome": "Alfaiate Prestigiado",
+      "pagina": 26,
+      "oficio": "oficio:alfaiate",
+      "texto": "Você é um mestre na fabricação de itens de vestuário como botas, capas, chapéus e mais qualquer acessório que possa pensar.",
+      "basico": "Enquanto não estiver usando armadura, você pode somar seu bônus de Inteligência na sua Defesa (limitado pelo seu nível).",
+      "avancado": "Você pode sofrer uma penalidade de –5 no teste para diminuir pela metade o tempo para fabricar um item."
+     }
+    ]
+   }
+  },
+  {
+   "id": "assassino",
+   "nome": "Assassino",
+   "fonte": "skyfall",
+   "pagina": 27,
+   "descricao": "Você foi treinado ou tem um dom natural para assassinar.",
+   "proficienciasTexto": "Armas marciais e escudos.",
+   "periciaTexto": "Você se torna treinado em Iniciativa (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "assassino",
+    "nome": "Assassino",
+    "pagina": 27,
+    "texto": "Você é preciso, certeiro e letal. Você pode usar uma ação de movimento e 1 PM para aplicar peçonha comum na sua arma."
+   },
+   "poderes": [
+    {
+     "id": "a-primeira-facada-e-a-que-doi-de-verdade",
+     "nome": "A Primeira Facada é A Que Dói de Verdade",
+     "pagina": 27,
+     "texto": "Você pode gastar 1 PM para aumentar em +2 sua margem de crítico no seu primeiro ataque contra uma criatura.",
+     "preRequisito": null
+    },
+    {
+     "id": "anima-letal",
+     "nome": "Anima Letal",
+     "pagina": 27,
+     "texto": "Sempre que atacar um inimigo adjacente ao seu familiar, você pode substituir o teste de Luta por um teste de Misticismo.",
+     "preRequisito": "Familiar"
+    },
+    {
+     "id": "agil-leve-e-mortal",
+     "nome": "Ágil, Leve e Mortal",
+     "pagina": 27,
+     "texto": "Você pode gastar 1 PM para aumentar o dano de uma arma leve em um passo até o final da cena.",
+     "preRequisito": null
+    },
+    {
+     "id": "morte-por-envenenamento",
+     "nome": "Morte por Envenenamento",
+     "pagina": 27,
+     "texto": "Quando usa a habilidade “Assassino” você pode gastar 1 PM adicional para aplicar peçonha concentrada.",
+     "preRequisito": null
+    },
+    {
+     "id": "muito-lento",
+     "nome": "Muito Lento",
+     "pagina": 27,
+     "texto": "Você causa 1d6 pontos de dano adicional do mesmo tipo da arma em qualquer ataque contra uma criatura que esteja agindo depois de você na iniciativa.",
+     "preRequisito": null
+    },
+    {
+     "id": "o-segredo-do-negocio-e-ser-preciso",
+     "nome": "O Segredo do Negócio é Ser Preciso",
+     "pagina": 27,
+     "texto": "Sempre que gastar um ponto de catarse para adicionar 1d6 a um teste de ataque, você também soma o resultado no dano causado.",
+     "preRequisito": null
+    },
+    {
+     "id": "velocidade-maxima",
+     "nome": "Velocidade Máxima",
+     "pagina": 27,
+     "texto": "Você pode usar Velocidade Ladina mais de uma vez por rodada. O custo em PM de cada utilização depois da primeira é igual à quantidade de vezes que o poder foi usado na rodada (2 PM na segunda, 3 PM na terceira e assim sucessivamente).",
+     "preRequisito": "Velocidade Ladina"
+    }
+   ],
+   "avancado": {
+    "nome": "Assassino Avançado",
+    "pagina": 27,
+    "texto": "Na primeira rodada de combate, você considera todos os inimigos como desprevenidos. Além disso, sempre que realizar um acerto crítico em um ataque com uma arma envenenada, você pode gastar 1 PM para aumentar em um passo os dados de perda de vida do veneno.\n\nAlém disso, você recebe o poder “Treinamento Autodidata”.",
+    "poderes": [
+     {
+      "id": "treinamento-autodidata",
+      "nome": "Treinamento Autodidata",
+      "pagina": 27,
+      "texto": "Ao completar um descanso, escolha uma perícia e faça um teste, CD 10. Se passar, você receberá +2 no próximo teste que realizar desta perícia. Você recebe +1 adicional para cada 10 pontos acima da CD (+3 para um resultado 20, +4 para 30 e assim por diante)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "comandante",
+   "nome": "Comandante",
+   "fonte": "skyfall",
+   "pagina": 28,
+   "descricao": "Você domina o campo de batalha sendo capaz de motivar e comandar seus aliados.",
+   "proficienciasTexto": "Armas marciais, armaduras pesadas e escudos.",
+   "periciaTexto": "Você se torna treinado em Guerra (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "comandante",
+    "nome": "Comandante",
+    "pagina": 28,
+    "texto": "Você pode substituir testes de Iniciativa por testes de Guerra. Além disso, também pode comandar seus aliados em alcance curto com palavras de ordem. Gaste uma ação padrão e 1 PM e em seguida escolha um aliado em alcance curto. Esse aliado pode fazer um ataque contra um inimigo dentro do seu alcance."
+   },
+   "poderes": [
+    {
+     "id": "aumento-de-moral",
+     "nome": "Aumento de Moral",
+     "pagina": 28,
+     "texto": "Você pode gastar uma ação completa e 2 PM para gerar um efeito de aumento de moral em seus aliados. Todos os aliados em alcance curto (incluindo você) recebem 1d6 PV temporários. Cada 2 PM adicionais gastos aumentam em +1d6 os PV temporários.",
+     "preRequisito": null
+    },
+    {
+     "id": "comando-preciso",
+     "nome": "Comando Preciso",
+     "pagina": 28,
+     "texto": "Sempre que usar sua habilidade Comandante, seu aliado comandado recebe +2 em ataque e dano.",
+     "preRequisito": null
+    },
+    {
+     "id": "formacao-defensiva",
+     "nome": "Formação Defensiva",
+     "pagina": 28,
+     "texto": "Quando um aliado adjacente for fazer um teste de Reflexos você pode gastar 1 PM para conceder um bônus de +2 no teste para cada outro aliado adjacente a ele que esteja utilizando um escudo (você incluso).",
+     "preRequisito": null
+    },
+    {
+     "id": "gritar-ordens",
+     "nome": "Gritar Ordens",
+     "pagina": 28,
+     "texto": "Você pode gastar uma quantidade de PM a sua escolha (limitada pelo seu Carisma). Até o início de seu próximo turno, todos os seus aliados em alcance curto recebem um bônus nos testes de perícia igual à quantidade de PM que você gastou.",
+     "preRequisito": "4º nível"
+    },
+    {
+     "id": "inscricao-militar",
+     "nome": "Inscrição Militar",
+     "pagina": 28,
+     "texto": "Você pode ativar as runas mágicas de sua habilidade de Escriba usando apenas palavras, desde que o item esteja sendo empunhado por um aliado em alcance curto.",
+     "preRequisito": "Escriba"
+    },
+    {
+     "id": "manobra-defensiva",
+     "nome": "Manobra Defensiva",
+     "pagina": 28,
+     "texto": "Você pode gastar uma ação de movimento para aumentar em +2 o bônus de seu escudo na Defesa, por uma rodada.",
+     "preRequisito": null
+    },
+    {
+     "id": "movimentacao-tatica",
+     "nome": "Movimentação Tática",
+     "pagina": 28,
+     "texto": "Quando rolar Iniciativa no começo de um combate, você pode gastar 2 PM para movimentar 6m todos os aliados em alcance médio.",
+     "preRequisito": null
+    },
+    {
+     "id": "voz-poderosa-skyfall",
+     "nome": "Voz Poderosa",
+     "pagina": 28,
+     "texto": "Você recebe +2 em Diplomacia e Intimidação. Suas habilidades Comandante e Gritar Ordens aumentam seu alcance para médio.",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Comandante Avançado",
+    "pagina": 28,
+    "texto": "Quando usar sua habilidade Comandante, você pode usar uma ação completa ao invés de padrão e 3 PM ao invés do custo padrão.\n\nSe o fizer, você comanda dois aliados ao invés de somente um. Além disso, você recebe o poder a seguir.",
+    "poderes": [
+     {
+      "id": "treinamento-rigoroso",
+      "nome": "Treinamento Rigoroso",
+      "pagina": 28,
+      "texto": "Você recebe +2 PV por nível."
+     }
+    ]
+   }
+  },
+  {
+   "id": "devoto-verdadeiro",
+   "nome": "Devoto Verdadeiro",
+   "fonte": "skyfall",
+   "pagina": 29,
+   "descricao": "Você escolheu seguir os ensinamentos de uma das Deusas",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Religião (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "devoto-verdadeiro-da-deusa",
+    "nome": "Devoto Verdadeiro da Deusa",
+    "pagina": 29,
+    "texto": "Escolha uma deusa para ser devoto e receba dois dos três poderes concedidos em troca. Consulte a página 41 para ver os detalhes desses poderes. Você também deve seguir os dogmas d’A Deusa escolhida. O nome dessa habilidade varia de acordo com a Deusa escolhida: Devoto Verdadeiro d’A Fúria, Devoto Verdadeiro d’A Maré, Devoto Verdadeiro d’A Vida…\n\nSe já possuía um dos poderes, recebe o segundo e um poder geral a sua escolha. Se já possuía dois dos poderes, em vez disso recebe dois poderes gerais a sua escolha."
+   },
+   "poderes": [
+    {
+     "id": "abencoar-arma-skyfall",
+     "nome": "Abençoar Arma",
+     "pagina": 29,
+     "texto": "Você recebe proficiência com a arma preferida de sua divindade. Se estiver empunhando essa arma, pode gastar uma ação de movimento e 3 PM para infundi-la com poder divino. Até o final da cena, a arma causa dano mágico e emite luz dourada ou púrpura (como uma tocha). Além disso, o dano da arma aumenta em um passo e você pode usar sua Sabedoria (ou seu atributo-chave para lançar magias, se houver) em testes de ataque e rolagens de dano com ela, em vez do atributo padrão.",
+     "preRequisito": null
+    },
+    {
+     "id": "armadura-divina",
+     "nome": "Armadura Divina",
+     "pagina": 29,
+     "texto": "Você se torna proficiente no uso de escudos e armaduras pesadas. Além disso, pode gastar 1 PM e uma ação de movimento para fazer uma oração e receber +2 na Defesa até o final da cena.",
+     "preRequisito": null
+    },
+    {
+     "id": "conhecedor-do-canone",
+     "nome": "Conhecedor do Cânone",
+     "pagina": 29,
+     "texto": "Você recebe +2 em Religião. Além disso, causa +2 pontos de dano de luz contra mortos-vivos.",
+     "preRequisito": null
+    },
+    {
+     "id": "golpe-devoto",
+     "nome": "Golpe Devoto",
+     "pagina": 29,
+     "texto": "Você recebe o poder Golpe Divino, de paladino. Se já o possuía, aumenta seu dano em +1d8.",
+     "preRequisito": null
+    },
+    {
+     "id": "o-peso-da-devocao",
+     "nome": "O Peso da Devoção",
+     "pagina": 29,
+     "texto": "Quando faz um ataque com a arma favorita da sua divindade, você pode gastar 1 PM para fazer uma manobra derrubar contra o mesmo alvo como uma ação livre.",
+     "preRequisito": null
+    },
+    {
+     "id": "oracao-devota",
+     "nome": "Oração Devota",
+     "pagina": 29,
+     "texto": "Você recebe o poder Orar, de paladino. Além disso, recebe +1 PM por nível.",
+     "preRequisito": null
+    },
+    {
+     "id": "ritualista-bruxolico",
+     "nome": "Ritualista Bruxólico",
+     "pagina": 29,
+     "texto": "Seu foco arcano se torna o símbolo sagrado de sua Deusa. Além disso, enquanto estiver empunhando seu símbolo sagrado, você pode usar uma ação de movimento para aumentar em +2 a CD da próxima magia conjurada por você até o final do seu próximo turno.",
+     "preRequisito": "Bruxo"
+    }
+   ],
+   "avancado": {
+    "nome": "Devoto Verdadeiro Avançado",
+    "pagina": 29,
+    "texto": "Você se tornou um verdadeiro bastião de sua divindade.\n\nVocê recebe o terceiro poder de sua Deusa. Se já tinha os três poderes, em vez disso recebe um poder geral à sua escolha. Além disso, recebe o poder Inspiração Divina.",
+    "poderes": [
+     {
+      "id": "inspiracao-divina",
+      "nome": "Inspiração Divina",
+      "pagina": 29,
+      "texto": "Sua devoção é capaz de inspirar aliados. Ao completar um descanso, você pode gastar 3 PM e uma ação completa para fazer um teste de Religião CD 20. Se passar, escolha um aliado para receber um poder concedido de sua divindade até o próximo descanso. Você pode escolher um aliado adicional para cada 10 pontos que ultrapassar a CD."
+     }
+    ]
+   }
+  },
+  {
+   "id": "elementalista",
+   "nome": "Elementalista",
+   "fonte": "skyfall",
+   "pagina": 30,
+   "descricao": "Você escolheu se aprimorar no estudo e utilização de um elemento",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Misticismo (ou +2 se já for treinado).",
+   "habilidade": {
+    "id": "elementalista",
+    "nome": "Elementalista",
+    "pagina": 30,
+    "texto": "Cada elemento possui um tipo de dano associado. Escolha entre: fogo (fogo), água (frio), terra (ácido) ou ar (eletricidade). Você pode usar uma ação de movimento e 3 PM para entrar em afinidade com seu elemento escolhido até final da cena. Enquanto estiver em estado de afinidade ganha redução 5 do elemento escolhido e diminui em 1 PM o custo de habilidades, poderes e magias que causem dano do mesmo tipo do elemento. Além disso, sempre que cause dano por ácido, eletricidade, fogo ou frio você pode escolher trocar o tipo de dano pelo dano do seu elemento."
+   },
+   "poderes": [
+    {
+     "id": "afinidade-marcial",
+     "nome": "Afinidade Marcial",
+     "pagina": 30,
+     "texto": "Enquanto estiver em afinidade com seu elemento, você recebe +1 em testes de ataque. Caso o ataque cause dano do tipo do elemento, esse bônus aumenta para +2.",
+     "preRequisito": null
+    },
+    {
+     "id": "aura-elemental",
+     "nome": "Aura Elemental",
+     "pagina": 30,
+     "texto": "Você pode usar 2 PM para criar uma aura de alcance curto em volta de você com duração sustentada. Aliados dentro da aura somam seu bônus de Sabedoria (ou atributo-chave de conjuração) em testes de resistência (limitado pelo seu nível). Se estiver em estado de afinidade, a duração se torna cena. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "aura-acalentadora",
+     "nome": "Aura Acalentadora",
+     "pagina": 30,
+     "texto": "Enquanto estiver com o poder Aura Elemental ativo, você pode gastar 2 PM e uma ação padrão para curar todos os aliados dentro da aura em 1d6 PV. Você pode gastar +2 PM para aumentar a cura em +1d6. **[mágico]**",
+     "preRequisito": "Aura Elemental",
+     "magico": true
+    },
+    {
+     "id": "elemento-adicional",
+     "nome": "Elemento Adicional",
+     "pagina": 30,
+     "texto": "Você escolhe um elemento adicional para sua habilidade Elementalista. Sempre que entrar em afinidade você usa os dois elementos ao mesmo tempo (recebendo ambos os bônus). Além disso, você aumenta em +1 qualquer bônus numérico que receber por poderes de Elementalista para cada elemento com o qual esteja em afinidade. Você pode escolher esse poder várias vezes para escolher elementos diferentes.",
+     "preRequisito": null
+    },
+    {
+     "id": "forca-bruta-elemental",
+     "nome": "Força Bruta Elemental",
+     "pagina": 30,
+     "texto": "Enquanto estiver em afinidade, suas magias do elemento escolhido causam +1 ponto de dano por dado.",
+     "preRequisito": null
+    },
+    {
+     "id": "guia-elemental",
+     "nome": "Guia Elemental",
+     "pagina": 30,
+     "texto": "Enquanto estiver em afinidade com seu elemento, você recebe +2 em Intuição e Percepção. Além disso aprende e pode lançar uma magia de 1º círculo que cause dano do mesmo tipo do elemento.",
+     "preRequisito": null
+    },
+    {
+     "id": "manifestar-aura",
+     "nome": "Manifestar Aura",
+     "pagina": 30,
+     "texto": "Enquanto estiver com sua aura elemental ativa, a CD de seus poderes e magias aumenta em +2.",
+     "preRequisito": null
+    },
+    {
+     "id": "manifestar-elemento",
+     "nome": "Manifestar Elemento",
+     "pagina": 30,
+     "texto": "Você pode gastar 2 PM para manifestar o elemento escolhido pela habilidade Elementalista. O efeito e a ação necessária dependem do elemento manifestado: **[mágico]**\n\n- **Água (ação padrão):** Escolha um número de criaturas em alcance curto igual ao seu atributo-chave de magias (ou Sabedoria). Elas sofrem 2d8 pontos de dano de frio e ficam imóveis por uma rodada (Reflexos CD Sab ou atributo-chave de magias reduz o dano à metade e evita a condição). Nos níveis 5 e 9, você pode gastar +2 PM para aumentar o dano em +1d8.\n- **Ar (ação completa):** Você aumenta seu deslocamento em +3m e realiza uma investida. Ao usar esse poder, não recebe penalidade em Defesa e causa +1d10 pontos de dano do mesmo tipo que a arma na investida. Nos níveis 5 e 9 você pode gastar +1 PM para aumentar o dano em +1d10.\n- **Fogo (ação padrão):** Você causa 3d6 pontos de dano de fogo em todas as criaturas adjacentes e as deixa em chamas (Reflexos CD Sab ou atributo-chave de magias reduz o dano à metade e evita a condição). Nos níveis 5 e 9 você pode gastar +1 PM para aumentar o dano em +1d6.\n- **Terra (ação padrão):** Escolha um número de criaturas em alcance curto igual a sua Sabedoria (ou atributo-chave de magias). Os alvos precisam fazer um teste de Fortitude (CD Sab ou atributo-chave de magias), se falharem ficam caídos. Nos níveis 5 e 9 você pode gastar +2 PM para causar +2d8 de dano nas criaturas que caírem.",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "punhos-elementais",
+     "nome": "Punhos Elementais",
+     "pagina": 30,
+     "texto": "Seus ataques desarmados causam +2 pontos de dano do elemento escolhido pela habilidade Elementalista. Esse dano aumenta em +1 para cada outro poder de elementalista.",
+     "preRequisito": "Briga ou Estilo Desarmado"
+    }
+   ],
+   "avancado": {
+    "nome": "Elementalista Avançado",
+    "pagina": 31,
+    "texto": "Você recebe os poderes Harmonia Elemental (a seguir) e Elemento Adicional (ver poderes de elementalista) de Elementalista.",
+    "poderes": [
+     {
+      "id": "harmonia-elemental",
+      "nome": "Harmonia Elemental",
+      "pagina": 31,
+      "texto": "Ao completar um descanso, você pode realizar um ritual de uma hora para fazer um teste de Misticismo (CD 15). Você faz um teste de misticismo com CD 15. Se passar, você recebe um dado de harmonia elemental. Esse d6 pode ser somado a qualquer teste de perícia ou rolagem de dano que você fizer; se for um teste de ataque para causar dano do seu elemento, ele aumenta para d8. Para cada 5 pontos acima de 15,"
+     }
+    ]
+   }
+  },
+  {
+   "id": "guerreiro-koi",
+   "nome": "Guerreiro Koi",
+   "fonte": "skyfall",
+   "pagina": 31,
+   "descricao": "Você treinou junto com a guarda imperial de Sodori e foi chamado para participar de um grupo de elite: os Guerreiros Koi aprendendo a combinar os movimentos fluídos de uma arte performática com o poder inato de um coração puro para se tornar um guerreiro ímpar no campo de batalha.",
+   "proficienciasTexto": "Armas marciais.",
+   "periciaTexto": "Você se torna treinado em Atuação (ou +2 se já for treinado).",
+   "habilidade": {
+    "id": "guerreiro-koi",
+    "nome": "Guerreiro Koi",
+    "pagina": 31,
+    "texto": "Você pode usar uma ação de movimento e 2 PM para entrar em um estado de fluidez que dura até o final da cena. Enquanto estiver em estado de fluidez, pode substituir testes de Luta e Pontaria por testes de Atuação para atacar. Você não pode usar essa habilidade se estiver usando armadura pesada. Para manter o estado de fluidez, você precisa se movimentar pelo menos 3m no seu turno. Enquanto estiver lutando dessa forma, está em estado de constante movimento, fazendo com que oponentes não tenham bônus por te flanquear e podendo ativar técnicas secretas (ver mais sobre técnicas secretas a seguir, em Poderes de Guerreiro Koi)."
+   },
+   "poderes": [
+    {
+     "id": "como-a-agua",
+     "nome": "Como a Água",
+     "pagina": 31,
+     "texto": "Você recebe +2 no dano com armas leves.",
+     "preRequisito": null
+    },
+    {
+     "id": "marca-arcana",
+     "nome": "Marca Arcana",
+     "pagina": 31,
+     "texto": "Você pode gastar uma hora para lançar uma magia e inscrevê-la como uma runa em uma arma. uma vez por cena, quando acertar um ataque usando essa arma, você pode gastar 1 PM para ativar a runa e lançar a magia como uma ação livre. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "olhos-do-coracao-puro",
+     "nome": "Olhos do Coração Puro",
+     "pagina": 31,
+     "texto": "Você soma seu Carisma em testes de Intuição e Iniciativa (limitado pelo seu nível). Você perde esses benefícios por um dia se contar uma mentira.",
+     "preRequisito": null
+    },
+    {
+     "id": "performance-inspiradora",
+     "nome": "Performance Inspiradora",
+     "pagina": 31,
+     "texto": "Quando usa Inspiração, você pode gastar +3 PM para entrar em estado de fluidez até o final da cena.",
+     "preRequisito": "Inspiração"
+    },
+    {
+     "id": "tecnica-secreta-as-escamas-reluzentes-da-carpa",
+     "nome": "Técnica Secreta: As Escamas Reluzentes da Carpa",
+     "pagina": 31,
+     "texto": "Você pode gastar 1 PM para substituir um teste de resistência por um teste de Atuação.",
+     "preRequisito": null
+    },
+    {
+     "id": "tecnica-secreta-o-borrifo-da-carpa",
+     "nome": "Técnica Secreta: O Borrifo da Carpa",
+     "pagina": 31,
+     "texto": "Quando atacar com uma arma a distância você pode usar gastar 1 PM para causar mais um dado de dano do mesmo tipo de arma.",
+     "preRequisito": null
+    },
+    {
+     "id": "tecnica-secreta-o-perigo-de-um-lago-calmo",
+     "nome": "Técnica Secreta: O Perigo de Um Lago Calmo",
+     "pagina": 31,
+     "texto": "Assim que a última criatura agir em uma rodada você pode usar uma reação e gastar 2 PM para guardar sua arma. Se fizer isso, causa 2d6 pontos de dano do mesmo tipo da arma em cada criatura que sofreu dano de um ataque seu nessa rodada (Reflexos CD Car reduz o dano à metade). Nos níveis 5 e 9, você pode gastar +1 PM para aumentar esse dano em +1d6.",
+     "preRequisito": null
+    },
+    {
+     "id": "tecnica-secreta-o-voo-da-carpa",
+     "nome": "Técnica Secreta: O Voo da Carpa",
+     "pagina": 31,
+     "texto": "Quando realiza uma de investida, você pode saltar, ignorando terreno difícil. Se seu ataque acertar, você pode gastar 2 PM para fazer um ataque adicional como uma ação livre. Esse ataque adicional também recebe os benefícios da investida.",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Guerreiro Koi Avançado",
+    "pagina": 31,
+    "texto": "Seu estado de fluidez faz com que você se mova de maneiras inusitadas. Enquanto estiver nesse estado você aumenta seu deslocamento em +3m e soma seu Carisma em testes de Acrobacia e Atletismo (limitado pelo seu nível). Além disso, você recebe uma Técnica Secreta de Guerreiro Koi e o poder Contos de Águas Passadas.",
+    "poderes": [
+     {
+      "id": "contos-de-aguas-passadas",
+      "nome": "Contos de Águas Passadas",
+      "pagina": 31,
+      "texto": "Ao completar um descanso, você pode gastar 2 PM para contar histórias inspiradoras. Se o fizer, você e seus aliados recuperam 1d6 PV. Você pode gastar mais PM (limitado pelo seu Carisma) para aumentar a cura; 1 PM para cada d6 adicional."
+     }
+    ]
+   }
+  },
+  {
+   "id": "herdeiro-ancestral",
+   "nome": "Herdeiro Ancestral",
+   "fonte": "skyfall",
+   "pagina": 32,
+   "descricao": "Você manifesta poderes de um sangue ancestral.",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Fortitude (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "herdeiro-ancestral",
+    "nome": "Herdeiro Ancestral",
+    "pagina": 32,
+    "texto": "Escolha uma linhagem de feiticeiro e receba seu benefício básico. Você pode usar 1 PM e uma ação de movimento para amplificar o poder de seu sangue ancestral, ganhando um bônus +2 em qualquer teste de perícia que fizer no turno."
+   },
+   "poderes": [
+    {
+     "id": "ataque-do-sangue-ancestral",
+     "nome": "Ataque do Sangue Ancestral",
+     "pagina": 32,
+     "texto": "Uma vez por turno, quando realizar um ataque corpo a corpo, você pode gastar 2 PM para lançar uma magia com tempo de execução de uma ação padrão como parte da ação do ataque. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "conhecimento-herdado",
+     "nome": "Conhecimento Herdado",
+     "pagina": 32,
+     "texto": "Quando você fizer um teste oposto contra uma criatura relacionada com sua linhagem, você pode rolar dois dados e escolher o resultado.",
+     "preRequisito": null
+    },
+    {
+     "id": "equipamento-ancestral",
+     "nome": "Equipamento Ancestral",
+     "pagina": 32,
+     "texto": "Você recebe um equipamento ancestral único. Escolha uma arma marcial ou exótica. Você é proficiente com ela. Além disso, ela recebe um aprimoramento a sua escolha.",
+     "preRequisito": null
+    },
+    {
+     "id": "escritos-arcanos-ancestrais",
+     "nome": "Escritos Arcanos Ancestrais",
+     "pagina": 32,
+     "texto": "Quando usa pergaminhos, você sempre pode aplicar aprimoramentos na magia lançada, mesmo sem conhecê-la.",
+     "preRequisito": null
+    },
+    {
+     "id": "legado-manifesto",
+     "nome": "Legado Manifesto",
+     "pagina": 32,
+     "texto": "Escolha um legado. Você recebe um poder daquele legado. Esse poder pode ser escolhido mais vezes para receber outros poderes do mesmo legado.",
+     "preRequisito": null
+    },
+    {
+     "id": "palavras-do-herdeiro",
+     "nome": "Palavras do Herdeiro",
+     "pagina": 32,
+     "texto": "Você recebe +2 em Diplomacia e Enganação.",
+     "preRequisito": null
+    },
+    {
+     "id": "poder-inato-desperto",
+     "nome": "Poder Inato Desperto",
+     "pagina": 32,
+     "texto": "Quando amplificar o poder de seu sangue ancestral você causa +1d6 de dano até final do turno. A partir do nível 3 e a cada 2 níveis esse dano é aumentado em +1d6 (2d6 no nível 3, 3d6 no nível 5, 4d6 no nível 7 e assim sucessivamente). **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    }
+   ],
+   "avancado": {
+    "nome": "Herdeiro Ancestral Avançado",
+    "pagina": 32,
+    "texto": "Você recebe os benefícios aprimorados de sua linhagem. Além disso, o bônus de sua habilidade Herdeiro Ancestral para aumente para +4 e você recebe o poder Sangue Poderoso.",
+    "poderes": [
+     {
+      "id": "sangue-poderoso",
+      "nome": "Sangue Poderoso",
+      "pagina": 32,
+      "texto": "Você recebe +2 em Fortitude e +1 PV por nível."
+     }
+    ]
+   },
+   "linhagens": {
+    "nome": "Linhagens de Feiticeiros Adicionais",
+    "pagina": 32,
+    "texto": "As linhagens abaixo podem ser usadas pela trilha herdeiro ancestral ou por feiticeiros.",
+    "ids": [
+     "linhagem-demoniaca",
+     "linhagem-celeste",
+     "linhagem-titanica"
+    ]
+   }
+  },
+  {
+   "id": "magitecnico",
+   "nome": "Magitécnico",
+   "fonte": "skyfall",
+   "pagina": 33,
+   "descricao": "Seu conhecimento de misticismo e engenharia podem ser usados para realizar feitos incríveis.",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Ofício (magitec) (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "magitec",
+    "nome": "Magitec",
+    "pagina": 33,
+    "texto": "Você pode gastar 2 PM e um minuto para criar um kit de perícias magitec usando matéria prima bruta e componentes mágicos. Este item é um objeto pequeno e leve que precisa de uma mão para ser manuseado. Ao usar essa habilidade escolha duas perícias. Sempre que um personagem usar o kit para realizar um teste de uma das duas perícias, ele recebe um bônus igual ao seu atributo-chave de conjuração (ou Inteligência se não conjurar magia) limitado pelo seu nível. Cada kit tem três usos e perde as propriedades mágicas como nascer do sol."
+   },
+   "poderes": [
+    {
+     "id": "automato-magitec",
+     "nome": "Autômato Magitec",
+     "pagina": 33,
+     "texto": "Você recebe o poder Autômato, de inventor. Ele não conta para o seu limite de parceiros. Se já tinha esse poder, você pode construir dois autômatos ao mesmo tempo, mas o segundo conta para seu limite de parceiros.",
+     "preRequisito": null
+    },
+    {
+     "id": "automato-eficiente",
+     "nome": "Autômato Eficiente",
+     "pagina": 33,
+     "texto": "Você pode gastar 1 PM para adicionar 1d6 em rolagens que recebam bônus de seu autômato.",
+     "preRequisito": "Autômato"
+    },
+    {
+     "id": "conhecimento-oportuno",
+     "nome": "Conhecimento Oportuno",
+     "pagina": 33,
+     "texto": "Você pode gastar 2 PM e uma ação de movimento para fazer um teste de Conhecimento (CD 20). Se passar, pode somar sua Inteligência em qualquer teste de perícia ou rolagem de dano por uma rodada. Se você já estiver somando Inteligência nesse teste através de outra habilidade, pode gastar +2 PM ao fazer o teste para somar Inteligência duas vezes.",
+     "preRequisito": null
+    },
+    {
+     "id": "ferramenta-magica-canalizadora",
+     "nome": "Ferramenta Mágica Canalizadora",
+     "pagina": 33,
+     "texto": "Você pode usar um kit de Ofícios (magitec) como seu foco de bruxo. Isso aumenta a RD do seu foco para 20.",
+     "preRequisito": "Bruxo"
+    },
+    {
+     "id": "o-preco-do-progresso",
+     "nome": "O Preço do Progresso",
+     "pagina": 33,
+     "texto": "Você ganha proficiência com armas de fogo. Quando usa uma arma de fogo, você pode substituir Destreza por Inteligência em testes de Pontaria e rolagens de dano de ataques a distância.",
+     "preRequisito": "treinado em Pontaria"
+    },
+    {
+     "id": "prototipo-pessoal",
+     "nome": "Protótipo Pessoal",
+     "pagina": 33,
+     "texto": "Você pode trabalhar por uma Lua para criar um protótipo descrito no fim da trilha. Apenas um protótipo de cada tipo pode ser operado por vez, mas você pode escolher esse poder múltiplas vezes para poder ter mais de um protótipo de cada tipo funcionando ou para combinar protótipos de um mesmo tipo em único equipamento. Cada tipo de protótipo segue algumas regras específicas. Veja mais adiante.",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Magictech Avançado",
+    "pagina": 33,
+    "texto": "Seus kits possuem um uso adicional e você recebe +2 em Ofícios (Magitech). Além disso, recebe o poder Fabricação Magitec.",
+    "poderes": [
+     {
+      "id": "fabricacao-magitec",
+      "nome": "Fabricação Magitec",
+      "pagina": 33,
+      "texto": "Durante um acampamento, você pode usar a ação “Fabricar Kit Magitech”. Faça um teste de Ofícios (Magitech) CD 15. Se passar, cria um kit de perícias magitech sem gastar PM. Você cria um kit adicional para cada 10 pontos que superar a CD."
+     }
+    ],
+    "titulo": "Magictech Avançado"
+   },
+   "oficio": {
+    "id": "oficio-magitec",
+    "nome": "Ofício (Magitec)",
+    "pagina": 33,
+    "texto": "Esse novo Ofício permite fazer itens de todas as outras categorias, mas consumindo o dobro do valor em T$."
+   },
+   "prototipos": {
+    "nome": "Protótipos",
+    "pagina": 33,
+    "texto": "Todos os protótipos contam como melhorias e são cumulativos com outras melhorias. Somente o magitécnico consegue usar seus protótipos; qualquer outra criatura falha automaticamente em quaisquer testes e não recebe nenhum dos benefícios listados.",
+    "lista": [
+     {
+      "id": "prototipo-belico-cano-duplo",
+      "nome": "Protótipo Bélico: Cano Duplo",
+      "pagina": 33,
+      "texto": "Escolha uma arma de fogo que você já possua, exceto um revólver. Você a aprimora adicionando um segundo cano, permitindo realizar dois tiros antes de precisar recarregar. Você pode gastar 1 PM quando atacar com sua arma para disparar as duas balas no mesmo ataque; você faz apenas um teste de ataque, mas soma um dado de dano do mesmo tipo da arma e aumenta o multiplicador de crítico em um.",
+      "tipo": "Bélico"
+     },
+     {
+      "id": "prototipo-belico-gancho-de-deslocamento",
+      "nome": "Protótipo Bélico: Gancho de Deslocamento",
+      "pagina": 33,
+      "texto": "Escolha uma arma de disparo que você já possua. Você pode gastar 1 PM para acoplar uma corda de 9m à munição e à arma como parte de um ataque. Você pode se movimentar 3m na direção do disparo como parte da ação de ataque. Se o alvo estiver no seu alcance curto, a corda está presa em você e no alvo.",
+      "tipo": "Bélico"
+     },
+     {
+      "id": "prototipo-belico-propulsao-mecanica",
+      "nome": "Protótipo Bélico: Propulsão Mecânica",
+      "pagina": 33,
+      "texto": "Escolha uma arma corpo a corpo que você já possua. Quando faz um ataque com essa arma, você pode gastar 1 PM para causar um dado de dano adicional do mesmo tipo da arma. Se fizer um acerto crítico com um ataque aprimorado dessa forma, pode iniciar uma manobra derrubar ou empurrar como uma ação livre.",
+      "tipo": "Bélico"
+     },
+     {
+      "id": "prototipo-defensivo-armadura-reestruturada",
+      "nome": "Protótipo Defensivo: Armadura Reestruturada",
+      "pagina": 34,
+      "texto": "Escolha uma armadura ou escudo que você já possua. Você o aprimora para ser mais leve e mais resistente. Isso aumenta o bônus na Defesa em 1, reduz a penalidade de armadura em 1 e o faz ocupar um espaço a menos.",
+      "tipo": "Defensivo"
+     },
+     {
+      "id": "prototipo-defensivo-protecao-completa",
+      "nome": "Protótipo Defensivo: Proteção Completa",
+      "pagina": 34,
+      "texto": "Escolha uma armadura ou escudo que você já possua. Você o aprimora para resistir a dano. Você recebe redução de dano 5.",
+      "tipo": "Defensivo"
+     },
+     {
+      "id": "prototipo-sinaptico-amplificador",
+      "nome": "Protótipo Sináptico: Amplificador",
+      "pagina": 34,
+      "texto": "Escolha um esotérico que você já possua. Você o aprimora para amplificar o dano de suas magias. Ao lançar uma magia que cause dano, você pode gastar 1 PM para causar 2 pontos de dano adicionais para cada dado de dano.",
+      "tipo": "Sináptico"
+     },
+     {
+      "id": "prototipo-sinaptico-distribuidor",
+      "nome": "Protótipo Sináptico: Distribuidor",
+      "pagina": 34,
+      "texto": "Escolha um esotérico que você já possua. Você o aprimora para dividir uma magia em duas, sem perder potência. Ao lançar uma magia com somente um alvo, você pode gastar +1 PM para afetar um alvo adicional.",
+      "tipo": "Sináptico"
+     }
+    ]
+   }
+  },
+  {
+   "id": "malandro",
+   "nome": "Malandro",
+   "fonte": "skyfall",
+   "pagina": 34,
+   "descricao": "Seu treinamento te tornou um ladrão perfeito: silencioso, ágil, bom de papo e repleto de recursos de infiltração.",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Furtividade (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "malandro",
+    "nome": "Malandro",
+    "pagina": 34,
+    "texto": "Você recebe +2 em Enganação, Furtividade e Ladinagem. Uma vez por rodada, se falhar em um teste de qualquer uma dessas perícias, pode gastar 1 PM para rolar de novo."
+   },
+   "poderes": [
+    {
+     "id": "acrobatico-skyfall",
+     "nome": "Acrobático",
+     "pagina": 34,
+     "texto": "Você pode substituir Força por Destreza em testes de Atletismo. Além disso, terreno difícil não reduz seu deslocamento nem o impede de realizar investidas.",
+     "preRequisito": "treinado em Acrobacia"
+    },
+    {
+     "id": "desplante-defensivo",
+     "nome": "Desplante Defensivo",
+     "pagina": 34,
+     "texto": "Quando um inimigo no alcance curto erra um ataque contra você, você pode gastar 1 PM para fazer um teste de Intimidação para assustar ou de Enganação para fintar como uma reação.",
+     "preRequisito": "treinado em Enganação ou Intimidação"
+    },
+    {
+     "id": "andar-de-cima",
+     "nome": "Andar de Cima",
+     "pagina": 34,
+     "texto": "Você recebe o poder Gatuno, de ladino. Se já possuir esse poder, recebe +2 em Atletismo.",
+     "preRequisito": null
+    },
+    {
+     "id": "golpe-malandro",
+     "nome": "Golpe Malandro",
+     "pagina": 34,
+     "texto": "Você recebe a habilidade Ataque Furtivo de ladino. Se já possuir essa habilidade, aumenta o dano em +1d6.",
+     "preRequisito": null
+    },
+    {
+     "id": "magia-oculta",
+     "nome": "Magia Oculta",
+     "pagina": 34,
+     "texto": "Você consegue ocultar sua conjuração em gestos e fala aparentemente cotidianos. Faça um teste oposto de Enganação contra Vontade de criaturas em alcance curto. Você recebe +2 no teste para cada atitude categoria acima de indiferente na atitude da criatura. Se passar, você oculta sua magia e gestos como se fossem fala cotidiana.",
+     "preRequisito": "treinado em Enganação, habilidade Magias"
+    },
+    {
+     "id": "pegar-de-calcas-curtas",
+     "nome": "Pegar de Calças Curtas",
+     "pagina": 34,
+     "texto": "Quando faz um ataque com uma arma de uma mão e tiver a outra mão livre, você pode gastar 2 PM para realizar, antes ou depois do ataque, uma manobra de combate como ação livre.",
+     "preRequisito": null
+    },
+    {
+     "id": "um-amor-em-cada-porto",
+     "nome": "Um Amor em Cada Porto",
+     "pagina": 34,
+     "texto": "Ao chegar numa cidade pela primeira vez em uma aventura, role um d6. O resultado da rolagem determina o tipo de contato que você tem na cidade: 1 ou 2 – um antigo caso romântico, disposto a te ajudar sem colocar a vida em perigo; 3 ou 5 – antigo aliado ou parceiro comercial, disposto a despender recursos; 6 – um aliado influente, capaz de conceder recursos iguais a T$100 por nível.",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Malandro Avançado",
+    "pagina": 34,
+    "texto": "Quando uma criatura inteligente (Int -3 ou maior) tentar machucá-lo (causar dano com um ataque, magia ou habilidade) você pode gastar 2 PM para fazer um teste oposto de Ladinagem contra a Vontade do alvo. Se passar, a criatura não conseguirá machucá-lo e perderá a ação. Você só pode usar esta habilidade uma vez por cena contra cada criatura.",
+    "poderes": []
+   }
+  },
+  {
+   "id": "mestre-das-armas",
+   "nome": "Mestre das Armas",
+   "fonte": "skyfall",
+   "pagina": 35,
+   "descricao": "Seu treinamento focado no aprimoramento no uso de armas, te tornou uma força a ser temida no campo de batalha.",
+   "proficienciasTexto": "Armas marciais, armaduras pesadas e escudos.",
+   "periciaTexto": "Você se torna treinado em Luta ou Pontaria (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "mestre-das-armas",
+    "nome": "Mestre das Armas",
+    "pagina": 35,
+    "texto": "Escolha duas armas com as quais seja proficiente. Elas se tornam suas armas prediletas. Você pode trocar entre suas armas prediletas com uma ação de movimento (guardando uma e sacando outra) e pode sacar uma de suas armas como parte de um teste de iniciativa. Além disso, sempre que acertar um ataque com uma arma predileta você pode gastar 1 PM para ativar uma maestria bélica (veja no final da trilha)."
+   },
+   "poderes": [
+    {
+     "id": "110",
+     "nome": "110%",
+     "pagina": 35,
+     "texto": "Você pode gastar +2PM depois de jogar o dado de Unhas e Dentes para manter a redução de dano por uma rodada.",
+     "preRequisito": "Unhas e Dentes"
+    },
+    {
+     "id": "aprimoramento-magico",
+     "nome": "Aprimoramento Mágico",
+     "pagina": 35,
+     "texto": "Quando usar uma ação padrão para realizar um ataque, você pode aproveitar o movimento para conjurar uma magia de Transmutação que tenha tempo de conjuração máximo de uma ação padrão. Faça um teste de Misticismo (CD 15 + custo em PM da magia). Se passar, você lança a magia como uma ação livre. Se falhar, a magia não funciona, mas você gasta os PM mesmo assim.",
+     "preRequisito": "Feiticeiro"
+    },
+    {
+     "id": "agilidade-marcial",
+     "nome": "Agilidade Marcial",
+     "pagina": 35,
+     "texto": "Enquanto não estiver usando armadura você recebe +2 de Defesa e considera que suas armas prediletas possuem o descritor Leve. Esse poder não se aplica a armas que possuam o descritor Pesado.",
+     "preRequisito": null
+    },
+    {
+     "id": "bem-de-perto",
+     "nome": "Bem de Perto",
+     "pagina": 35,
+     "texto": "Você não sofre penalidades por realizar ataques a distância enquanto estiver engajado em corpo a corpo com um inimigo. Além disso, seus ataques a distância realizados contra inimigos em alcance curto tem seu dano aumentado em +2.",
+     "preRequisito": null
+    },
+    {
+     "id": "mestre-de-esgrima",
+     "nome": "Mestre de Esgrima",
+     "pagina": 35,
+     "texto": "Você recebe o poder Esgrimista, de guerreiro. Se já tem esse poder, recebe +2 em testes de ataque quando o usa.",
+     "preRequisito": null
+    },
+    {
+     "id": "tita-encouracado",
+     "nome": "Titã Encouraçado",
+     "pagina": 35,
+     "texto": "Enquanto estiver usando armadura pesada, você recebe um bônus em jogadas de ataque e dano igual ao seu modificador de Constituição.",
+     "preRequisito": null
+    },
+    {
+     "id": "troca-ousada",
+     "nome": "Troca Ousada",
+     "pagina": 35,
+     "texto": "Uma vez por rodada, ao trocar de arma durante seu turno (guardar uma arma e sacar outra), seu próximo ataque causa +2 pontos de dando mesmo tipo da arma e você recebe +2 em Defesa até o começo do seu próximo turno.",
+     "preRequisito": null
+    },
+    {
+     "id": "unhas-e-dentes",
+     "nome": "Unhas e Dentes",
+     "pagina": 35,
+     "texto": "Quando sofre dano e está empunhando sua arma predileta, você pode gastar 1 PM para jogar um dado de dano da sua arma predileta. Você recebe redução de dano nesse valor contra o ataque.",
+     "preRequisito": "treinado em Fortitude"
+    }
+   ],
+   "avancado": {
+    "nome": "Mestre das Armas Avançado",
+    "pagina": 35,
+    "texto": "Escolha uma arma adicional como arma predileta. Além disso, você pode gastar +2 PM para adicionar dois dados de dano.",
+    "poderes": []
+   },
+   "maestrias": {
+    "nome": "Maestria Bélica",
+    "pagina": 35,
+    "texto": "As maestrias podem ser ativadas por Mestres das Armas quando acertam um ataque usando uma de suas armas prediletas, desde que tenham a habilidade correspondente. Um personagem só pode ativar uma maestria por vez.",
+    "lista": [
+     {
+      "id": "adaptavel",
+      "nome": "Adaptável",
+      "pagina": 35,
+      "texto": "Você aumenta o dano de sua arma em um passo.",
+      "habilidadeArma": "adaptavel"
+     },
+     {
+      "id": "agil",
+      "nome": "Ágil",
+      "pagina": 35,
+      "texto": "Você pode se movimentar 3m durante a ação de ataque. O alvo fica desprevenido contra o próximo ataque.",
+      "habilidadeArma": "agil"
+     },
+     {
+      "id": "alongada",
+      "nome": "Alongada",
+      "pagina": 35,
+      "texto": "Você ameaça todos os espaços adjacentes ao seu redor até o começo do seu próximo turno. Qualquer inimigo que entrar ou se movimentar pelo seu alcance natural tem que fazer um teste oposto de Reflexos contra sua Luta. Em uma falha, o alvo recebe uma penalidade de -2 em seus testes de ataque durante seu próximo turno.",
+      "habilidadeArma": "alongada"
+     },
+     {
+      "id": "desbalanceada",
+      "nome": "Desbalanceada",
+      "pagina": 35,
+      "texto": "Você ignora a penalidade de desbalanceada e recebe +2 no teste de ataque.",
+      "habilidadeArma": "desbalanceada"
+     },
+     {
+      "id": "dupla",
+      "nome": "Dupla",
+      "pagina": 35,
+      "texto": "Você aumenta a margem de ameaça em um. Se fizer um acerto crítico, pode fazer um ataque adicional como ação livre.",
+      "habilidadeArma": "dupla"
+     },
+     {
+      "id": "versatil",
+      "nome": "Versátil",
+      "pagina": 35,
+      "texto": "Você pode fazer uma manobra (do mesmo tipo para o qual a arma fornece bônus) como uma ação livre após o ataque.",
+      "habilidadeArma": "versatil"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mestre-das-feras",
+   "nome": "Mestre das Feras",
+   "fonte": "skyfall",
+   "pagina": 36,
+   "descricao": "Você criou um vínculo forte com uma criatura que age como um companheiro animal.",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Adestramento (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "mestre-das-feras",
+    "nome": "Mestre das Feras",
+    "pagina": 36,
+    "texto": "Você recebe o poder Companheiro Animal, de druida."
+   },
+   "poderes": [
+    {
+     "id": "a-forca-da-matilha",
+     "nome": "A Força da Matilha",
+     "pagina": 36,
+     "texto": "Seu companheiro animal pode auxiliar seus aliados. Sempre que fizer um teste de perícia para ajudar, o bônus concedido aumenta em 1.",
+     "preRequisito": null
+    },
+    {
+     "id": "companheiro-espiritual",
+     "nome": "Companheiro Espiritual",
+     "pagina": 36,
+     "texto": "Seu companheiro animal e seu familiar se transformam em um único ser. Você recebe +1 PM por nível.",
+     "preRequisito": "Familiar"
+    },
+    {
+     "id": "deslocamento-instintivo",
+     "nome": "Deslocamento Instintivo",
+     "pagina": 36,
+     "texto": "Você pode se mover metade do seu deslocamento quando rola Iniciativa no começo de um combate.",
+     "preRequisito": null
+    },
+    {
+     "id": "sentido-selvagem",
+     "nome": "Sentido Selvagem",
+     "pagina": 36,
+     "texto": "Você pode gastar 1 PM para rolar novamente qualquer teste de Percepção, Intuição e Investigação.",
+     "preRequisito": "treinado em Intuição"
+    },
+    {
+     "id": "tatica-de-bando",
+     "nome": "Tática de Bando",
+     "pagina": 36,
+     "texto": "Você recebe um bônus igual a sua Sabedoria (limitado pelo seu nível) em rolagens de dano contra inimigos flanqueados.",
+     "preRequisito": null
+    },
+    {
+     "id": "treinado-para-acampar",
+     "nome": "Treinado para Acampar",
+     "pagina": 36,
+     "texto": "Você recebe +2 em testes de Percepção e Sobrevivência enquanto estiver acompanhado de seu companheiro animal.",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Mestre das Feras Avançado",
+    "pagina": 36,
+    "texto": "Você recebe um companheiro animal adicional e +1 PV por nível.",
+    "poderes": []
+   },
+   "poderesTitulo": "Poderes de Mestre das Bestas"
+  },
+  {
+   "id": "necromante-skyfall",
+   "nome": "Necromante",
+   "fonte": "skyfall",
+   "pagina": 36,
+   "descricao": "Seu conhecimento te concedeu o domínio sobre o equilíbrio entre a vida e a morte, tornando-o capaz de levantar os mortos e fazê-los agir ao seu comando.",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Religião (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "necromante",
+    "nome": "Necromante",
+    "pagina": 36,
+    "texto": "Além disso, na presença de um cadáver, pode gastar uma ação completa e 1 PM para lançar uma versão menor da magia *Conjurar Mortos-Vivos*, transformando o cadáver em um esqueleto, como os da magia. Se aprender essa magia mais tarde, seu custo diminui em -1 PM. **[mágico]**",
+    "magico": true
+   },
+   "poderes": [
+    {
+     "id": "arma-de-energia-negativa",
+     "nome": "Arma de Energia Negativa",
+     "pagina": 36,
+     "texto": "Quando faz um ataque com uma arma, você pode gastar 1 PM para causar +1d8 pontos de dano de trevas. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "armadura-de-ossos-skyfall",
+     "nome": "Armadura de Ossos",
+     "pagina": 36,
+     "texto": "Você pode usar uma ação completa e 2 PM para arrancar os corpos de um de seus mortos-vivos ou um cadáver, desde que sejam do seu tamanho ou maiores. Se o fizer, soma Inteligência (ou seu atributo-chave de conjuração) em sua Defesa (limitado pelo seu nível). O cadáver é destruído no processo e não pode mais ser animado. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "avanco-perigoso",
+     "nome": "Avanço Perigoso",
+     "pagina": 36,
+     "texto": "Quando faz uma investida, você pode fazer seus mortos-vivos andarem como uma ação livre.",
+     "preRequisito": null
+    },
+    {
+     "id": "explodir-corpo",
+     "nome": "Explodir Corpo",
+     "pagina": 36,
+     "texto": "Você pode usar uma ação padrão e 2 PM para explodir um cadáver, causando 3d8 pontos de dano de trevas em todas as criaturas no alcance curto do corpo (Reflexos CD Int (ou seu atributo-chave de magias) reduz o dano à metade). Você pode gastar +2 PM para aumentar o dano em +1d8. O cadáver é destruído no processo e não pode mais ser animado. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "necromancia-especializada",
+     "nome": "Necromancia Especializada",
+     "pagina": 36,
+     "texto": "Você aprende três magias de necromancia. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "trevoso",
+     "nome": "Trevoso",
+     "pagina": 36,
+     "texto": "Sempre que causar dano de trevas, você soma Inteligência (ou seu atributo-chave de magias) no dano (limitado pelo seu nível).",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Necromante Avançado",
+    "pagina": 36,
+    "texto": "Quando usa sua habilidade Necromante, você pode erguer dois esqueletos em vez de um. Se conhece Conjurar Mortos-Vivos, o efeito muda para 10 mortos-vivos, em vez de 6. **[mágico]**",
+    "magico": true,
+    "poderes": []
+   }
+  },
+  {
+   "id": "pactuado",
+   "nome": "Pactuado",
+   "fonte": "skyfall",
+   "pagina": 37,
+   "descricao": "Você realizou um acordo com uma entidade superior, recebendo poderes e obrigações por conta de um complicado pacto.",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Misticismo (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "pactuado",
+    "nome": "Pactuado",
+    "pagina": 37,
+    "texto": "Você aprende e pode lançar duas magias de 1º círculo à sua escolha. Caso aprenda essas magias novamente, você reduz o custo delas em -1 PM. Você fica devendo um favor maior (ver a frente). Assim que cumprir esse favor maior, automaticamente fica devendo outro favor maior (e assim por diante, sempre devendo pelo menos um favor maior para sua entidade)."
+   },
+   "poderes": [
+    {
+     "id": "arma-do-pacto",
+     "nome": "Arma do Pacto",
+     "pagina": 37,
+     "texto": "Você pode gastar 1 PM e uma ação livre para transmutar seu foco de Bruxo em uma arma marcial à sua escolha até o final da cena. Você é proficiente nessa arma e pode usar seu atributo-chave de conjuração para testes de Luta e rolagens de dano. Essa arma ainda pode ser usada como seu foco para conjurar magias. **[mágico]**",
+     "preRequisito": "Bruxo",
+     "magico": true
+    },
+    {
+     "id": "arma-que-clama-poder",
+     "nome": "Arma Que Clama Poder",
+     "pagina": 37,
+     "texto": "Ao acertar um ataque com sua arma do pacto, você pode gastar 1 PM e dever um favor menor. Se fizer isso, faz um acerto crítico. **[mágico]**",
+     "preRequisito": "Arma do Pacto",
+     "magico": true
+    },
+    {
+     "id": "conhecimento-proibido",
+     "nome": "Conhecimento Proibido",
+     "pagina": 37,
+     "texto": "Ao realizar um teste de Conhecimento, Misticismo ou Religião você pode dever um favor menor para receber +5 no teste. Em vez disso, você pode dever um favor maior para não fazer o teste e considerar o resultado como um 20 natural. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "entregar-a-alma",
+     "nome": "Entregar a Alma",
+     "pagina": 37,
+     "texto": "Você pode usar 1 PM e uma reação para tocar a alma de uma criatura com 0 PV ou menos em alcance médio. Enquanto estiver tocando a alma da criatura toda vez que ela rolar um dado de sorte você ganha 2 PM temporários. Você pode ganhar um máximo de PM temporários igual a duas vezes o seu nível. Você só pode usar essa habilidade uma vez por cena. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "manto-das-estrelas",
+     "nome": "Manto das Estrelas",
+     "pagina": 37,
+     "texto": "Enquanto não estiver usando armadura ou escudo você pode somar sua Sabedoria na sua Defesa (limitado pelo seu nível). **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    },
+    {
+     "id": "o-peso-do-pacto",
+     "nome": "O Peso do Pacto",
+     "pagina": 37,
+     "texto": "Aumente em um passo o dano da sua arma de pacto. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    }
+   ],
+   "avancado": {
+    "nome": "Pactuado Avançado",
+    "pagina": 37,
+    "texto": "Você aprende e pode lançar uma magia de 2º círculo a sua escolha e ganha o poder Buscar Orientação Obscura.",
+    "poderes": [
+     {
+      "id": "buscar-orientacao-obscura",
+      "nome": "Buscar Orientação Obscura",
+      "pagina": 37,
+      "texto": "Ao completar um descanso, você pode fazer um teste de Misticismo (CD 20). Se passar, recebe 5 PM temporários. Para cada 10 pontos pelos quais vencer a CD, recebe +5 PM temporários. Esses PMs duram um dia. **[mágico]**",
+      "magico": true
+     }
+    ]
+   },
+   "favores": {
+    "nome": "Favores de Pactuado",
+    "pagina": 37,
+    "texto": "Pactuados recebem seus poderes de entidades estranhas e ficam devendo favores em troca de poder. Sempre que cumprir com um favor devido, você recebe um Ponto de Catarse. Caso seja um favor maior, além disso sua recuperação de PM e PV melhora em um passo até o final do dia. Você pode dever um número de favores menores igual à metade do seu nível e apenas 2 favores maiores por vez.",
+    "menores": [
+     "Entregar um item não mágico valendo pelo menos T$25 como oferenda para sua entidade.",
+     "Mentir sobre sua entidade em momento de confrontamento.",
+     "Fingir que não viu alguma ação de terceiros.",
+     "Entregar uma carta lacrada para um personagem neutro ou amigável."
+    ],
+    "maiores": [
+     "Entregar um item mágico como oferenda para sua entidade.",
+     "Deixar um inimigo poderoso vivo.",
+     "Entregar uma carta lacrada para um personagem hostil."
+    ]
+   }
+  },
+  {
+   "id": "protetor-selvagem",
+   "nome": "Protetor Selvagem",
+   "fonte": "skyfall",
+   "pagina": 38,
+   "descricao": "Você escolheu proteger o ambiente natural e se especializou em um tipo de terreno.",
+   "proficienciasTexto": "Escudos.",
+   "periciaTexto": "Você se torna treinado em Sobrevivência (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "protetor-selvagem",
+    "nome": "Protetor Selvagem",
+    "pagina": 38,
+    "texto": "Você recebe a habilidade Explorador do caçador. Se já possuir essa habilidade, escolha outro tipo de terreno para receber o bônus ou aumente o bônus em um tipo de terreno já escolhido em +2."
+   },
+   "poderes": [
+    {
+     "id": "druida",
+     "nome": "Druida",
+     "pagina": 38,
+     "texto": "Enquanto estiver em um terreno escolhido pela habilidade Protetor Selvagem você considera elementos ausentes como presentes.",
+     "preRequisito": "Xamã"
+    },
+    {
+     "id": "forma-hibrida",
+     "nome": "Forma Híbrida",
+     "pagina": 38,
+     "texto": "Quando assume sua Forma Selvagem, em vez disso você pode assumir uma forma híbrida humanoide, com traços do animal em quem se transformou. Nessa forma você mantém seu tamanho, seus itens não são absorvidos e você ainda pode falar. Sob todos os outros aspectos, funciona como formal selvagem. Se você tiver o poder Magia Natural, recebe +1 PM por nível. **[mágico]**",
+     "preRequisito": "Forma Selvagem",
+     "magico": true
+    },
+    {
+     "id": "marca-selvagem",
+     "nome": "Marca Selvagem",
+     "pagina": 38,
+     "texto": "Você recebe a habilidade Marca da Presa, do caçador. Se já possuía essa habilidade, o dano nas rolagens de dano aumenta em um passo.",
+     "preRequisito": null
+    },
+    {
+     "id": "o-sol-e-as-luas",
+     "nome": "O Sol e as Luas",
+     "pagina": 38,
+     "texto": "Se acertar dois ataques com armas diferentes no mesmo turno, escolha uma das armas usadas. Você causa dano adicional igual a um dado de dano do mesmo tipo da arma..",
+     "preRequisito": "Ambidestria ou Estilo de Duas Armas"
+    },
+    {
+     "id": "palavra-selvagem",
+     "nome": "Palavra Selvagem",
+     "pagina": 38,
+     "texto": "Você recebe a habilidade Empatia Selvagem. Caso já a tenha, recebe +2 em Adestramento.",
+     "preRequisito": null
+    },
+    {
+     "id": "protetor-de-muitos-reinos",
+     "nome": "Protetor de Muitos Reinos",
+     "pagina": 38,
+     "texto": "Escolha um tipo de terreno adicional para sua habilidade Explorador.",
+     "preRequisito": null
+    },
+    {
+     "id": "segredos-selvagens",
+     "nome": "Segredos Selvagens",
+     "pagina": 38,
+     "texto": "Você aprende e pode lançar duas magias de 1º círculo de convocação ou evocação. Se tiver a habilidade Magias, em vez disso as magias podem ser de qualquer círculo que você possa lançar. **[mágico]**",
+     "preRequisito": null,
+     "magico": true
+    }
+   ],
+   "avancado": {
+    "nome": "Protetor Selvagem Avançado",
+    "pagina": 38,
+    "texto": "Escolha um tipo de terreno adicional para sua habilidade Explorador. Além disso, enquanto estiver nesse tipo de terreno você também pode fazer uma ação padrão adicional no primeiro turno de um combate.",
+    "poderes": []
+   }
+  },
+  {
+   "id": "pugilista",
+   "nome": "Pugilista",
+   "fonte": "skyfall",
+   "pagina": 38,
+   "descricao": "Você treinou seu corpo e mente para lutar com mãos livres",
+   "proficienciasTexto": null,
+   "periciaTexto": "Você se torna treinado em Atletismo (ou recebe +2 se já for treinado).",
+   "habilidade": {
+    "id": "pugilista",
+    "nome": "Pugilista",
+    "pagina": 38,
+    "texto": "Você recebe a habilidade Briga, do lutador. Se já a tiver, recebe +2 em testes ataque com ataques desarmados."
+   },
+   "poderes": [
+    {
+     "id": "1-2-e-chao",
+     "nome": "1, 2 e CHÃO!",
+     "pagina": 38,
+     "texto": "Se usar Golpe Relâmpago e acertar os dois ataques, você pode gastar 1 PM para fazer uma manobra derrubar contra o mesmo alvo como uma ação livre. Se passar, o alvo sofre 1d6 pontos de dano de impacto além de cair.",
+     "preRequisito": null
+    },
+    {
+     "id": "agarrao-de-supetao",
+     "nome": "Agarrão de Supetão",
+     "pagina": 38,
+     "texto": "Quando acerta um ataque desarmado, você pode gastar 1 PM para fazer uma manobra derrubar contra o mesmo alvo como uma ação livre.",
+     "preRequisito": null
+    },
+    {
+     "id": "cabeca-dura",
+     "nome": "Cabeça Dura",
+     "pagina": 38,
+     "texto": "Você pode gastar 1 PM para substituir um teste de Reflexos por um teste de Fortitude. Além disso, recebe resistência a encantamento +5.",
+     "preRequisito": null
+    },
+    {
+     "id": "golpe-ligeiro",
+     "nome": "Golpe Ligeiro",
+     "pagina": 38,
+     "texto": "Você recebe a habilidade Golpe Relâmpago, do lutador. Se já a tiver, seus ataques desarmados causam +2 pontos de dano.",
+     "preRequisito": null
+    },
+    {
+     "id": "jogo-de-cintura",
+     "nome": "Jogo de Cintura",
+     "pagina": 38,
+     "texto": "Quando se desloca e usa um ataque desarmado, você pode gastar 1 PM para continuar se movimentando o resto do seu deslocamento.",
+     "preRequisito": null
+    },
+    {
+     "id": "puro-musculo",
+     "nome": "Puro Músculo",
+     "pagina": 38,
+     "texto": "Você recebe o poder Braços Calejados, de lutador. Se já o tinha, recebe +1 PV por nível.",
+     "preRequisito": null
+    },
+    {
+     "id": "tecnica-refinada",
+     "nome": "Técnica Refinada",
+     "pagina": 38,
+     "texto": "Você pode gastar uma ação de movimento e 1 PM para escolher uma manobra de combate. Até o final da rodada, você tem +5 em testes para aplicar essa manobra.",
+     "preRequisito": null
+    }
+   ],
+   "avancado": {
+    "nome": "Pugilista Avançado",
+    "pagina": 38,
+    "texto": "Você aumenta o dano de seus ataques desarmados em um passo. Além disso, uma vez por rodada, você pode gastar 1 PM para fazer um ataque tornado quando faz um ataque desarmado. Se o fizer, faça um ataque corpo a corpo e compare-o com a Defesa de cada inimigo adjacente. O dano desse ataque aumenta em +2 para cada inimigo atingido.",
+    "poderes": []
+   }
+  }
+ ],
+ "linhagensFeiticeiro": [
+  {
+   "id": "linhagem-demoniaca",
+   "nome": "Linhagem Demoníaca",
+   "fonte": "skyfall",
+   "pagina": 32,
+   "para": [
+    "herdeiro-ancestral",
+    "arcanista:feiticeiro"
+   ],
+   "texto": "Seu sangue é contaminado com essência demoníaca de Varmah.",
+   "basica": "Você aprende uma magia de 1º círculo de convocação, evocação ou necromancia. Também aumenta em +1 o CD de suas magias dessas escolas.",
+   "aprimorada": "Quando causar dano de ácido, fogo ou trevas, você pode gastar 1 PM para rolar os dados de dano novamente. Se fizer isso deve ficar com o segundo resultado."
+  },
+  {
+   "id": "linhagem-celeste",
+   "nome": "Linhagem Celeste",
+   "fonte": "skyfall",
+   "pagina": 32,
+   "para": [
+    "herdeiro-ancestral",
+    "arcanista:feiticeiro"
+   ],
+   "texto": "O poder dos anjos seraph corre em suas veias.",
+   "basica": "Você aprende e pode lançar a magia Curar Ferimentos e pode usá-la para causar dano de luz (Fortitude parcial) ao invés de curar, mesmo em criaturas vivas. Se aprender essa magia novamente seu custo é reduzido em -1 PM.",
+   "aprimorada": "Sempre que curar um aliado ou causar dano de Llz você recebe um bônus em Defesa igual ao seu Carisma (ou atributo-chave de conjuração). Esse bônus dura até o começo do seu próximo turno e é limitado pelo seu nível."
+  },
+  {
+   "id": "linhagem-titanica",
+   "nome": "Linhagem Titânica",
+   "fonte": "skyfall",
+   "pagina": 32,
+   "para": [
+    "herdeiro-ancestral",
+    "arcanista:feiticeiro"
+   ],
+   "texto": "Um pequeno pedaço de um titã vive no seu corpo.",
+   "basica": "Você se torna treinado em Intimidação e aprende uma magia de abjuração, evocação ou transmutação.",
+   "aprimorada": "Quando você lança uma magia que concede bônus em perícia, você e seus aliados afetados recebem um bônus igual na próxima rolagem de dano bônus para alguma perícia. O bônus de dano é igual ao bônus de perícia (limitado pelo seu nível)."
+  }
+ ],
+ "deusas": [
+  {
+   "id": "a-arquiteta",
+   "nome": "A Arquiteta",
+   "fonte": "skyfall",
+   "pagina": 40,
+   "ritos": "Iniciar grande projeto de fabricação ou criação; registrar conhecimento adquirido de modo que possa ser compartilhado; encontrar uma solução criativa para um problema de outrém.",
+   "simbolo": "Um par de luvas brancas.",
+   "energiaTexto": "Positiva ou negativa (escolher ao se tornar devoto).",
+   "energia": "escolha",
+   "armaPreferida": "Arma fabricada pelo próprio devoto.",
+   "armaPreferidaId": null,
+   "dogmas": [
+    {
+     "texto": "O ofício edifica a alma.",
+     "poder": "o-oficio-edifica-a-alma"
+    },
+    {
+     "texto": "Aprimorar e desenvolver é o caminho natural dos legados.",
+     "poder": "aprimorar-e-desenvolver"
+    },
+    {
+     "texto": "Planejar e improvisar caminham lado a lado.",
+     "poder": "planejar-e-improvisar"
+    }
+   ],
+   "expiacao": "Encontrar, planejar e executar uma solução definitiva para um problema de outrém.",
+   "poderesTexto": "Aprimorar e Desenvolver, O Ofício Edifica a Alma, Planejar e Improvisar",
+   "poderesConcedidos": [
+    "aprimorar-e-desenvolver",
+    "o-oficio-edifica-a-alma",
+    "planejar-e-improvisar"
+   ]
+  },
+  {
+   "id": "a-caridade",
+   "nome": "A Caridade",
+   "fonte": "skyfall",
+   "pagina": 40,
+   "ritos": "Presentear alguém com um item de grande valor emocional; se doar emocionalmente para uma causa; realizar trabalho comunitário com pessoas em grande necessidade.",
+   "simbolo": "Um presente que tenha recebido de outro devoto.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Nenhuma.",
+   "armaPreferidaId": null,
+   "dogmas": [
+    {
+     "texto": "Presentear é dar o coração sem esperar nada em troca.",
+     "poder": "presentear-e-dar-o-coracao"
+    },
+    {
+     "texto": "Dedicar-se ao outro é o mais alto dos valores.",
+     "poder": "dedicar-se-ao-outro"
+    },
+    {
+     "texto": "Partilhar o fardo é compreender a dor.",
+     "poder": "partilhar-o-fardo"
+    }
+   ],
+   "expiacao": "Abandonar algo de grande valor para auxiliar alguém em necessidade.",
+   "poderesTexto": "Dedicar-se Ao Outro, Partilhar o Fardo; Presentear é Dar o Coração.",
+   "poderesConcedidos": [
+    "dedicar-se-ao-outro",
+    "partilhar-o-fardo",
+    "presentear-e-dar-o-coracao"
+   ]
+  },
+  {
+   "id": "a-furia",
+   "nome": "A Fúria",
+   "fonte": "skyfall",
+   "pagina": 40,
+   "ritos": "Disputas de força física; preparação de comida feita na terra e no fogo; cremação de mortos honrados.",
+   "simbolo": "Um carvão em brasa, incapaz de queimar o seu dono.",
+   "energiaTexto": "Positiva ou negativa (escolher ao se tornar devoto).",
+   "energia": "escolha",
+   "armaPreferida": "Machado de batalha",
+   "armaPreferidaId": "machado-de-batalha",
+   "dogmas": [
+    {
+     "texto": "Deixar as chamas da vingança queimarem e guiarem o machado.",
+     "poder": "chamas-da-vinganca"
+    },
+    {
+     "texto": "Compreender aquilo que alimenta o fogo alheio.",
+     "poder": "aquilo-que-alimenta-o-fogo"
+    },
+    {
+     "texto": "Honrar aqueles que caíram, transformando a dor em combustível.",
+     "poder": "dor-em-combustivel"
+    }
+   ],
+   "expiacao": "Destruir e queimar um objeto pessoal de grande valor e, depois, marcar a pele com os restos do rito.",
+   "poderesTexto": "Chamas da Vingança, Aquilo que Alimenta o Fogo, Dor em Combustível.",
+   "poderesConcedidos": [
+    "chamas-da-vinganca",
+    "aquilo-que-alimenta-o-fogo",
+    "dor-em-combustivel"
+   ]
+  },
+  {
+   "id": "a-mare",
+   "nome": "A Maré",
+   "fonte": "skyfall",
+   "pagina": 40,
+   "ritos": "Se banhar em águas de ambientes selvagens (rios e mar); sacrificar um animal agressivo e deixar o sangue correr pelo corpo do ritualista; enterrar material orgânico de rio ou mar, para fazer a água tomar a terra.",
+   "simbolo": "Uma concha tegula com o cheiro do mar salgado.",
+   "energiaTexto": "Positiva ou negativa (escolher ao se tornar devoto).",
+   "energia": "escolha",
+   "armaPreferida": "Tridente.",
+   "armaPreferidaId": "tridente",
+   "dogmas": [
+    {
+     "texto": "Retribuir com força equivalente.",
+     "poder": "forca-equivalente"
+    },
+    {
+     "texto": "Quando em dúvida, deixar o vento e a água guiarem o caminho.",
+     "poder": "o-vento-e-a-agua"
+    },
+    {
+     "texto": "Manter-se em constante movimento.",
+     "poder": "em-constante-movimento"
+    }
+   ],
+   "expiacao": "Dormir com o corpo coberto pela água selvagem (isso acarreta em condições desfavoráveis para descanso para a maioria dos personagens).",
+   "poderesTexto": "Em Constante Movimento, Força Equivalente, O Vento e A Água.",
+   "poderesConcedidos": [
+    "em-constante-movimento",
+    "forca-equivalente",
+    "o-vento-e-a-agua"
+   ]
+  },
+  {
+   "id": "a-morte",
+   "nome": "A Morte",
+   "fonte": "skyfall",
+   "pagina": 41,
+   "ritos": "Realizar ritos de passagem para criaturas que morreram; celebrar a memória daqueles que partiram; meditar sobre o seu próprio fim.",
+   "simbolo": "Um livro de couro.",
+   "energiaTexto": "Negativa",
+   "energia": "negativa",
+   "armaPreferida": "Foice e corrente.",
+   "armaPreferidaId": "foice-e-corrente",
+   "dogmas": [
+    {
+     "texto": "Encontre paz no fim.",
+     "poder": "paz-no-fim"
+    },
+    {
+     "texto": "Encare o inexorável.",
+     "poder": "encare-o-inexoravel"
+    },
+    {
+     "texto": "Negue a escuridão. Ilumine o caminho d’A Passagem.",
+     "poder": "negue-a-escuridao"
+    }
+   ],
+   "expiacao": "Caminhar no corredor d’A Morte e pedir perdão para A Deusa d’A Passagem.",
+   "poderesTexto": "Encare o Inexorável, Negue a Escuridão, Paz no Fim.",
+   "poderesConcedidos": [
+    "encare-o-inexoravel",
+    "negue-a-escuridao",
+    "paz-no-fim"
+   ]
+  },
+  {
+   "id": "a-ordem",
+   "nome": "A Ordem",
+   "fonte": "skyfall",
+   "pagina": 41,
+   "ritos": "Registrar e celebrar as leis e costumes locais; arbitrar e julgar conflitos; reestabelecer a ordem natural das coisas.",
+   "simbolo": "Um sabre Yedo - perfeitamente equilibrado.",
+   "energiaTexto": "Positiva ou negativa (escolher ao se tornar devoto).",
+   "energia": "escolha",
+   "armaPreferida": "Yedo.",
+   "armaPreferidaId": "yedo",
+   "dogmas": [
+    {
+     "texto": "Mantenha A Lei e use-a para mediar os conflitos dos legados.",
+     "poder": "a-lei"
+    },
+    {
+     "texto": "Busque restaurar o caos.",
+     "poder": "restaurar-o-caos"
+    },
+    {
+     "texto": "Traga a civilidade e o equilíbrio natural das coisas.",
+     "poder": "a-civilidade-e-o-equilibrio"
+    }
+   ],
+   "expiacao": "Atue como juiz em um caso de disputa entre duas pessoas. A atuação deve buscar neutralidade e ordem acima de tudo.",
+   "poderesTexto": "A Civilidade e o Equilíbrio, A Lei, Restaurar o Caos",
+   "poderesConcedidos": [
+    "a-civilidade-e-o-equilibrio",
+    "a-lei",
+    "restaurar-o-caos"
+   ]
+  },
+  {
+   "id": "a-sorte",
+   "nome": "A Sorte",
+   "fonte": "skyfall",
+   "pagina": 41,
+   "ritos": "Se envolver em jogos de azar e se entregar ao acaso; viajar sem destino definido; deixar todas as escolhas ao acaso por um período de tempo, jogando a sorte em moedas ou dados.",
+   "simbolo": "Um par de dados. Um deles com todas as faces “1” e o outro com todas as faces “6”.",
+   "energiaTexto": "Ao acaso (role um dado no começo de uma cena: par é positiva e ímpar é negativa).",
+   "energia": "acaso",
+   "armaPreferida": "Armas improvisadas.",
+   "armaPreferidaId": null,
+   "dogmas": [
+    {
+     "texto": "A Sorte sorri para quem sorrir para A Sorte.",
+     "poder": "a-sorte-sorri"
+    },
+    {
+     "texto": "O Acaso irá te proteger.",
+     "poder": "o-acaso-ira-te-proteger"
+    },
+    {
+     "texto": "O prêmio está naquilo que não se procura.",
+     "poder": "o-premio"
+    }
+   ],
+   "expiacao": "Passar um dia inteiro resolvendo todas as decisões e escolhas de maneira aleatória.",
+   "poderesTexto": "A Sorte Sorri, O Acaso irá te Proteger, O Prêmio.",
+   "poderesConcedidos": [
+    "a-sorte-sorri",
+    "o-acaso-ira-te-proteger",
+    "o-premio"
+   ]
+  },
+  {
+   "id": "a-terra",
+   "nome": "A Terra",
+   "fonte": "skyfall",
+   "pagina": 41,
+   "ritos": "Fazer voto de silêncio por longos períodos de tempo; colocar lama nos olhos em momentos de descanso; andar descalço para manter contato constante com A Terra.",
+   "simbolo": "Uma venda de tecido simples.",
+   "energiaTexto": "Positiva.",
+   "energia": "positiva",
+   "armaPreferida": "Malho (martelo de guerra)",
+   "armaPreferidaId": "martelo-de-guerra",
+   "dogmas": [
+    {
+     "texto": "A visão limita o verdadeiro contato.",
+     "poder": "o-verdadeiro-contato"
+    },
+    {
+     "texto": "A Terra engole aquilo que a fere. Esse é o abraço ctônico.",
+     "poder": "abraco-ctonico"
+    },
+    {
+     "texto": "O imóvel é eterno.",
+     "poder": "o-imovel-e-eterno"
+    }
+   ],
+   "expiacao": "Passar um dia enterrado até o pescoço. Isso acarreta em uma noite sem descanso algum.",
+   "poderesTexto": "Abraço Ctônico, O Imóvel é Eterno, O Verdadeiro Contato.",
+   "poderesConcedidos": [
+    "abraco-ctonico",
+    "o-imovel-e-eterno",
+    "o-verdadeiro-contato"
+   ]
+  },
+  {
+   "id": "a-vida",
+   "nome": "A Vida",
+   "fonte": "skyfall",
+   "pagina": 42,
+   "ritos": "Derramar leite fresco sobre alimentos preparados para consumo; preparar e enterrar mudas de árvores da região; contar histórias de antepassados em volta de uma fogueira.",
+   "simbolo": "Uma planta com as raízes expostas e abertas.",
+   "energiaTexto": "Positiva",
+   "energia": "positiva",
+   "armaPreferida": "Bordão.",
+   "armaPreferidaId": "bordao",
+   "dogmas": [
+    {
+     "texto": "Manter o corpo são e a mente sana.",
+     "poder": "corpo-sao-e-mente-sana"
+    },
+    {
+     "texto": "Ter misericórdia com os fracos, pois eles são amantes d’A Vida.",
+     "poder": "misericordia-com-os-fracos"
+    },
+    {
+     "texto": "Oferecer o abraço d’A Vida para todos aqueles dignos.",
+     "poder": "abraco-d-a-vida"
+    }
+   ],
+   "expiacao": "Sacrificar bem estar próprio ou se colocar em perigo para proteger alguém mais fraco e em desvantagem perante A Morte.",
+   "poderesTexto": "Abraço d’A Vida, Corpo São e Mente Sana, Misericórdia com os Fracos.",
+   "poderesConcedidos": [
+    "abraco-d-a-vida",
+    "corpo-sao-e-mente-sana",
+    "misericordia-com-os-fracos"
+   ]
+  },
+  {
+   "id": "o-monitor",
+   "nome": "O Monitor",
+   "fonte": "skyfall",
+   "pagina": 42,
+   "ritos": "Se manter afastado o suficiente para não ser notado, mas próximo o suficiente para testemunhar; vestir-se de acordo com a ocasião, demonstrando grande afinco e dedicação ao ambiente; relatar testemunhos de maneira eloquente e precisa.",
+   "simbolo": "Colar de escamas coloridas de iguana.",
+   "energiaTexto": "Positiva ou negativa (escolher ao se tornar devoto).",
+   "energia": "escolha",
+   "armaPreferida": "Espada longa.",
+   "armaPreferidaId": "espada-longa",
+   "dogmas": [
+    {
+     "texto": "Permanecer vigilante, mesmo quando descansa.",
+     "poder": "permanecer-vigilante"
+    },
+    {
+     "texto": "Adequar-se ao meio é o caminho para testemunhar.",
+     "poder": "adequar-se-ao-meio"
+    },
+    {
+     "texto": "Interfira quando necessário.",
+     "poder": "interfira-quando-necessario"
+    }
+   ],
+   "expiacao": "Contemplar o arcanum em sua totalidade. Para isso, o devoto precisa passar um dia inteiro dormindo. No final do descanso, role 1d10. Se cair 1, o devoto encontrou um dragão em seu sono. Em um dia, o personagem morrerá e um draco nascerá de seu corpo.",
+   "poderesTexto": "Adequar-se ao Meio, Interfira Quando Necessário, Permanecer Vigilante.",
+   "poderesConcedidos": [
+    "adequar-se-ao-meio",
+    "interfira-quando-necessario",
+    "permanecer-vigilante"
+   ]
+  }
+ ],
+ "poderes": [
+  {
+   "id": "a-civilidade-e-o-equilibrio",
+   "nome": "A Civilidade e o Equilíbrio",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você se torna imune a efeitos de encantamento e recebe +5 em testes de Intuição para perceber mentiras. Além disso, você recebe -5 em testes de Enganação para mentir.",
+   "preRequisito": null,
+   "deuses": [
+    "a-ordem"
+   ]
+  },
+  {
+   "id": "a-lei",
+   "nome": "A Lei",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você recebe +2 em Conhecimento. Além disso, sempre que registrar de maneira escrita uma lei ou costume, você pode gastar 1 PM para decorar aquela informação. Uma vez decorada, você nunca esquece dela.",
+   "preRequisito": null,
+   "deuses": [
+    "a-ordem"
+   ]
+  },
+  {
+   "id": "a-sorte-sorri",
+   "nome": "A Sorte Sorri",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Quando gasta PC, você rola um d8 (ou d10, se já for d8).",
+   "preRequisito": null,
+   "deuses": [
+    "a-sorte"
+   ]
+  },
+  {
+   "id": "abraco-ctonico",
+   "nome": "Abraço Ctônico",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você pode usar uma ação padrão e 1 PM para disparar um projétil que causa 2d6 pontos de ácido contra um alvo no alcance médio (Reflexos reduz o dano à metade, CD Sab). Caso se torne capaz de lançar magias de 2º círculo, você aprende Flecha Ácida. **[mágico]**",
+   "preRequisito": null,
+   "deuses": [
+    "a-terra"
+   ],
+   "magico": true
+  },
+  {
+   "id": "abraco-d-a-vida",
+   "nome": "Abraço d’A Vida",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você aprende e pode lançar a magia *Curar Ferimentos*. Se aprender essa magia novamente você reduz seu custo em -1 PM. **[mágico]**",
+   "preRequisito": null,
+   "deuses": [
+    "a-vida"
+   ],
+   "magico": true
+  },
+  {
+   "id": "adequar-se-ao-meio",
+   "nome": "Adequar-se ao Meio",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você recebe +2 em Furtividade, Enganação e Diplomacia.",
+   "preRequisito": null,
+   "deuses": [
+    "o-monitor"
+   ]
+  },
+  {
+   "id": "aquilo-que-alimenta-o-fogo",
+   "nome": "Aquilo Que Alimenta o Fogo",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você recebe +4 em testes que envolvam descobrir as intenções e desejos de outra criatura.",
+   "preRequisito": null,
+   "deuses": [
+    "a-furia"
+   ]
+  },
+  {
+   "id": "aprimorar-e-desenvolver",
+   "nome": "Aprimorar e Desenvolver",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Ao completar um descanso, você pode gastar 2 PM para improvisar uma melhoria em um item mundano (sem modificações prévias). Escolha uma melhoria para o item, exceto material especial. Enquanto a melhoria continuar no item, seus PM ficam presos nele. Você pode desfazer a melhoria com uma ação completa.",
+   "preRequisito": null,
+   "deuses": [
+    "a-arquiteta"
+   ]
+  },
+  {
+   "id": "chamas-da-vinganca",
+   "nome": "Chamas da Vingança",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você pode usar uma ação de movimento e 1 PM para se envolver em chamas místicas até o final da cena. Apesar das chamas não queimarem, elas concedem +2 em testes de ataque e rolagens dano. Enquanto estiver rodeado delas, você não pode executar nenhuma ação que exija paciência ou concentração (como usar a perícia Furtividade ou lançar magias). As Chamas da Vingança terminam se, ao fim da rodada, você não tiver atacado nem sido alvo de um efeito hostil. **[mágico]**",
+   "preRequisito": null,
+   "deuses": [
+    "a-furia"
+   ],
+   "magico": true
+  },
+  {
+   "id": "corpo-sao-e-mente-sana",
+   "nome": "Corpo São e Mente Sana",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você recebe +2 em Fortitude e Vontade.",
+   "preRequisito": null,
+   "deuses": [
+    "a-vida"
+   ]
+  },
+  {
+   "id": "dedicar-se-ao-outro",
+   "nome": "Dedicar-se Ao Outro",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Sempre que auxiliar um personagem em um teste você pode usar 1 PM para dobrar o bônus concedido.",
+   "preRequisito": null,
+   "deuses": [
+    "a-caridade"
+   ]
+  },
+  {
+   "id": "dor-em-combustivel",
+   "nome": "Dor em Combustível",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você ganha 1d6 PM temporário na primeira vez que receber dano em uma cena.",
+   "preRequisito": null,
+   "deuses": [
+    "a-furia"
+   ]
+  },
+  {
+   "id": "em-constante-movimento",
+   "nome": "Em Constante Movimento",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você pode gastar 1 PM para aumentar seu deslocamento em 3m e receber +2 em testes de Acrobacia e Atletismo até o final da cena. O efeito acaba prematuramente se não se movimentar durante seu turno.",
+   "preRequisito": null,
+   "deuses": [
+    "a-mare"
+   ]
+  },
+  {
+   "id": "encare-o-inexoravel",
+   "nome": "Encare o Inexorável",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você recebe +2 em um teste de resistência à sua escolha (Fortitude, Reflexos ou Vontade).",
+   "preRequisito": null,
+   "deuses": [
+    "a-morte"
+   ]
+  },
+  {
+   "id": "forca-equivalente",
+   "nome": "Força Equivalente",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você causa +2 de dano em criaturas que te causaram dano nessa cena.",
+   "preRequisito": null,
+   "deuses": [
+    "a-mare"
+   ]
+  },
+  {
+   "id": "interfira-quando-necessario",
+   "nome": "Interfira Quando Necessário",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Uma vez por cena no começo do turno de outra criatura, você pode gastar 2 PM para realizar uma ação padrão. Se o fizer, você não tem uma ação padrão no seu próximo turno.",
+   "preRequisito": null,
+   "deuses": [
+    "o-monitor"
+   ]
+  },
+  {
+   "id": "misericordia-com-os-fracos",
+   "nome": "Misericórdia Com os Fracos",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Você recebe +4 em testes de Diplomacia com criaturas que possuem menos PV do que a metade dos seus PV totais. Além disso, você pode causar dano não letal sem penalidade no ataque enquanto causar dano de impacto.",
+   "preRequisito": null,
+   "deuses": [
+    "a-vida"
+   ]
+  },
+  {
+   "id": "negue-a-escuridao",
+   "nome": "Negue a Escuridão",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Ao se tornar um devoto d’A Morte, você abandona seus Pontos de Sombra. A partir desse momento, você não pode mais negociar com essa entidade. Os Pontos de Sombra que você abandonou se tornam Efígies, as Moedas d’A Morte, que aparecem magicamente no seu bolso. Enquanto tiver Efígies, você pode recuperar PV normalmente (ver Pontos de Sombra, página @@).\n\nSempre que você for para o corredor da morte, antes de fazer o teste para estabilizar, você pode escolher gastar uma de suas Efígies. Se o fizer, você retorna com 1 PV. **[mágico]**",
+   "preRequisito": null,
+   "deuses": [
+    "a-morte"
+   ],
+   "magico": true
+  },
+  {
+   "id": "o-acaso-ira-te-proteger",
+   "nome": "O Acaso Irá Te Proteger",
+   "fonte": "skyfall",
+   "pagina": 43,
+   "grupo": "concedido",
+   "texto": "Sempre que usar um PC para diminuir a rolagem de um inimigo, você pode gastar 1 PM para receber redução de dano até o começo do seu próximo turno. O valor de redução de dano é igual ao resultado do dado.",
+   "preRequisito": null,
+   "deuses": [
+    "a-sorte"
+   ]
+  },
+  {
+   "id": "o-imovel-e-eterno",
+   "nome": "O Imóvel é Eterno",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você recebe +2 em qualquer teste que envolva resistir a movimento forçado (incluindo as manobras derrubar e empurrar). Além disso, você reduz em 3m todas as distâncias de movimento forçado.",
+   "preRequisito": null,
+   "deuses": [
+    "a-terra"
+   ]
+  },
+  {
+   "id": "o-vento-e-a-agua",
+   "nome": "O Vento e A Água",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você pode gastar 1 PM e uma ação completa para analisar o ambiente à sua volta. Você recebe +4 em testes de Investigação, Iniciativa e Percepção até o final da cena para interagir com este ambiente.",
+   "preRequisito": null,
+   "deuses": [
+    "a-mare"
+   ]
+  },
+  {
+   "id": "o-oficio-edifica-a-alma",
+   "nome": "O Ofício Edifica a Alma",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você se torna treinado em Ofício (qualquer, a sua escolha). Se já for treinado nessa perícia, em vez disso você recebe +2 nela.",
+   "preRequisito": null,
+   "deuses": [
+    "a-arquiteta"
+   ]
+  },
+  {
+   "id": "o-premio",
+   "nome": "O Prêmio",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você sempre encontra um excelente negócio. Você consegue vender itens por 10% a mais que o normal e comprar por 10% a menos.",
+   "preRequisito": null,
+   "deuses": [
+    "a-sorte"
+   ]
+  },
+  {
+   "id": "o-verdadeiro-contato",
+   "nome": "O Verdadeiro Contato",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Enquanto estiver cego e estiver em contato direto com o solo, você tem uma percepção especial em alcance curto (percepção às cegas). Essa percepção faz com que você sinta qualquer vibração na terra, efetivamente ignorando a condição cego para criaturas e efeitos tocando o solo em alcance curto. Você pode gastar 1 PM para ampliar essa percepção para alcance médio até final do seu turno.",
+   "preRequisito": null,
+   "deuses": [
+    "a-terra"
+   ]
+  },
+  {
+   "id": "partilhar-o-fardo",
+   "nome": "Partilhar o Fardo",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você pode usar uma ação padrão e 1 PM para tocar um aliado. Até final da cena, enquanto estiverem em alcance curto um do outro, quando o aliado sofrer dano você pode usar sua reação e 1 PM para fazer com que o alvo sofra apenas metade do dano; a outra metade do dano é transferida a você.",
+   "preRequisito": null,
+   "deuses": [
+    "a-caridade"
+   ]
+  },
+  {
+   "id": "paz-no-fim",
+   "nome": "Paz No Fim",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Quando seu personagem morrer, você pode escolher um benefício de aposentadoria para ele.",
+   "preRequisito": null,
+   "deuses": [
+    "a-morte"
+   ]
+  },
+  {
+   "id": "permanecer-vigilante",
+   "nome": "Permanecer Vigilante",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você é imune à condição desprevenido. Além disso, você recebe +2 em Percepção e Iniciativa.",
+   "preRequisito": null,
+   "deuses": [
+    "o-monitor"
+   ]
+  },
+  {
+   "id": "planejar-e-improvisar",
+   "nome": "Planejar e Improvisar",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você não sofre penalidades em testes de perícia por não ter as ferramentas apropriadas. Quando tiver as ferramentas, recebe +2 no teste de perícia.",
+   "preRequisito": null,
+   "deuses": [
+    "a-arquiteta"
+   ]
+  },
+  {
+   "id": "presentear-e-dar-o-coracao",
+   "nome": "Presentear é Dar o Coração",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Sempre que você usar um PC para outro jogador, ele rola 2d6 e escolhe o resultado.",
+   "preRequisito": null,
+   "deuses": [
+    "a-caridade"
+   ]
+  },
+  {
+   "id": "restaurar-o-caos",
+   "nome": "Restaurar o Caos",
+   "fonte": "skyfall",
+   "pagina": 44,
+   "grupo": "concedido",
+   "texto": "Você pode gastar um PC para escolher 10 em qualquer teste. Você só pode usar esse poder antes de rolar o dado do teste.",
+   "preRequisito": null,
+   "deuses": [
+    "a-ordem"
+   ]
+  }
+ ],
+ "idiomas": [
+  {
+   "id": "comum",
+   "nome": "Comum",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "inicial": true,
+   "texto": "Todo personagem inicia sua carreira falando o idioma comum e um número adicional igual a 1 + Inteligência."
+  },
+  {
+   "id": "abissal",
+   "nome": "Abissal",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Falado por demônios de Varmah."
+  },
+  {
+   "id": "anuri",
+   "nome": "Anuri",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Idioma mais falado no Reino de Blurgh’ta."
+  },
+  {
+   "id": "bo",
+   "nome": "Bo",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Idioma originário da República de Wam’Mawina."
+  },
+  {
+   "id": "celestial",
+   "nome": "Celestial",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Compreendido por Seraphs em Lápis."
+  },
+  {
+   "id": "draconico",
+   "nome": "Dracônico",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Falado por dragões e suas criações."
+  },
+  {
+   "id": "toranio",
+   "nome": "Tôranio",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Falado principalmente na região da Segunda Grande Queda."
+  },
+  {
+   "id": "elfico",
+   "nome": "Élfico",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Idioma oficial das Cortes Élficas."
+  },
+  {
+   "id": "kia",
+   "nome": "Kia",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Idioma oficial de Kiki."
+  },
+  {
+   "id": "kishi",
+   "nome": "Kishi",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Idioma adotado em toda região de Tatsumari."
+  },
+  {
+   "id": "vampy",
+   "nome": "Vampy",
+   "fonte": "skyfall",
+   "pagina": 6,
+   "texto": "Idioma usado em Kravokia e no Deserto de Mirmir."
+  }
+ ],
+ "armas": [
+  {
+   "id": "pistola-de-duelo",
+   "nome": "Pistola de duelo",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "fogo",
+   "proposito": "distancia",
+   "empunhadura": "uma",
+   "preco": 90,
+   "dano": "2d4",
+   "critico": "x2",
+   "alcance": "Curto",
+   "tipo": "Perfuração",
+   "espacos": 1,
+   "texto": "Arma de fogo pequena, usada em duelos a curta distância. Recarregar uma pistola de duelo é uma ação padrão.",
+   "substituiArmasDeFogoT20": true
+  },
+  {
+   "id": "revolver",
+   "nome": "Revólver",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "fogo",
+   "proposito": "distancia",
+   "empunhadura": "uma",
+   "preco": 250,
+   "dano": "2d6",
+   "critico": "x2",
+   "alcance": "Médio",
+   "tipo": "Perfuração",
+   "espacos": 1,
+   "texto": "Arma de fogo com tambor rotativo, rápida em disparos múltiplos. Pode disparar 4 vezes antes de precisar recarregar.",
+   "substituiArmasDeFogoT20": true
+  },
+  {
+   "id": "canhao-de-chao",
+   "nome": "Canhão de chão",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "fogo",
+   "proposito": "distancia",
+   "empunhadura": "duas",
+   "preco": 450,
+   "dano": "2d10",
+   "critico": "x3",
+   "alcance": "Médio",
+   "tipo": "Perfuração",
+   "espacos": 2,
+   "texto": "Arma de fogo de grande calibre, usada para ataques a longa distância. Recarregar um canhão de chão é uma ação padrão. Um canhão de chão é uma arma *desbalanceada*.",
+   "substituiArmasDeFogoT20": true
+  },
+  {
+   "id": "escopeta",
+   "nome": "Escopeta",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "fogo",
+   "proposito": "distancia",
+   "empunhadura": "duas",
+   "preco": 600,
+   "dano": "2d8",
+   "critico": "19/x3",
+   "alcance": "Curto",
+   "tipo": "Perfuração",
+   "espacos": 2,
+   "texto": "Arma de fogo de cano curto, eficaz em curta distância. Recarregar uma escopeta é uma ação padrão.",
+   "substituiArmasDeFogoT20": true
+  },
+  {
+   "id": "rifle",
+   "nome": "Rifle",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "fogo",
+   "proposito": "distancia",
+   "empunhadura": "duas",
+   "preco": 750,
+   "dano": "2d8",
+   "critico": "19/x3",
+   "alcance": "Longo",
+   "tipo": "Perfuração",
+   "espacos": 2,
+   "texto": "Arma de fogo de longo alcance, de alta precisão para tiros a distância.",
+   "substituiArmasDeFogoT20": true
+  },
+  {
+   "id": "bumerangue",
+   "nome": "Bumerangue",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "marcial",
+   "proposito": "corpo",
+   "empunhadura": "uma",
+   "preco": 10,
+   "dano": "1d8",
+   "critico": "19",
+   "alcance": "Médio",
+   "tipo": "Impacto",
+   "espacos": 1,
+   "texto": "Arma arremessável que pode retornar ao lançador; um bumerangue retorna para a mão de seu dono no final do turno em que foi arremessada."
+  },
+  {
+   "id": "leque-skyfall",
+   "nome": "Leque",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "marcial",
+   "proposito": "corpo",
+   "empunhadura": "uma",
+   "preco": 100,
+   "dano": "1d4",
+   "critico": "x2",
+   "alcance": null,
+   "tipo": "Corte",
+   "espacos": 1,
+   "texto": "Objeto disfarçado como arma, com lâminas ocultas. É uma arma *ágil* que fornece +5 em testes de Ladinagem para ocultá-la."
+  },
+  {
+   "id": "lamina-retratil",
+   "nome": "Lâmina Retrátil",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "marcial",
+   "proposito": "corpo",
+   "empunhadura": "uma",
+   "preco": 35,
+   "dano": "1d6",
+   "critico": "x3",
+   "alcance": null,
+   "tipo": "Corte",
+   "espacos": 1,
+   "texto": "Arma pequena e escondida, surge inesperadamente para ataques rápidos. É uma arma ágil que concede +2 em Iniciativa."
+  },
+  {
+   "id": "piolet",
+   "nome": "Piolet",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "marcial",
+   "proposito": "corpo",
+   "empunhadura": "uma",
+   "preco": 100,
+   "dano": "1d6",
+   "critico": "x4",
+   "alcance": null,
+   "tipo": "Corte",
+   "espacos": 1,
+   "texto": "Ferramenta de escalada adaptada como arma, com ponta e lâmina. É uma arma *ágil* que concede +2 em testes de Atletismo para escalar."
+  },
+  {
+   "id": "sabre-flexivel",
+   "nome": "Sabre Flexível",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "marcial",
+   "proposito": "corpo",
+   "empunhadura": "uma",
+   "preco": 60,
+   "dano": "1d8",
+   "critico": "18/x3",
+   "alcance": null,
+   "tipo": "Perfuração",
+   "espacos": 2,
+   "texto": "Espada fina e extremamente flexível, usada em golpes precisos. É uma arma *ágil*."
+  },
+  {
+   "id": "yedo",
+   "nome": "Yedo",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "marcial",
+   "proposito": "corpo",
+   "empunhadura": "uma",
+   "preco": 100,
+   "dano": "1d8/1d10",
+   "critico": "19",
+   "alcance": null,
+   "tipo": "Corte",
+   "espacos": 2,
+   "texto": "Espada tradicional de Tatsumari, longa e ligeiramente curva. É uma arma *level* e *versátil*."
+  },
+  {
+   "id": "foice-e-corrente",
+   "nome": "Foice e Corrente",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "marcial",
+   "proposito": "corpo",
+   "empunhadura": "duas",
+   "preco": 25,
+   "dano": "1d4/1d6",
+   "critico": "19/x3",
+   "alcance": "Curto",
+   "tipo": "Corte",
+   "espacos": 2,
+   "texto": "Combinação de foice ligada a uma corrente, para ataques versáteis. É uma arma *ágil*, *alongada* e *dupla*. Pode ser arremessada, mas perde sua habilidade *dupla*; depois do ataque o atacante puxa a corrente e recebe a arma de volta."
+  },
+  {
+   "id": "wol-do",
+   "nome": "Wol-Do",
+   "fonte": "skyfall",
+   "pagina": 46,
+   "categoria": "marcial",
+   "proposito": "corpo",
+   "empunhadura": "duas",
+   "preco": 150,
+   "dano": "2d8",
+   "critico": "19",
+   "alcance": null,
+   "tipo": "Corte",
+   "espacos": 2,
+   "texto": "Espécie de alabarda com lâmina curva em uma extremidade da haste. É uma arma *alongada* e *leve*."
+  }
+ ],
+ "materiais": [
+  {
+   "id": "aco-indigo",
+   "nome": "Aço-Índigo",
+   "fonte": "skyfall",
+   "pagina": 47,
+   "para": [
+    "arma",
+    "armadura",
+    "esoterico"
+   ],
+   "preRequisito": null,
+   "texto": "Uma liga metálica produzida a partir de engenharia magitec que combina aços de alta qualidade com propriedades mágicas de aetherium.\n\n**Arma.** Aumenta a margem de ameaça em 1.\n\n**Armadura.** Armaduras leves feitas desse material permitem que o conjurador lance magias sem precisar realizar o teste de Misticismo. Armaduras pesadas não aplicam sua penalidade de armadura em testes de Misticismo para lançar magia.\n\n**Esotérico.** Escolha uma magia. Seu custo é reduzido em -1 PM, cumulativo com outras reduções de custo.",
+   "precos": {
+    "arma": 1000,
+    "armaduraLeve": 1000,
+    "armaduraPesada": 4000,
+    "escudo": null,
+    "esoterico": 1000
+   }
+  },
+  {
+   "id": "estofamento",
+   "nome": "Estofamento",
+   "fonte": "skyfall",
+   "pagina": 47,
+   "para": [
+    "armadura"
+   ],
+   "preRequisito": null,
+   "texto": "Feito com pelo de alpacas, esse estofamento ajuda aventureiros em seus descansos e viagens pelos ermos gelados.\n\n**Armadura.** A recuperação não pode cair abaixo de condições normais e, se dormir com armadura pesada, não fica fatigado. Além disso, você recebe redução de frio 5 (ou 10, com armaduras pesadas) e +5 para resistir a efeitos climáticos de frio.",
+   "precos": {
+    "arma": null,
+    "armaduraLeve": 500,
+    "armaduraPesada": 1000,
+    "escudo": null,
+    "esoterico": null
+   }
+  },
+  {
+   "id": "ferro-varmahniano",
+   "nome": "Ferro Varmahniano",
+   "fonte": "skyfall",
+   "pagina": 47,
+   "para": [
+    "arma",
+    "armadura",
+    "escudo"
+   ],
+   "preRequisito": null,
+   "texto": "Aventureiros destemidos (ou loucos) o suficiente para enfrentar os perigos de Varmah podem encontrar veios de um raro minério que, quando preparado corretamente, se tornam uma liga ferrosa altamente resistente.\n\n**Arma.** Aumenta o dano em um passo.\n\n**Armadura e escudo.** Fornece redução de dano: armaduras leves e escudos, RD 2; armaduras pesadas, RD 5.",
+   "precos": {
+    "arma": 1500,
+    "armaduraLeve": 1500,
+    "armaduraPesada": 7000,
+    "escudo": 1500,
+    "esoterico": null
+   }
+  },
+  {
+   "id": "nacar",
+   "nome": "Nácar",
+   "fonte": "skyfall",
+   "pagina": 47,
+   "para": [
+    "arma",
+    "armadura",
+    "escudo"
+   ],
+   "preRequisito": null,
+   "texto": "Este raro material é encontrado somente nos corpos de Profundos.\n\n**Arma.** Conta como mágica para vencer redução de dano. Além disso, habilidades ativadas ao se fazer um ataque ou usar a ação agredir têm seu custo em PM reduzido em –1.\n\n**Armadura e escudo.** Fornece resistência a magia +2.",
+   "precos": {
+    "arma": 500,
+    "armaduraLeve": 1000,
+    "armaduraPesada": null,
+    "escudo": 1000,
+    "esoterico": null
+   }
+  },
+  {
+   "id": "magmatita",
+   "nome": "Magmatita",
+   "fonte": "skyfall",
+   "pagina": 47,
+   "para": [
+    "arma",
+    "armadura",
+    "escudo",
+    "esoterico"
+   ],
+   "preRequisito": null,
+   "texto": "Esse material só é encontrado em dois lugares de Opath: dentro do vulcão Tief e nas ruínas das profundas cidadelas anãs.\n\n**Arma.** Causa +2 pontos de dano de fogo.\n\n**Armadura e escudo.** Fornece redução de fogo: armaduras leves e escudos, redução 5; armaduras pesadas, redução 10.\n\n**Esotérico.** Quando lança uma magia de fogo que causa dano, você pode rolar novamente qualquer resultado 1 na rolagem de dano dela.",
+   "precos": {
+    "arma": 1000,
+    "armaduraLeve": 500,
+    "armaduraPesada": 1000,
+    "escudo": 500,
+    "esoterico": 1000
+   }
+  },
+  {
+   "id": "ossada-de-sauros",
+   "nome": "Ossada de Sauros",
+   "fonte": "skyfall",
+   "pagina": 47,
+   "para": [
+    "arma",
+    "armadura",
+    "escudo",
+    "esoterico"
+   ],
+   "preRequisito": null,
+   "texto": "Equipamentos feitos com ossadas de sauros são deformados e estranhos, podendo modificar sua densidade.\n\n**Arma.** Uma arma de uma mão se torna leve. Um arma de duas mãos ocupa um espaço a menos.\n\n**Armadura e escudo.** Diminuem a penalidade de armadura em 2. Armaduras pesadas de ossada permitem que seu usuário aplique até dois pontos de seu bônus de Destreza na Defesa.\n\n**Esotérico.** Permite que você pague +2 PM ao lançar uma magia para aumentar a CD dela em +2.",
+   "precos": {
+    "arma": 1000,
+    "armaduraLeve": 1000,
+    "armaduraPesada": 4000,
+    "escudo": 1000,
+    "esoterico": null
+   }
+  }
+ ],
+ "aposentadoria": [
+  {
+   "id": "bencao-ou-pacto",
+   "nome": "Bênção ou Pacto",
+   "fonte": "skyfall",
+   "pagina": 49,
+   "texto": "O personagem aposentado fez um pacto com uma entidade ou recebe poder de origem misteriosa. Ele escolhe um acontecimento e uma magia a ser lançada naquele momento, sem gastar PM. A magia é lançada pela entidade na forma de uma bênção, como um efeito mágico sobrenatural. A magia só pode ser lançada uma vez e o benefício é perdido em seguida.\n\nA magia pode ser escolhida com aprimoramentos, com PM totais igual ao nível do personagem aprimorado. O nível da magia depende do nível do personagem aposentado. 1ª círculo para personagens até 3º nível, 2º círculo para personagens de 4º a 6º nível, 3º círculo para personagens de 7º ao 10º nível, 4º círculo para personagens de 11º ao 13º nível e 5º círculo para personagens acima do 13º nível."
+  },
+  {
+   "id": "conhecimento-magico",
+   "nome": "Conhecimento Mágico",
+   "fonte": "skyfall",
+   "pagina": 49,
+   "texto": "Magia é algo poderoso e complexo, mas pode ser ensinado. O aposentado ensina uma ou mais de suas magias para alguém do seu grupo.\n\n*Iniciante:* Escolha uma magia que o personagem aposentado possa conjurar. O personagem escolhido aprende uma magia.\n\n*Veterano:* Escolha duas magias que o personagem aposentado possa conjurar. O personagem escolhido aprende as magias escolhida.\n\n*Campeão ou Lenda:* Escolha duas magias que o personagem aposentado possa conjurar. O personagem escolhido aprende as magias escolhidas e elas custam -1 PM para serem lançadas (cumulativo com outros redutores de PM).",
+   "patamares": {
+    "iniciante": "Escolha uma magia que o personagem aposentado possa conjurar. O personagem escolhido aprende uma magia.",
+    "veterano": "Escolha duas magias que o personagem aposentado possa conjurar. O personagem escolhido aprende as magias escolhida.",
+    "campeaoOuLenda": "Escolha duas magias que o personagem aposentado possa conjurar. O personagem escolhido aprende as magias escolhidas e elas custam -1 PM para serem lançadas (cumulativo com outros redutores de PM)."
+   }
+  },
+  {
+   "id": "escudeiro",
+   "nome": "Escudeiro",
+   "fonte": "skyfall",
+   "pagina": 49,
+   "texto": "O personagem se aposenta, mas deixa um aliado de confiança para o grupo. Ao escolher esse benefício, escolha um parceiro do mesmo patamar (mestre para lendas e campeões) para acompanhar o grupo."
+  },
+  {
+   "id": "favor-e-influencia",
+   "nome": "Favor e Influência",
+   "fonte": "skyfall",
+   "pagina": 49,
+   "texto": "O personagem deixou a carreira de aventureiro para se aposentar em uma posição de poder e influência e pode ajudar o grupo.\n\n*Iniciante:* Escolha uma perícia. Na próxima vez que o grupo for realizar um teste dessa perícia, qualquer personagem pode rolar dois dados e escolher o melhor resultado nesse teste. Esse efeito é perdido depois de usado.\n\n*Veterano:* Escolha uma perícia na qual o personagem aposentado seja treinado. Uma vez por sessão, qualquer personagem pode rolar dois dados e escolher o resultado em um teste da perícia escolhida.\n\n*Campeão ou Lenda:* O mesmo que Veterano, mas para três perícias.",
+   "patamares": {
+    "iniciante": "Escolha uma perícia. Na próxima vez que o grupo for realizar um teste dessa perícia, qualquer personagem pode rolar dois dados e escolher o melhor resultado nesse teste. Esse efeito é perdido depois de usado.",
+    "veterano": "Escolha uma perícia na qual o personagem aposentado seja treinado. Uma vez por sessão, qualquer personagem pode rolar dois dados e escolher o resultado em um teste da perícia escolhida.",
+    "campeaoOuLenda": "O mesmo que Veterano, mas para três perícias."
+   }
+  },
+  {
+   "id": "heranca",
+   "nome": "Herança",
+   "fonte": "skyfall",
+   "pagina": 49,
+   "texto": "Por conta de algum fortúnio da vida, o personagem aposentado não precisa se seu equipamento para começar sua vida aposentado e pode dar uma herança monetária para o grupo.\n\n*Iniciante:* O personagem aposentado deixa 50% do seu dinheiro com o grupo.\n\n*Veterano:* O mesmo que iniciante, mas deixa também um item que possui, a sua escolha.\n\n*Campeão ou Lenda:* O mesmo que Veterano, mas o personagem pode escolher um item da tabela de tesouros de nível 8 para o grupo.",
+   "patamares": {
+    "iniciante": "O personagem aposentado deixa 50% do seu dinheiro com o grupo.",
+    "veterano": "O mesmo que iniciante, mas deixa também um item que possui, a sua escolha.",
+    "campeaoOuLenda": "O mesmo que Veterano, mas o personagem pode escolher um item da tabela de tesouros de nível 8 para o grupo."
+   }
+  },
+  {
+   "id": "servico-de-fabricacao",
+   "nome": "Serviço de Fabricação",
+   "fonte": "skyfall",
+   "pagina": 49,
+   "texto": "O aposentado utiliza seus conhecimentos de fabricação de itens para ajudar o grupo de longe.\n\n*Iniciante:* O personagem aposentado pode fabricar um item custando 25% a menos.\n\n*Veterano:* O personagem aposentado pode fabricar itens de uma categoria à sua escolha custando 25% a menos.\n\n*Campeão ou Lenda:* O mesmo que Veterano, mas o desconto fica em 50%.",
+   "patamares": {
+    "iniciante": "O personagem aposentado pode fabricar um item custando 25% a menos.",
+    "veterano": "O personagem aposentado pode fabricar itens de uma categoria à sua escolha custando 25% a menos.",
+    "campeaoOuLenda": "O mesmo que Veterano, mas o desconto fica em 50%."
+   }
+  },
+  {
+   "id": "treinamento",
+   "nome": "Treinamento",
+   "fonte": "skyfall",
+   "pagina": 49,
+   "texto": "O personagem é aposentado, mas treina alguém do grupo para que possa realizar um feito novo.\n\n*Iniciante:* Escolha uma perícia na qual o personagem aposentado seja treinado. O personagem escolhido pode gastar um Ponto de Catarse para ser considerado treinado na perícia até o final da cena. Esse efeito acontece uma vez e depois o personagem perde o benefício.\n\n*Veterano:* Escolha uma perícia na qual o personagem aposentado é treinado. O personagem escolhido se torna treinado na perícia escolhida.\n\n*Campeão ou Lenda:* Escolha um poder que o personagem aposentado possui. O personagem escolhido benefício recebe esse poder (mas precisa cumprir quaisquer requisitos).",
+   "patamares": {
+    "iniciante": "Escolha uma perícia na qual o personagem aposentado seja treinado. O personagem escolhido pode gastar um Ponto de Catarse para ser considerado treinado na perícia até o final da cena. Esse efeito acontece uma vez e depois o personagem perde o benefício.",
+    "veterano": "Escolha uma perícia na qual o personagem aposentado é treinado. O personagem escolhido se torna treinado na perícia escolhida.",
+    "campeaoOuLenda": "Escolha um poder que o personagem aposentado possui. O personagem escolhido benefício recebe esse poder (mas precisa cumprir quaisquer requisitos)."
+   }
+  }
+ ]
+}

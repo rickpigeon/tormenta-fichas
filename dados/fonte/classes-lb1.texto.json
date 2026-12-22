@@ -1,0 +1,2396 @@
+{
+ "classes": [
+  {
+   "id": "arcanista",
+   "nome": "Arcanista",
+   "fonte": "lb",
+   "pagina": 36,
+   "descricaoCurta": "Um conjurador de magias arcanas, por meio de estudo, um foco ou dom natural.",
+   "descricao": "A magia é a força mais poderosa de Arton. Está presente em todas as grandes maravilhas deste mundo, impregnada nas muralhas e torres dos maiores castelos e masmorras. Criaturas fantásticas são tocadas pela magia, armas e artefatos lendários são imbuídos de poder mágico. Mesmo assim, a magia permanece um mistério. Ninguém pode dizer que compreende totalmente esta força caprichosa, imprevisível, devastadora e deslumbrante. A magia esconde segredos infinitos, desde o truque de um ilusionista de rua até o poder de uma bola de fogo, desde o encanto para aprimorar uma espada até o segredo de cruzar dimensões.\n\nO arcanista é o grande mestre da magia. Muitos aventureiros aprendem algum rudimento das artes místicas, mas não têm noção de seu verdadeiro potencial e do perigo inerente a usá-las sem aprofundamento. Apenas um arcanista dedicado é capaz de dobrar a própria realidade.\n\nEste entendimento pode mexer com a mente de qualquer um. Alguns arcanistas se tornam arrogantes e distantes — como não se sentir superior possuindo poder para quebrar leis naturais? Os deuses podem comandar a Criação, mas os arcanistas conhecem as brechas no que eles criaram e sabem que nem todos os comandos divinos precisam ser seguidos. Outros arcanistas, vislumbrando algo tão maior que eles mesmos, tornam-se humildes, até mesmo niilistas. Prefeririam continuar na ignorância a ter noção do “outro lado” da realidade. Existem até mesmo arcanistas que enlouquecem na busca por poder e conhecimento.\n\nEsta busca é constante, pois a disciplina da magia exige dedicação total. Em início de carreira, os arcanistas costumam ser fracos, frágeis, quase indefesos. Contudo, à medida que sua experiência aumenta, logo se tornam oponentes formidáveis. Em vez de serem protegidos por seus aliados, tomam para si o papel de protetores e líderes.\n\nNenhum arcanista é igual ao outro. Alguns encaram a magia como um conjunto de rituais e fórmulas que deve ser estudado e decorado. Outros têm forte ligação com um objeto de poder, através do qual canalizam seus feitiços. Outros ainda possuem capacidades arcanas brutas dentro de si desde o nascimento, apenas aprendendo a controlar e refinar este potencial. Seja como for, a magia nunca é banal, nunca é sutil e nunca é totalmente previsível. Mesmo em escolas mágicas como a Grande Academia Arcana, professores e alunos ficam fascinados com o que veem todos os dias. Mesmo o mais simples truque exige gestos, invocações, palavras secretas e grande concentração. Mesmo o feitiço mais codificado e esmiuçado esconde facetas que podem surpreender seu usuário.\n\nDescartando armaduras, armas e escudos em favor de robes, livros e varinhas, os arcanistas desafiam os perigos de Arton com seu intelecto, dedicação e personalidade. Abrindo mão de conhecimentos mundanos em troca de segredos obscuros, sabem pouco da vida cotidiana, mas muito sobre a natureza oculta do universo. Dedicando sua juventude ao estudo e aprimoramento, mais tarde se tornam poderosos, invencíveis ou até mesmo imortais.\n\nArcanistas Famosos. Aylarianna Purpúrea, Gradda, Ichabod, Reynard, Ripp, Rufus Domat, Salini Alan, Talude, Vladislav Tpish, Vectorius.",
+   "atributoChave": "Inteligência ou Carisma",
+   "pvInicial": 8,
+   "pvNivel": 2,
+   "pmNivel": 6,
+   "pvTexto": "Um arcanista começa com 8 pontos de vida (+ Constituição) e ganha 2 PV (+ Constituição) por nível.",
+   "pmTexto": "6 PM por nível.",
+   "periciasTexto": "Misticismo (Int) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Diplomacia (Car), Enganação (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).",
+   "proficienciasTexto": "Nenhuma.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Caminho do arcanista, magias (1º círculo)"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Magias (2º círculo), poder de arcanista"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Magias (3º círculo), poder de arcanista"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Magias (4º círculo), poder de arcanista"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Magias (5º círculo), poder de arcanista"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de arcanista"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Alta arcana, poder de arcanista"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "caminho-do-arcanista",
+     "nome": "Caminho do Arcanista",
+     "pagina": 37,
+     "texto": "A magia é um poder incrível, capaz de alterar a realidade. Esse poder tem fontes distintas e cada uma opera conforme suas próprias regras. Escolha uma das opções a seguir. Uma vez feita, essa escolha não pode ser mudada.\n\n- **Bruxo.** Você lança magias através de um foco — uma varinha, cajado, chapéu... Para lançar uma magia, você precisa empunhar o foco com uma mão (e gesticular com a outra) ou fazer um teste de Misticismo (CD 20 + o custo em PM da magia; se falhar, a magia não funciona, mas você gasta os PM mesmo assim). O foco tem RD 10 e PV iguais à metade dos seus, independentemente de seu material ou forma. Se for danificado, é totalmente restaurado na próxima vez que você recuperar seus PM por descanso. Se for destruído (reduzido a 0 PV), você fica atordoado por uma rodada. Você pode recuperar um foco destruído ou perdido com uma semana de trabalho e T$ 100. Seu atributo-chave para magias é Inteligência.\n\n- **Feiticeiro.** Você lança magias através de um poder inato que corre em seu sangue. Escolha uma linhagem como origem de seus poderes (veja a página 39). Você recebe a herança básica da linhagem escolhida. Você não depende de nenhum item ou estudo, mas sua capacidade de aprender magias é limitada — você aprende uma magia nova a cada nível ímpar (3º, 5º, 7º etc.), em vez de a cada nível. Seu atributo-chave para magias é Carisma.\n\n- **Mago.** Você lança magias através de estudo e memorização de fórmulas arcanas. Você só pode lançar magias memorizadas; suas outras magias não podem ser lançadas, mesmo que você tenha pontos de mana para tal. Para memorizar magias, você precisa estudar seu grimório por uma hora. Quando faz isso, escolhe metade das magias que conhece (por exemplo, se conhece 7 magias, escolhe 3). Essas serão suas magias memorizadas. Você pode memorizar magias uma vez por dia. Caso não possa estudar (por não ter tempo, por ter perdido o grimório...), não poderá trocar suas magias memorizadas. Um grimório tem as mesmas estatísticas de um foco (veja acima) e pode ser recuperado da mesma forma. Você começa com uma magia adicional (para um total de 4) e, sempre que ganha acesso a um novo círculo de magias, aprende uma magia adicional daquele círculo. Seu atributo-chave para magias é Inteligência."
+    },
+    {
+     "id": "magias",
+     "nome": "Magias",
+     "pagina": 37,
+     "texto": "Você pode lançar magias arcanas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).\n\nVocê começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar.\n\nSeu atributo-chave para lançar magias é definido pelo seu Caminho (veja acima) e você soma seu atributo-chave no seu total de PM. Veja o Capítulo 4 para as regras de magia."
+    },
+    {
+     "id": "poder-de-arcanista",
+     "nome": "Poder de Arcanista",
+     "pagina": 37,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "alta-arcana",
+     "nome": "Alta Arcana",
+     "pagina": 39,
+     "texto": "No 20º nível, seu domínio das artes arcanas é total. O custo em PM de suas magias arcanas é reduzido à metade (após aplicar aprimoramentos e quaisquer outros efeitos que reduzam custo)."
+    },
+    {
+     "id": "linhagens-sobrenaturais",
+     "nome": "Linhagens Sobrenaturais",
+     "pagina": 39,
+     "texto": "O poder de um feiticeiro vem de seu sangue — mais precisamente, do sangue de um antepassado sobrenatural, como um dragão ou uma fada. Além da capacidade de lançar magias, o feiticeiro herda desse antepassado uma fração de seu poder natural, que ele pode desenvolver ao longo de sua vida. Ao escolher o caminho do feiticeiro, escolha uma linhagem da lista a seguir. Você recebe a herança básica de sua linhagem e pode desenvolver as demais através de poderes de arcanista.\n\n**Linhagem Dracônica**\n\nUm de seus antepassados foi um majestoso dragão. Escolha um tipo de dano entre ácido, eletricidade, fogo ou frio.\n\n- **Básica.** Você soma seu Carisma em seus pontos de vida iniciais e recebe redução de dano 5 ao tipo escolhido.\n\n- **Aprimorada.** Suas magias do tipo escolhido custam –1 PM e causam +1 ponto de dano por dado.\n\n- **Superior.** Você passa a somar o dobro do seu Carisma em seus pontos de vida iniciais e se torna imune a dano do tipo escolhido. Além disso, sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia do tipo escolhido, você recebe uma quantidade de PM temporários igual ao círculo da magia.\n\n**Linhagem Feérica**\n\nSeu sangue foi tocado pelas fadas.\n\n- **Básica.** Você se torna treinado em Enganação e aprende uma magia de 1º círculo de encantamento ou ilusão, arcana ou divina, a sua escolha.\n\n- **Aprimorada.** A CD para resistir a suas magias de encantamento e ilusão aumenta em +2 e suas magias dessas escolas custam –1 PM.\n\n- **Superior.** Você recebe +2 em Carisma. Se uma criatura passar no teste de resistência contra uma magia de encantamento ou ilusão lançada por você, você fica alquebrado até o final da cena.\n\n**Linhagem Rubra**\n\nSeu sangue foi corrompido pela Tormenta.\n\n- **Básica.** Você recebe um poder da Tormenta. Além disso, pode perder outro atributo em vez de Carisma por poderes da Tormenta.\n\n- **Aprimorada.** Escolha uma magia para cada poder da Tormenta que você possui. Essas magias custam –1 PM. Sempre que recebe um novo poder da Tormenta, você pode escolher uma nova magia. Esta herança conta como um poder da Tormenta (exceto para perda de Carisma).\n\n- **Superior.** Você recebe +4 PM para cada poder da Tormenta que tiver. Esta herança conta como um poder da Tormenta (exceto para perda de Carisma)."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "arcano-de-batalha",
+     "nome": "Arcano de Batalha",
+     "pagina": 38,
+     "texto": "Quando lança uma magia, você soma seu atributo-chave na rolagem de dano.",
+     "preRequisito": null
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 38,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "caldeirao-do-bruxo",
+     "nome": "Caldeirão do Bruxo",
+     "pagina": 38,
+     "texto": "Você pode criar poções, como se tivesse o poder geral Preparar Poção. Se tiver ambos, pode criar poções de até 5º círculo.",
+     "preRequisito": "Bruxo, treinado em Ofício (alquimista)"
+    },
+    {
+     "id": "conhecimento-magico",
+     "nome": "Conhecimento Mágico",
+     "pagina": 38,
+     "texto": "Você aprende duas magias de qualquer círculo que possa lançar. Você pode escolher este poder quantas vezes quiser.",
+     "preRequisito": null
+    },
+    {
+     "id": "contramagica-aprimorada",
+     "nome": "Contramágica Aprimorada",
+     "pagina": 38,
+     "texto": "Uma vez por rodada, você pode fazer uma contramágica como uma reação (veja a página 173).",
+     "preRequisito": "Dissipar Magia"
+    },
+    {
+     "id": "envolto-em-misterio",
+     "nome": "Envolto em Mistério",
+     "pagina": 38,
+     "texto": "Sua aparência e postura assombrosas o permitem manipular e assustar pessoas ignorantes ou supersticiosas. O mestre define o que exatamente você pode fazer e quem se encaixa nessa descrição. Como regra geral, você recebe +5 em Enganação e Intimidação contra pessoas não treinadas em Conhecimento ou Misticismo.",
+     "preRequisito": null
+    },
+    {
+     "id": "escriba-arcano",
+     "nome": "Escriba Arcano",
+     "pagina": 38,
+     "texto": "Você pode aprender magias copiando os textos de pergaminhos e grimórios de outros magos. Aprender uma magia dessa forma exige um dia de trabalho e T$ 250 em matérias-primas por PM necessário para lançar a magia. Assim, aprender uma magia de 3º círculo (6 PM) exige 6 dias de trabalho e o gasto de T$ 1.500.",
+     "preRequisito": "Mago, treinado em Ofício (escriba)"
+    },
+    {
+     "id": "especialista-em-escola",
+     "nome": "Especialista em Escola",
+     "pagina": 38,
+     "texto": "Escolha uma escola de magia. A CD para resistir a suas magias dessa escola aumenta em +2.",
+     "preRequisito": "Bruxo ou Mago"
+    },
+    {
+     "id": "familiar",
+     "nome": "Familiar",
+     "pagina": 38,
+     "texto": "Você possui um animal de estimação mágico. Veja o quadro para detalhes.\n\n**Familiares Arcanos** (quadro, p. 38)\n\nUm familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.\n\n- **Borboleta.** A CD dos testes de Vontade para resistir a suas magias aumenta em +1.\n\n- **Cobra.** A CD dos testes de Fortitude para resistir a suas magias aumenta em +1.\n\n- **Coruja.** Quando lança uma magia com alcance de toque, você pode pagar 1 PM para aumentar seu alcance para curto.\n\n- **Corvo.** Quando faz um teste de Misticismo ou Vontade, você pode pagar 1 PM para rolar dois dados e usar o melhor resultado.\n\n- **Falcão.** Você não pode ser surpreendido e nunca fica desprevenido.\n\n- **Gato.** Você recebe visão no escuro e +2 em Furtividade.\n\n- **Lagarto.** A CD dos testes de Reflexos para resistir a suas magias aumenta em +1.\n\n- **Morcego.** Você adquire percepção às cegas em alcance curto.\n\n- **Rato.** Você pode usar seu atributo-chave em Fortitude, no lugar de Constituição.\n\n- **Sapo.** Você soma seu atributo-chave ao seu total de pontos de vida (cumulativo).",
+     "preRequisito": null
+    },
+    {
+     "id": "fluxo-de-mana",
+     "nome": "Fluxo de Mana",
+     "pagina": 38,
+     "texto": "Você pode manter dois efeitos sustentados ativos simultaneamente com apenas uma ação livre, pagando o custo de cada efeito separadamente.",
+     "preRequisito": "10º nível de arcanista"
+    },
+    {
+     "id": "foco-vital",
+     "nome": "Foco Vital",
+     "pagina": 38,
+     "texto": "Se você estiver segurando seu foco e sofrer dano que o levaria a 0 PV ou menos, você fica com 1 PV e o foco perde PV igual ao valor excedente ou até ser destruído (se o foco for destruído, você sofre o dano excedente).",
+     "preRequisito": "Bruxo",
+     "magica": true
+    },
+    {
+     "id": "fortalecimento-arcano",
+     "nome": "Fortalecimento Arcano",
+     "pagina": 38,
+     "texto": "A CD para resistir a suas magias aumenta em +1. Se você puder lançar magias de 4º círculo, em vez disso ela aumenta em +2.",
+     "preRequisito": "5º nível de arcanista"
+    },
+    {
+     "id": "heranca-aprimorada",
+     "nome": "Herança Aprimorada",
+     "pagina": 38,
+     "texto": "Você recebe a herança aprimorada de sua linhagem sobrenatural.",
+     "preRequisito": "Feiticeiro, 6º nível de arcanista"
+    },
+    {
+     "id": "heranca-superior",
+     "nome": "Herança Superior",
+     "pagina": 38,
+     "texto": "Você recebe a herança superior de sua linhagem sobrenatural.",
+     "preRequisito": "Herança Aprimorada, 11º nível de arcanista"
+    },
+    {
+     "id": "magia-pungente",
+     "nome": "Magia Pungente",
+     "pagina": 38,
+     "texto": "Quando lança uma magia, você pode pagar 1 PM para aumentar em +2 a CD para resistir a ela.",
+     "preRequisito": null
+    },
+    {
+     "id": "mestre-em-escola",
+     "nome": "Mestre em Escola",
+     "pagina": 38,
+     "texto": "Escolha uma escola de magia. O custo para lançar magias dessa escola diminui em –1 PM.",
+     "preRequisito": "Especialista em Escola com a escola escolhida, 8º nível de arcanista"
+    },
+    {
+     "id": "poder-magico",
+     "nome": "Poder Mágico",
+     "pagina": 38,
+     "texto": "Você recebe +1 ponto de mana por nível de arcanista. Quando sobe de nível, os PM que recebe por este poder aumentam de acordo. Por exemplo, se escolher este poder no 4º nível, recebe 4 PM. Quando subir para o 5º nível, recebe +1 PM e assim por diante.",
+     "preRequisito": null
+    },
+    {
+     "id": "raio-arcano",
+     "nome": "Raio Arcano",
+     "pagina": 39,
+     "texto": "Você pode gastar uma ação padrão para causar 1d8 pontos de dano de essência num alvo em alcance curto. Esse dano aumenta em +1d8 para cada círculo de magia acima do 1º que você puder lançar. O alvo pode fazer um teste de Reflexos (CD atributo-chave) para reduzir o dano à metade. O raio arcano conta como uma magia para efeitos de habilidades e itens que beneficiem suas magias.",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "raio-elemental",
+     "nome": "Raio Elemental",
+     "pagina": 39,
+     "texto": "Quando usa Raio Arcano, você pode pagar 1 PM para que ele cause dano de ácido, eletricidade, fogo, frio ou trevas, a sua escolha. Se o alvo falhar no teste de Reflexos, sofre uma condição, de acordo com o tipo de dano (veja a descrição das condições na página 394). Ácido: vulnerável por 1 rodada. Eletricidade: ofuscado por 1 rodada. Fogo: fica em chamas. Frio: lento por 1 rodada. Trevas: não pode curar PV por 1 rodada.",
+     "preRequisito": "Raio Arcano",
+     "magica": true
+    },
+    {
+     "id": "raio-poderoso",
+     "nome": "Raio Poderoso",
+     "pagina": 39,
+     "texto": "Os dados de dano do seu Raio Arcano aumentam para d12 e o alcance dele aumenta para médio.",
+     "preRequisito": "Raio Arcano",
+     "magica": true
+    },
+    {
+     "id": "tinta-do-mago",
+     "nome": "Tinta do Mago",
+     "pagina": 39,
+     "texto": "Você pode criar pergaminhos, como se tivesse o poder Escrever Pergaminho. Se tiver ambos, seu custo para criar pergaminhos é reduzido à metade.",
+     "preRequisito": "Mago, treinado em Ofício (escriba)"
+    }
+   ],
+   "quadros": [
+    {
+     "id": "familiares-arcanos",
+     "nome": "Familiares Arcanos",
+     "pagina": 38,
+     "texto": "Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.\n\n- **Borboleta.** A CD dos testes de Vontade para resistir a suas magias aumenta em +1.\n\n- **Cobra.** A CD dos testes de Fortitude para resistir a suas magias aumenta em +1.\n\n- **Coruja.** Quando lança uma magia com alcance de toque, você pode pagar 1 PM para aumentar seu alcance para curto.\n\n- **Corvo.** Quando faz um teste de Misticismo ou Vontade, você pode pagar 1 PM para rolar dois dados e usar o melhor resultado.\n\n- **Falcão.** Você não pode ser surpreendido e nunca fica desprevenido.\n\n- **Gato.** Você recebe visão no escuro e +2 em Furtividade.\n\n- **Lagarto.** A CD dos testes de Reflexos para resistir a suas magias aumenta em +1.\n\n- **Morcego.** Você adquire percepção às cegas em alcance curto.\n\n- **Rato.** Você pode usar seu atributo-chave em Fortitude, no lugar de Constituição.\n\n- **Sapo.** Você soma seu atributo-chave ao seu total de pontos de vida (cumulativo).",
+     "anexadoA": [
+      "familiar"
+     ]
+    }
+   ],
+   "linhagens": [
+    {
+     "id": "linhagem-draconica",
+     "nome": "Linhagem Dracônica",
+     "pagina": 39,
+     "texto": "Um de seus antepassados foi um majestoso dragão. Escolha um tipo de dano entre ácido, eletricidade, fogo ou frio.\n\n- **Básica.** Você soma seu Carisma em seus pontos de vida iniciais e recebe redução de dano 5 ao tipo escolhido.\n\n- **Aprimorada.** Suas magias do tipo escolhido custam –1 PM e causam +1 ponto de dano por dado.\n\n- **Superior.** Você passa a somar o dobro do seu Carisma em seus pontos de vida iniciais e se torna imune a dano do tipo escolhido. Além disso, sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia do tipo escolhido, você recebe uma quantidade de PM temporários igual ao círculo da magia."
+    },
+    {
+     "id": "linhagem-feerica",
+     "nome": "Linhagem Feérica",
+     "pagina": 39,
+     "texto": "Seu sangue foi tocado pelas fadas.\n\n- **Básica.** Você se torna treinado em Enganação e aprende uma magia de 1º círculo de encantamento ou ilusão, arcana ou divina, a sua escolha.\n\n- **Aprimorada.** A CD para resistir a suas magias de encantamento e ilusão aumenta em +2 e suas magias dessas escolas custam –1 PM.\n\n- **Superior.** Você recebe +2 em Carisma. Se uma criatura passar no teste de resistência contra uma magia de encantamento ou ilusão lançada por você, você fica alquebrado até o final da cena."
+    },
+    {
+     "id": "linhagem-rubra",
+     "nome": "Linhagem Rubra",
+     "pagina": 39,
+     "texto": "Seu sangue foi corrompido pela Tormenta.\n\n- **Básica.** Você recebe um poder da Tormenta. Além disso, pode perder outro atributo em vez de Carisma por poderes da Tormenta.\n\n- **Aprimorada.** Escolha uma magia para cada poder da Tormenta que você possui. Essas magias custam –1 PM. Sempre que recebe um novo poder da Tormenta, você pode escolher uma nova magia. Esta herança conta como um poder da Tormenta (exceto para perda de Carisma).\n\n- **Superior.** Você recebe +4 PM para cada poder da Tormenta que tiver. Esta herança conta como um poder da Tormenta (exceto para perda de Carisma)."
+    }
+   ]
+  },
+  {
+   "id": "barbaro",
+   "nome": "Bárbaro",
+   "fonte": "lb",
+   "pagina": 40,
+   "descricaoCurta": "Um combatente primitivo, que usa fúria e instintos para destruir seus inimigos.",
+   "descricao": "Arton não é civilizado. Mesmo com reinos, grandes cidades e política intrincada, este mundo possui vastas extensões de terra não mapeadas, onde nenhum nobre, soldado ou autoridade jamais pisou. Em grandes florestas escuras, em vastas cordilheiras aterrorizantes, em pradarias indomadas e ilhas remotas, Arton é governado pela força, pela selvageria, pela coragem e pela honra. É o território dos bárbaros.\n\nO bárbaro é um herói primitivo que ignora ou descarta as frivolidades da civilização. Um combatente terrível, o bárbaro luta por instinto, confiando menos em técnica e mais em puro frenesi de batalha. Em momentos de grande perigo, ou apenas frente a algo que desperte seu ódio, o bárbaro é tomado por uma fúria guerreira, ficando cego para tudo que não seja o combate e sendo imbuído de força e resistência animalescas.\n\nBárbaros não se sentem confortáveis com todas as restrições da civilização. As paredes altas de um castelo parecem prisões, as ruas lotadas das cidades parecem labirintos fedorentos. Seu conhecimento é adquirido em forma de histórias e lições passadas oralmente por seus ancestrais, ou aprendido com observação do mundo natural.\n\nPodem ser apenas brutamontes monossilábicos, sem talento para nada além da violência. Contudo, também podem ser expoentes de culturas tão ricas e sábias quanto a “civilização”, bravos que rejeitam fingimentos e mentiras em favor da honestidade e simplicidade dos ermos. E mesmo aqueles que mal sabem falar muitas vezes são dotados de uma ingenuidade e bondade tocantes, tendo crescido num mundo em que família e amigos valem mais que ouro.\n\nAs Montanhas Uivantes produzem bárbaros do gelo, acostumados a condições adversas, que bebem leite de mamute e seguem um código de honra estrito. Os Ermos Púrpuras produzem bárbaros das florestas, um povo ancestral e independente que se viu cada vez mais acuado enquanto suas terras foram roubadas por forasteiros. As Montanhas Sanguinárias produzem bárbaros que enfrentam monstros desde a infância e muitas vezes criam vínculos com essas criaturas. Também há bárbaros em todas as regiões ermas e remotas, além de habitantes das cidades que rejeitam a civilização e se entregam à selvageria, tornando-se bárbaros por escolha própria.\n\nBárbaros não costumam usar armaduras pesadas e empunham armas rústicas e brutais, como tacapes e machados. Contudo, o que os define não é seu equipamento, mas seu anseio pela liberdade. Sua sede de sangue é enorme, mas sua lealdade é maior ainda. Livre de amarras, feroz, digno, honesto e forte, o bárbaro simboliza o passado selvagem e inspirador de Arton.\n\nBárbaros Famosos. Alenn Toren Greenfeld, Andilla Dente-de-Ferro, Klunc, Galo Louco.",
+   "atributoChave": "Força",
+   "pvInicial": 24,
+   "pvNivel": 6,
+   "pmNivel": 3,
+   "pvTexto": "Um bárbaro começa com 24 pontos de vida + Constituição e ganha 6 PV + Constituição por nível.",
+   "pmTexto": "3 PM por nível.",
+   "periciasTexto": "Fortitude (Con) e Luta (For), mais 4 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pontaria (Des), Sobrevivência (Sab) e Vontade (Sab).",
+   "proficienciasTexto": "Armas marciais e escudos.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Fúria +2"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Poder de bárbaro"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Instinto selvagem +1, poder de bárbaro"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de bárbaro"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Poder de bárbaro, redução de dano 2"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Fúria +3, poder de bárbaro"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Poder de bárbaro"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de bárbaro, redução de dano 4"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Instinto selvagem +2, poder de bárbaro"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Poder de bárbaro"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Fúria +4, poder de bárbaro, redução de dano 6"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de bárbaro"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Poder de bárbaro"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de bárbaro, redução de dano 8"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Instinto selvagem +3, poder de bárbaro"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Fúria +5, poder de bárbaro"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Poder de bárbaro, redução de dano 10"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de bárbaro"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de bárbaro"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Fúria titânica, poder de bárbaro"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "furia",
+     "nome": "Fúria",
+     "pagina": 41,
+     "texto": "Você pode gastar 2 PM para invocar uma fúria selvagem. Você recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou lançar magias). A cada cinco níveis, pode gastar +1 PM para aumentar os bônus em +1.\n\nA Fúria termina se, ao fim da rodada, você não tiver atacado nem sido alvo de um efeito (ataque, habilidade, magia...) hostil."
+    },
+    {
+     "id": "poder-de-barbaro",
+     "nome": "Poder de Bárbaro",
+     "pagina": 41,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "instinto-selvagem",
+     "nome": "Instinto Selvagem",
+     "pagina": 42,
+     "texto": "No 3º nível, você recebe +1 em rolagens de dano, Percepção e Reflexos. A cada seis níveis, esse bônus aumenta em +1."
+    },
+    {
+     "id": "reducao-de-dano",
+     "nome": "Redução de Dano",
+     "pagina": 42,
+     "texto": "A partir do 5º nível, graças a seu vigor e força de vontade, você ignora parte de seus ferimentos. Você recebe redução de dano 2 (todo dano que sofre é reduzido em 2). A cada três níveis, sua RD aumenta em 2, até um máximo de RD 10 no 17º nível."
+    },
+    {
+     "id": "furia-titanica",
+     "nome": "Fúria Titânica",
+     "pagina": 42,
+     "texto": "No 20º nível, o bônus que você recebe nos testes de ataque e rolagens de dano quando usa Fúria é dobrado. Por exemplo, se gastar 5 PM, em vez de um bônus de +5, recebe um bônus de +10."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "alma-de-bronze",
+     "nome": "Alma de Bronze",
+     "pagina": 41,
+     "texto": "Quando entra em fúria, você recebe uma quantidade de pontos de vida temporários igual a seu nível + sua Força.",
+     "preRequisito": null
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 41,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "brado-assustador",
+     "nome": "Brado Assustador",
+     "pagina": 41,
+     "texto": "Você pode gastar uma ação de movimento e 1 PM para soltar um berro feroz. Todos os inimigos em alcance curto ficam vulneráveis até o fim da cena. Medo.",
+     "preRequisito": "treinado em Intimidação"
+    },
+    {
+     "id": "critico-brutal",
+     "nome": "Crítico Brutal",
+     "pagina": 41,
+     "texto": "Seu multiplicador de crítico com armas corpo a corpo e de arremesso aumenta em +1. Por exemplo, seu multiplicador com um machado de batalha (normalmente x3) será x4.",
+     "preRequisito": "6º nível de bárbaro"
+    },
+    {
+     "id": "destruidor",
+     "nome": "Destruidor",
+     "pagina": 41,
+     "texto": "Quando causa dano com uma arma corpo a corpo de duas mãos, você pode rolar novamente qualquer resultado 1 ou 2 das rolagens de dano da arma.",
+     "preRequisito": "For 1"
+    },
+    {
+     "id": "espirito-inquebravel",
+     "nome": "Espírito Inquebrável",
+     "pagina": 41,
+     "texto": "Enquanto está em fúria, você não fica inconsciente por estar com 0 PV ou menos (você ainda morre se chegar em um valor negativo igual à metade de seus pontos de vida máximos).",
+     "preRequisito": "Alma de Bronze"
+    },
+    {
+     "id": "esquiva-sobrenatural",
+     "nome": "Esquiva Sobrenatural",
+     "pagina": 42,
+     "texto": "Seus instintos são tão apurados que você consegue reagir ao perigo antes que seus sentidos o percebam. Você nunca fica surpreendido.",
+     "preRequisito": null
+    },
+    {
+     "id": "forca-indomavel",
+     "nome": "Força Indomável",
+     "pagina": 42,
+     "texto": "Quando faz um teste de Força ou Atletismo, você pode gastar 1 PM para somar seu nível nele. Você pode usar esta habilidade depois de rolar o dado, mas deve usá-la antes de o mestre dizer se você passou ou não.",
+     "preRequisito": null
+    },
+    {
+     "id": "frenesi",
+     "nome": "Frenesi",
+     "pagina": 42,
+     "texto": "Uma vez por rodada, se estiver em fúria e usar a ação agredir para fazer um ataque corpo a corpo ou com uma arma de arremesso, você pode gastar 2 PM para fazer um ataque adicional.",
+     "preRequisito": null
+    },
+    {
+     "id": "furia-da-savana",
+     "nome": "Fúria da Savana",
+     "pagina": 42,
+     "texto": "Seu deslocamento aumenta em +3m. Quando usa Fúria, você aplica o bônus em ataque e dano também a armas de arremesso.",
+     "preRequisito": null
+    },
+    {
+     "id": "furia-raivosa",
+     "nome": "Fúria Raivosa",
+     "pagina": 42,
+     "texto": "Se sua Fúria for terminar por você não ter atacado nem sido alvo de um efeito hostil, você pode pagar 1 PM para continuar em fúria nesta rodada. Se você atacar ou for atacado na rodada seguinte, sua fúria continua normalmente.",
+     "preRequisito": null
+    },
+    {
+     "id": "golpe-poderoso",
+     "nome": "Golpe Poderoso",
+     "pagina": 42,
+     "texto": "Ao acertar um ataque corpo a corpo ou com uma arma de arremesso, você pode gastar 1 PM para causar um dado extra de dano do mesmo tipo (por exemplo, com um montante, causa +1d6, para um dano total de 3d6; com um machado de guerra, causa +1d12, para um dano total de 2d12).",
+     "preRequisito": null
+    },
+    {
+     "id": "impeto",
+     "nome": "Ímpeto",
+     "pagina": 42,
+     "texto": "Você pode gastar 1 PM para aumentar seu deslocamento em +6m por uma rodada.",
+     "preRequisito": null
+    },
+    {
+     "id": "investida-imprudente",
+     "nome": "Investida Imprudente",
+     "pagina": 42,
+     "texto": "Quando faz uma investida, você pode aumentar sua penalidade na Defesa pela investida para –5 para receber um bônus de +1d12 na rolagem de dano deste ataque.",
+     "preRequisito": null
+    },
+    {
+     "id": "pele-de-aco",
+     "nome": "Pele de Aço",
+     "pagina": 42,
+     "texto": "O bônus de Pele de Ferro aumenta para +8.",
+     "preRequisito": "Pele de Ferro, 8º nível de bárbaro"
+    },
+    {
+     "id": "pele-de-ferro",
+     "nome": "Pele de Ferro",
+     "pagina": 42,
+     "texto": "Você recebe +4 na Defesa, mas apenas se não estiver usando armadura pesada.",
+     "preRequisito": null
+    },
+    {
+     "id": "sangue-dos-inimigos",
+     "nome": "Sangue dos Inimigos",
+     "pagina": 42,
+     "texto": "Enquanto está em fúria, quando faz um acerto crítico ou reduz um inimigo a 0 PV, você recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano, limitado pelo seu nível, até o fim da cena.",
+     "preRequisito": null
+    },
+    {
+     "id": "supersticao",
+     "nome": "Superstição",
+     "pagina": 42,
+     "texto": "Você odeia magia, o que faz com que seja mais resistente a ela. Você recebe resistência a magia +5.",
+     "preRequisito": null
+    },
+    {
+     "id": "totem-espiritual",
+     "nome": "Totem Espiritual",
+     "pagina": 42,
+     "texto": "Você soma sua Sabedoria no seu total de pontos de mana. Escolha um animal totêmico (veja o quadro ao lado). Você aprende e pode lançar uma magia definida pelo animal escolhido (atributo-chave Sabedoria) e pode lançá-la mesmo em fúria.\n\n**Animais Totêmicos** (quadro, p. 42)\n\nA seguir está uma lista de animais venerados por tribos bárbaras de Arton.\n\n- **Coruja.** A sábia coruja guia seus discípulos. Você pode lançar Orientação.\n\n- **Corvo.** Um seguidor do corvo enxerga além do véu. Você pode lançar Visão Mística.\n\n- **Falcão.** Sempre atento, o falcão permite que você lance Detectar Ameaças.\n\n- **Grifo.** O mais veloz dos animais, o grifo permite que você lance Primor Atlético.\n\n- **Lobo.** O lobo é feroz e letal. Você pode lançar Concentração de Combate.\n\n- **Raposa.** A sagaz raposa nunca está onde se espera. Você pode lançar Imagem Espelhada.\n\n- **Tartaruga.** A tartaruga protege os seus. Você pode lançar Armadura Arcana.\n\n- **Urso.** O vigoroso urso permite que você lance Vitalidade Fantasma e possa usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um druida de seu nível.",
+     "preRequisito": "Sab 1, 4º nível de bárbaro",
+     "magica": true
+    },
+    {
+     "id": "vigor-primal",
+     "nome": "Vigor Primal",
+     "pagina": 42,
+     "texto": "Você pode gastar uma ação de movimento e uma quantidade de PM limitada por sua Constituição. Para cada PM que gastar, você recupera 1d12 pontos de vida.",
+     "preRequisito": null
+    }
+   ],
+   "quadros": [
+    {
+     "id": "animais-totemicos",
+     "nome": "Animais Totêmicos",
+     "pagina": 42,
+     "texto": "A seguir está uma lista de animais venerados por tribos bárbaras de Arton.\n\n- **Coruja.** A sábia coruja guia seus discípulos. Você pode lançar Orientação.\n\n- **Corvo.** Um seguidor do corvo enxerga além do véu. Você pode lançar Visão Mística.\n\n- **Falcão.** Sempre atento, o falcão permite que você lance Detectar Ameaças.\n\n- **Grifo.** O mais veloz dos animais, o grifo permite que você lance Primor Atlético.\n\n- **Lobo.** O lobo é feroz e letal. Você pode lançar Concentração de Combate.\n\n- **Raposa.** A sagaz raposa nunca está onde se espera. Você pode lançar Imagem Espelhada.\n\n- **Tartaruga.** A tartaruga protege os seus. Você pode lançar Armadura Arcana.\n\n- **Urso.** O vigoroso urso permite que você lance Vitalidade Fantasma e possa usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um druida de seu nível.",
+     "anexadoA": [
+      "totem-espiritual"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bardo",
+   "nome": "Bardo",
+   "fonte": "lb",
+   "pagina": 43,
+   "descricaoCurta": "Um artista errante e faz-tudo versátil, sempre com a solução certa para cada ocasião.",
+   "descricao": "Num mundo de heróis, contar histórias épicas também é um ato de heroísmo. Os grandes menestréis não são apenas músicos ou poetas: são malandros que dominam as ruas e as cortes, sábios que possuem conhecimento obscuro sobre os mais variados assuntos, diplomatas que transformam inimigos jurados em companheiros leais após uma noite na taverna, arautos que inspiram seus aliados a grandes feitos no campo de batalha. Sua intimidade com a música é tão grande que através dela lançam magias. São versados em muitas habilidades, embora não sejam mestres em nenhuma. São os bardos.\n\nBardos são contadores de histórias e músicos errantes que acompanham grupos de aventureiros em missões para depois narrar suas façanhas. Contudo, seu papel vai muito além disso. Enquanto muitos heróis se especializam em uma só área, os bardos são versáteis, pessoas do mundo, confortáveis ao lado de reis e de mendigos. Muitas vezes são a “face” do grupo, tomando a frente em negociações e sabendo usar palavras doces quando outros prefeririam apelar para as armas. Bardos têm amigos, inimigos, conhecidos, amantes e rivais em cada cidade e aldeia. Conhecem um fato importante sobre cada artefato misterioso. Tocam a música certa para inflamar as almas de seus companheiros a cada combate.\n\nSendo em seu âmago artistas, os bardos costumam ser muito emotivos e entusiasmados, com personalidades fortes e maneiras únicas de encarar a vida. Alguns demonstram alegria incessante, vendo o lado positivo em tudo e sorrindo mesmo frente aos piores perigos. Outros são intensos, amargurados, românticos e apaixonados, sempre tomados por algum amor impossível ou uma memória melancólica. Outros ainda só querem se divertir, parecendo loucos em seu frenesi de acrobacias, imitações, piadas e absurdos. Outros são sedutores cínicos. Outros são tudo isso, mudando de personalidade como quem muda de camisa!\n\nEmbora a maioria dos bardos utilize a música para canalizar sua magia e inspirar seus aliados, quase qualquer tipo de arte pode tomar este papel. Alguns bardos dançam, outros declamam poesia. Outros ainda apenas fazem discursos grandiosos ou mesmo se exibem em grandes demonstrações acrobáticas com armas. Alguns bardos mais parecem embaixadores sérios e pomposos, outros lembram cavaleiros aristocráticos saídos de alguma história. O importante é que a arte do bardo venha de suas emoções e toque os corações dos demais aventureiros.\n\nDe fato, o estereótipo do “menestrel que acompanha o grupo” muitas vezes é só uma fachada ou nem mesmo se aplica. Alguns bardos fingem ser só contadores de histórias enquanto estão em alguma missão secreta. Outros querem ser os heróis de suas próprias histórias! Seja como for, o bardo é um herói que costuma atrair outras pessoas para si. Sua simpatia, magnetismo e capacidade de ajudar os outros fazem com que nunca esteja sozinho na masmorra ou na taverna. E quem acredita que ele é um mero bobo da corte logo pode se ver com um inimigo poderoso que tem contatos em todos os reinos.\n\nBardos Famosos. Kir’zanaath “Kiki” Odello, Luigi Sortudo, Kadeen, Niele, Senomar.",
+   "atributoChave": "Carisma",
+   "pvInicial": 12,
+   "pvNivel": 3,
+   "pmNivel": 4,
+   "pvTexto": "Um bardo começa com 12 pontos de vida + Constituição e ganha 3 PV + Con por nível.",
+   "pmTexto": "4 PM por nível.",
+   "periciasTexto": "Atuação (Car) e Reflexos (Des) mais 6 a sua escolha entre Acrobacia (Des), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intuição (Sab), Investigação (Int), Jogatina (Car), Ladinagem (Des), Luta (For), Misticismo (Int), Nobreza (Int), Percepção (Sab), Pontaria (Des) e Vontade (Sab).",
+   "proficienciasTexto": "Armas marciais.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Inspiração +1, magias (1º círculo)"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Poder de bardo, eclético"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Inspiração +2, poder de bardo"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Magias (2º círculo), poder de bardo"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Inspiração +3, poder de bardo"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Magias (3º círculo), poder de bardo"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Inspiração +4, poder de bardo"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Magias (4º círculo), poder de bardo"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Inspiração +5, poder de bardo"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de bardo"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Artista completo, poder de bardo"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "inspiracao",
+     "nome": "Inspiração",
+     "pagina": 44,
+     "texto": "Você pode gastar uma ação padrão e 2 PM para inspirar as pessoas com sua arte. Você e todos os seus aliados em alcance curto ganham +1 em testes de perícia até o fim da cena. A cada quatro níveis, pode gastar +2 PM para aumentar o bônus em +1."
+    },
+    {
+     "id": "magias",
+     "nome": "Magias",
+     "pagina": 44,
+     "texto": "Escolha três escolas de magia. Uma vez feita, essa escolha não pode ser mudada. Você pode lançar magias arcanas de 1º círculo que pertençam a essas escolas. À medida que sobe de nível, pode lançar magias de círculos maiores (2º círculo no 6º nível, 3º círculo no 10º nível e 4º círculo no 14º nível).\n\nVocê começa com duas magias de 1º círculo. A cada nível par (2º, 4º etc.), aprende uma magia de qualquer círculo e escola que possa lançar. Você pode lançar essas magias vestindo armaduras leves sem precisar de testes de Misticismo.\n\nSeu atributo-chave para lançar magias é Carisma e você soma seu Carisma no seu total de PM. Veja o Capítulo 4 para as regras de magia."
+    },
+    {
+     "id": "poder-de-bardo",
+     "nome": "Poder de Bardo",
+     "pagina": 44,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "ecletico",
+     "nome": "Eclético",
+     "pagina": 45,
+     "texto": "A partir do 2º nível, quando vai fazer um teste de perícia, você pode gastar 1 PM para receber os benefícios de ser treinado nessa perícia para este teste."
+    },
+    {
+     "id": "artista-completo",
+     "nome": "Artista Completo",
+     "pagina": 45,
+     "texto": "No 20º nível, você pode usar Inspiração como uma ação livre. Enquanto estiver sob efeito de sua Inspiração, suas habilidades de bardo (incluindo magias) têm seu custo em PM reduzido pela metade (após aplicar aprimoramentos e quaisquer outros efeitos que reduzam custo)."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "arte-magica",
+     "nome": "Arte Mágica",
+     "pagina": 44,
+     "texto": "Enquanto você estiver sob efeito de sua Inspiração, a CD para resistir a suas habilidades de bardo aumenta em +2.",
+     "preRequisito": null
+    },
+    {
+     "id": "aumentar-repertorio",
+     "nome": "Aumentar Repertório",
+     "pagina": 44,
+     "texto": "Você aprende duas magias de qualquer círculo que possa lançar. Elas devem pertencer às escolas que você sabe usar, mas podem ser arcanas ou divinas. Você pode escolher este poder quantas vezes quiser.",
+     "preRequisito": null
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 44,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "danca-das-laminas",
+     "nome": "Dança das Lâminas",
+     "pagina": 44,
+     "texto": "Quando você lança uma magia com execução de uma ação padrão, pode gastar 1 PM para fazer um ataque corpo a corpo como uma ação livre.",
+     "preRequisito": "Esgrima Mágica, 10º nível de bardo"
+    },
+    {
+     "id": "esgrima-magica",
+     "nome": "Esgrima Mágica",
+     "pagina": 44,
+     "texto": "Sua arte mescla esgrima e magia, transformando dança em golpes. Se estiver sob efeito de Inspiração, você pode substituir testes de Luta por testes de Atuação, mas apenas para ataques com armas corpo a corpo leves ou de uma mão.",
+     "preRequisito": null
+    },
+    {
+     "id": "estrelato",
+     "nome": "Estrelato",
+     "pagina": 44,
+     "texto": "Suas apresentações o tornaram famoso, fazendo com que você seja reconhecido e bem tratado por aqueles que apreciam a arte. Por outro lado, pode ser difícil passar despercebido, especialmente em grandes cidades. Quando usa Atuação para impressionar uma plateia, o bônus recebido em perícias baseadas em Carisma aumenta para +5.",
+     "preRequisito": "6º nível de bardo"
+    },
+    {
+     "id": "fascinar-em-massa",
+     "nome": "Fascinar em Massa",
+     "pagina": 44,
+     "texto": "Quando usa Música: Balada Fascinante, você pode gastar +2 PM. Se fizer isso, afeta todas as criaturas a sua escolha no alcance da música (você faz um único teste de Atuação, oposto pelo teste de Vontade de cada criatura).",
+     "preRequisito": "Música: Balada Fascinante"
+    },
+    {
+     "id": "golpe-elemental",
+     "nome": "Golpe Elemental",
+     "pagina": 45,
+     "texto": "Enquanto estiver sob efeito de Inspiração, sempre que você acertar um ataque corpo a corpo, pode gastar 1 PM para causar 1d6 de dano extra de ácido, eletricidade, fogo ou frio, a sua escolha. Para cada quatro níveis que possuir, pode gastar +1 PM para aumentar o dano em +1d6.",
+     "preRequisito": "Golpe Mágico",
+     "magica": true
+    },
+    {
+     "id": "golpe-magico",
+     "nome": "Golpe Mágico",
+     "pagina": 45,
+     "texto": "Enquanto estiver sob efeito de Inspiração, sempre que você acertar um ataque corpo a corpo em um inimigo, recebe 2 PM temporários cumulativos. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. Esses pontos temporários desaparecem no final da cena.",
+     "preRequisito": "Esgrima Mágica",
+     "magica": true
+    },
+    {
+     "id": "inspiracao-marcial",
+     "nome": "Inspiração Marcial",
+     "pagina": 45,
+     "texto": "Quando você usa Inspiração, você e seus aliados aplicam o bônus recebido em rolagens de dano (além de testes de perícia).",
+     "preRequisito": null
+    },
+    {
+     "id": "lendas-e-historias",
+     "nome": "Lendas e Histórias",
+     "pagina": 45,
+     "texto": "Você é um arquivo vivo de relatos, canções e folclore. Além de outros benefícios a critério do mestre, quando faz um teste de Conhecimento, Misticismo, Nobreza ou Religião para informação, identificar criaturas ou identificar itens mágicos, você pode gastar 1 PM para rolá-lo novamente.",
+     "preRequisito": "Int 1"
+    },
+    {
+     "id": "manipular",
+     "nome": "Manipular",
+     "pagina": 45,
+     "texto": "Você pode gastar 1 PM para fazer uma criatura fascinada por você ficar enfeitiçada até o fim da cena (Von CD Car anula). Se a criatura passar, fica imune a este efeito por um dia. Usar esta habilidade não conta como ameaça à criatura fascinada.",
+     "preRequisito": "Música: Balada Fascinante"
+    },
+    {
+     "id": "manipular-em-massa",
+     "nome": "Manipular em Massa",
+     "pagina": 45,
+     "texto": "Quando usa Manipular, você pode gastar +2 PM. Se fizer isso, afeta todas as criaturas a sua escolha em alcance curto.",
+     "preRequisito": "Fascinar em Massa, Manipular, 10º nível de bardo"
+    },
+    {
+     "id": "musica-balada-fascinante",
+     "nome": "Música: Balada Fascinante",
+     "pagina": 45,
+     "texto": "Faça um teste de Atuação oposto pelo teste de Vontade de uma criatura no alcance. Se você passar, ela fica fascinada enquanto você se concentrar (uma ação padrão por rodada). Um alvo hostil ou envolvido em combate recebe +5 no teste de resistência e tem direito a um novo teste sempre que você se concentrar. Se a criatura passar, fica imune a este efeito por um dia.\n\n**Músicas de Bardo** (quadro, p. 45)\n\nAlguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.\n\n- Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 158).\n\n- Ativar uma música gasta uma ação padrão e 1 PM.\n\n- Efeitos de músicas têm alcance curto.",
+     "preRequisito": null
+    },
+    {
+     "id": "musica-cancao-assustadora",
+     "nome": "Música: Canção Assustadora",
+     "pagina": 45,
+     "texto": "Faça um teste de Atuação oposto pelo teste de Vontade de cada criatura a sua escolha dentro do alcance (você faz um único teste). Alvos que falhem ficam abalados até o fim da cena. Alvos que passem ficam imunes a este efeito por um dia.\n\n**Músicas de Bardo** (quadro, p. 45)\n\nAlguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.\n\n- Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 158).\n\n- Ativar uma música gasta uma ação padrão e 1 PM.\n\n- Efeitos de músicas têm alcance curto.",
+     "preRequisito": null
+    },
+    {
+     "id": "musica-melodia-curativa",
+     "nome": "Música: Melodia Curativa",
+     "pagina": 45,
+     "texto": "Criaturas a sua escolha no alcance recuperam 1d6 PV. Quando usa esta habilidade, você pode gastar mais pontos de mana. Para cada PM extra, aumente a cura em +1d6 PV.\n\n**Músicas de Bardo** (quadro, p. 45)\n\nAlguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.\n\n- Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 158).\n\n- Ativar uma música gasta uma ação padrão e 1 PM.\n\n- Efeitos de músicas têm alcance curto.",
+     "preRequisito": null
+    },
+    {
+     "id": "melodia-restauradora",
+     "nome": "Melodia Restauradora",
+     "pagina": 45,
+     "texto": "Quando você usa Música: Melodia Curativa, pode gastar +2 PM. Se fizer isso, escolha uma das condições a seguir: abalado, alquebrado, apavorado, atordoado, cego, confuso, enfeitiçado, esmorecido, exausto, fatigado, frustrado, pasmo ou surdo. Você remove a condição escolhida das criaturas afetadas pela música.",
+     "preRequisito": "Música: Melodia Curativa"
+    },
+    {
+     "id": "mestre-dos-sussurros",
+     "nome": "Mestre dos Sussurros",
+     "pagina": 45,
+     "texto": "Você é dissimulado, atento para rumores e ótimo em espalhar fofocas. Quando faz um teste de Investigação para interrogar ou um teste de Enganação para intriga, você rola dois dados e usa o melhor resultado. Além disso, pode fazer esses testes em ambientes sociais (taverna, festival, corte...) sem custo e em apenas um minuto.",
+     "preRequisito": "Car 1, treinado em Enganação e Investigação"
+    },
+    {
+     "id": "parodia",
+     "nome": "Paródia",
+     "pagina": 45,
+     "texto": "Uma vez por rodada, quando vê outra criatura lançando uma magia em alcance médio, você pode pagar 1 PM e fazer um teste de Atuação (CD 15 + custo em PM da magia). Se passar, até o final de seu próximo turno você pode lançar essa magia.",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "prestidigitacao",
+     "nome": "Prestidigitação",
+     "pagina": 45,
+     "texto": "Quando faz uma ação padrão, você pode aproveitar seus gestos para lançar uma magia com execução de ação completa ou menor. Faça um teste de Atuação (CD 15 + custo em PM da magia). Se passar, você lança a magia como uma ação livre. Se falhar, a magia não funciona, mas você gasta os PM mesmo assim. Outros personagens só percebem que você lançou uma magia com um teste de Misticismo (CD 20).",
+     "preRequisito": "6º nível de bardo"
+    }
+   ],
+   "quadros": [
+    {
+     "id": "musicas-de-bardo",
+     "nome": "Músicas de Bardo",
+     "pagina": 45,
+     "texto": "Alguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.\n\n- Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 158).\n\n- Ativar uma música gasta uma ação padrão e 1 PM.\n\n- Efeitos de músicas têm alcance curto.",
+     "anexadoA": [
+      "musica-balada-fascinante",
+      "musica-cancao-assustadora",
+      "musica-melodia-curativa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bucaneiro",
+   "nome": "Bucaneiro",
+   "fonte": "lb",
+   "pagina": 46,
+   "descricaoCurta": "Um navegador inconsequente e galante, sempre em busca de ouro ou emoção.",
+   "descricao": "Os mares e rios são alguns dos terrenos mais selvagens e misteriosos de Arton. Sua vastidão esconde ilhas inexploradas, civilizações submersas, tempestades, dragões... E bucaneiros.\n\nBucaneiros são aventureiros que singram as águas deste mundo, sempre metidos em missões, batalhas, buscas, patrulhas ou a simples luta pela sobrevivência. Muitos são verdadeiros piratas, fora da lei vivendo numa sociedade com suas próprias regras, em desafio aos reinos do continente. Essa irmandade é brutal, mas também pode parecer utópica: capitães piratas são eleitos por sua tripulação e podem ser removidos caso sejam tiranos. Piratas aceitam todo tipo de pessoas rejeitadas pelo “mundo seco” e podem ser a única família que resta a alguns párias. O preço dessa aceitação é uma vida de crime, perseguindo e roubando navios mercantes.\n\nContudo, muitos bucaneiros seguem o caminho oposto: servindo na marinha de reinos poderosos, são marujos e capitães trabalhando para as grandes autoridades do mundo. Muitos combateram de qualquer um dos lados das Guerras Táuricas ou defenderam o Reinado contra a Supremacia Purista. Vários destes marinheiros militares também são caçadores de piratas, empreendendo sua própria guerra particular contra os saqueadores dos mares.\n\nEntre esses dois extremos estão os corsários: bucaneiros que recebem permissão especial de alguns reinos para atacar e roubar navios de reinos inimigos. São “piratas legalizados”, aproveitando a liberdade dos fora da lei e contando com o respaldo das autoridades. Contudo, muitas vezes são odiados por ambos.\n\nVários bucaneiros, principalmente aqueles que operam nos grandes rios do continente, são meros contrabandistas e mercadores, interessados em levar suas mercadorias de um lado a outro enquanto se esquivam de monstros aquáticos. Muitos destes se especializam em levar refugiados, prisioneiros foragidos, espiões e aventureiros até locais seguros, fazendo o bem pelo preço certo.\n\nNuma tripulação, lealdade é tudo. Assim, muitos bucaneiros se sentem perfeitamente em casa num grupo de aventureiros, mesmo em terra firme.\n\nBucaneiros sabem que dependem de seus aliados — não têm preguiça para fazer sua parte do trabalho, não são egoístas com as riquezas conquistadas e protegem os companheiros com a própria vida se for necessário. Ser bucaneiro é mais do que viajar e lutar num navio: é um estilo de vida, uma maneira de encarar os perigos de Arton com versatilidade, rebeldia e esperteza.\n\nBucaneiros também não se apegam a regras e leis antiquadas. Nos mares, a única lei obrigatória é a da lealdade. Eles lutam sujo, usam armas proibidas no mundo seco e, durante um naufrágio inevitável, não ficam para afundar com o barco.\n\nBucaneiros Famosos. Nargom, James K., Izzy Tarante, John-de-Sangue.",
+   "atributoChave": "Destreza",
+   "pvInicial": 16,
+   "pvNivel": 4,
+   "pmNivel": 3,
+   "pvTexto": "Um bucaneiro começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.",
+   "pmTexto": "3 PM por nível.",
+   "periciasTexto": "Luta (For) ou Pontaria (Des), Reflexos (Des), mais 4 a sua escolha entre Acrobacia (Des), Atletismo (For), Atuação (Car), Enganação (Car), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Jogatina (Car), Luta (For), Ofício (Int), Percepção (Sab), Pilotagem (Des) e Pontaria (Des).",
+   "proficienciasTexto": "Armas marciais.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Audácia, insolência"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Evasão, poder de bucaneiro"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Esquiva sagaz +1, poder de bucaneiro"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Panache, poder de bucaneiro"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Esquiva sagaz +2, poder de bucaneiro"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Evasão aprimorada, poder de bucaneiro"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Esquiva sagaz +3, poder de bucaneiro"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Esquiva sagaz +4, poder de bucaneiro"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de bucaneiro"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Esquiva sagaz +5, poder de bucaneiro"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Poder de bucaneiro, sorte de Nimb"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "audacia",
+     "nome": "Audácia",
+     "pagina": 47,
+     "texto": "Quando faz um teste de perícia, você pode gastar 2 PM para somar seu Carisma no teste. Você não pode usar esta habilidade em testes de ataque."
+    },
+    {
+     "id": "insolencia",
+     "nome": "Insolência",
+     "pagina": 47,
+     "texto": "Você soma seu Carisma na Defesa, limitado pelo seu nível. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel."
+    },
+    {
+     "id": "evasao",
+     "nome": "Evasão",
+     "pagina": 47,
+     "texto": "A partir do 2º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar. Você ainda sofre dano normal se falhar no teste de Reflexos. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel."
+    },
+    {
+     "id": "poder-de-bucaneiro",
+     "nome": "Poder de Bucaneiro",
+     "pagina": 47,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "esquiva-sagaz",
+     "nome": "Esquiva Sagaz",
+     "pagina": 48,
+     "texto": "No 3º nível, você recebe +1 na Defesa e em Reflexos. Esse bônus aumenta em +1 a cada quatro níveis. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel."
+    },
+    {
+     "id": "panache",
+     "nome": "Panache",
+     "pagina": 48,
+     "texto": "A partir do 5º nível, sempre que faz um acerto crítico em combate ou reduz um inimigo a 0 PV, você recupera 1 PM."
+    },
+    {
+     "id": "evasao-aprimorada",
+     "nome": "Evasão Aprimorada",
+     "pagina": 48,
+     "texto": "A partir do 10º nível, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, você não sofre dano algum se passar e sofre apenas metade do dano se falhar. Esta habilidade exige liberdade de movimentos; você não pode usá-la se estiver de armadura pesada ou na condição imóvel."
+    },
+    {
+     "id": "sorte-de-nimb",
+     "nome": "Sorte de Nimb",
+     "pagina": 48,
+     "texto": "No 20º nível, você encara os piores desafios e ri na cara deles — pois sabe que tem a sorte ao seu lado. Quando faz um teste, você pode gastar 5 PM para rolá-lo novamente. Qualquer resultado 11 ou mais na segunda rolagem será considerado um 20 natural."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "abusar-dos-fracos",
+     "nome": "Abusar dos Fracos",
+     "pagina": 47,
+     "texto": "Quando ataca uma criatura sob efeito de uma condição de medo, seu dano aumenta em um passo.",
+     "preRequisito": "Flagelo dos Mares"
+    },
+    {
+     "id": "amigos-no-porto",
+     "nome": "Amigos no Porto",
+     "pagina": 47,
+     "texto": "Quando chega em uma comunidade portuária, você pode fazer um teste de Carisma (CD 10). Se passar, encontra um amigo para o qual pode pedir um favor ou que pode ajudá-lo como parceiro veterano de um tipo a sua escolha por um dia.",
+     "preRequisito": "Car 1, 6º nível de bucaneiro"
+    },
+    {
+     "id": "aparar",
+     "nome": "Aparar",
+     "pagina": 47,
+     "texto": "Uma vez por rodada, quando é atingido por um ataque, você pode gastar 1 PM para fazer um teste de ataque com bônus igual ao seu nível (além do normal). Se o resultado do seu teste for maior que o do oponente, você evita o ataque. Você só pode usar este poder se estiver usando uma arma corpo a corpo leve ou ágil.",
+     "preRequisito": "Esgrimista"
+    },
+    {
+     "id": "apostador",
+     "nome": "Apostador",
+     "pagina": 47,
+     "texto": "Você pode gastar um dia para encontrar e participar de uma mesa de wyrt ou outro jogo de azar. Escolha um valor e faça um teste de Jogatina contra a CD correspondente: T$ 100 (CD 15), T$ 200 (CD 20), T$ 400 (CD 25), T$ 800 (CD 30), T$ 1.600 (CD 35) e assim por diante. Se passar, você ganha o valor escolhido (ou um item ou favor equivalente, a critério do mestre). Se falhar, perde esse mesmo o valor. A critério do mestre, o lugar onde você está pode limitar ou impossibilitar o uso deste poder.",
+     "preRequisito": "treinado em Jogatina"
+    },
+    {
+     "id": "ataque-acrobatico",
+     "nome": "Ataque Acrobático",
+     "pagina": 47,
+     "texto": "Quando se aproxima de um inimigo com um salto ou pirueta (em termos de jogo, usando Atletismo ou Acrobacia para se mover) e o ataca no mesmo turno, você recebe +2 nesse teste de ataque e na rolagem de dano.",
+     "preRequisito": null
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 47,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "aventureiro-avido",
+     "nome": "Aventureiro Ávido",
+     "pagina": 47,
+     "texto": "Uma vez por rodada, você pode gastar 5 PM para realizar uma ação padrão ou de movimento adicional. Se possuir o poder Surto Heroico, em vez disso seu custo diminui em –2 PM.",
+     "preRequisito": null
+    },
+    {
+     "id": "bravata-audaz",
+     "nome": "Bravata Audaz",
+     "pagina": 48,
+     "texto": "Você jura fazer uma façanha específica, como roubar o tesouro de Sckhar ou ganhar um beijo do príncipe e da princesa até o fim do baile. Se cumprir a bravata, seus PM aumentam em +2 por nível de bucaneiro até o fim da aventura.\n\n**Bravatas** (quadro, p. 48)\n\nAudazes e imprudentes, bucaneiros têm o costume da bravata — a promessa pública de realizar uma façanha, às vezes atrelada a uma restrição, como “Navegarei até Galrasia com um barco furado!”. Todas as Bravatas compartilham as seguintes regras.\n\n- Uma Bravata deve envolver um desafio real. Em termos de jogo, deve ser uma ação com ND igual ou maior que o nível do bucaneiro.\n\n- Você só pode ter uma Bravata de cada tipo ativa por vez. Caso falhe em uma Bravata ou desista dela, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia.\n\n- Quando você cumpre uma Bravata, recebe um benefício que dura até o fim da aventura. De acordo com o mestre, caso isso aconteça perto do fim da aventura, o benefício pode se estender até a próxima.",
+     "preRequisito": null
+    },
+    {
+     "id": "bravata-imprudente",
+     "nome": "Bravata Imprudente",
+     "pagina": 48,
+     "texto": "Na primeira rodada de um combate, você pode jurar derrotar seus inimigos com uma restrição a sua escolha, como lutar com uma mão nas costas, de guarda aberta (em termos de jogo, desprevenido), de olhos vendados (cego) etc. Uma restrição só é válida se prejudicá-lo (por exemplo, lutar com uma mão nas costas só vale como restrição se você luta com duas armas). O mestre tem a palavra final sobre a validade de uma restrição. Você sofre a penalidade durante todo o combate, mas, se vencer, recebe +2 nos testes de ataque e na margem de ameaça até o fim da aventura.\n\n**Bravatas** (quadro, p. 48)\n\nAudazes e imprudentes, bucaneiros têm o costume da bravata — a promessa pública de realizar uma façanha, às vezes atrelada a uma restrição, como “Navegarei até Galrasia com um barco furado!”. Todas as Bravatas compartilham as seguintes regras.\n\n- Uma Bravata deve envolver um desafio real. Em termos de jogo, deve ser uma ação com ND igual ou maior que o nível do bucaneiro.\n\n- Você só pode ter uma Bravata de cada tipo ativa por vez. Caso falhe em uma Bravata ou desista dela, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia.\n\n- Quando você cumpre uma Bravata, recebe um benefício que dura até o fim da aventura. De acordo com o mestre, caso isso aconteça perto do fim da aventura, o benefício pode se estender até a próxima.",
+     "preRequisito": null
+    },
+    {
+     "id": "en-garde",
+     "nome": "En Garde",
+     "pagina": 48,
+     "texto": "Você pode gastar uma ação de movimento e 1 PM para assumir postura de luta. Até o fim da cena, se estiver usando uma arma corpo a corpo leve ou ágil, você recebe +2 na margem de ameaça com essas armas e +2 na Defesa.",
+     "preRequisito": "Esgrimista"
+    },
+    {
+     "id": "esgrimista",
+     "nome": "Esgrimista",
+     "pagina": 48,
+     "texto": "Quando usa uma arma corpo a corpo leve ou ágil, você soma sua Inteligência nas rolagens de dano (limitado pelo seu nível).",
+     "preRequisito": "Int 1"
+    },
+    {
+     "id": "flagelo-dos-mares",
+     "nome": "Flagelo dos Mares",
+     "pagina": 48,
+     "texto": "Você aprende e pode lançar Amedrontar (atributo-chave Carisma). Esta não é uma habilidade mágica e provém de sua capacidade de incutir medo em seus inimigos.",
+     "preRequisito": "treinado em Intimidação"
+    },
+    {
+     "id": "foliao",
+     "nome": "Folião",
+     "pagina": 48,
+     "texto": "Você sabe fazer amizades durante festas, de noitadas em tavernas a bailes na corte. Nesses locais, você recebe +2 em testes de perícias de Carisma e a atitude de todas as pessoas em relação a você melhora em uma categoria.",
+     "preRequisito": "Car 1"
+    },
+    {
+     "id": "grudar-o-cano",
+     "nome": "Grudar o Cano",
+     "pagina": 48,
+     "texto": "Quando faz um ataque à distância com uma arma de fogo contra um oponente adjacente, você não sofre a penalidade de –5 no teste de ataque e aumenta seu dano em um passo.",
+     "preRequisito": "treinado em Luta, Pistoleiro"
+    },
+    {
+     "id": "pernas-do-mar",
+     "nome": "Pernas do Mar",
+     "pagina": 48,
+     "texto": "Você recebe +2 em Acrobacia e Atletismo. Além disso, quando está se equilibrando ou escalando, você não fica desprevenido e seu deslocamento não é reduzido à metade.",
+     "preRequisito": null
+    },
+    {
+     "id": "pistoleiro",
+     "nome": "Pistoleiro",
+     "pagina": 48,
+     "texto": "Você recebe proficiência com armas de fogo e +2 nas rolagens de dano com essas armas.",
+     "preRequisito": null
+    },
+    {
+     "id": "presenca-paralisante",
+     "nome": "Presença Paralisante",
+     "pagina": 48,
+     "texto": "Você soma seu Carisma em Iniciativa e, se for o primeiro na iniciativa, ganha uma ação padrão extra na primeira rodada.",
+     "preRequisito": "Car 1, 4º nível de bucaneiro"
+    },
+    {
+     "id": "ripostar",
+     "nome": "Ripostar",
+     "pagina": 48,
+     "texto": "Quando usa a habilidade aparar e evita o ataque, você pode gastar 1 PM. Se fizer isso, pode fazer um ataque corpo a corpo imediato contra o inimigo que o atacou (se ele estiver em alcance).",
+     "preRequisito": "Aparar, 12º nível de bucaneiro"
+    },
+    {
+     "id": "touche",
+     "nome": "Touché",
+     "pagina": 48,
+     "texto": "Quando se aproxima de um inimigo e o ataca com uma arma corpo a corpo leve ou ágil no mesmo turno, você pode gastar 2 PM para aumentar seu dano em um passo e receber +5 na margem de ameaça neste ataque.",
+     "preRequisito": "Esgrimista, 10º nível de bucaneiro"
+    }
+   ],
+   "quadros": [
+    {
+     "id": "bravatas",
+     "nome": "Bravatas",
+     "pagina": 48,
+     "texto": "Audazes e imprudentes, bucaneiros têm o costume da bravata — a promessa pública de realizar uma façanha, às vezes atrelada a uma restrição, como “Navegarei até Galrasia com um barco furado!”. Todas as Bravatas compartilham as seguintes regras.\n\n- Uma Bravata deve envolver um desafio real. Em termos de jogo, deve ser uma ação com ND igual ou maior que o nível do bucaneiro.\n\n- Você só pode ter uma Bravata de cada tipo ativa por vez. Caso falhe em uma Bravata ou desista dela, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia.\n\n- Quando você cumpre uma Bravata, recebe um benefício que dura até o fim da aventura. De acordo com o mestre, caso isso aconteça perto do fim da aventura, o benefício pode se estender até a próxima.",
+     "anexadoA": [
+      "bravata-audaz",
+      "bravata-imprudente"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cacador",
+   "nome": "Caçador",
+   "fonte": "lb",
+   "pagina": 49,
+   "descricaoCurta": "Um exterminador de monstros e mestre da sobrevivência em áreas selvagens.",
+   "descricao": "Monstros estão em toda parte. As pessoas de Arton podem tentar fugir deles, o que raramente dá certo. Podem rezar para que os deuses as protejam ou pagar para que aventureiros cuidem do problema. Ou podem caçá-los.\n\nO caçador é mais que um mateiro ou rastreador. É um especialista em sobrevivência nos terrenos mais selvagens e inóspitos, capaz de obter alimento e achar abrigo em qualquer lugar. É alguém que estuda, persegue e mata sua presa com paciência e astúcia. Mesmo que não pareça um sábio tradicional, o caçador é uma verdadeira enciclopédia de conhecimentos sobre os ermos. Sabe diferenciar veneno de comida, sabe evitar o território de animais mortíferos ou emboscá-los, sabe manter um grupo inteiro vivo longe da civilização.\n\nO estereótipo do caçador traja armadura de couro e usa arco e flecha. Realmente, equipamento leve se presta para andar silenciosamente nos ermos e armas de ataque à distância são ótimas para emboscadas. Contudo, caçadores são tão variados quanto a natureza. Podem ser furtivos, furiosos ou até mesmo covardes, dependendo de armadilhas e fugas para sobreviver.\n\nMuitos caçadores são verdadeiros inimigos dos monstros e criaturas que perseguem. Empreendem uma cruzada pessoal contra feras que ameaçam pessoas inocentes ou tentam se vingar da espécie que matou sua família e amigos. Outros caçadores, contudo, respeitam e até admiram os monstros que matam. Sabem seu lugar no ciclo natural de morte e nascimento, tentam consumir todas as partes da presa abatida e chegam a prestar homenagens a ela.\n\nNem todos os caçadores perseguem monstros ou animais selvagens. Muitos caçam as mais letais presas: humanos, elfos, anões e outros povos civilizados. São caça-recompensas, justiceiros ou detetives a serviço de grandes cidades e reinos. Muitos caçadores experientes servem aos grandes exércitos de Arton, atuando como batedores e infiltrando-se em território inimigo para eliminar alvos importantes. Outros caçadores escolhem um caminho menos sangrento: em vez de matar, preservam a vida, guiando grupos de heróis ou de aristocratas por territórios que seriam intransponíveis sem eles.\n\nA maioria dos caçadores se sente mais em casa nos ermos do que nas cidades. Acostumam-se com o som dos animais e do vento entre as folhas em vez do burburinho constante das multidões. Tendem a ser solitários e excêntricos, até mesmo sinistros ou ameaçadores. Às vezes rejeitam os povos inteligentes a ponto de formar grandes amizades com animais, acreditando que são muito mais honestos e dignos que qualquer bípede. Outros caçadores, contudo, aproveitam todo o conforto que a civilização tem a oferecer antes de embarcar numa nova jornada pelos ermos. Muitas vezes logo precisam de uma nova missão porque já gastaram todo seu dinheiro na taverna!\n\nExistem caçadores que passam a vida inteira numa única região que conhecem intimamente, mas o típico caçador aventureiro é um explorador nato. Curioso, inquieto e audaz, este caçador gostaria de ver cada canto de Arton, descobrir os segredos dentro de cada floresta, nadar em cada rio ou lago. E, para ele, as paisagens deslumbrantes e o cheiro da mata são grandes tesouros por si só.\n\nCaçadores Famosos. Crânio Negro, Ellisa Thorn, Enver, Fren, Matteo, Maryx Corta-Sangue.",
+   "atributoChave": "Força ou Destreza",
+   "pvInicial": 16,
+   "pvNivel": 4,
+   "pmNivel": 4,
+   "pvTexto": "Um caçador começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.",
+   "pmTexto": "4 PM por nível.",
+   "periciasTexto": "Luta (For) ou Pontaria (Des), Sobrevivência (Sab), mais 6 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Cura (Sab), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Investigação (Int), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des).",
+   "proficienciasTexto": "Armas marciais e escudos.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Marca da presa +1d4, rastreador"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Explorador, poder de caçador"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Caminho do explorador, marca da presa +1d8, poder de caçador"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Explorador, poder de caçador"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Marca da presa +1d12, poder de caçador"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Explorador, poder de caçador"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Marca da presa +2d8, poder de caçador"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Explorador, poder de caçador"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Marca da presa +2d10, poder de caçador"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de caçador"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Explorador, poder de caçador"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Mestre caçador, poder de caçador"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "marca-da-presa",
+     "nome": "Marca da Presa",
+     "pagina": 50,
+     "texto": "Você pode gastar uma ação de movimento e 1 PM para analisar uma criatura em alcance curto. Até o fim da cena, você recebe +1d4 nas rolagens de dano contra essa criatura. A cada quatro níveis, você pode gastar +1 PM para aumentar o bônus de dano (veja a tabela da classe)."
+    },
+    {
+     "id": "rastreador",
+     "nome": "Rastreador",
+     "pagina": 50,
+     "texto": "Você recebe +2 em Sobrevivência. Além disso, pode se mover com seu deslocamento normal enquanto rastreia sem sofrer penalidades no teste de Sobrevivência."
+    },
+    {
+     "id": "poder-de-cacador",
+     "nome": "Poder de Caçador",
+     "pagina": 50,
+     "texto": "No 2º nível, e a cada nível seguinte, você recebe uma habilidade da lista a seguir."
+    },
+    {
+     "id": "explorador",
+     "nome": "Explorador",
+     "pagina": 51,
+     "texto": "No 3º nível, escolha um tipo de terreno entre aquático, ártico, colina, deserto, floresta, montanha, pântano, planície, subterrâneo ou urbano. A partir do 11º nível, você também pode escolher área de Tormenta. Quando estiver no tipo de terreno escolhido, você soma sua Sabedoria (mínimo +1) na Defesa e nos testes de Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência. A cada quatro níveis, escolha outro tipo de terreno para receber o bônus ou aumente o bônus em um tipo de terreno já escolhido em +2."
+    },
+    {
+     "id": "caminho-do-explorador",
+     "nome": "Caminho do Explorador",
+     "pagina": 51,
+     "texto": "No 5º nível, você pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento e a CD para rastrear você aumenta em +10. Esta habilidade só funciona em terrenos nos quais você tenha a habilidade Explorador."
+    },
+    {
+     "id": "mestre-cacador",
+     "nome": "Mestre Caçador",
+     "pagina": 51,
+     "texto": "No 20º nível, você pode usar a habilidade Marca da Presa como uma ação livre. Além disso, quando usa a habilidade, pode pagar 5 PM para aumentar sua margem de ameaça contra a criatura em +2. Se você reduz uma criatura contra a qual usou Marca da Presa a 0 pontos de vida, recupera 5 PM."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "ambidestria",
+     "nome": "Ambidestria",
+     "pagina": 50,
+     "texto": "Se estiver empunhando duas armas (e pelo menos uma delas for leve) e fizer a ação agredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre –2 em todos os testes de ataque até o seu próximo turno.",
+     "preRequisito": "Des 2"
+    },
+    {
+     "id": "armadilha-arataca",
+     "nome": "Armadilha: Arataca",
+     "pagina": 50,
+     "texto": "A vítima sofre 2d6 pontos de dano de perfuração e fica agarrada. Uma criatura agarrada pode escapar com uma ação padrão e um teste de Força ou Acrobacia (CD Sab).\n\n**Armadilhas** (quadro, p. 51)\n\nAlguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.\n\n- Preparar uma armadilha gasta uma ação completa e 3 PM.\n\n- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.\n\n- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).\n\n- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.\n\nVocê não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.",
+     "preRequisito": null
+    },
+    {
+     "id": "armadilha-espinhos",
+     "nome": "Armadilha: Espinhos",
+     "pagina": 50,
+     "texto": "A vítima sofre 6d6 pontos de dano de perfuração. Um teste de Reflexos (CD Sab) reduz o dano à metade.\n\n**Armadilhas** (quadro, p. 51)\n\nAlguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.\n\n- Preparar uma armadilha gasta uma ação completa e 3 PM.\n\n- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.\n\n- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).\n\n- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.\n\nVocê não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.",
+     "preRequisito": null
+    },
+    {
+     "id": "armadilha-laco",
+     "nome": "Armadilha: Laço",
+     "pagina": 50,
+     "texto": "A vítima deve fazer um teste de Reflexos (CD Sab). Se passar, fica caída. Se falhar, fica agarrada. Uma criatura agarrada pode se soltar com uma ação padrão e um teste de Força ou Acrobacia (CD Sab).\n\n**Armadilhas** (quadro, p. 51)\n\nAlguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.\n\n- Preparar uma armadilha gasta uma ação completa e 3 PM.\n\n- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.\n\n- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).\n\n- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.\n\nVocê não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.",
+     "preRequisito": null
+    },
+    {
+     "id": "armadilha-rede",
+     "nome": "Armadilha: Rede",
+     "pagina": 50,
+     "texto": "Todas as criaturas na área ficam enredadas e não podem sair da área. Uma vítima pode se libertar com uma ação padrão e um teste de Força ou Acrobacia (CD 25). Além disso, a área ocupada pela rede é considerada terreno difícil. Nesta armadilha você escolhe quantas criaturas precisam estar na área para ativá-la.\n\n**Armadilhas** (quadro, p. 51)\n\nAlguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.\n\n- Preparar uma armadilha gasta uma ação completa e 3 PM.\n\n- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.\n\n- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).\n\n- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.\n\nVocê não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.",
+     "preRequisito": null
+    },
+    {
+     "id": "armadilheiro",
+     "nome": "Armadilheiro",
+     "pagina": 50,
+     "texto": "Você soma sua Sabedoria no dano e na CD de suas armadilhas (cumulativo).",
+     "preRequisito": "um poder de armadilha, 5º nível de caçador"
+    },
+    {
+     "id": "arqueiro",
+     "nome": "Arqueiro",
+     "pagina": 50,
+     "texto": "Se estiver usando uma arma de ataque à distância, você soma sua Sabedoria nas rolagens de dano (limitado pelo seu nível).",
+     "preRequisito": "Sab 1"
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 50,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "bote",
+     "nome": "Bote",
+     "pagina": 50,
+     "texto": "Se estiver empunhando duas armas e fizer uma investida, você pode pagar 1 PM para fazer um ataque adicional com sua arma secundária.",
+     "preRequisito": "Ambidestria, 6º nível de caçador"
+    },
+    {
+     "id": "camuflagem",
+     "nome": "Camuflagem",
+     "pagina": 50,
+     "texto": "Você pode gastar 2 PM para se esconder mesmo sem camuflagem ou cobertura disponível.",
+     "preRequisito": "6º nível de caçador"
+    },
+    {
+     "id": "chuva-de-laminas",
+     "nome": "Chuva de Lâminas",
+     "pagina": 50,
+     "texto": "Uma vez por rodada, quando usa Ambidestria, você pode pagar 2 PM para fazer um ataque adicional com sua arma primária.",
+     "preRequisito": "Des 4, Ambidestria, 12º nível de caçador"
+    },
+    {
+     "id": "companheiro-animal",
+     "nome": "Companheiro Animal",
+     "pagina": 51,
+     "texto": "Você recebe um companheiro animal. Veja o quadro na página 62.\n\n**Companheiro Animal** (quadro, p. 62)\n\nUm companheiro animal é um amigo valoroso e fiel. Você decide de qual espécie é seu companheiro. Vocês têm um vínculo mental, sendo capazes de entender um ao outro. Seu companheiro animal obedece a você, mesmo que isso arrisque a vida dele.\n\nEm termos de jogo, seu companheiro animal é um parceiro ajudante, assassino, atirador, combatente, fortão, guardião, perseguidor, ou uma montaria, do nível iniciante. No 7º nível ele muda para veterano e, no 15º nível, para mestre (se tiver mais de um tipo, todos mudam de nível). Se o companheiro animal morrer, você fica atordoado por uma rodada. Você pode invocar um novo companheiro após um dia inteiro de prece e meditação.\n\nA seguir, alguns exemplos de animais (mas você é livre para escolher outros). Veja a página 260 para as regras de parceiros.\n\n- **Ajudante.** Corvo, macaco, raposa, serpente ou outro animal ágil ou esperto.\n\n- **Assassino.** Lince, onça ou outro animal treinado para abater presas.\n\n- **Atirador.** Águia, falcão ou outro animal capaz de mergulhar rapidamente nos alvos de seus ataques à distância.\n\n- **Fortão.** Crocodilo, javali, leão, lobo ou outro animal capaz de lutar ao seu lado.\n\n- **Guardião.** Alce, cão, coruja, tartaruga, urso ou outro animal pesado ou atento.\n\n- **Perseguidor.** Gambá, sabujo ou outro animal farejador.",
+     "preRequisito": "Car 1, treinado em Adestramento"
+    },
+    {
+     "id": "elo-com-a-natureza",
+     "nome": "Elo com a Natureza",
+     "pagina": 51,
+     "texto": "Você soma sua Sabedoria em seu total de pontos de mana e aprende e pode lançar Caminhos da Natureza (atributo-chave Sabedoria).",
+     "preRequisito": "Sab 1, 3º nível de caçador",
+     "magica": true
+    },
+    {
+     "id": "emboscar",
+     "nome": "Emboscar",
+     "pagina": 51,
+     "texto": "Você pode gastar 2 PM para realizar uma ação padrão adicional em seu turno. Você só pode usar este poder na primeira rodada de um combate.",
+     "preRequisito": "treinado em Furtividade"
+    },
+    {
+     "id": "empatia-selvagem",
+     "nome": "Empatia Selvagem",
+     "pagina": 51,
+     "texto": "Você pode se comunicar com animais por meio de linguagem corporal e vocalizações. Você pode usar Adestramento com animais para mudar atitude e persuasão (veja Diplomacia, na página 118).",
+     "preRequisito": null
+    },
+    {
+     "id": "escaramuca",
+     "nome": "Escaramuça",
+     "pagina": 51,
+     "texto": "Quando se move 6m ou mais, você recebe +2 na Defesa e Reflexos e +1d8 nas rolagens de dano de ataques corpo a corpo e à distância em alcance curto até o início de seu próximo turno. Você não pode usar esta habilidade se estiver vestindo armadura pesada.",
+     "preRequisito": "Des 2, 6º nível de caçador"
+    },
+    {
+     "id": "escaramuca-superior",
+     "nome": "Escaramuça Superior",
+     "pagina": 51,
+     "texto": "Quando usa Escaramuça, seus bônus aumentam para +5 na Defesa e Reflexos e +1d12 em rolagens de dano.",
+     "preRequisito": "Escaramuça, 12º nível de caçador"
+    },
+    {
+     "id": "espreitar",
+     "nome": "Espreitar",
+     "pagina": 51,
+     "texto": "Quando usa a habilidade Marca da Presa, você recebe um bônus de +1 em testes de perícia contra a criatura marcada. Esse bônus aumenta em +1 para cada PM adicional gasto na habilidade e também dobra com a habilidade Inimigo.",
+     "preRequisito": null
+    },
+    {
+     "id": "ervas-curativas",
+     "nome": "Ervas Curativas",
+     "pagina": 51,
+     "texto": "Você pode gastar uma ação completa e uma quantidade de PM a sua escolha (limitado por sua Sabedoria) para aplicar ervas que curam ou desintoxicam em você ou num aliado adjacente. Para cada PM que gastar, cura 2d6 PV ou remove uma condição envenenado afetando o alvo.",
+     "preRequisito": null
+    },
+    {
+     "id": "impeto",
+     "nome": "Ímpeto",
+     "pagina": 51,
+     "texto": "Você pode gastar 1 PM para aumentar seu deslocamento em +6m por uma rodada.",
+     "preRequisito": null
+    },
+    {
+     "id": "inimigo-de-criatura",
+     "nome": "Inimigo de (Criatura)",
+     "pagina": 51,
+     "texto": "Escolha um tipo de criatura entre animal, construto, espírito, monstro ou morto-vivo, ou duas raças humanoides (por exemplo, orcs e gnolls, ou elfos e qareen). Quando você usa a habilidade Marca da Presa contra uma criatura do tipo ou da raça escolhida, dobra os dados de bônus no dano. O nome desta habilidade varia de acordo com o tipo de criatura escolhida (Inimigo de Monstros, Inimigo de Mortos-Vivos etc.). Você pode escolher este poder outras vezes para inimigos diferentes.",
+     "preRequisito": null
+    },
+    {
+     "id": "olho-do-falcao",
+     "nome": "Olho do Falcão",
+     "pagina": 51,
+     "texto": "Você pode usar a habilidade Marca da Presa em criaturas em alcance longo.",
+     "preRequisito": null
+    },
+    {
+     "id": "ponto-fraco",
+     "nome": "Ponto Fraco",
+     "pagina": 51,
+     "texto": "Quando usa a habilidade Marca da Presa, seus ataques contra a criatura marcada recebem +2 na margem de ameaça. Esse bônus dobra com a habilidade Inimigo.",
+     "preRequisito": null
+    }
+   ],
+   "quadros": [
+    {
+     "id": "armadilhas",
+     "nome": "Armadilhas",
+     "pagina": 51,
+     "texto": "Alguns poderes do caçador são Armadilhas. Esses poderes compartilham as seguintes regras.\n\n- Preparar uma armadilha gasta uma ação completa e 3 PM.\n\n- Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.\n\n- Uma criatura que o veja preparando a armadilha saberá que ela está lá. Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Sab).\n\n- É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.\n\nVocê não precisa de nenhum item para criar a armadilha, pois usa materiais naturais, como galhos e cipós. Porém, precisa estar em um ambiente propício, como uma floresta, um beco repleto de entulhos etc.",
+     "anexadoA": [
+      "armadilha-arataca",
+      "armadilha-espinhos",
+      "armadilha-laco",
+      "armadilha-rede"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cavaleiro",
+   "nome": "Cavaleiro",
+   "fonte": "lb",
+   "pagina": 52,
+   "descricaoCurta": "Um combatente honrado, especializado em suportar dano e proteger os outros.",
+   "descricao": "Desde que a civilização se estabeleceu em Arton, sempre houve a necessidade de combater ameaças e defender os inocentes. Antes que grandes escolas de magia formassem arcanos poderosos, antes que exércitos permanentes guardassem as fronteiras, antes mesmo que grupos de aventureiros fossem comuns, havia um tipo de herói que tomou para si a missão de travar essa luta incessante. Eles usavam as mais avançadas ferramentas disponíveis: cavalos, espadas, armaduras. Para se manter leais, faziam juramentos e se organizavam em ordens. Assim se formou a nobre tradição da cavalaria.\n\nO cavaleiro é parte de uma longa história de heroísmo. Às vezes considerados antiquados ou até anacrônicos, estes combatentes têm os mesmos ideais e usam as mesmas táticas que seus predecessores desenvolveram séculos atrás. Muitas vezes são formais e grandiosos, até mesmo arrogantes, pois carregam a responsabilidade de honrar muitas gerações de cavalaria.\n\nCavaleiros costumam estar ligados à nobreza. Em sua forma mais básica, são pequenos nobres que fazem juramentos para proteger a ordem social existente. Portam o título sir e têm um posto acima do povo comum. Isto não significa opressão ou tirania — nos lugares mais tradicionais de Arton, os nobres têm o dever de ir à guerra e defender os plebeus, fazendo por merecer seus privilégios. Existem cavaleiros ligados apenas a um reino ou feudo, mas outros fazem parte de ordens específicas. Seja como for, cavaleiros não escondem suas lealdades: ostentam o brasão de seu senhor ou o símbolo de sua ordem com orgulho em seu escudo ou estandarte.\n\nNinguém pode simplesmente decidir ser um cavaleiro. O processo de treinamento em geral envolve ser escudeiro de um cavaleiro mais experiente. O candidato então é sagrado por um nobre ou um cavaleiro mais antigo, através de uma cerimônia rápida que envolve algum tipo de promessa de fazer o bem e permanecer honrado. Contudo, muitos cavaleiros não dão grande importância a estes juramentos e usam seu título e suas armas para roubar, matar e dominar com mais facilidade. Algumas ordens de cavalaria estão infestadas de nobres que só desejam o título, sem nunca merecê-lo. Mesmo assim, todo cavaleiro espera ser tratado como um igual por outro cavaleiro, ainda que sejam inimigos. Uma luta entre dois cavaleiros é um duelo com regras e certa pompa, não uma simples briga entre brutamontes de armadura.\n\nCavaleiros podem se achar superiores, mas o verdadeiro ideal da cavalaria envolve humildade e serviço. O cavaleiro deve estar sempre disponível para cumprir as ordens de seu senhor ou aceitar pedidos de ajuda dos indefesos. Alguns dos melhores cavaleiros do mundo têm origem pobre ou são naturais de reinos sem grande tradição de cavalaria.\n\nA Ordem da Luz, em Bielefeld, é a mais notória ordem de cavalaria do mundo conhecido, mas qualquer reino possui pelo menos uma ordem obscura ou uma família de cavaleiros. O ímpeto de trajar armadura pesada, empunhar a espada e cavalgar em direção à aventura sempre existirá em toda parte.\n\nCavaleiros Famosos. Alenn Toren Greenfeld, Bernard Branalon, Brigandine, Orion Drake, Pelvas.",
+   "atributoChave": "Força",
+   "pvInicial": 20,
+   "pvNivel": 5,
+   "pmNivel": 3,
+   "pvTexto": "Um cavaleiro começa com 20 pontos de vida + Constituição e ganha 5 PV + Constituição por nível.",
+   "pmTexto": "3 PM por nível.",
+   "periciasTexto": "Fortitude (Con) e Luta (For), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Diplomacia (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Nobreza (Int), Percepção (Sab) e Vontade (Sab).",
+   "proficienciasTexto": "Armas marciais, armaduras pesadas e escudos.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Baluarte +2, código de honra"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Duelo +2, poder de cavaleiro"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Caminho do cavaleiro, baluarte +4, poder de cavaleiro"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Baluarte (aliados adjacentes), duelo +3, poder de cavaleiro"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Baluarte +6, poder de cavaleiro"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Poder de cavaleiro, resoluto"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Duelo +4, poder de cavaleiro"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Baluarte +8, poder de cavaleiro"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Baluarte (aliados em alcance curto), poder de cavaleiro"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Baluarte +10, duelo +5, poder de cavaleiro"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de cavaleiro"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Bravura final, poder de cavaleiro"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "codigo-de-honra",
+     "nome": "Código de Honra",
+     "pagina": 53,
+     "texto": "Cavaleiros distinguem-se de meros combatentes por seguir um código de conduta. Fazem isto para mostrar que estão acima dos mercenários e bandoleiros que infestam os campos de batalha. Você não pode atacar um oponente pelas costas (em termos de jogo, não pode se beneficiar do bônus de flanquear), caído, desprevenido ou incapaz de lutar. Se violar o código, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia. Rebaixar-se ao nível dos covardes e desesperados abala a autoconfiança que eleva o cavaleiro."
+    },
+    {
+     "id": "baluarte",
+     "nome": "Baluarte",
+     "pagina": 53,
+     "texto": "Quando sofre um ataque ou faz um teste de resistência, você pode gastar 1 PM para receber +2 na Defesa e nos testes de resistência até o início do seu próximo turno. A cada quatro níveis, pode gastar +1 PM para aumentar o bônus em +2.\n\nA partir do 7º nível, quando usa esta habilidade, você pode gastar 2 PM adicionais para fornecer o mesmo bônus a todos os aliados adjacentes. Por exemplo, pode gastar 4 PM ao todo para receber +4 na Defesa e nos testes de resistência e fornecer este mesmo bônus aos outros. A partir do 15º nível, você pode gastar 5 PM adicionais para fornecer o mesmo bônus a todos os aliados em alcance curto."
+    },
+    {
+     "id": "duelo",
+     "nome": "Duelo",
+     "pagina": 53,
+     "texto": "A partir do 2º nível, você pode gastar 2 PM para escolher um oponente em alcance curto e receber +2 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se atacar outro oponente, o bônus termina. A cada cinco níveis, você pode gastar +1 PM para aumentar o bônus em +1."
+    },
+    {
+     "id": "poder-de-cavaleiro",
+     "nome": "Poder de Cavaleiro",
+     "pagina": 53,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "caminho-do-cavaleiro",
+     "nome": "Caminho do Cavaleiro",
+     "pagina": 55,
+     "texto": "No 5º nível, escolha entre Bastião ou Montaria.\n\n- **Bastião.** Se estiver usando armadura pesada, você recebe redução de dano 5 (cumulativa com a RD fornecida por Especialização em Armadura).\n\n- **Montaria.** Você recebe um cavalo de guerra com o qual possui +5 em testes de Adestramento e Cavalgar. Ele fornece os benefícios de um parceiro veterano de seu tipo. No 11º nível, passa a fornecer os benefícios de um parceiro mestre. De acordo com o mestre, você pode receber outro tipo de montaria. Veja a lista de montarias na página 261. Caso a montaria morra, você pode comprar outra pelo preço normal e treiná-la para receber os benefícios desta habilidade com uma semana de trabalho."
+    },
+    {
+     "id": "resoluto",
+     "nome": "Resoluto",
+     "pagina": 55,
+     "texto": "A partir do 11º nível, você pode gastar 1 PM para refazer um teste de resistência contra uma condição (como abalado, paralisado etc.) que o esteja afetando. O segundo teste recebe um bônus de +5 e, se você passar, cancela o efeito. Você só pode usar esta habilidade uma vez por efeito."
+    },
+    {
+     "id": "bravura-final",
+     "nome": "Bravura Final",
+     "pagina": 55,
+     "texto": "No 20º nível, sua virtude vence a morte. Se for reduzido a 0 ou menos PV, pode gastar 3 PM para continuar consciente e de pé. Esta habilidade tem duração sustentada. Quando se encerra, você sofre os efeitos de seus PV atuais, podendo cair inconsciente ou mesmo morrer."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "armadura-da-honra",
+     "nome": "Armadura da Honra",
+     "pagina": 53,
+     "texto": "No início de cada cena, você recebe uma quantidade de pontos de vida temporários igual a seu nível + seu Carisma. Os PV temporários duram até o final da cena.",
+     "preRequisito": null
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 54,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "autoridade-feudal",
+     "nome": "Autoridade Feudal",
+     "pagina": 54,
+     "texto": "Você pode gastar uma hora e 2 PM para conclamar o povo a ajudá-lo (qualquer pessoa sem um título de nobreza ou uma posição numa igreja reconhecida pelo seu reino). Em termos de jogo, essas pessoas contam como um parceiro iniciante de um tipo a sua escolha (aprovado pelo mestre) que lhe acompanha até o fim da aventura. Esta habilidade só pode ser usada em locais onde sua posição carregue alguma influência (a critério do mestre).",
+     "preRequisito": "6º nível de cavaleiro"
+    },
+    {
+     "id": "desprezar-os-covardes",
+     "nome": "Desprezar os Covardes",
+     "pagina": 54,
+     "texto": "Você recebe redução de dano 5 se estiver caído, desprevenido ou flanqueado.",
+     "preRequisito": null
+    },
+    {
+     "id": "escudeiro",
+     "nome": "Escudeiro",
+     "pagina": 54,
+     "texto": "Você recebe os serviços de um escudeiro, um parceiro especial que cuida de seu equipamento. Suas armas fornecem +1 em rolagens de dano e sua armadura concede +1 na Defesa. Além disso, você pode pagar 1 PM para receber ajuda do escudeiro em combate. Você recebe uma ação de movimento que pode usar para se levantar, sacar um item ou trazer sua montaria. O escudeiro não conta em seu limite de parceiros. Caso ele morra, você pode treinar outro com um mês de trabalho.",
+     "preRequisito": null
+    },
+    {
+     "id": "especializacao-em-armadura",
+     "nome": "Especialização em Armadura",
+     "pagina": 54,
+     "texto": "Se estiver usando armadura pesada, você recebe redução de dano 5 (cumulativa com a RD fornecida por Bastião).",
+     "preRequisito": "12º nível de cavaleiro"
+    },
+    {
+     "id": "estandarte",
+     "nome": "Estandarte",
+     "pagina": 54,
+     "texto": "Sua flâmula torna-se um símbolo de inspiração. No início de cada cena, você e todos os aliados que possam ver seu estandarte recebem um número de PM temporários igual ao seu Carisma (mínimo 1). Esses pontos temporários desaparecem no final da cena.",
+     "preRequisito": "Título, 14º nível de cavaleiro"
+    },
+    {
+     "id": "etiqueta",
+     "nome": "Etiqueta",
+     "pagina": 54,
+     "texto": "Você recebe +2 em Diplomacia e Nobreza e quando faz um teste dessas perícias pode gastar 1 PM para rolá-lo novamente.",
+     "preRequisito": null
+    },
+    {
+     "id": "investida-destruidora",
+     "nome": "Investida Destruidora",
+     "pagina": 54,
+     "texto": "Quando faz a ação investida, você pode gastar 2 PM. Se fizer isso, causa +2d8 pontos de dano. Você deve usar esta habilidade antes de rolar o ataque.",
+     "preRequisito": null
+    },
+    {
+     "id": "montaria-corajosa",
+     "nome": "Montaria Corajosa",
+     "pagina": 54,
+     "texto": "Sua montaria concede +1d6 em rolagens de dano corpo a corpo (cumulativo com qualquer bônus que ela já forneça como parceiro).",
+     "preRequisito": "Montaria"
+    },
+    {
+     "id": "pajem",
+     "nome": "Pajem",
+     "pagina": 54,
+     "texto": "Você recebe os serviços de um pajem, um parceiro que o auxilia em pequenos afazeres. Você recebe +2 em Diplomacia, por estar sempre aprumado, e sua condição de descanso é uma categoria acima do padrão pela situação (veja a página 106). O pajem pode executar pequenas tarefas, como entregar mensagens e comprar itens, e não conta em seu limite de parceiros. Caso ele morra, você pode treinar outro com uma semana de trabalho.",
+     "preRequisito": null
+    },
+    {
+     "id": "postura-de-combate-ariete-implacavel",
+     "nome": "Postura de Combate: Aríete Implacável",
+     "pagina": 54,
+     "texto": "Ao assumir esta postura, você aumenta o bônus de ataque em investidas em +2. Para cada 2 PM adicionais que gastar quando assumir a postura, aumenta o bônus de ataque em +1. Além disso, se fizer uma investida contra um construto ou objeto, causa +2d8 de dano. Você precisa se deslocar todos os turnos para manter esta postura ativa.\n\n**Posturas de Combate** (quadro, p. 54)\n\nAlguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.\n\n- Assumir uma postura gasta uma ação de movimento e 2 PM.\n\n- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.\n\n- Você só pode manter uma postura por vez.",
+     "preRequisito": null
+    },
+    {
+     "id": "postura-de-combate-castigo-de-ferro",
+     "nome": "Postura de Combate: Castigo de Ferro",
+     "pagina": 54,
+     "texto": "Sempre que um aliado adjacente sofrer um ataque corpo a corpo, você pode gastar 1 PM para fazer um ataque na criatura que o atacou.\n\n**Posturas de Combate** (quadro, p. 54)\n\nAlguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.\n\n- Assumir uma postura gasta uma ação de movimento e 2 PM.\n\n- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.\n\n- Você só pode manter uma postura por vez.",
+     "preRequisito": null
+    },
+    {
+     "id": "postura-de-combate-foco-de-batalha",
+     "nome": "Postura de Combate: Foco de Batalha",
+     "pagina": 54,
+     "texto": "Sempre que um inimigo atacá-lo, você recebe 1 PM temporário (cumulativos). Você pode ganhar um máximo de PM temporários por cena igual ao seu nível. Esses pontos temporários desaparecem no final da cena.\n\n**Posturas de Combate** (quadro, p. 54)\n\nAlguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.\n\n- Assumir uma postura gasta uma ação de movimento e 2 PM.\n\n- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.\n\n- Você só pode manter uma postura por vez.",
+     "preRequisito": null
+    },
+    {
+     "id": "postura-de-combate-muralha-intransponivel",
+     "nome": "Postura de Combate: Muralha Intransponível",
+     "pagina": 54,
+     "texto": "Para assumir esta postura você precisa estar empunhando um escudo. Você recebe +1 na Defesa e em Reflexos. Além disso, quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, não sofre nenhum dano se passar. Para cada 2 PM adicionais que gastar quando assumir a postura, aumente esse bônus em +1. Por fim, enquanto mantiver esta postura, seu deslocamento é reduzido para 3m.\n\n**Posturas de Combate** (quadro, p. 54)\n\nAlguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.\n\n- Assumir uma postura gasta uma ação de movimento e 2 PM.\n\n- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.\n\n- Você só pode manter uma postura por vez.",
+     "preRequisito": null
+    },
+    {
+     "id": "postura-de-combate-provocacao-petulante",
+     "nome": "Postura de Combate: Provocação Petulante",
+     "pagina": 54,
+     "texto": "Enquanto esta postura estiver ativa, todos os inimigos que iniciarem seus turnos em alcance curto devem fazer um teste de Vontade (CD Car). Se falharem, qualquer ação hostil que realizarem deve ter você como alvo (mas suas outras ações não têm esta restrição). Ações hostis incluem ataques e outras ações que causem dano e/ou condições negativas. Mental.\n\n**Posturas de Combate** (quadro, p. 54)\n\nAlguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.\n\n- Assumir uma postura gasta uma ação de movimento e 2 PM.\n\n- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.\n\n- Você só pode manter uma postura por vez.",
+     "preRequisito": null
+    },
+    {
+     "id": "postura-de-combate-torre-inabalavel",
+     "nome": "Postura de Combate: Torre Inabalável",
+     "pagina": 55,
+     "texto": "Você assume uma postura defensiva que o torna imune a qualquer tentativa de tirá-lo do lugar, de forma mundana ou mágica. Enquanto mantiver a postura, você não pode se deslocar, mas soma sua Constituição na Defesa e pode substituir testes de Reflexos e Vontade por testes de Fortitude.\n\n**Posturas de Combate** (quadro, p. 54)\n\nAlguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.\n\n- Assumir uma postura gasta uma ação de movimento e 2 PM.\n\n- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.\n\n- Você só pode manter uma postura por vez.",
+     "preRequisito": null
+    },
+    {
+     "id": "solidez",
+     "nome": "Solidez",
+     "pagina": 55,
+     "texto": "Se estiver usando um escudo, você soma o bônus na Defesa recebido pelo escudo em testes de resistência.",
+     "preRequisito": null
+    },
+    {
+     "id": "titulo",
+     "nome": "Título",
+     "pagina": 55,
+     "texto": "Você adquire um título de nobreza. Converse com o mestre para definir os benefícios exatos de seu título. Como regra geral, no início de cada aventura você recebe 20 TO por nível de cavaleiro (rendimentos dos impostos) ou a ajuda de um parceiro veterano (um membro de sua corte).",
+     "preRequisito": "Autoridade Feudal, 10º nível de cavaleiro, ter conquistado terras ou realizado um serviço para um nobre que possa se tornar seu suserano"
+    },
+    {
+     "id": "torre-armada",
+     "nome": "Torre Armada",
+     "pagina": 55,
+     "texto": "Quando um inimigo erra um ataque contra você, você pode gastar 1 PM. Se fizer isso, recebe +5 em rolagens de dano contra esse inimigo até o fim de seu próximo turno.",
+     "preRequisito": null
+    }
+   ],
+   "quadros": [
+    {
+     "id": "posturas-de-combate",
+     "nome": "Posturas de Combate",
+     "pagina": 54,
+     "texto": "Alguns poderes do cavaleiro são Posturas de Combate. Esses poderes compartilham as seguintes regras.\n\n- Assumir uma postura gasta uma ação de movimento e 2 PM.\n\n- Os efeitos de uma postura duram até o final da cena, a menos que sua descrição diga o contrário.\n\n- Você só pode manter uma postura por vez.",
+     "anexadoA": [
+      "postura-de-combate-ariete-implacavel",
+      "postura-de-combate-castigo-de-ferro",
+      "postura-de-combate-foco-de-batalha",
+      "postura-de-combate-muralha-intransponivel",
+      "postura-de-combate-provocacao-petulante",
+      "postura-de-combate-torre-inabalavel"
+     ]
+    },
+    {
+     "id": "as-ordens-de-cavalaria-de-arton",
+     "nome": "As Ordens de Cavalaria de Arton",
+     "pagina": 55,
+     "texto": "Ordens de cavalaria são organizações hierárquicas, criadas para unir indivíduos dispostos a viver e morrer em nome de sua retidão. Sob os ideais da honra, tornam seus integrantes mais fortes. Pétreos, eu diria. Cavaleiros e suas ordens são parte integral de Arton. É difícil imaginar como seria a história do mundo sem considerar o papel exercido por essas instituições.\n\nA primeira dessas organizações que vem à mente é a Ordem da Luz, com suas linhagens ancestrais e seus enormes castelos em Bielefeld. Liderados por Sir Alenn Toren Greenfeld, os Cavaleiros da Luz carregam seus estandartes em nome da honra, da justiça e da tradição. As normas de conduta da instituição servem de modelo a cidadãos do Reinado que buscam se comportar de forma correta não só por sua história, mas também por seu papel em conflitos como a batalha contra a Tormenta e a Guerra Artoniana.\n\nA Ordem da Luz é irmã da Ordem de Khalmyr, e ambas foram fundadas por dois amigos e companheiros de batalhas. Porém, as semelhanças param por aí. Escondida nos confins das Montanhas Lannestull, a Ordem de Khalmyr possui tradição monástica — seus membros não se importam com títulos ou honrarias, apenas em seguir os mandamentos do Deus da Justiça. Os irmãos da ordem são os cavaleiros mais puros de Arton... Ou tolos congelados num tempo em que a vida era mais simples.\n\nEntre essas duas, há uma miríade de ordens menores espalhadas pelo Reinado e além. Algumas preocupam-se com a segurança de um feudo ou reino específico; outras, em manter sua estirpe.\n\nÉ bom lembrar que nem tudo é pureza: ordem traz poder, poder traz glória, e a glória leva à corrupção. Alguns veem os Cavaleiros do Corvo como um exemplo dessa degradação. Apesar de terem tido papel fundamental na derrota da Tormenta em Tamu-ra, esses renegados da Ordem da Luz usam métodos questionáveis e são vistos com profunda desconfiança pelos tradicionalistas.\n\nOrdens de cavalaria são irmandades baseadas em honra e ideais. Cada uma é como uma família estendida, um reino próprio. Mas pertencer a uma delas não depende de nascimento — é uma recompensa que só os merecedores conquistam.\n\n— Sete Notas, moreau do gato, bardo",
+     "anexadoA": []
+    }
+   ]
+  },
+  {
+   "id": "clerigo",
+   "nome": "Clérigo",
+   "fonte": "lb",
+   "pagina": 56,
+   "descricaoCurta": "Servo de um dos deuses de Arton, usa poderes divinos para defender seus ideais.",
+   "descricao": "Nada acontece em Arton sem o toque dos deuses. Quase todos os grandes momentos da história artoniana encontram reflexo em algum conflito ou estratagema divino: desde a Revolta dos Três até a queda de Lenórienn, a ascensão do Paladino e o surgimento da Flecha de Fogo, deuses transformam o destino do mundo. Os grandes representantes dos deuses na terra, seus arautos e servos em suas tramas celestiais, são os clérigos.\n\nClérigos são sacerdotes cuja devoção é tão poderosa que os torna capazes de realizar milagres. De início são pequenas bênçãos, curas e pragas. Mas, à medida que um clérigo se torna mais experiente e digno, seus poderes se tornam assunto de lendas. Clérigos veteranos podem invocar anjos e demônios, comandar os elementos e até mesmo erguer os mortos.\n\nApenas uma minoria de sacerdotes chega a desenvolver mesmo os mais singelos milagres. Em geral, o pároco ou madre de uma aldeia será apenas um líder espiritual, sem nenhum poder transcendente. O verdadeiro clérigo aventureiro é um escolhido dos deuses, alguém especial mesmo num mundo cheio de criaturas fantásticas e acontecimentos inacreditáveis. Afinal, ter a capacidade de curar ou ferir com um toque é ter domínio sobre a vida e a morte.\n\nA aparência e os maneirismos dos clérigos são extremamente variados. O clérigo “padrão” é devotado a divindades como Valkaria, a Deusa da Ambição; Khalmyr, o Deus da Justiça, ou Lena, a Deusa da Vida. São sacerdotes confiáveis e benevolentes que têm entre suas atribuições celebrar batismos, casamentos, funerais e outros ritos do cotidiano. Contudo, clérigos de deuses mais exóticos como Tenebra, a Deusa das Trevas; Arsenal, o Deus da Guerra, ou Aharadak, o Deus da Tormenta, são estranhos, sinistros e ameaçadores. Seus ritos são misteriosos e poucos plebeus desejam sua bênção. Um clérigo de Marah pode passar a vida ajudando órfãos carentes, enquanto um clérigo de Sszzaas pode liderar um culto obscuro que realiza sacrifícios!\n\nEmbora muitos clérigos tenham seu rebanho e comandem um templo, a maioria dos clérigos aventureiros não tem residência fixa. Eles viajam em missões sagradas, sendo os agentes terrenos da vontade divina e combatendo servos de deuses inimigos. Alguns nem mesmo estão inseridos numa hierarquia eclesiástica: são profetas que atingiram a iluminação sozinhos e não respondem a nenhuma autoridade além do próprio deus. A relação entre padroeiros e devotos não é sempre de subserviência total — muitas vezes os deuses são desafiados e até vencidos.\n\nAlém de realizar milagres, clérigos são treinados no uso de armaduras e escudos. A vocação divina raramente é pacífica ou tranquila. Sempre há fiéis a proteger, inimigos da fé e hereges a serem combatidos. E mesmo as missões mais mundanas e banais podem esconder algum desígnio no infinito plano das divindades.\n\nClérigos Famosos. Artorius, Aurora, Gwen, Khorr’benn An-ug’atz, Mestre Arsenal, Nichaela, Vanessa Drake.",
+   "atributoChave": "Sabedoria",
+   "pvInicial": 16,
+   "pvNivel": 4,
+   "pmNivel": 5,
+   "pvTexto": "Um clérigo começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.",
+   "pmTexto": "5 PM por nível.",
+   "periciasTexto": "Religião (Sab) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).",
+   "proficienciasTexto": "Armaduras pesadas e escudos.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Devoto fiel, magias (1º círculo)"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Magias (2º círculo), poder de clérigo"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Magias (3º círculo), poder de clérigo"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Magias (4º círculo), poder de clérigo"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Magias (5º círculo), poder de clérigo"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de clérigo"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Mão da divindade, poder de clérigo"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "devoto-fiel",
+     "nome": "Devoto Fiel",
+     "pagina": 57,
+     "texto": "Você se torna devoto de um deus maior. Veja as regras de devotos na página 96. Ao contrário de devotos normais, você recebe dois poderes concedidos por se tornar devoto, em vez de apenas um.\n\nComo alternativa, você pode cultuar o Panteão como um todo. Não recebe nenhum Poder Concedido, mas sua única obrigação e restrição é não usar armas cortantes ou perfurantes (porque derramam sangue, algo que clérigos do Panteão consideram proibido). Sua arma preferida é a maça e você pode canalizar energia positiva ou negativa a sua escolha (uma vez feita, essa escolha não pode ser mudada). Cultuar o Panteão conta como sua devoção."
+    },
+    {
+     "id": "magias",
+     "nome": "Magias",
+     "pagina": 57,
+     "texto": "Você pode lançar magias divinas de 1º círculo. A cada quatro níveis, pode lançar magias de um círculo maior (2º círculo no 5º nível, 3º círculo no 9º nível e assim por diante).\n\nVocê começa com três magias de 1º círculo. A cada nível, aprende uma magia de qualquer círculo que possa lançar.\n\nSeu atributo-chave para lançar magias é Sabedoria e você soma sua Sabedoria no seu total de PM. Veja o Capítulo 4 para as regras de magia."
+    },
+    {
+     "id": "poder-de-clerigo",
+     "nome": "Poder de Clérigo",
+     "pagina": 57,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "mao-da-divindade",
+     "nome": "Mão da Divindade",
+     "pagina": 58,
+     "texto": "No 20º nível, você pode gastar uma ação completa e 15 PM para canalizar energia divina. Ao fazer isso, você lança três magias divinas quaisquer (de qualquer círculo, incluindo magias que você não conhece), como uma ação livre e sem gastar PM (mas ainda precisa pagar outros custos). Você pode aplicar aprimoramentos, mas precisa pagar por eles. Após usar esta habilidade, você fica atordoado por 1d4 rodadas (mesmo se for imune a esta condição). Corpos mortais não foram feitos para lidar com tanto poder.",
+     "magica": true
+    }
+   ],
+   "poderes": [
+    {
+     "id": "abencoar-arma",
+     "nome": "Abençoar Arma",
+     "pagina": 57,
+     "texto": "Você se torna proficiente na arma preferida de sua divindade. Se estiver empunhando essa arma, pode gastar uma ação de movimento e 3 PM para infundi-la com poder divino. Até o final da cena, a arma é considerada mágica e emite luz dourada ou púrpura (como uma tocha). Além disso, o dano da arma aumenta em um passo e você pode usar sua Sabedoria em testes de ataque e rolagens de dano com ela, em vez do atributo padrão (não cumulativo com efeitos que somam este atributo).",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 57,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "autoridade-eclesiastica",
+     "nome": "Autoridade Eclesiástica",
+     "pagina": 57,
+     "texto": "Você possui uma posição formal em uma igreja reconhecida pelos outros membros de sua fé. Os efeitos deste poder variam de acordo com a igreja e o deus — clérigos de Khalmyr, por exemplo, possuem autoridade como juízes no Reinado — e ficam a cargo do mestre. Como regra geral, você recebe +5 em testes de Diplomacia ou Intimidação ao lidar com devotos de sua divindade e paga metade do preço de itens alquímicos, poções e serviços em templos de sua divindade.",
+     "preRequisito": "5º nível de clérigo, devoto de um deus maior"
+    },
+    {
+     "id": "canalizar-energia-positiva-negativa",
+     "nome": "Canalizar Energia Positiva/Negativa",
+     "pagina": 57,
+     "texto": "Você pode gastar uma ação padrão e PM para liberar uma onda de luz (se sua divindade canaliza energia positiva) ou trevas (se canaliza energia negativa) que afeta criaturas a sua escolha em alcance curto. Para cada PM que gastar, luz cura 1d6 PV em criaturas vivas e causa 1d6 pontos de dano de luz em mortos-vivos (Vontade CD Sab reduz o dano à metade). Trevas tem o efeito inverso — causa dano de trevas a criaturas vivas e cura mortos-vivos.",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "canalizar-amplo",
+     "nome": "Canalizar Amplo",
+     "pagina": 58,
+     "texto": "Quando você usa a habilidade Canalizar Energia, pode gastar +2 PM para aumentar o alcance dela para médio.",
+     "preRequisito": "Canalizar Energia Positiva ou Negativa"
+    },
+    {
+     "id": "comunhao-vital",
+     "nome": "Comunhão Vital",
+     "pagina": 58,
+     "texto": "Quando lança uma magia que cure uma criatura, você pode pagar +2 PM para que outra criatura em alcance curto (incluindo você mesmo) recupere uma quantidade de pontos de vida igual à metade dos PV da cura original.",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "conhecimento-magico",
+     "nome": "Conhecimento Mágico",
+     "pagina": 58,
+     "texto": "Você aprende duas magias de qualquer círculo que possa lançar. Você pode escolher este poder quantas vezes quiser.",
+     "preRequisito": null
+    },
+    {
+     "id": "expulsar-comandar-mortos-vivos",
+     "nome": "Expulsar/Comandar Mortos-Vivos",
+     "pagina": 58,
+     "texto": "Você pode gastar uma ação padrão e 3 PM para expulsar (se sua divindade canaliza energia positiva) ou comandar (se canaliza energia negativa) todos os mortos-vivos em alcance curto. Mortos-vivos expulsos ficam apavorados por 1d6 rodadas. Mortos-vivos comandados não inteligentes (Int –4 ou menor) ficam sob suas ordens por um dia (até um limite de ND somados igual a seu nível +3; dar uma ordem a todos eles é uma ação de movimento) e mortos-vivos comandados inteligentes ficam fascinados por uma rodada. Mortos-vivos têm direito a um teste de Vontade (CD Sab) para evitar qualquer destes efeitos.",
+     "preRequisito": "Canalizar Energia Positiva ou Negativa",
+     "magica": true
+    },
+    {
+     "id": "liturgia-magica",
+     "nome": "Liturgia Mágica",
+     "pagina": 58,
+     "texto": "Você pode gastar uma ação de movimento para executar uma breve liturgia de sua fé. Se fizer isso, a CD para resistir à sua próxima habilidade de clérigo (desde que usada até o final de seu próximo turno) aumenta em +2.",
+     "preRequisito": null
+    },
+    {
+     "id": "magia-sagrada-profana",
+     "nome": "Magia Sagrada/Profana",
+     "pagina": 58,
+     "texto": "Quando lança uma magia divina que causa dano, você pode gastar +1 PM. Se fizer isso, muda o tipo de dano da magia para luz (se sua divindade canaliza energia positiva) ou trevas (se canaliza energia negativa).",
+     "preRequisito": null
+    },
+    {
+     "id": "mestre-celebrante",
+     "nome": "Mestre Celebrante",
+     "pagina": 58,
+     "texto": "O número de pessoas que você afeta com uma missa aumenta em dez vezes e os benefícios que elas recebem dobram.",
+     "preRequisito": "qualquer poder de Missa, 12º nível de clérigo"
+    },
+    {
+     "id": "missa-bencao-da-vida",
+     "nome": "Missa: Bênção da Vida",
+     "pagina": 58,
+     "texto": "Os participantes recebem pontos de vida temporários em um valor igual ao seu nível + sua Sabedoria.\n\n**Missas** (quadro, p. 58)\n\nAlguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.\n\n- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.\n\n- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.\n\n- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.",
+     "preRequisito": null
+    },
+    {
+     "id": "missa-chamado-as-armas",
+     "nome": "Missa: Chamado às Armas",
+     "pagina": 58,
+     "texto": "Os participantes recebem +1 em testes de ataque e rolagens de dano.\n\n**Missas** (quadro, p. 58)\n\nAlguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.\n\n- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.\n\n- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.\n\n- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.",
+     "preRequisito": null
+    },
+    {
+     "id": "missa-elevacao-do-espirito",
+     "nome": "Missa: Elevação do Espírito",
+     "pagina": 58,
+     "texto": "Os participantes recebem pontos de mana temporários em um valor igual a sua Sabedoria.\n\n**Missas** (quadro, p. 58)\n\nAlguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.\n\n- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.\n\n- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.\n\n- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.",
+     "preRequisito": null
+    },
+    {
+     "id": "missa-escudo-divino",
+     "nome": "Missa: Escudo Divino",
+     "pagina": 58,
+     "texto": "Os participantes recebem +1 na Defesa e testes de resistência.\n\n**Missas** (quadro, p. 58)\n\nAlguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.\n\n- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.\n\n- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.\n\n- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.",
+     "preRequisito": null
+    },
+    {
+     "id": "missa-superar-as-limitacoes",
+     "nome": "Missa: Superar as Limitações",
+     "pagina": 58,
+     "texto": "Cada participante recebe +1d6 num único teste a sua escolha e pode usá-lo mesmo após rolar o dado.\n\n**Missas** (quadro, p. 58)\n\nAlguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.\n\n- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.\n\n- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.\n\n- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.",
+     "preRequisito": null
+    },
+    {
+     "id": "prece-de-combate",
+     "nome": "Prece de Combate",
+     "pagina": 58,
+     "texto": "Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si mesmo, você pode gastar +2 PM para lançá-la como uma ação de movimento.",
+     "preRequisito": null
+    },
+    {
+     "id": "simbolo-sagrado-energizado",
+     "nome": "Símbolo Sagrado Energizado",
+     "pagina": 58,
+     "texto": "Você pode gastar uma ação de movimento e 1 PM para fazer uma prece e energizar seu símbolo sagrado até o fim da cena. Um símbolo sagrado energizado emite uma luz dourada ou prateada (se sua divindade canaliza energia positiva) ou púrpura ou avermelhada (se canaliza energia negativa) que ilumina como uma tocha. Enquanto você estiver empunhando um símbolo sagrado energizado, o custo em PM para lançar suas magias divinas diminui em 1.",
+     "preRequisito": null,
+     "magica": true
+    }
+   ],
+   "quadros": [
+    {
+     "id": "missas",
+     "nome": "Missas",
+     "pagina": 58,
+     "texto": "Alguns poderes do clérigo são Missas. Esses poderes compartilham as seguintes regras.\n\n- Rezar uma Missa exige uma hora e o gasto de materiais especiais (como velas, incensos, água benta...) no valor de T$ 25. Um mesmo celebrante pode aplicar mais de um poder de Missa na mesma celebração. Cada poder adicional aumenta o custo da Missa em T$ 25.\n\n- Uma Missa afeta um número máximo de pessoas igual a 1 + sua Sabedoria. Todas as pessoas precisam estar presentes durante toda a Missa.\n\n- Os efeitos de uma Missa duram um dia. Uma mesma criatura só pode receber os benefícios da mesma Missa uma vez por dia.",
+     "anexadoA": [
+      "missa-bencao-da-vida",
+      "missa-chamado-as-armas",
+      "missa-elevacao-do-espirito",
+      "missa-escudo-divino",
+      "missa-superar-as-limitacoes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "druida",
+   "nome": "Druida",
+   "fonte": "lb",
+   "pagina": 60,
+   "descricaoCurta": "Guardião do mundo natural e devoto das forças selvagens, naturais ou monstruosas.",
+   "descricao": "No coração das florestas, nas partes mais remotas dos ermos inexplorados, existem mistérios. Clareiras sagradas onde os animais não caçam. Círculos de pedras erguidos por culturas ancestrais. Árvores gigantescas que emanam poder divino. Existe algo milagroso na vida selvagem, uma tradição secreta e antiga passada através dos séculos por mulheres e homens que cultuam, defendem e vivem a natureza. É o mundo místico dos druidas.\n\nO druida é um tipo específico de sacerdote. Devotado a Allihanna, a Deusa da Natureza; Megalokk, o Deus dos Monstros, ou Oceano, o Deus dos Mares, o druida é mais do que um líder religioso. É um guardião de tudo que é selvagem, vivo e puro, um devoto ligado a uma forma primordial de culto divino. Não tem uma congregação ou um templo: vive com os animais e as plantas, realiza suas cerimônias a céu aberto. Sua devoção tem menos a ver com palavras e ritos do que com sangue, seiva, terra, carne. O contato do druida com os deuses e o mundo natural é primitivo, bruto, incorrupto. Muitas vezes um druida nem mesmo reconhece seu deus padroeiro, conectando-se com as forças naturais cruas, sem rosto e sem nome.\n\nEmbora haja tradições druídicas em Arton, transferindo conhecimento de mestre para aprendiz ao longo dos séculos, muitos druidas adquirem seus poderes sozinhos, pelo simples contato com a natureza. Isso acontece principalmente com pessoas criadas longe da civilização, mas o chamado selvagem pode surgir para qualquer um. De certa forma, alguém que se torna um druida sempre foi diferente ou especial: a conexão com as forças primitivas não pode ser aprendida numa escola.\n\nDruidas rejeitam boa parte da civilização e suas invenções. Não usam armaduras de metal, preferem dormir ao relento, não entendem autoridades arbitrárias do mundo artificial. Seus maiores companheiros costumam ser animais, não bípedes. Alguns nem usam roupas normais, preferindo se cobrir com folhas, couro cru ou trapos. Eles entendem o ciclo de vida e morte, mas não matam animais sem motivo. Preferem não interferir com a natureza, adaptando-se a ela e deixando que ela direcione sua existência.\n\nAté mesmo o corpo de um druida é modificado por sua ligação com o mundo natural. Druidas são capazes de se transformar em animais, plantas ou coisas mais exóticas. Druidas poderosos se tornam menos pessoas do que entidades ou espíritos dos ermos.\n\nEmbora a maioria dos druidas adote uma postura pacífica, defendendo os ermos apenas quando a civilização os ameaça, outros são militantes quase fanáticos. Querem destruir a civilização, queimar cidades e derrubar castelos para devolver Arton a um estado mais puro. Não dão grande importância às mortes que isso causaria: para eles, todos os bípedes inteligentes são invasores numa terra que pertence aos animais e às plantas.\n\nDruidas sabem que a civilização é transitória. Antigamente não havia construções e um dia não haverá mais uma vez. O mundo é selvagem e criaturas inteligentes são meros hóspedes temporários.\n\nDruidas Famosos. Lisandra, Oihana, Shantall, Trebane.",
+   "atributoChave": "Sabedoria",
+   "pvInicial": 16,
+   "pvNivel": 4,
+   "pmNivel": 4,
+   "pvTexto": "Um druida começa com 16 pontos de vida + Constituição e ganha 4 PV + Constituição por nível.",
+   "pmTexto": "4 PM por nível.",
+   "periciasTexto": "Sobrevivência (Sab) e Vontade (Sab), mais 4 a sua escolha entre Adestramento (Car) Atletismo (For), Cavalgar (Des), Conhecimento (Int), Cura (Sab), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Ofício (Int), Percepção (Sab) e Religião (Sab).",
+   "proficienciasTexto": "Escudos.",
+   "tabela": [
+    {
+     "nivel": 1,
+     "habilidades": "Devoto fiel, empatia selvagem, magias (1º círculo)"
+    },
+    {
+     "nivel": 2,
+     "habilidades": "Caminho dos ermos, poder de druida"
+    },
+    {
+     "nivel": 3,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 4,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 5,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 6,
+     "habilidades": "Magias (2º círculo), poder de druida"
+    },
+    {
+     "nivel": 7,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 8,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 9,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 10,
+     "habilidades": "Magias (3º círculo), poder de druida"
+    },
+    {
+     "nivel": 11,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 12,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 13,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 14,
+     "habilidades": "Magias (4º círculo), poder de druida"
+    },
+    {
+     "nivel": 15,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 16,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 17,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 18,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 19,
+     "habilidades": "Poder de druida"
+    },
+    {
+     "nivel": 20,
+     "habilidades": "Força da natureza, poder de druida"
+    }
+   ],
+   "habilidades": [
+    {
+     "id": "devoto-fiel",
+     "nome": "Devoto Fiel",
+     "pagina": 61,
+     "texto": "Você se torna devoto de um deus disponível para druidas (Allihanna, Megalokk ou Oceano). Veja as regras de devotos na página 96. Ao contrário de devotos normais, você recebe dois poderes concedidos por se tornar devoto, em vez de apenas um."
+    },
+    {
+     "id": "empatia-selvagem",
+     "nome": "Empatia Selvagem",
+     "pagina": 61,
+     "texto": "Você pode se comunicar com animais por meio de linguagem corporal e vocalizações. Você pode usar Adestramento com animais para mudar atitude e persuasão (veja a página 118)."
+    },
+    {
+     "id": "magias",
+     "nome": "Magias",
+     "pagina": 61,
+     "texto": "Escolha três escolas de magia. Uma vez feita, essa escolha não pode ser mudada. Você pode lançar magias divinas de 1º círculo que pertençam a essas escolas. À medida que sobe de nível, pode lançar magias de círculos maiores (2º círculo no 6º nível, 3º círculo no 10º nível e 4º círculo no 14º nível).\n\nVocê começa com duas magias de 1º círculo. A cada nível par (2º, 4º etc.), aprende uma magia de qualquer círculo e escola que possa lançar.\n\nSeu atributo-chave para lançar magias é Sabedoria e você soma sua Sabedoria no seu total de PM. Veja o Capítulo 4 para as regras de magia."
+    },
+    {
+     "id": "poder-de-druida",
+     "nome": "Poder de Druida",
+     "pagina": 61,
+     "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+    },
+    {
+     "id": "caminho-dos-ermos",
+     "nome": "Caminho dos Ermos",
+     "pagina": 63,
+     "texto": "No 2º nível, você pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento e a CD para rastreá-lo aumenta em +10. Esta habilidade só funciona em terrenos naturais."
+    },
+    {
+     "id": "forca-da-natureza",
+     "nome": "Força da Natureza",
+     "pagina": 63,
+     "texto": "No 20º nível, você diminui o custo de todas as suas magias em –2 PM e aumenta a CD delas em +2. Os bônus dobram (–4 PM e +4 na CD) se você estiver em terrenos naturais."
+    }
+   ],
+   "poderes": [
+    {
+     "id": "aspecto-do-inverno",
+     "nome": "Aspecto do Inverno",
+     "pagina": 61,
+     "texto": "Você aprende e pode lançar uma magia de convocação ou evocação, arcana ou divina, de qualquer círculo que possa lançar. Além disso, recebe redução de frio 5 e suas magias que causam dano de frio causam +1 ponto de dano por dado.",
+     "preRequisito": null
+    },
+    {
+     "id": "aspecto-do-outono",
+     "nome": "Aspecto do Outono",
+     "pagina": 61,
+     "texto": "Você aprende e pode lançar uma magia de necromancia, arcana ou divina, de qualquer círculo que possa lançar. Além disso, pode gastar 1 PM para impor uma penalidade de –2 nos testes de resistência de todos os inimigos em alcance curto até o início do seu próximo turno.",
+     "preRequisito": null
+    },
+    {
+     "id": "aspecto-da-primavera",
+     "nome": "Aspecto da Primavera",
+     "pagina": 61,
+     "texto": "Você aprende e pode lançar uma magia de encantamento ou ilusão, arcana ou divina, de qualquer círculo que possa lançar. Além disso, escolha uma quantidade de magias igual ao seu Carisma (mínimo 1). O custo dessas magias é reduzido em −1 PM.",
+     "preRequisito": null
+    },
+    {
+     "id": "aspecto-do-verao",
+     "nome": "Aspecto do Verão",
+     "pagina": 61,
+     "texto": "Você aprende e pode lançar uma magia de transmutação, arcana ou divina, de qualquer círculo que possa lançar. Além disso, pode gastar 1 PM para cobrir uma de suas armas com chamas até o fim da cena. A arma causa +1d6 pontos de dano de fogo. Sempre que você acertar um ataque com ela em combate, recebe 1 PM temporário. Você pode ganhar um máximo de PM temporários por cena igual ao seu nível e eles desaparecem no fim da cena.",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "aumento-de-atributo",
+     "nome": "Aumento de Atributo",
+     "pagina": 61,
+     "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+     "preRequisito": null
+    },
+    {
+     "id": "companheiro-animal",
+     "nome": "Companheiro Animal",
+     "pagina": 61,
+     "texto": "Você recebe um companheiro animal. Veja o quadro para detalhes. Você pode escolher este poder quantas vezes quiser, mas deve escolher companheiros diferentes e ainda está sujeito ao limite de parceiros que pode ter (veja a página 260).\n\n**Companheiro Animal** (quadro, p. 62)\n\nUm companheiro animal é um amigo valoroso e fiel. Você decide de qual espécie é seu companheiro. Vocês têm um vínculo mental, sendo capazes de entender um ao outro. Seu companheiro animal obedece a você, mesmo que isso arrisque a vida dele.\n\nEm termos de jogo, seu companheiro animal é um parceiro ajudante, assassino, atirador, combatente, fortão, guardião, perseguidor, ou uma montaria, do nível iniciante. No 7º nível ele muda para veterano e, no 15º nível, para mestre (se tiver mais de um tipo, todos mudam de nível). Se o companheiro animal morrer, você fica atordoado por uma rodada. Você pode invocar um novo companheiro após um dia inteiro de prece e meditação.\n\nA seguir, alguns exemplos de animais (mas você é livre para escolher outros). Veja a página 260 para as regras de parceiros.\n\n- **Ajudante.** Corvo, macaco, raposa, serpente ou outro animal ágil ou esperto.\n\n- **Assassino.** Lince, onça ou outro animal treinado para abater presas.\n\n- **Atirador.** Águia, falcão ou outro animal capaz de mergulhar rapidamente nos alvos de seus ataques à distância.\n\n- **Fortão.** Crocodilo, javali, leão, lobo ou outro animal capaz de lutar ao seu lado.\n\n- **Guardião.** Alce, cão, coruja, tartaruga, urso ou outro animal pesado ou atento.\n\n- **Perseguidor.** Gambá, sabujo ou outro animal farejador.",
+     "preRequisito": "Car 1, treinado em Adestramento"
+    },
+    {
+     "id": "companheiro-animal-aprimorado",
+     "nome": "Companheiro Animal Aprimorado",
+     "pagina": 62,
+     "texto": "Escolha um de seus companheiros animais. Ele recebe um segundo tipo, ganhando os bônus de seu nível. Por exemplo, se você tiver um companheiro guardião veterano, pode adicionar o tipo fortão a ele, tornando-o um guardião fortão veterano que concede +3 na Defesa e +1d12 em uma rolagem de dano corpo a corpo.",
+     "preRequisito": "Companheiro Animal, 6º nível de druida"
+    },
+    {
+     "id": "companheiro-animal-lendario",
+     "nome": "Companheiro Animal Lendário",
+     "pagina": 62,
+     "texto": "Escolha um de seus companheiros animais. Esse animal passa a dobrar os bônus concedidos de seu tipo original.",
+     "preRequisito": "Companheiro Animal, 18º nível de druida"
+    },
+    {
+     "id": "companheiro-animal-magico",
+     "nome": "Companheiro Animal Mágico",
+     "pagina": 62,
+     "texto": "Escolha um de seus companheiros animais. Ele recebe um segundo tipo diferente, entre adepto, destruidor, magivocador ou médico, ganhando os bônus de seu nível.",
+     "preRequisito": "Companheiro Animal, 8º nível de druida"
+    },
+    {
+     "id": "coracao-da-selva",
+     "nome": "Coração da Selva",
+     "pagina": 62,
+     "texto": "A CD para resistir a seus efeitos de veneno aumenta em +2 e estes efeitos causam +1 de perda de vida por dado.",
+     "preRequisito": null
+    },
+    {
+     "id": "espirito-dos-equinocios",
+     "nome": "Espírito dos Equinócios",
+     "pagina": 62,
+     "texto": "Você pode gastar 4 PM para ficar em equilíbrio com o mundo. Até o final da cena, quando rola um dado, pode rolar novamente qualquer resultado 1.",
+     "preRequisito": "Aspecto da Primavera, Aspecto do Outono, 10º nível de druida",
+     "magica": true
+    },
+    {
+     "id": "espirito-dos-solsticios",
+     "nome": "Espírito dos Solstícios",
+     "pagina": 62,
+     "texto": "Você transita entre os extremos do mundo natural. Quando lança uma magia, pode gastar +4 PM para maximizar os efeitos numéricos variáveis dela. Por exemplo, uma magia Curar Ferimentos aprimorada para curar 5d8+5 PV irá curar automaticamente 45 PV, sem a necessidade de rolar dados. Uma magia sem efeitos variáveis não pode ser afetada por este poder.",
+     "preRequisito": "Aspecto do Inverno, Aspecto do Verão, 10º nível de druida"
+    },
+    {
+     "id": "forca-dos-penhascos",
+     "nome": "Força dos Penhascos",
+     "pagina": 62,
+     "texto": "Você recebe +2 em Fortitude. Quando sofre dano enquanto em contato com o solo ou uma superfície de pedra, pode gastar uma quantidade de PM limitada por sua Sabedoria. Para cada PM gasto, reduz esse dano em 10.",
+     "preRequisito": "4º nível de druida"
+    },
+    {
+     "id": "forma-primal",
+     "nome": "Forma Primal",
+     "pagina": 62,
+     "texto": "Quando usa Forma Selvagem, você pode se transformar em uma fera primal. Você recebe os benefícios de dois tipos de animais (bônus iguais não se acumulam; use o que você quiser de cada tipo).",
+     "preRequisito": "18º nível de druida"
+    },
+    {
+     "id": "forma-selvagem",
+     "nome": "Forma Selvagem",
+     "pagina": 62,
+     "texto": "Você pode se transformar em animais (veja a seguir).\n\n**Forma Selvagem** (quadro, p. 63)\n\nVocê pode gastar uma ação completa e 3 PM para adquirir a forma de uma criatura selvagem. Em termos de jogo, quando usa esta habilidade você adquire as características de uma das formas abaixo. Se ganhar uma arma natural, escolha seu tipo de dano entre corte, impacto e perfuração. Características não mencionadas não mudam.\n\nNa forma selvagem você não pode falar, empunhar itens ou lançar magias. Seu equipamento desaparece (mas você mantém os benefícios de quaisquer itens vestidos), ressurgindo quando você volta ao normal. Outras criaturas podem fazer um teste de Percepção oposto pelo seu teste de Enganação para perceber que você não é um animal comum (você recebe +10 neste teste). Cada transformação dura pelo tempo que você quiser, mas você reverte à forma normal se ficar inconsciente ou morrer.\n\n**Forma Ágil**\n\nVocê recebe Destreza +2 e duas armas naturais (dano 1d6 cada, crítico 19). Quando usa a ação agredir, pode atacar com ambas, mas sofre –2 em todos os testes de ataque até o seu próximo turno.\n\n- **Aprimorada.** Você recebe Destreza +4, deslocamento +3m e duas armas naturais (como acima, mas com dano 1d8). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).\n\n- **Superior.** Você recebe Destreza +6, deslocamento +6m e duas armas naturais (como acima, mas com dano 1d10). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).\n\n**Forma Feroz**\n\nVocê recebe Força +3, +2 na Defesa e uma arma natural que causa 1d8 pontos de dano.\n\n- **Aprimorada.** Você recebe Força +5, +4 na Defesa e uma arma natural (dano 2d6). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).\n\n- **Superior.** Você recebe Força +10, +6 na Defesa e uma arma natural (dano 4d6). Seu tamanho muda para Enorme (–5 em Furtividade, +5 em testes de manobra).\n\n**Forma Resistente**\n\nVocê recebe +5 na Defesa, redução de dano 5 e uma arma natural que causa 1d6 pontos de dano.\n\n- **Aprimorada.** Você recebe Força +3, +8 na Defesa, redução de dano 8 e uma arma natural (dano 1d8). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).\n\n- **Superior.** Você recebe Força +5, +10 na Defesa, redução de dano 10 e uma arma natural (dano 2d6). Seu tamanho muda para Enorme (–5 em Furtividade, +5 em testes de manobra).\n\n**Forma Sorrateira**\n\nVocê recebe Destreza +2 e uma arma natural (dano 1d4). Seu tamanho muda para Pequeno (+2 em Furtividade, –2 em testes de manobra).\n\n- **Aprimorada.** Você recebe Destreza +4. Seu tamanho muda para Minúsculo (+5 em Furtividade, –5 em testes de manobra).\n\n- **Superior.** Você recebe Destreza +6 e deslocamento de voo 18m. Seu tamanho muda para Minúsculo (+5 em Furtividade, –5 em testes de manobra).\n\n**Forma Veloz**\n\nVocê recebe Destreza +2, uma arma natural que causa 1d6 pontos de dano e um dos benefícios a seguir: deslocamento 15m, deslocamento de escalada 9m ou deslocamento de natação 9m.\n\n- **Aprimorada.** Você recebe Destreza +4, uma arma natural (dano 1d6) e um dos seguintes: deslocamento 18m, deslocamento de escalada 12m ou deslocamento de natação 12m.\n\n- **Superior.** Você recebe Destreza +6, uma arma natural (dano 1d6) e um dos seguintes: deslocamento de natação 18m ou deslocamento de voo 24m.",
+     "preRequisito": null,
+     "magica": true
+    },
+    {
+     "id": "forma-selvagem-aprimorada",
+     "nome": "Forma Selvagem Aprimorada",
+     "pagina": 62,
+     "texto": "Quando usa Forma Selvagem, você pode gastar 6 PM ao todo para assumir uma forma aprimorada.",
+     "preRequisito": "Forma Selvagem, 6º nível de druida",
+     "magica": true
+    },
+    {
+     "id": "forma-selvagem-superior",
+     "nome": "Forma Selvagem Superior",
+     "pagina": 62,
+     "texto": "Quando usa Forma Selvagem, você pode gastar 10 PM ao todo para assumir uma forma superior.",
+     "preRequisito": "Forma Selvagem Aprimorada, 12º nível de druida",
+     "magica": true
+    },
+    {
+     "id": "liberdade-da-pradaria",
+     "nome": "Liberdade da Pradaria",
+     "pagina": 62,
+     "texto": "Você recebe +2 em Reflexos. Se estiver ao ar livre, sempre que lança uma magia, pode gastar 1 PM para aumentar o alcance dela em um passo (de toque para curto, de curto para médio ou de médio para longo).",
+     "preRequisito": null
+    },
+    {
+     "id": "magia-natural",
+     "nome": "Magia Natural",
+     "pagina": 62,
+     "texto": "Em forma selvagem, você pode lançar magias e empunhar catalisadores e esotéricos.",
+     "preRequisito": "Forma Selvagem"
+    },
+    {
+     "id": "presas-afiadas",
+     "nome": "Presas Afiadas",
+     "pagina": 63,
+     "texto": "A margem de ameaça de suas armas naturais aumenta em +2.",
+     "preRequisito": null
+    },
+    {
+     "id": "segredos-da-natureza",
+     "nome": "Segredos da Natureza",
+     "pagina": 63,
+     "texto": "Você aprende duas magias de qualquer círculo que possa lançar. Elas devem pertencer às escolas que você sabe usar, mas podem ser arcanas ou divinas. Você pode escolher este poder quantas vezes quiser.",
+     "preRequisito": null
+    },
+    {
+     "id": "tranquilidade-dos-lagos",
+     "nome": "Tranquilidade dos Lagos",
+     "pagina": 63,
+     "texto": "Você recebe +2 em Vontade. Se estiver portando um recipiente com água (não precisa estar empunhando), uma vez por rodada, quando faz um teste de resistência, pode pagar 1 PM para refazer a rolagem.",
+     "preRequisito": null
+    }
+   ],
+   "quadros": [
+    {
+     "id": "companheiro-animal",
+     "nome": "Companheiro Animal",
+     "pagina": 62,
+     "texto": "Um companheiro animal é um amigo valoroso e fiel. Você decide de qual espécie é seu companheiro. Vocês têm um vínculo mental, sendo capazes de entender um ao outro. Seu companheiro animal obedece a você, mesmo que isso arrisque a vida dele.\n\nEm termos de jogo, seu companheiro animal é um parceiro ajudante, assassino, atirador, combatente, fortão, guardião, perseguidor, ou uma montaria, do nível iniciante. No 7º nível ele muda para veterano e, no 15º nível, para mestre (se tiver mais de um tipo, todos mudam de nível). Se o companheiro animal morrer, você fica atordoado por uma rodada. Você pode invocar um novo companheiro após um dia inteiro de prece e meditação.\n\nA seguir, alguns exemplos de animais (mas você é livre para escolher outros). Veja a página 260 para as regras de parceiros.\n\n- **Ajudante.** Corvo, macaco, raposa, serpente ou outro animal ágil ou esperto.\n\n- **Assassino.** Lince, onça ou outro animal treinado para abater presas.\n\n- **Atirador.** Águia, falcão ou outro animal capaz de mergulhar rapidamente nos alvos de seus ataques à distância.\n\n- **Fortão.** Crocodilo, javali, leão, lobo ou outro animal capaz de lutar ao seu lado.\n\n- **Guardião.** Alce, cão, coruja, tartaruga, urso ou outro animal pesado ou atento.\n\n- **Perseguidor.** Gambá, sabujo ou outro animal farejador.",
+     "anexadoA": [
+      "companheiro-animal"
+     ]
+    },
+    {
+     "id": "forma-selvagem",
+     "nome": "Forma Selvagem",
+     "pagina": 63,
+     "texto": "Você pode gastar uma ação completa e 3 PM para adquirir a forma de uma criatura selvagem. Em termos de jogo, quando usa esta habilidade você adquire as características de uma das formas abaixo. Se ganhar uma arma natural, escolha seu tipo de dano entre corte, impacto e perfuração. Características não mencionadas não mudam.\n\nNa forma selvagem você não pode falar, empunhar itens ou lançar magias. Seu equipamento desaparece (mas você mantém os benefícios de quaisquer itens vestidos), ressurgindo quando você volta ao normal. Outras criaturas podem fazer um teste de Percepção oposto pelo seu teste de Enganação para perceber que você não é um animal comum (você recebe +10 neste teste). Cada transformação dura pelo tempo que você quiser, mas você reverte à forma normal se ficar inconsciente ou morrer.\n\n**Forma Ágil**\n\nVocê recebe Destreza +2 e duas armas naturais (dano 1d6 cada, crítico 19). Quando usa a ação agredir, pode atacar com ambas, mas sofre –2 em todos os testes de ataque até o seu próximo turno.\n\n- **Aprimorada.** Você recebe Destreza +4, deslocamento +3m e duas armas naturais (como acima, mas com dano 1d8). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).\n\n- **Superior.** Você recebe Destreza +6, deslocamento +6m e duas armas naturais (como acima, mas com dano 1d10). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).\n\n**Forma Feroz**\n\nVocê recebe Força +3, +2 na Defesa e uma arma natural que causa 1d8 pontos de dano.\n\n- **Aprimorada.** Você recebe Força +5, +4 na Defesa e uma arma natural (dano 2d6). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).\n\n- **Superior.** Você recebe Força +10, +6 na Defesa e uma arma natural (dano 4d6). Seu tamanho muda para Enorme (–5 em Furtividade, +5 em testes de manobra).\n\n**Forma Resistente**\n\nVocê recebe +5 na Defesa, redução de dano 5 e uma arma natural que causa 1d6 pontos de dano.\n\n- **Aprimorada.** Você recebe Força +3, +8 na Defesa, redução de dano 8 e uma arma natural (dano 1d8). Seu tamanho muda para Grande (–2 em Furtividade, +2 em testes de manobra).\n\n- **Superior.** Você recebe Força +5, +10 na Defesa, redução de dano 10 e uma arma natural (dano 2d6). Seu tamanho muda para Enorme (–5 em Furtividade, +5 em testes de manobra).\n\n**Forma Sorrateira**\n\nVocê recebe Destreza +2 e uma arma natural (dano 1d4). Seu tamanho muda para Pequeno (+2 em Furtividade, –2 em testes de manobra).\n\n- **Aprimorada.** Você recebe Destreza +4. Seu tamanho muda para Minúsculo (+5 em Furtividade, –5 em testes de manobra).\n\n- **Superior.** Você recebe Destreza +6 e deslocamento de voo 18m. Seu tamanho muda para Minúsculo (+5 em Furtividade, –5 em testes de manobra).\n\n**Forma Veloz**\n\nVocê recebe Destreza +2, uma arma natural que causa 1d6 pontos de dano e um dos benefícios a seguir: deslocamento 15m, deslocamento de escalada 9m ou deslocamento de natação 9m.\n\n- **Aprimorada.** Você recebe Destreza +4, uma arma natural (dano 1d6) e um dos seguintes: deslocamento 18m, deslocamento de escalada 12m ou deslocamento de natação 12m.\n\n- **Superior.** Você recebe Destreza +6, uma arma natural (dano 1d6) e um dos seguintes: deslocamento de natação 18m ou deslocamento de voo 24m.",
+     "anexadoA": [
+      "forma-selvagem"
+     ]
+    }
+   ]
+  }
+ ]
+}

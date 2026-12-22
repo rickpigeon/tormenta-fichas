@@ -1,0 +1,2296 @@
+{
+ "pericias": [
+  {
+   "id": "acrobacia",
+   "nome": "Acrobacia",
+   "fonte": "lb",
+   "pagina": 115,
+   "atributo": "des",
+   "somenteTreinada": false,
+   "penalidadeArmadura": true,
+   "texto": "Você consegue fazer proezas acrobáticas.\n\n**Amortecer Queda (CD 15, Apenas Treinado).** Quando cai, você pode gastar uma reação e fazer um teste de Acrobacia para reduzir o dano. Se passar, reduz o dano da queda em 1d6, mais 1d6 para cada 5 pontos pelos quais o resultado do teste exceder a CD. Se reduzir o dano a zero, você cai de pé.\n\n**Equilíbrio.** Se estiver andando por superfícies precárias, você precisa fazer testes de Acrobacia para não cair. Cada ação de movimento exige um teste. Se passar, você avança metade do seu deslocamento. Se falhar, não avança. Se falhar por 5 ou mais, cai. A CD é 10 para piso escorregadio, 15 para uma superfície estreita (como o topo de um muro) e 20 para uma superfície muito estreita (como uma corda esticada). Você pode sofrer –5 no teste para avançar seu deslocamento total. Quando está se equilibrando você fica desprevenido e, se sofrer dano, deve fazer um novo teste de Acrobacia; se falhar, cai.\n\n**Escapar.** Você pode escapar de amarras. A dificuldade varia: cordas (CD igual ao resultado do teste de Destreza de quem o amarrou +10), redes (CD 20), algemas (CD 30). Este uso gasta uma ação completa.\n\n**Levantar-se Rapidamente (CD 20, Apenas Treinado).** Se estiver caído, você pode fazer um teste de Acrobacia para ficar de pé. Você precisa ter uma ação de movimento disponível. Se passar no teste, se levanta como uma ação livre. Se falhar, gasta sua ação de movimento, mas continua caído.\n\n**Passar por Espaço Apertado (CD 25, Apenas Treinado).** Você pode se espremer por espaços estreitos, suficientes para criaturas uma categoria de tamanho menor. Você gasta uma ação completa e avança metade do deslocamento.\n\n**Passar por Inimigo.** Você pode atravessar um espaço ocupado por um inimigo como parte de seu movimento. Faça um teste de Acrobacia oposto ao teste de Acrobacia, Iniciativa ou Luta do oponente (o que for melhor). Se você passar, atravessa o espaço; se falhar, não atravessa e sua ação de movimento termina. Um espaço ocupado por um inimigo conta como terreno difícil."
+  },
+  {
+   "id": "adestramento",
+   "nome": "Adestramento",
+   "fonte": "lb",
+   "pagina": 115,
+   "atributo": "car",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Você sabe lidar com animais.\n\n**Acalmar Animal (CD 25).** Você acalma um animal nervoso ou agressivo. Isso permite a você controlar um cavalo assustado ou convencer um lobo a não devorá-lo. Este uso gasta uma ação completa.\n\n**Manejar Animal (CD 15).** Você faz um animal realizar uma tarefa para a qual foi treinado (como “atacar”, “sentar”, “vigiar”...). Isso permite usar Adestramento como Pilotagem para veículos de tração animal. Este uso gasta uma ação de movimento."
+  },
+  {
+   "id": "atletismo",
+   "nome": "Atletismo",
+   "fonte": "lb",
+   "pagina": 116,
+   "atributo": "for",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você pode realizar façanhas atléticas.\n\n**Corrida.** Gaste uma ação completa e faça um teste de Atletismo. Você avança um número de quadrados de 1,5m igual ao resultado do teste. Assim, se somar 20 no teste, avança 20 quadrados de 1,5m. Você recebe um modificador de +/–2 para cada 1,5m de deslocamento acima ou abaixo de 9m que possua. Assim, um elfo (deslocamento 12m) recebe +4 em testes de Atletismo para correr, enquanto um anão (deslocamento 6m) sofre uma penalidade de –4. Você só pode correr em linha reta e não pode correr através de terreno difícil. Você pode correr por um número de rodadas igual a 1 + sua Constituição. Após isso, deve fazer um teste de Fortitude por rodada (CD 15 +1 por teste anterior). Se falhar, fica fatigado (cumulativo com novas falhas).\n\n**Escalar.** Você pode subir superfícies inclinadas ou verticais. Gaste uma ação de movimento e faça um teste de Atletismo. Se passar, você avança metade do seu deslocamento. Se falhar, não avança. Se falhar por 5 ou mais, você cai. A CD é 10 para superfícies com apoios para os pés e mãos (como o cordame de um navio), 15 para uma árvore, 20 para um muro com reentrâncias (como o de uma ruína) e 25 para um muro liso (como o de um castelo). Você pode sofrer –5 em seu teste para avançar seu deslocamento total. Quando está escalando você fica desprevenido e, se sofrer dano, deve fazer um novo teste de Atletismo; se falhar, você cai. Se um personagem adjacente a você estiver escalando e cair, você pode tentar pegá-lo. Faça um teste de Atletismo contra a CD da superfície +10. Se passar, segura o personagem. Se falhar por 5 ou mais, você também cai!\n\n**Natação.** Se iniciar seu turno na água, você precisa gastar uma ação de movimento e fazer um teste de Atletismo. A CD é 10 para água calma, 15 para agitada e 20 ou mais para tempestuosa. Se passar, você pode avançar metade de seu deslocamento. Se falhar, consegue boiar, mas não avançar. Se falhar por 5 ou mais, você afunda. Se quiser avançar mais, pode gastar uma segunda ação de movimento na mesma rodada para outro teste de Atletismo. Se você estiver submerso (seja por ter falhado no teste de Atletismo, seja por ter mergulhado de propósito), deve prender a respiração. Você pode prender a respiração por um número de rodadas igual a 1 + sua Constituição. Após isso, deve fazer um teste de Fortitude por rodada (CD 15 +1 por teste anterior). Se falhar, se afoga (é reduzido a 0 pontos de vida). Se continuar submerso, perde 3d6 pontos de vida por rodada até ser tirado da água ou morrer. Você sofre penalidade de armadura em testes de Atletismo para nadar.\n\n**Saltar.** Você pode pular sobre buracos ou obstáculos ou alcançar algo elevado. Para um salto longo, a CD é 5 por quadrado de 1,5m (CD 10 para 3m, 15 para 4,5m, 20 para 6m e assim por diante). Para um salto em altura, a CD 15 é por quadrado de 1,5m (30 para 3m, 45 para 4,5m e assim por diante). Você deve ter pelo menos 6m para correr e pegar impulso (sem esse espaço, a CD aumenta em +10). Saltar é parte de seu movimento e não exige uma ação."
+  },
+  {
+   "id": "atuacao",
+   "nome": "Atuação",
+   "fonte": "lb",
+   "pagina": 116,
+   "atributo": "car",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Você sabe fazer apresentações artísticas, incluindo música, dança e dramaturgia.\n\n**Apresentação (CD 20).** Você pode se apresentar para ganhar dinheiro. Faça um teste. Se passar, você recebe T$ 1d6, mais T$ 1d6 para cada 5 pontos pelos quais o resultado do teste exceder a CD. Este uso leva um dia (ou noite...). Os valores recebidos pressupõem que você está se apresentando em um lugar propício, como o palco de uma taverna. De acordo com o mestre, você pode receber metade do valor, se estiver em um lugar inadequado (as ruas de uma cidade, um acampamento militar), ou o dobro, se estiver em um lugar especialmente propício (um festival, os salões de um palácio).\n\n**Impressionar.** Faça um teste de Atuação oposto pelo teste de Vontade de quem você quer impressionar. Se você passar, recebe +2 em testes de perícias baseadas em Carisma contra essa pessoa no mesmo dia. Se falhar, sofre –2 nesses testes e não pode tentar de novo no mesmo dia. Se estiver tentando impressionar mais de uma pessoa, o mestre faz apenas um teste pela plateia, usando o melhor valor. Este uso leva de alguns minutos (canto ou dança) até algumas horas (apresentação teatral)."
+  },
+  {
+   "id": "cavalgar",
+   "nome": "Cavalgar",
+   "fonte": "lb",
+   "pagina": 116,
+   "atributo": "des",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você sabe conduzir animais de montaria, como cavalos, trobos e grifos. Ações simples não exigem testes — você pode encilhar, montar, cavalgar em terreno plano e desmontar automaticamente. Ações perigosas, entretanto, exigem testes da perícia.\n\n**Conduzir.** Cavalgar através de obstáculos exige testes de Cavalgar. A CD é 15 para terreno ruim e obstáculos pequenos (planície pedregosa, vala estreita) e 25 para terreno perigoso ou obstáculos grandes (encosta nevada, pântano traiçoeiro). Se você falhar, cai da montaria e sofre 1d6 pontos de dano. Conduzir é parte de seu movimento e não exige uma ação.\n\n**Galopar.** Gaste uma ação completa e faça um teste de Cavalgar. Você avança um número de quadrados de 1,5m igual ao resultado do teste. Seu teste sofre um modificador de +/–2 para cada 1,5m de deslocamento acima ou abaixo de 9m que você possua.\n\n**Montar Rapidamente (CD 20).** Você pode montar ou desmontar como uma ação livre (o normal é gastar uma ação de movimento). Se falhar por 5 ou mais, você cai no chão.\n\nEsta perícia exige uma sela. Sem ela, você sofre –5 no teste."
+  },
+  {
+   "id": "conhecimento",
+   "nome": "Conhecimento",
+   "fonte": "lb",
+   "pagina": 117,
+   "atributo": "int",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Você estudou diversos campos do saber, como aritmética, astronomia, dialética, geografia, história...\n\n**Idiomas (CD 20).** Você pode entender idiomas desconhecidos. Se falhar por 5 ou mais, você tira uma conclusão falsa. Idiomas exóticos ou muito antigos têm CD 30.\n\n**Informação.** Você responde dúvidas gerais. Questões simples, como o ano de fundação de um reino, não exigem testes. Questões complexas, como saber o antídoto de um veneno, tem CD 20. Por fim, mistérios e enigmas, como a origem de uma antiga maldição, tem CD 30."
+  },
+  {
+   "id": "cura",
+   "nome": "Cura",
+   "fonte": "lb",
+   "pagina": 117,
+   "atributo": "sab",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você sabe tratar ferimentos, doenças e venenos.\n\n**Cuidados Prolongados (CD 15, Apenas Treinado).** Você trata uma pessoa para que ela se recupere mais rapidamente. Se passar, ela aumenta sua recuperação de PV em +1 por nível nesse dia. Este uso leva uma hora e o número máximo de pessoas que você pode cuidar é igual ao seu nível.\n\n**Necropsia (CD 20, Apenas Treinado).** Você examina um cadáver para determinar a causa e o momento aproximado da morte. Causas raras ou extraordinárias, como um veneno ou maldição, possuem CD 30. Este uso leva dez minutos.\n\n**Primeiros Socorros (CD 15).** Você estabiliza um personagem adjacente que esteja sangrando. Este uso gasta uma ação padrão.\n\n**Tratamento (Apenas Treinado).** Você ajuda a vítima de uma doença ou veneno com efeito contínuo. Gaste uma ação completa e faça um teste de Cura contra a CD da doença ou veneno. Se você passar, o paciente recebe +5 em seu próximo teste de Fortitude contra esse efeito.\n\nEsta perícia exige uma maleta de medicamentos. Sem ela, você sofre –5 no teste. Você pode usar a perícia Cura em si mesmo, mas sofre –5 no teste."
+  },
+  {
+   "id": "diplomacia",
+   "nome": "Diplomacia",
+   "fonte": "lb",
+   "pagina": 118,
+   "atributo": "car",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você convence pessoas com lábia e argumentação. Usos de Diplomacia são efeitos mentais.\n\n**Barganha.** Comprando ou vendendo algo, você pode barganhar. Seu teste de Diplomacia é oposto pelo teste de Vontade do negociante. Se passar, você muda o preço em 10% a seu favor. Se passar por 10 ou mais, muda em 20%. Se falhar por 5 ou mais, você ofende o negociante — ele não voltará a tratar com você durante pelo menos uma semana. Alguns comerciantes ou estabelecimentos podem não ter permissão de baixar seus preços.\n\n**Mudar Atitude.** Você muda a categoria de atitude de um NPC em relação a você ou a outra pessoa (veja a página 259). Faça um teste de Diplomacia oposto pelo teste de Vontade do alvo. Se você passar, muda a atitude dele em uma categoria para cima ou para baixo, à sua escolha (ou, se passar por 10 ou mais, em duas categorias). Se falhar por 5 ou mais, a atitude do alvo muda uma categoria na direção oposta. Este uso gasta um minuto. Você pode sofrer –10 no teste para fazê-lo como uma ação completa (para evitar uma briga, por exemplo). Você só pode mudar a atitude de um mesmo alvo uma vez por dia.\n\n**Persuasão (CD 20).** Você convence uma pessoa a fazer algo, como responder uma pergunta ou prestar um favor. Se essa coisa for custosa (como fornecer uma carona de navio) você sofre –5 em seu teste. Se for perigosa (como ajudar numa luta) você sofre –10 ou falha automaticamente (veja também a página 259 para modificadores por categorias de atitude). De acordo com o mestre, seu teste pode ser oposto ao teste de Vontade da pessoa. Este uso gasta um minuto ou mais, de acordo com o mestre."
+  },
+  {
+   "id": "enganacao",
+   "nome": "Enganação",
+   "fonte": "lb",
+   "pagina": 118,
+   "atributo": "car",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você manipula pessoas com blefes e trapaças.\n\n**Disfarce.** Você muda sua aparência ou a de outra pessoa. Faça um teste de Enganação oposto pelo teste de Percepção de quem prestar atenção no disfarçado. Se você passar, a pessoa acredita no disfarce; caso contrário, percebe que há algo errado. Disfarces muito complexos (como uma raça diferente) impõem –5 no seu teste. Se o disfarce é de uma pessoa específica, quem conhecer essa pessoa recebe +10 no teste de Percepção. Um disfarce exige dez minutos e um estojo de disfarces. Sem ele, você sofre –5 no teste.\n\n**Falsificação.** Você falsifica um documento. Faça um teste de Enganação oposto pelo teste de Percepção de quem examinar o documento. Se você passar, a pessoa acredita na falsificação; caso contrário, percebe que é falso. Se o documento é muito complexo, ou inclui uma assinatura ou carimbo específico, você sofre –10 no teste. Usada em conjunto com Ofício, você pode falsificar outros objetos (como joias e armas). Use Ofício para fabricar a peça e então um teste de Enganação para que ela pareça genuína.\n\n**Fintar.** Você pode gastar uma ação padrão e fazer um teste de Enganação oposto a um teste de Reflexos de um ser em alcance curto. Se você passar, ele fica desprevenido contra seu próximo ataque, se realizado até o fim de seu próximo turno.\n\n**Insinuação (CD 20).** Você fala algo para alguém sem que outras pessoas entendam do que você está falando. Se você passar, o receptor entende sua mensagem. Se você falhar por 5 ou mais, ele entende algo diferente do que você queria. Outras pessoas podem fazer um teste de Intuição oposto ao seu teste de Enganação. Se passarem, entendem o que você está dizendo.\n\n**Intriga (CD 20).** Você espalha uma fofoca. Por exemplo, pode dizer que o dono da taverna está aguando a cerveja, para enfurecer o povo contra ele. Intrigas muito improváveis têm CD 30. Se você falhar por 5 ou mais, o alvo da intriga descobre que você está fofocando a respeito dele. Mesmo que você passe, uma pessoa pode investigar a fonte da intriga e chegar até você. Isso exige um teste de Investigação por parte dela (CD igual ao seu teste para a intriga). Este uso exige um dia ou mais, de acordo com o mestre.\n\n**Mentir.** Você faz uma pessoa acreditar em algo que não é verdade. Seu teste é oposto pelo teste de Intuição da vítima. Mentiras muito implausíveis impõem uma penalidade de –10 em seu teste."
+  },
+  {
+   "id": "fortitude",
+   "nome": "Fortitude",
+   "fonte": "lb",
+   "pagina": 119,
+   "atributo": "con",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "resistencia": true,
+   "texto": "Você usa esta perícia para resistir a efeitos que exigem vitalidade, como doenças e venenos. A CD é determinada pelo efeito. Você também usa Fortitude para manter seu fôlego quando está correndo ou sem respirar. A CD é 15 +1 por teste anterior."
+  },
+  {
+   "id": "furtividade",
+   "nome": "Furtividade",
+   "fonte": "lb",
+   "pagina": 119,
+   "atributo": "des",
+   "somenteTreinada": false,
+   "penalidadeArmadura": true,
+   "texto": "Você sabe ser discreto e sorrateiro.\n\n**Esconder-se.** Faça um teste de Furtividade oposto pelos testes de Percepção de qualquer um que possa notá-lo. Todos que falharem não conseguem percebê-lo (você tem camuflagem total contra eles).\n\nEsconder-se é uma ação livre que você só pode fazer no final do seu turno e apenas se terminar seu turno em um lugar onde seja possível se esconder (atrás de uma porta, num quarto escuro, numa mata densa, no meio de uma multidão...). Se tiver se movido durante o turno, você sofre –5 no teste (você pode se mover à metade do deslocamento normal para não sofrer essa penalidade). Se tiver atacado ou feito outra ação muito chamativa, sofre –20.\n\n**Seguir.** Faça um teste de Furtividade oposto ao teste de Percepção da pessoa sendo seguida. Você sofre –5 se estiver em um lugar sem esconderijos ou sem movimento, como um descampado ou rua deserta. A vítima recebe +5 em seu teste de Percepção se estiver tomando precauções para não ser seguida (como olhar para trás de vez em quando). Se você passar, segue a pessoa até ela chegar ao seu destino. Se falhar, a pessoa o percebe na metade do caminho."
+  },
+  {
+   "id": "guerra",
+   "nome": "Guerra",
+   "fonte": "lb",
+   "pagina": 119,
+   "atributo": "int",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Você foi educado em tática, estratégia e logística.\n\n**Analisar Terreno (CD 20).** Como uma ação de movimento, você pode observar o campo de batalha. Se passar, descobre uma vantagem, como cobertura, camuflagem ou terreno elevado, se houver.\n\n**Plano de Ação (CD 20).** Como uma ação padrão, você orienta um aliado em alcance médio. Se passar, fornece +5 na Iniciativa dele. Se ele ficar com uma Iniciativa maior do que a sua e ainda não tiver agido nesta rodada, age imediatamente após seu turno. Nas próximas rodadas, ele age de acordo com a nova ordem."
+  },
+  {
+   "id": "iniciativa",
+   "nome": "Iniciativa",
+   "fonte": "lb",
+   "pagina": 119,
+   "atributo": "des",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Esta perícia determina sua velocidade de reação em situações de perigo. Quando uma cena de ação começa, cada personagem envolvido faz um teste de Iniciativa. Eles então agem em ordem decrescente dos resultados."
+  },
+  {
+   "id": "intimidacao",
+   "nome": "Intimidação",
+   "fonte": "lb",
+   "pagina": 120,
+   "atributo": "car",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você pode assustar ou coagir outras pessoas. Usos de Intimidação são efeitos de medo.\n\n**Assustar.** Gaste uma ação padrão e faça um teste de Intimidação oposto pelo teste de Vontade de uma criatura em alcance curto. Se você passar, ela fica abalada pelo resto da cena. Se você passar por 10 ou mais, ela fica apavorada por uma rodada e então abalada pelo resto da cena.\n\n**Coagir.** Faça um teste de Intimidação oposto pelo teste de Vontade de uma criatura inteligente (Int –3 ou maior) adjacente. Se você passar, ela obedece uma ordem sua (como fazer uma pequena tarefa, deixar que você passe por um lugar que ela estava protegendo...). Se você mandá-la fazer algo perigoso ou que vá contra a natureza dela, ela recebe +5 no teste ou passa automaticamente. Este uso gasta um minuto ou mais, de acordo com o mestre, e deixa o alvo hostil contra você."
+  },
+  {
+   "id": "intuicao",
+   "nome": "Intuição",
+   "fonte": "lb",
+   "pagina": 120,
+   "atributo": "sab",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Esta perícia mede sua empatia e “sexto sentido”.\n\n**Perceber Mentira.** Você descobre se alguém está mentindo (veja a perícia Enganação).\n\n**Pressentimento (CD 20, Apenas Treinado).** Você analisa uma pessoa, para ter uma noção de sua índole ou caráter, ou uma situação, para saber se há algo anormal (por exemplo, se os habitantes de uma vila estão agindo de forma estranha). Este uso apenas indica se há algo anormal, mas não revela a causa."
+  },
+  {
+   "id": "investigacao",
+   "nome": "Investigação",
+   "fonte": "lb",
+   "pagina": 120,
+   "atributo": "int",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você sabe encontrar pistas e informações.\n\n**Interrogar.** Você descobre informações perguntando ou indo para um lugar movimentado e mantendo os ouvidos atentos. Informações gerais (“Quem é o guerreiro mais forte da aldeia?”) não exigem teste. Informações restritas, que poucas pessoas conhecem (“Quem é o ancião que está sempre ao lado do rei?”), têm CD 20. Informações confidenciais ou que podem colocar em risco quem falar sobre elas (“Quem é o líder da guilda dos ladrões?”), têm CD 30. Este uso gasta uma hora e T$ 3d6 (para comprar bebidas, subornar oficiais etc.), mas esses valores podem variar de acordo com o mestre.\n\n**Procurar.** Você examina um local em busca de algo. A CD varia: 15 para um item ou no meio de uma bagunça, mas não necessariamente escondido; 20 para um item escondido (cofre atrás de um quadro, documento no fundo falso de uma gaveta); 30 para um item muito bem escondido (passagem secreta ativada por um botão, documento escrito com tinta invisível). Este uso gasta desde uma ação completa (examinar uma escrivaninha) até um dia (pesquisar uma biblioteca). Você também pode encontrar armadilhas (CD de acordo com a armadilha) e rastros (mas para segui-los deve usar Sobrevivência)."
+  },
+  {
+   "id": "jogatina",
+   "nome": "Jogatina",
+   "fonte": "lb",
+   "pagina": 120,
+   "atributo": "car",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Você sabe jogar jogos de azar.\n\n**Apostar.** Para resolver uma noite de jogatina, pague T$ 1d10, faça um teste de perícia e consulte a tabela abaixo para determinar quanto você ganha.\n\n| Teste | Ganho |\n|---|---|\n| 9 ou menos | Nenhum. |\n| 10 a 14 | Metade da aposta. |\n| 15 a 19 | Valor da aposta (você “empata”). |\n| 20 a 29 | Dobro da aposta. |\n| 30 a 39 | Triplo da aposta. |\n| 40 ou mais | Quíntuplo da aposta. |\n\nO mestre pode variar o valor da aposta básica. De T$ 1d3, para uma taverna no porto frequentada por marujos e estivadores, a 1d10 x T$ 1.000, para um cassino de luxo em Valkaria."
+  },
+  {
+   "id": "ladinagem",
+   "nome": "Ladinagem",
+   "fonte": "lb",
+   "pagina": 120,
+   "atributo": "des",
+   "somenteTreinada": true,
+   "penalidadeArmadura": true,
+   "texto": "Você sabe exercer atividades ilícitas.\n\n**Abrir Fechadura.** Você abre uma fechadura trancada. A CD é 20 para fechaduras simples (porta de loja), 25 para fechaduras médias (prisão, baú) e 30 para fechaduras superiores (cofre, câmara do tesouro). Este uso exige uma ação completa e uma gazua. Sem ela, você sofre –5 em seu teste.\n\n**Ocultar.** Você esconde um objeto em você mesmo. Gaste uma ação padrão e faça um teste de Ladinagem oposto pelo teste de Percepção de qualquer um que possa vê-lo. Objetos discretos ou pequenos fornecem +5 no teste; objetos desajeitados ou grandes impõem –5. Se uma pessoa revistar você, recebe +10 no teste de Percepção.\n\n**Punga (CD 20).** Você pega um objeto de outra pessoa (ou planta um objeto nas posses dela). Gaste uma ação padrão e faça um teste de Ladinagem. Se passar, você pega (ou coloca) o que queria. A vítima tem direito a um teste de Percepção (CD igual ao resultado de seu teste de Ladinagem). Se passar, ela percebe sua tentativa, tenha você conseguido ou não.\n\n**Sabotar.** Você desabilita um dispositivo mecânico. Uma ação simples (emperrar uma fechadura, desativar uma armadilha básica, sabotar uma roda de carroça para que quebre 1d4 rodadas após o uso) tem CD 20. Uma ação complexa (desativar uma armadilha avançada, sabotar um canhão para explodir quando utilizado) tem CD 30. Se você falhar por 5 ou mais, alguma coisa sai errada — a armadilha se ativa, você acha que o mecanismo está desabilitado, mas na verdade ele ainda funciona... Usar esta perícia leva 1d4 rodadas. Você pode sofrer –5 em seu teste para fazê-lo como uma ação completa."
+  },
+  {
+   "id": "luta",
+   "nome": "Luta",
+   "fonte": "lb",
+   "pagina": 121,
+   "atributo": "for",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você usa Luta para fazer ataques corpo a corpo. A CD é a Defesa do alvo. Se você acertar, causa dano de acordo com a arma utilizada. Veja o Capítulo 5: Jogando para as regras completas de combate."
+  },
+  {
+   "id": "misticismo",
+   "nome": "Misticismo",
+   "fonte": "lb",
+   "pagina": 121,
+   "atributo": "int",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Esta perícia envolve o conhecimento de magias, itens mágicos e fenômenos sobrenaturais.\n\n**Detectar Magia (CD 15).** Como uma ação completa, você detecta a presença e intensidade de auras mágicas em alcance curto (mas não suas localizações exatas). A intensidade de uma aura depende do círculo da magia ou categoria do item mágico que a gerou. Magias de 1º e 2º círculos e itens mágicos menores geram uma aura tênue, magias de 3º e 4º círculos e itens mágicos médios geram uma aura moderada e magias de 5º círculo e itens mágicos maiores geram uma aura poderosa. Magias lançadas por um deus maior e artefatos geram uma aura avassaladora. Caso a aura esteja atrás de uma barreira, você sofre uma penalidade em seu teste (–5 para madeira ou pedra, –10 para ferro ou chumbo).\n\n**Identificar Criatura (CD 15 + ND da Criatura).** Você analisa uma criatura mágica (construto, dragão, fada, morto-vivo etc.) que possa ver. Se passar, lembra uma característica da criatura, como um poder ou vulnerabilidade. Para cada 5 pontos pelos quais o resultado do teste superar a CD, você lembra outra característica. Se falhar por 5 ou mais, tira uma conclusão errada (por exemplo, acredita que a criatura é vulnerável a fogo, quando na verdade é vulnerável a frio). Este uso gasta uma ação padrão.\n\n**Identificar Item Mágico.** Você estuda um item mágico para identificar seus poderes. A CD é 20 para itens mágicos menores, 25 para médios e 30 para itens mágicos maiores. Este uso gasta uma hora. Você pode sofrer uma penalidade de –10 no teste para diminuir o tempo para uma ação completa.\n\n**Identificar Magia (CD 15 + Custo em PM da Magia).** Quando alguém lança uma magia, você pode adivinhar qual é através de seus gestos e palavras. Este uso é uma reação.\n\n**Informação.** Você responde dúvidas relativas a magias, itens mágicos, fenômenos sobrenaturais, runas, profecias, planos de existência etc. Questões simples não exigem teste. Questões complexas tem CD 20. Por fim, mistérios e enigmas tem CD 30.\n\n**Lançar Magia de Armadura (CD 20 + Custo em PM da Magia).** Lançar uma magia arcana usando armadura exige um teste. Esse teste sofre penalidade de armadura. Se falhar, a magia não funciona, mas gasta pontos de mana mesmo assim."
+  },
+  {
+   "id": "nobreza",
+   "nome": "Nobreza",
+   "fonte": "lb",
+   "pagina": 121,
+   "atributo": "int",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Você recebeu a educação de um nobre.\n\n**Etiqueta (CD 15).** Você sabe se portar em ambientes aristocráticos, como bailes e audiências.\n\n**Informação.** Você responde dúvidas relativas a leis, tradições, linhagens e heráldica. Questões simples não exigem teste. Questões complexas tem CD 20. Por fim, mistérios e enigmas tem CD 30."
+  },
+  {
+   "id": "oficio",
+   "nome": "Ofício",
+   "fonte": "lb",
+   "pagina": 121,
+   "atributo": "int",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Ofício na verdade são várias perícias diferentes. Cada uma permite fabricar itens de certas categorias:\n\n- **Armeiro.** Armas e Armaduras & Escudos.\n- **Artesão.** Equipamento de Aventura, Ferramentas, Esotéricos e Veículos.\n- **Alquimista.** Alquímicos.\n- **Cozinheiro.** Alimentação.\n- **Alfaiate.** Vestuário.\n\nVocê pode inventar outros tipos de Ofício: carpinteiro, pedreiro, ourives, fazendeiro, pescador, estalajadeiro, escriba, escultor, pintor... Nesses casos, converse com o mestre para determinar que usos a perícia terá.\n\n**Consertar.** Reparar um item destruído tem a mesma CD para fabricá-lo. Cada tentativa consome uma hora de trabalho e um décimo do preço original do item. Em caso de falha, o tempo e o dinheiro são perdidos (mas você pode tentar novamente).\n\n**Fabricar.** Você produz um item gastando matéria-prima e tempo de trabalho. A matéria-prima custa um terço do preço do item. O tempo de trabalho depende do tipo de item: um dia para consumíveis (itens alquímicos, pergaminhos, poções, munições...); uma semana para não consumíveis comuns (armas, ferramentas...) e um mês para não consumíveis superiores e/ou mágicos. Para consumíveis, você pode sofrer –5 no teste para fabricar duas unidades do item no mesmo tempo (pagando o custo de ambas). A critério do mestre, itens muito simples e sem efeito mecânico podem levar menos tempo. Da mesma forma, itens muito grandes ou complexos, como uma casa ou ponte, podem demorar vários meses.\n\nA CD do teste é 15 para itens simples (equipamentos de aventura, armas simples, munições, armaduras leves, escudos, preparados, catalisadores e outros a critério do mestre) e 20 para itens complexos (armas marciais, exóticas ou de fogo, armaduras pesadas, ferramentas, vestuários, esotéricos, venenos...).\n\n**Identificar (CD 20).** Você pode identificar itens raros e exóticos ligados ao seu Ofício. Se passar, descobre as propriedades do item e seu preço. Este uso gasta uma ação completa.\n\n**Sustento (CD 15).** Com uma semana de trabalho e um teste de Ofício, você ganha T$ 1, mais T$ 1 por ponto que seu teste exceder a CD. Por exemplo, com um resultado 20, ganha T$ 6 pela semana de trabalho. Trabalhadores sem treinamento usam testes de atributo para sustento. De acordo com o mestre, outras perícias podem ser usadas para sustento, como Adestramento, Cura ou Sobrevivência.\n\nCada Ofício exige instrumentos de ofício específicos. Sem eles, você sofre –5 no teste.",
+   "tipos": [
+    {
+     "id": "armeiro",
+     "nome": "Armeiro",
+     "texto": "Armas e Armaduras & Escudos."
+    },
+    {
+     "id": "artesao",
+     "nome": "Artesão",
+     "texto": "Equipamento de Aventura, Ferramentas, Esotéricos e Veículos."
+    },
+    {
+     "id": "alquimista",
+     "nome": "Alquimista",
+     "texto": "Alquímicos."
+    },
+    {
+     "id": "cozinheiro",
+     "nome": "Cozinheiro",
+     "texto": "Alimentação."
+    },
+    {
+     "id": "alfaiate",
+     "nome": "Alfaiate",
+     "texto": "Vestuário."
+    }
+   ]
+  },
+  {
+   "id": "percepcao",
+   "nome": "Percepção",
+   "fonte": "lb",
+   "pagina": 122,
+   "atributo": "sab",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você nota coisas usando seus sentidos.\n\n**Observar.** Você vê coisas discretas ou escondidas. A CD varia de 15, para algo difícil de ser visto (um livro específico em uma estante) a 30, para algo quase invisível (uma gota de sangue em uma folha no meio de uma floresta à noite). Para pessoas ou itens escondidos, a CD é o resultado do teste de Furtividade ou Ladinagem feito para esconder a pessoa ou o item. Você também pode ler lábios (CD 20).\n\n**Ouvir.** Você escuta barulhos sutis. Uma conversa casual próxima tem CD 0 — ou seja, a menos que exista alguma penalidade, você passa automaticamente. Ouvir pessoas sussurrando tem CD 15. Ouvir do outro lado de uma porta aumenta a CD em +10. Você pode fazer testes de Percepção para ouvir mesmo que esteja dormindo, mas sofre –10 no teste; um sucesso faz você acordar. Perceber criaturas que não possam ser vistas tem CD 20, ou +10 no teste de Furtividade da criatura, o que for maior. Mesmo que você passe no teste, ainda sofre penalidades normais por lutar sem ver o inimigo."
+  },
+  {
+   "id": "pilotagem",
+   "nome": "Pilotagem",
+   "fonte": "lb",
+   "pagina": 122,
+   "atributo": "des",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Você sabe operar veículos como carroças, barcos e balões. Ações simples não exigem testes — você pode atrelhar seus trobos a sua carroça e conduzi-la pela estrada, ou levantar âncora e velejar seu navio em águas tranquilas, automaticamente. Porém, conduzir um veículo em situações ruins (terreno acidentado para veículos terrestres, chuva ou ventania para veículos aquáticos ou aéreos), exige uma ação de movimento e um teste de Pilotagem contra CD 15 por turno ou cena, de acordo com o mestre. Se falhar, você avança metade do deslocamento. Se falhar por 5 ou mais, se acidenta de alguma forma. Situações extremas (terreno com obstáculos, tempestade...) aumentam a CD para 25."
+  },
+  {
+   "id": "pontaria",
+   "nome": "Pontaria",
+   "fonte": "lb",
+   "pagina": 122,
+   "atributo": "des",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você usa Pontaria para fazer ataques à distância. A CD é a Defesa do alvo. Se você acertar, causa dano de acordo com a arma utilizada. Veja o Capítulo 5: Jogando para as regras completas de ataque."
+  },
+  {
+   "id": "reflexos",
+   "nome": "Reflexos",
+   "fonte": "lb",
+   "pagina": 122,
+   "atributo": "des",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "resistencia": true,
+   "texto": "Você usa esta perícia para resistir a efeitos que exigem reação rápida, como armadilhas e explosões. A CD é determinada pelo efeito. Você também usa Reflexos para evitar fintas."
+  },
+  {
+   "id": "religiao",
+   "nome": "Religião",
+   "fonte": "lb",
+   "pagina": 122,
+   "atributo": "sab",
+   "somenteTreinada": true,
+   "penalidadeArmadura": false,
+   "texto": "Você possui conhecimento sobre os deuses e as religiões de Arton.\n\n**Identificar Criatura (CD 15 + ND da Criatura).** Você pode identificar uma criatura com origem divina (anjos, demônios, alguns mortos-vivos e construtos etc.). Veja a perícia Misticismo.\n\n**Identificar Item Mágico.** Você pode identificar um item mágico de origem divina. Veja a perícia Misticismo.\n\n**Informação.** Você responde dúvidas relativas a deuses, profecias, planos de existência etc. Questões simples não exigem teste. Questões complexas tem CD 20. Por fim, mistérios e enigmas tem CD 30.\n\n**Rito (CD 20).** Você realiza uma cerimônia religiosa, como um batizado, casamento ou funeral. Isso inclui a cerimônia de penitência para redimir um devoto que tenha descumprido as Obrigações & Restrições de sua divindade. Uma cerimônia de penitência exige um sacrifício de T$ 100 por nível de personagem do devoto ou a realização de uma missão sagrada, de acordo com o mestre."
+  },
+  {
+   "id": "sobrevivencia",
+   "nome": "Sobrevivência",
+   "fonte": "lb",
+   "pagina": 123,
+   "atributo": "sab",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "texto": "Você está em casa nos ermos.\n\n**Acampamento.** Você consegue abrigo e alimento para você e seu grupo por um dia (caçando, pescando, colhendo frutos...). A CD depende do terreno: 15 para planícies e colinas, 20 para florestas e pântanos, 25 para desertos ou montanhas e 30 para regiões planares perigosas ou áreas de Tormenta. Regiões muito áridas ou estéreis e clima ruim (neve, tempestade etc.) impõem penalidade cumulativa de –5. Dormir ao relento sem um acampamento e um saco de dormir diminui sua recuperação de PV e PM (veja a página 106). Este uso exige equipamento de viagem. Sem ele, você sofre –5 em seu teste.\n\n**Identificar Criatura (CD 15 + ND da Criatura).** Você pode identificar um animal ou monstro. Veja a perícia Misticismo.\n\n**Orientar-se.** Um personagem viajando pelos ermos precisa fazer um teste de Sobrevivência por dia para avançar. A CD depende do tipo de terreno (veja em “Acampamento”). Se passar, você avança seu deslocamento normal. Se falhar, avança apenas metade. Se falhar por 5 ou mais, se perde e não avança pelo dia. Num grupo, um personagem deve ser escolhido como guia. Personagens treinados em Sobrevivência podem ajudá-lo. Entretanto, se mais de um personagem quiser fazer o teste por si só, todos deverão rolar em segredo. Os jogadores devem decidir qual guia seguir antes de verem o resultado! Este teste é exigido apenas em jornadas perigosas (de acordo com o mestre).\n\n**Rastrear (Apenas Treinado).** Você pode identificar e seguir rastros. A CD é 15 para solo macio (neve, lama), 20 para solo comum (grama, terra) e 25 para solo duro (rocha ou piso de interiores). A CD diminui em –5 se você estiver rastreando um grupo grande (dez ou mais indivíduos) ou criaturas Enormes ou Colossais, mas aumenta em +5 em visibilidade precária (noite, chuva, neblina...). Enquanto rastreia, seu deslocamento é reduzido à metade. Se falhar, pode tentar novamente gastando mais um dia. Porém, a cada dia desde a criação dos rastros, a CD aumenta em +1."
+  },
+  {
+   "id": "vontade",
+   "nome": "Vontade",
+   "fonte": "lb",
+   "pagina": 123,
+   "atributo": "sab",
+   "somenteTreinada": false,
+   "penalidadeArmadura": false,
+   "resistencia": true,
+   "texto": "Você usa esta perícia para resistir a efeitos que exigem determinação, como intimidação e encantamentos. A CD é determinada pelo efeito. Testes de Vontade são testes de resistência."
+  }
+ ],
+ "regrasPericias": {
+  "nome": "Perícias",
+  "fonte": "lb",
+  "pagina": 114,
+  "texto": "**Escolhendo Perícias**\n\nAo escolher sua classe, você recebe um número de perícias treinadas (ou seja, nas quais é mais competente). Você também recebe um número de perícias treinadas igual a sua Inteligência. Perícias ganhas por Inteligência não precisam pertencer à lista de sua classe.\n\nVocê pode ganhar novas perícias treinadas com o poder Treinamento em Perícia ou aumentando sua Inteligência (exceto aumentos temporários).\n\n**Usando Perícias**\n\nA descrição de cada perícia explica o que você pode fazer com ela, junto com exemplos de usos e suas respectivas regras. Testes de perícia seguem a mecânica básica do jogo, apresentada na Introdução e detalhada no Capítulo 5: Jogando.\n\n**Valor de Perícia**\n\nQuando faz um teste de perícia, você soma seu valor de perícia ao resultado do d20. Esse número é uma medida de sua competência com a perícia em questão. Ele é igual à metade do seu nível (arredondado para baixo) + o atributo-chave da perícia (veja a seguir). Nas perícias treinadas, você recebe um bônus de +2. No 7º nível, esse bônus aumenta para +4. No 15º nível, aumenta para +6.\n\nPor exemplo, um personagem de 3º nível com Força 4 terá um valor de +5 nas perícias baseadas em Força, no caso, Atletismo e Luta (+1 da metade do nível, +4 da Força). Se for treinado numa dessas perícias, seu valor com ela será +7 (+1 da metade do nível, +4 de Força, +2 do treinamento).\n\nValor de Perícia = Metade do Nível + Atributo-chave + Bônus de Treinamento (se for treinado)*\n\n*O bônus de treinamento é +2 do 1º ao 6º níveis, +4 do 7º ao 14º níveis e +6 do 15º nível em diante\n\n**Atributo-Chave**\n\nO atributo usado com a perícia. Por exemplo, Diplomacia envolve lábia e capacidade de argumentação, por isso seu atributo-chave é Carisma. Já Conhecimento envolve estudo e memória, por isso seu atributo-chave é Inteligência. O atributo-chave afeta seu valor de perícia (veja acima).\n\n**Treinamento e testes**\n\nAlgumas perícias só podem ser usadas quando você é treinado nelas. Por exemplo, se você não é treinado em Ladinagem, não tem o conhecimento necessário para desarmar uma armadilha, independentemente de seu nível ou Destreza. Quando a palavra “treinada” aparece após o nome da perícia, você só poderá usá-la se for treinado nela. Além disso, algumas perícias possuem usos específicos que exigem treinamento.\n\n**Penalidade de Armadura**\n\nAlgumas perícias exigem liberdade de movimento. Quando a palavra “armadura” aparece após o nome da perícia, você sofrerá uma penalidade nos testes dela se estiver usando armadura ou escudo. Veja o Capítulo 3: Equipamento para detalhes.",
+  "secoes": [
+   {
+    "nome": "Escolhendo Perícias",
+    "pagina": 114,
+    "texto": "Ao escolher sua classe, você recebe um número de perícias treinadas (ou seja, nas quais é mais competente). Você também recebe um número de perícias treinadas igual a sua Inteligência. Perícias ganhas por Inteligência não precisam pertencer à lista de sua classe.\n\nVocê pode ganhar novas perícias treinadas com o poder Treinamento em Perícia ou aumentando sua Inteligência (exceto aumentos temporários)."
+   },
+   {
+    "nome": "Usando Perícias",
+    "pagina": 114,
+    "texto": "A descrição de cada perícia explica o que você pode fazer com ela, junto com exemplos de usos e suas respectivas regras. Testes de perícia seguem a mecânica básica do jogo, apresentada na Introdução e detalhada no Capítulo 5: Jogando."
+   },
+   {
+    "nome": "Valor de Perícia",
+    "pagina": 114,
+    "texto": "Quando faz um teste de perícia, você soma seu valor de perícia ao resultado do d20. Esse número é uma medida de sua competência com a perícia em questão. Ele é igual à metade do seu nível (arredondado para baixo) + o atributo-chave da perícia (veja a seguir). Nas perícias treinadas, você recebe um bônus de +2. No 7º nível, esse bônus aumenta para +4. No 15º nível, aumenta para +6.\n\nPor exemplo, um personagem de 3º nível com Força 4 terá um valor de +5 nas perícias baseadas em Força, no caso, Atletismo e Luta (+1 da metade do nível, +4 da Força). Se for treinado numa dessas perícias, seu valor com ela será +7 (+1 da metade do nível, +4 de Força, +2 do treinamento).\n\nValor de Perícia = Metade do Nível + Atributo-chave + Bônus de Treinamento (se for treinado)*\n\n*O bônus de treinamento é +2 do 1º ao 6º níveis, +4 do 7º ao 14º níveis e +6 do 15º nível em diante"
+   },
+   {
+    "nome": "Atributo-Chave",
+    "pagina": 114,
+    "texto": "O atributo usado com a perícia. Por exemplo, Diplomacia envolve lábia e capacidade de argumentação, por isso seu atributo-chave é Carisma. Já Conhecimento envolve estudo e memória, por isso seu atributo-chave é Inteligência. O atributo-chave afeta seu valor de perícia (veja acima)."
+   },
+   {
+    "nome": "Treinamento e testes",
+    "pagina": 114,
+    "texto": "Algumas perícias só podem ser usadas quando você é treinado nelas. Por exemplo, se você não é treinado em Ladinagem, não tem o conhecimento necessário para desarmar uma armadilha, independentemente de seu nível ou Destreza. Quando a palavra “treinada” aparece após o nome da perícia, você só poderá usá-la se for treinado nela. Além disso, algumas perícias possuem usos específicos que exigem treinamento."
+   },
+   {
+    "nome": "Penalidade de Armadura",
+    "pagina": 114,
+    "texto": "Algumas perícias exigem liberdade de movimento. Quando a palavra “armadura” aparece após o nome da perícia, você sofrerá uma penalidade nos testes dela se estiver usando armadura ou escudo. Veja o Capítulo 3: Equipamento para detalhes."
+   }
+  ],
+  "formula": "Valor de Perícia = Metade do Nível + Atributo-chave + Bônus de Treinamento (se for treinado)",
+  "bonusTreino": [
+   {
+    "de": 1,
+    "ate": 6,
+    "v": 2
+   },
+   {
+    "de": 7,
+    "ate": 14,
+    "v": 4
+   },
+   {
+    "de": 15,
+    "ate": 20,
+    "v": 6
+   }
+  ],
+  "periciasDeResistencia": {
+   "nome": "Perícias de Resistência",
+   "pagina": 119,
+   "texto": "Fortitude, Reflexos e Vontade são usadas para resistir a efeitos negativos, como uma explosão ou um encantamento de controle mental. Por isso, são chamadas de perícias de resistência. Efeitos que afetem seus “testes de resistência” afetam todos os testes destas perícias. Assim, um efeito que forneça +1 em testes de resistência fornece +1 em Fortitude, Reflexos e Vontade.",
+   "pericias": [
+    "fortitude",
+    "reflexos",
+    "vontade"
+   ]
+  },
+  "inteligencia": {
+   "pagina": 17,
+   "texto": "Sua capacidade de raciocínio, memória e educação. A Inteligência é aplicada em testes de Conhecimento, Guerra, Investigação, Misticismo, Nobreza e Ofício. Além disso, se sua Inteligência for positiva, você recebe um número de perícias treinadas igual ao valor dela (não precisam ser da sua classe)."
+  },
+  "bonusPorNivel": {
+   "pagina": 35,
+   "texto": "3. Bônus em Perícias. Seu bônus em perícias é igual à metade do seu nível. Assim, a cada nível par (2º, 4º, 6º etc.) ele aumenta em +1. Isso representa o fato de que heróis experientes se tornam mais capazes. Você usa o número antes da barra para perícias treinadas e o número depois da barra para perícias não treinadas. Veja mais sobre isso no Capítulo 2."
+  },
+  "tabelaNiveis": {
+   "nome": "Tabela 1-4: Níveis de Personagem",
+   "pagina": 35,
+   "linhas": [
+    {
+     "nivel": 1,
+     "xp": 0,
+     "treinada": 2,
+     "naoTreinada": 0
+    },
+    {
+     "nivel": 2,
+     "xp": 1000,
+     "treinada": 3,
+     "naoTreinada": 1
+    },
+    {
+     "nivel": 3,
+     "xp": 3000,
+     "treinada": 3,
+     "naoTreinada": 1
+    },
+    {
+     "nivel": 4,
+     "xp": 6000,
+     "treinada": 4,
+     "naoTreinada": 2
+    },
+    {
+     "nivel": 5,
+     "xp": 10000,
+     "treinada": 4,
+     "naoTreinada": 2
+    },
+    {
+     "nivel": 6,
+     "xp": 15000,
+     "treinada": 5,
+     "naoTreinada": 3
+    },
+    {
+     "nivel": 7,
+     "xp": 21000,
+     "treinada": 7,
+     "naoTreinada": 3
+    },
+    {
+     "nivel": 8,
+     "xp": 28000,
+     "treinada": 8,
+     "naoTreinada": 4
+    },
+    {
+     "nivel": 9,
+     "xp": 36000,
+     "treinada": 8,
+     "naoTreinada": 4
+    },
+    {
+     "nivel": 10,
+     "xp": 45000,
+     "treinada": 9,
+     "naoTreinada": 5
+    },
+    {
+     "nivel": 11,
+     "xp": 55000,
+     "treinada": 9,
+     "naoTreinada": 5
+    },
+    {
+     "nivel": 12,
+     "xp": 66000,
+     "treinada": 10,
+     "naoTreinada": 6
+    },
+    {
+     "nivel": 13,
+     "xp": 78000,
+     "treinada": 10,
+     "naoTreinada": 6
+    },
+    {
+     "nivel": 14,
+     "xp": 91000,
+     "treinada": 11,
+     "naoTreinada": 7
+    },
+    {
+     "nivel": 15,
+     "xp": 105000,
+     "treinada": 13,
+     "naoTreinada": 7
+    },
+    {
+     "nivel": 16,
+     "xp": 120000,
+     "treinada": 14,
+     "naoTreinada": 8
+    },
+    {
+     "nivel": 17,
+     "xp": 136000,
+     "treinada": 14,
+     "naoTreinada": 8
+    },
+    {
+     "nivel": 18,
+     "xp": 153000,
+     "treinada": 15,
+     "naoTreinada": 9
+    },
+    {
+     "nivel": 19,
+     "xp": 171000,
+     "treinada": 15,
+     "naoTreinada": 9
+    },
+    {
+     "nivel": 20,
+     "xp": 190000,
+     "treinada": 16,
+     "naoTreinada": 10
+    }
+   ]
+  }
+ },
+ "condicoes": [
+  {
+   "id": "abalado",
+   "nome": "Abalado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "medo",
+   "texto": "O personagem sofre –2 em testes de perícia. Se ficar abalado novamente, em vez disso fica apavorado."
+  },
+  {
+   "id": "agarrado",
+   "nome": "Agarrado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "movimento",
+   "texto": "O personagem fica desprevenido e imóvel, sofre –2 em testes de ataque e só pode atacar com armas leves. Ataques à distância contra um alvo envolvido em uma manobra agarrar têm 50% de chance de acertar o alvo errado."
+  },
+  {
+   "id": "alquebrado",
+   "nome": "Alquebrado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "mental",
+   "texto": "O custo em pontos de mana das habilidades do personagem aumenta em +1."
+  },
+  {
+   "id": "apavorado",
+   "nome": "Apavorado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "medo",
+   "texto": "O personagem sofre –5 em testes de perícia e não pode se aproximar voluntariamente da fonte do medo."
+  },
+  {
+   "id": "atordoado",
+   "nome": "Atordoado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "mental",
+   "texto": "O personagem fica desprevenido e não pode fazer ações."
+  },
+  {
+   "id": "caido",
+   "nome": "Caído",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": null,
+   "texto": "O personagem sofre –5 na Defesa contra ataques corpo a corpo e recebe +5 na Defesa contra ataques à distância (cumulativos com outras condições). Além disso, sofre –5 em ataques corpo a corpo e seu deslocamento é reduzido a 1,5m."
+  },
+  {
+   "id": "cego",
+   "nome": "Cego",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "sentidos",
+   "texto": "O personagem fica desprevenido e lento, não pode fazer testes de Percepção para observar e sofre –5 em testes de perícias baseadas em Força ou Destreza. Todos os alvos de seus ataques recebem camuflagem total. Você é considerado cego enquanto estiver em uma área de escuridão total, a menos que algo lhe permita perceber no escuro."
+  },
+  {
+   "id": "confuso",
+   "nome": "Confuso",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "mental",
+   "texto": "O personagem comporta-se de modo aleatório. Role 1d6 no início de seus turnos: 1) Movimenta-se em uma direção escolhida por uma rolagem de 1d8; 2-3) Não pode fazer ações, e fica balbuciando incoerentemente; 4-5) Usa a arma que estiver empunhando para atacar a criatura mais próxima, ou a si mesmo se estiver sozinho (nesse caso, apenas role o dano); 6) A condição termina e pode agir normalmente."
+  },
+  {
+   "id": "debilitado",
+   "nome": "Debilitado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": null,
+   "texto": "O personagem sofre –5 em testes de Força, Destreza e Constituição e de perícias baseadas nesses atributos. Se o personagem ficar debilitado novamente, em vez disso fica inconsciente."
+  },
+  {
+   "id": "desprevenido",
+   "nome": "Desprevenido",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": null,
+   "texto": "O personagem sofre –5 na Defesa e em Reflexos. Você fica desprevenido contra inimigos que não possa perceber."
+  },
+  {
+   "id": "doente",
+   "nome": "Doente",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "metabolismo",
+   "texto": "Sob efeito de uma doença."
+  },
+  {
+   "id": "em-chamas",
+   "nome": "Em Chamas",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": null,
+   "texto": "O personagem está pegando fogo. No início de seus turnos, sofre 1d6 pontos de dano de fogo. O personagem pode gastar uma ação padrão para apagar o fogo com as mãos. Imersão em água também apaga as chamas."
+  },
+  {
+   "id": "enfeiticado",
+   "nome": "Enfeitiçado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "mental",
+   "texto": "O personagem se torna prestativo em relação à fonte da condição. Ele não fica sob controle da fonte, mas percebe suas palavras e ações da maneira mais favorável possível. A fonte da condição recebe +10 em testes de Diplomacia com o personagem."
+  },
+  {
+   "id": "enjoado",
+   "nome": "Enjoado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "metabolismo",
+   "texto": "O personagem só pode realizar uma ação padrão ou de movimento (não ambas) por rodada. Ele pode gastar uma ação padrão para fazer uma investida, mas pode avançar no máximo seu deslocamento (e não o dobro)."
+  },
+  {
+   "id": "enredado",
+   "nome": "Enredado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "movimento",
+   "texto": "O personagem fica lento, vulnerável e sofre –2 em testes de ataque."
+  },
+  {
+   "id": "envenenado",
+   "nome": "Envenenado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "veneno",
+   "texto": "O efeito desta condição varia de acordo com o veneno. Pode ser perda de vida recorrente ou outra condição (como fraco ou enjoado). Perda de vida recorrente por venenos é cumulativa."
+  },
+  {
+   "id": "esmorecido",
+   "nome": "Esmorecido",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "mental",
+   "texto": "O personagem sofre –5 em testes de Inteligência, Sabedoria e Carisma e de perícias baseadas nesses atributos."
+  },
+  {
+   "id": "exausto",
+   "nome": "Exausto",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "cansaco",
+   "texto": "O personagem fica debilitado, lento e vulnerável. Se ficar exausto novamente, em vez disso fica inconsciente."
+  },
+  {
+   "id": "fascinado",
+   "nome": "Fascinado",
+   "fonte": "lb",
+   "pagina": 394,
+   "tipo": "mental",
+   "texto": "Com a atenção presa em alguma coisa. O personagem sofre –5 em Percepção e não pode fazer ações, exceto observar aquilo que o fascinou. Esta condição é anulada por ações hostis contra o personagem ou se o que o fascinou não estiver mais visível. Balançar uma criatura fascinada para tirá-la desse estado gasta uma ação padrão."
+  },
+  {
+   "id": "fatigado",
+   "nome": "Fatigado",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "cansaco",
+   "texto": "O personagem fica fraco e vulnerável. Se ficar fatigado novamente, em vez disso fica exausto."
+  },
+  {
+   "id": "fraco",
+   "nome": "Fraco",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": null,
+   "texto": "O personagem sofre –2 em testes de Força, Destreza e Constituição e de perícias baseadas nesses atributos. Se ficar fraco novamente, em vez disso fica debilitado."
+  },
+  {
+   "id": "frustrado",
+   "nome": "Frustrado",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "mental",
+   "texto": "O personagem sofre –2 em testes de Inteligência, Sabedoria e Carisma e de perícias baseadas nesses atributos. Se ficar frustrado novamente, em vez disso fica esmorecido."
+  },
+  {
+   "id": "imovel",
+   "nome": "Imóvel",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "movimento",
+   "texto": "Todas as formas de deslocamento do personagem são reduzidas a 0m."
+  },
+  {
+   "id": "inconsciente",
+   "nome": "Inconsciente",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": null,
+   "texto": "O personagem fica indefeso e não pode fazer ações, incluindo reações (mas ainda pode fazer testes que sejam naturalmente feitos quando se está inconsciente, como testes de Constituição para estabilizar sangramento). Balançar uma criatura para acordá-la gasta uma ação padrão."
+  },
+  {
+   "id": "indefeso",
+   "nome": "Indefeso",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": null,
+   "texto": "O personagem fica desprevenido, mas sofre –10 na Defesa, falha automaticamente em testes de Reflexos e pode sofrer golpes de misericórdia."
+  },
+  {
+   "id": "lento",
+   "nome": "Lento",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "movimento",
+   "texto": "Todas as formas de deslocamento do personagem são reduzidas à metade (arredonde para baixo para o primeiro incremento de 1,5m) e ele não pode correr ou fazer investidas."
+  },
+  {
+   "id": "ofuscado",
+   "nome": "Ofuscado",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "sentidos",
+   "texto": "O personagem sofre –2 em testes de ataque e de Percepção."
+  },
+  {
+   "id": "paralisado",
+   "nome": "Paralisado",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "movimento",
+   "texto": "Fica imóvel e indefeso e só pode realizar ações puramente mentais."
+  },
+  {
+   "id": "pasmo",
+   "nome": "Pasmo",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "mental",
+   "texto": "Não pode fazer ações."
+  },
+  {
+   "id": "petrificado",
+   "nome": "Petrificado",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "metamorfose",
+   "texto": "O personagem fica inconsciente e recebe redução de dano 8."
+  },
+  {
+   "id": "sangrando",
+   "nome": "Sangrando",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "metabolismo",
+   "texto": "No início de seu turno, o personagem deve fazer um teste de Constituição (CD 15). Se falhar, perde 1d6 pontos de vida e continua sangrando. Se passar, remove essa condição."
+  },
+  {
+   "id": "sobrecarregado",
+   "nome": "Sobrecarregado",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "movimento",
+   "texto": "O personagem sofre penalidade de armadura –5 e seu deslocamento é reduzido em –3m."
+  },
+  {
+   "id": "surdo",
+   "nome": "Surdo",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": "sentidos",
+   "texto": "O personagem não pode fazer testes de Percepção para ouvir e sofre –5 em testes de Iniciativa. Além disso, é considerado em condição ruim para lançar magias."
+  },
+  {
+   "id": "surpreendido",
+   "nome": "Surpreendido",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": null,
+   "texto": "O personagem fica desprevenido e não pode fazer ações."
+  },
+  {
+   "id": "vulneravel",
+   "nome": "Vulnerável",
+   "fonte": "lb",
+   "pagina": 395,
+   "tipo": null,
+   "texto": "O personagem sofre –2 na Defesa."
+  }
+ ],
+ "regrasCondicoes": {
+  "nome": "Lista de Condições",
+  "fonte": "lb",
+  "pagina": 394,
+  "texto": "Condições com os mesmos efeitos não se acumulam; aplique apenas os mais severos. Por exemplo, um personagem desprevenido e vulnerável sofre –5 na Defesa, não –7. A menos que especificado o contrário, condições terminam no fim da cena.\n\nAlgumas condições possuem um tipo de efeito (veja a página 228). Se for o caso, o tipo aparece em itálico após a descrição da condição."
+ },
+ "regrasOpcionais": [
+  {
+   "id": "regras-opcionais",
+   "nome": "Regras Opcionais",
+   "fonte": "herois",
+   "pagina": 280,
+   "categoria": "geral",
+   "texto": "Este é o último capítulo deste livro — e é diferente de todos os outros. Ao longo de Heróis de Arton, trouxemos diversas novas regras para deixar suas aventuras mais variadas e divertidas. Este capítulo faz o mesmo, com uma particularidade importante: todo o conteúdo dele é opcional.\n\nIsso significa que o material deste capítulo só pode ser usado com a aprovação do mestre e se todo o grupo estiver de acordo. Claro, isso pode ser dito de todas as novidades de Heróis de Arton (e de quaisquer outros suplementos), já que o mestre sempre tem a palavra final sobre quais elementos usar em sua campanha. Porém, enquanto consideramos que o resto do livro pode ser aceito sem gerar grandes complicações, o mesmo não vale para as regras das páginas a seguir.\n\nIsso porque os conteúdos a seguir mudam o jogo de forma mais profunda. Alguns alteram o processo de construção de personagens, como as regras de idade e de complicações. Outros afetam aspectos importantes do jogo, como as tabelas de acertos e falhas críticas. E outros, ainda, mudam o que é o jogo, como as regras de domínios, que fazem os heróis passarem menos tempo se aventurando por aí e mais tempo governando suas terras e castelos.\n\nPor tudo isso, sugerimos que o mestre e os jogadores conversem entre si antes de usar o material deste capítulo. Alguns pontos a considerar:\n\n**Complexidade**\n\nAs regras a seguir deixam o jogo um pouco mais complicado. Isso não é um problema para grupos veteranos, mas se você está em suas primeiras aventuras, suas sessões talvez funcionem melhor sem essa profundidade adicional.\n\n**Desequilíbrio**\n\nAlgumas mecânicas podem deixar os personagens com diferentes níveis de poder. Isso é uma decisão consciente — em termos de história, grupos com heróis variados entre si são mais divertidos do que aqueles com heróis rigorosamente balanceados. Contudo, nem todos os grupos estarão confortáveis com alguns aventureiros sendo mais poderosos que outros. Assim, fica o aviso. Além disso, certas mecânicas aumentam o peso da sorte e do azar. Por exemplo, com as tabelas de falhas críticas, uma sequência de rolagens ruins pode selar o destino de um herói especialmente azarado! Se você não está disposto a tanta emoção, fique longe.\n\n**Clima**\n\nPor fim, algumas regras mudam o tom do jogo. As tabelas de falhas críticas possuem um elemento de humor que pode não funcionar em todas as histórias. As também já citadas regras de domínios funcionam melhor em campanhas com um tom mais épico, nas quais os personagens se envolvem com a política do mundo. Para aventuras mais típicas, focadas em explorações de masmorras, talvez não sejam a melhor escolha.\n\nEm caso de dúvidas, faça algumas aventuras “de teste”, usando as regras que quiser, mas permitindo-se desconsiderar certos eventos caso perceba que não elas deixaram o jogo mais divertido. Afinal, nada precisa estar escrito em pedra enquanto vocês ainda estão conhecendo essas novas mecânicas."
+  },
+  {
+   "id": "regras-mais-soltas",
+   "nome": "Regras Mais Soltas",
+   "fonte": "herois",
+   "pagina": 280,
+   "categoria": "criacao",
+   "texto": "A seguir, algumas opções de mecânicas menos restritivas, para grupos que quiserem mais liberdade na construção de seus personagens."
+  },
+  {
+   "id": "atributos-variados",
+   "nome": "Atributos Variados",
+   "fonte": "herois",
+   "pagina": 280,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "colecao": "metodosAtributos",
+   "texto": "O livro básico traz duas opções para definir seus atributos: pontos ou rolagem. A seguir estão seis opções novas. Para todas que envolvem rolagens, consulte a tabela em Tormenta20, p. 17, para converter os resultados das rolagens em atributos."
+  },
+  {
+   "id": "variantes-abertas-usar-ou-nao",
+   "nome": "Variantes Abertas: Usar ou Não?",
+   "fonte": "herois",
+   "pagina": 281,
+   "categoria": "criacao",
+   "quadro": true,
+   "texto": "No geral, sugerimos o uso das regras como apresentadas nos livros, pois ter certas “travas” garante que os personagens sejam diferentes entre si. Hynne e galokk terem a mesma Força não é apenas estranho em termos de história, é também mais pobre em termos mecânicos, pois facilita certas combinações. Isso pode parecer bom à primeira vista, mas faz com que você não precise pensar em soluções criativas. Devido à penalidade em Força de um hynne, construir um bárbaro dessa raça pode ser um desafio — mas, se você conseguir, terá um personagem único! Se puder simplesmente colocar um bônus de Força nele, terá um bárbaro eficaz… Mas será que ele vai ser memorável?"
+  },
+  {
+   "id": "racas-abertas",
+   "nome": "Raças Abertas",
+   "fonte": "herois",
+   "pagina": 281,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "texto": "Pela regra padrão, cada raça possui modificadores de atributos que representam as tendências desse povo. Por exemplo, os meios-gigantes galokk tendem a ser mais fortes que os pequeninos hynne, por isso a primeira raça tem um bônus de Força e a segunda, uma penalidade. Mas heróis artonianos são tudo, menos “padrão”! Com esta variante, você pode usar cada modificador de atributo de sua raça em qualquer atributo. Por exemplo, um anão (normalmente Con +2, Sab +1, Des –1) terá os modificadores +2, +1 e –1 para aplicar nos atributos que quiser, enquanto um aggelus (normalmente Sab +2 e Car +1) terá os modificadores +2 e +1. Você não pode aplicar mais de um modificador no mesmo atributo."
+  },
+  {
+   "id": "devocoes-abertas",
+   "nome": "Devoções Abertas",
+   "fonte": "herois",
+   "pagina": 281,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "texto": "Esta variante é simples: um personagem pode ser devoto de qualquer divindade, independente de sua raça ou classe. O Panteão está sempre imerso em conflitos, e faz sentido que um deus aceite qualquer devoto para ganhar poder sobre seus irmãos."
+  },
+  {
+   "id": "complicacoes",
+   "nome": "Complicações",
+   "fonte": "herois",
+   "pagina": 282,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "colecao": "complicacoes",
+   "texto": "Complicações são restrições e penalidades com as quais seu personagem precisa lidar. Quando você cria seu personagem, pode escolher uma complicação para ele (e apenas uma). Se fizer isso, recebe um poder geral extra. Você é livre para escolher o poder, mas deve preencher seus pré-requisitos.\n\nNote que você sempre pode criar adversidades pessoais para seu personagem. Nada o impede de jogar com um bárbaro impulsivo ou um nobre pedante, por exemplo. No entanto, complicações oferecem efeitos em regras para representar isso. Traduzir tudo isso em regras tem duas vantagens: primeiro, garante que essa característica “apareça” nas aventuras e tenha peso na história. Segundo, permite que você tenha um poder a mais sem desequilibrar o jogo, o que por sua vez o ajuda a personalizar ainda mais seu personagem.\n\nEm termos de regras, complicações contam como habilidades. Se uma complicação impõe uma condição, você a sofre mesmo que seja imune a ela.\n\n**Tipos de complicações**\n\nAssim como poderes, complicações são divididas entre gerais e específicas de cada classe. Sua complicação pode ser escolhida entre a lista geral ou entre a lista de sua classe do 1º nível. Se você tiver uma complicação de classe, só recebe e pode usar o poder proveniente dela se pelo menos metade de seus níveis totais forem nessa classe. Por exemplo, se um arcanista 2/guerreiro 2 que tenha uma complicação de arcanista subir de nível de guerreiro, não poderá usar seu poder geral proveniente da complicação.\n\n**Complicações comportamentais**\n\nCertas complicações restringem as ações de um herói, seja por traduzirem uma limitação de sua personalidade, seja por representarem um código ou voto que ele decidiu seguir. Essas complicações são marcadas pelo símbolo †. De forma similar aos Códigos de Honra de certas classes (como cavaleiro e paladino), esse símbolo significa que, se você violar a complicação, perde todos os seus PM e só pode recuperá-los a partir do próximo dia.\n\n**Tabela 4-1: Complicações**\n\n| Complicações gerais | |\n|---|---|\n| Amaldiçoado | Hedonista |\n| Apetitoso | Ímpio † |\n| Assombrado | Impulsivo |\n| Cabeça Quente | Inculto |\n| Caolho | Indolente |\n| Chato | Ingênuo |\n| Combalido | Maneta |\n| Covarde | Marcado pelo Passado |\n| Cria de Nimb | Matugo |\n| Criado na Cidade | Míope |\n| Crise de Fé † | Mouco |\n| Desprotegido | Paladar Infantil |\n| Distraído | Paranoico |\n| Emotivo | Temeroso |\n| Expurgo de Wynna | Tolo |\n| Fracote | Vagaroso |\n\n| Classe | Complicações de classe |\n|---|---|\n| Arcanista | Arcanista de Rotina, Foco Exigente, Linhagem Prepotente, Mente Cansada |\n| Bárbaro | De Peito Aberto †, Totem Gigante † |\n| Bardo | Estrelismo, Falastrão † |\n| Bucaneiro | Coragem Líquida, Esbanjador |\n| Caçador | Limitado a (Criatura) |\n| Cavaleiro | Superprotetor |\n| Clérigo | Divindade Exigente, Preparação Litúrgica |\n| Druida | Tosco † |\n| Guerreiro | Precavido |\n| Inventor | Trabalhador Ocupado |\n| Ladino | Honra de Ladrão † |\n| Lutador | Firula † |\n| Nobre | Filantropo, Mimado |\n| Paladino | Certinho |\n\n**Complicações Gerais.** As complicações a seguir podem ser escolhidas por qualquer personagem, independente de sua classe.\n\n**Complicações de Classe.** As complicações a seguir só podem ser escolhidas por personagens das classes listadas."
+  },
+  {
+   "id": "superacao",
+   "nome": "Superação",
+   "fonte": "herois",
+   "pagina": 287,
+   "categoria": "jogo",
+   "quadro": true,
+   "texto": "Arton é um mundo de heróis — e heróis amadurecem e aprendem ao longo de suas jornadas. Ao longo da campanha, você pode tentar superar sua complicação… Mas saiba que isso não será fácil! Com esta regra opcional, você pode superar sua complicação, na prática removendo-a de sua ficha — mas sem perder o poder que ela forneceu! Para fazer isso, deve estar no patamar campeão (a partir do 11º nível) e fazer uma ação específica durante o jogo. A ação varia de acordo com a complicação. Um aventureiro Cabeça Quente, por exemplo, talvez precise passar alguns meses num mosteiro de Lin-Wu, meditando para aprender a se controlar, enquanto um Fracote talvez precise servir nas legiões do Império de Tauron para ganhar um pouco de massa. Em termos gerais, essa ação deve ser equivalente à admissão em uma distinção. Além da ação em jogo, o herói deve gastar T$ 100 por nível e ser bem-sucedido em um treinamento (veja “Tempo entre Aventuras” em Tormenta20, p. 277). Se conseguir isso tudo, o personagem não recebe um benefício de treinamento, mas supera a complicação. Superar uma complicação não é uma tarefa simples, e nem deve ser. O ideal é que seja o clímax de uma jornada pessoal; um marco para o personagem, talvez para o grupo todo! O mestre também pode usar a superação de uma complicação como o objetivo ou a recompensa de uma aventura. O que exatamente a superação representa varia. Se for uma complicação física, talvez ela seja curada, ou talvez você aprenda a conviver com ela. Se for mental, talvez você mude de comportamento após um processo de aprendizado ou mesmo um momento catártico."
+  },
+  {
+   "id": "idades-variadas",
+   "nome": "Idades Variadas",
+   "fonte": "herois",
+   "pagina": 288,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "colecao": "faixasEtarias",
+   "substitui": "idade",
+   "texto": "Personagens iniciantes em Tormenta20 normalmente são jovens, na casa dos 20 anos. Contudo, isso é apenas costume, não lei! Se você quiser, seu personagem pode ter uma idade diferente — a ficção está repleta de protagonistas mais novos ou mais velhos.\n\nVocê pode considerar a idade de seu personagem um fator puramente descritivo, sem efeito em jogo. Se não quiser complicar as coisas, esse é o melhor caminho. Contudo, na vida real a idade é um fator determinante para diversas características pessoais — uma criança dificilmente terá a mesma força física de um adulto, por exemplo. Se você quiser que sua faixa etária tenha consequências em jogo (ou se simplesmente quiser mais um elemento mecânico com o qual construir sua ficha), pode usar as regras opcionais desta seção. Estas regras substituem os modificadores de atributos para personagens mais velhos descritos no livro básico (Tormenta20, p. 108).\n\n**Personagens de Idades Variadas**\n\nPara criar um personagem de idade variada, escolha uma faixa etária para ele e aplique os efeitos dela. Existem sete faixas etárias: criança, adolescente, jovem, adulto, maduro, velho e ancião. A faixa etária padrão é jovem, a única que não altera sua ficha — todas as outras trazem benefícios e penalidades.\n\nOs efeitos de faixas etárias não são necessariamente equilibrados. No geral, crianças são menos poderosas que adultos, e os efeitos refletem isso. Se você quer um jogo balanceado, sugerimos que não use estas regras — elas são opcionais justamente por trazerem certo desequilíbrio!\n\n**Tabela 4-2: Faixas Etárias**\n\n| Faixa etária | Idade | Modificadores |\n|---|---|---|\n| Criança | 9-12 | For –2, Con –1, Sab –1, Tamanho Menor, Protegido dos Deuses, Sem Origem |\n| Adolescente | 13-17 | Sab –1, Ímpeto Juvenil, Origem em Construção |\n| Jovem | 18-24 | Nenhum |\n| Adulto | 25-39 | Um poder geral extra, uma complicação de idade (opcional) |\n| Maduro | 40-59 | Um nível extra, duas complicações de idade |\n| Velho | 60-79 | For –1, Des –1, Con –1, dois níveis extras, três complicações de idade, Aumento de Atributo bloqueado para atributos físicos |\n| Ancião | 80+ | For –2, Des –2, Con –2, três níveis extras, quatro complicações de idade, Aumento de Atributo bloqueado para atributos físicos |"
+  },
+  {
+   "id": "idades-das-racas",
+   "nome": "Idades das Raças",
+   "fonte": "herois",
+   "pagina": 289,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "quadro": true,
+   "texto": "Os intervalos de idade das faixas etárias usam as idades humanas como referência. Contudo, certas raças envelhecem em ritmos diferentes.\n\nAnões, meios-elfos e qareen envelhecem mais lentamente que humanos. Multiplique os intervalos de idade deles a partir de adulto por 2. Já dahllan, duendes, eiradaan, elfos, golens, osteon, sátiros e sílfides envelhecem muito mais lentamente — multiplique os intervalos de idade deles a partir de adulto por 5. Assim, um anão se torna adulto aos 50 anos (25 x 2), enquanto um elfo se torna adulto apenas aos 125 anos (25 x 5)! Note que, embora essas raças sejam mais longevas, amadurecem no mesmo ritmo de humanos. Assim, tanto humanos quanto elfos serão crianças dos 9 aos 12 anos, adolescentes dos 13 aos 17 e jovens a partir dos 18. Apenas a partir daqui as diferenças surgem.\n\nJá goblins e trogs são menos longevos que humanos. Multiplique todos os intervalos de idade deles por 0,7 (arredonde para o valor mais próximo). Assim, um goblin é criança a partir dos 6 anos, adolescente a partir dos 9, jovem a partir dos 13, adulto a partir dos 18, maduro a partir dos 28, velho a partir dos 42 e ancião a partir dos 56 anos."
+  },
+  {
+   "id": "o-peso-da-idade",
+   "nome": "O Peso da Idade",
+   "fonte": "herois",
+   "pagina": 290,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "colecao": "complicacoesIdade",
+   "texto": "Personagens adultos ou mais velhos precisam escolher uma complicação de idade por faixa etária — ou seja, uma para adultos, duas para maduros, três para velhos e quatro para anciões. Como a velhice não atinge todas as pessoas da mesma forma, esta mecânica representa melhor os efeitos do envelhecimento do que os modificadores de atributos da regra padrão. Complicações de idade funcionam como complicações normais (veja p. 282). Seus efeitos se acumulam!"
+  },
+  {
+   "id": "envelhecendo",
+   "nome": "Envelhecendo",
+   "fonte": "herois",
+   "pagina": 291,
+   "categoria": "jogo",
+   "afetaFicha": true,
+   "texto": "Quando atinge uma faixa etária maior, você ajusta seus efeitos de idade de acordo. Assim, se for criança e se tornar adolescente, aumenta uma categoria de tamanho e recebe +2 em Força, +1 em Constituição, um benefício de origem e a habilidade Ímpeto Juvenil, mas perde a habilidade Protegido dos Deuses. Se mais tarde se tornar jovem, ganha +1 em Sabedoria e um benefício de origem (completando os dois habituais), mas perde a habilidade Ímpeto Juvenil."
+  },
+  {
+   "id": "historias-de-maioridade",
+   "nome": "Histórias de Maioridade",
+   "fonte": "herois",
+   "pagina": 291,
+   "categoria": "jogo",
+   "quadro": true,
+   "texto": "Uma das coisas mais divertidas em uma campanha é acompanhar as mudanças do personagem — não apenas em regras, mas também em personalidade. E não há mudança maior do que a passagem da infância para a vida adulta. Assim, uma opção divertida envolvendo estas regras é começar uma campanha com personagens crianças então, depois de algumas aventuras, fazer um salto temporal, retomando a história com os mesmos heróis, agora crescidos. A personalidade deles pode ser influenciada pelos eventos que aconteceram na sua infância — como no histórico de muitos aventureiros. A diferença aqui é que esses eventos foram jogados!"
+  },
+  {
+   "id": "fonte-da-juventude",
+   "nome": "Fonte da Juventude",
+   "fonte": "herois",
+   "pagina": 291,
+   "categoria": "jogo",
+   "quadro": true,
+   "texto": "Por padrão, personagens não morrem por causas naturais, mas se o mestre quiser ser mais realista (ou malvado) pode pedir que personagens velhos e anciões rolem 1d20 no início de cada aventura. Num resultado 1 para velhos, e de 1 a 3 para anciões, o tempo do personagem estará chegando ao fim. Durante essa aventura, ele sofre os efeitos de mais uma complicação de idade aleatória — e, após essa última chance de glória, partirá do mundo mortal. A perspectiva da mortalidade pode incentivar os personagens a buscarem a imortalidade. Normalmente, não nos preocupamos em morrer por velhice, mas se isso for uma possibilidade, uma aventura em busca de algum tipo de “fonte da juventude” se torna interessante — especialmente se o rejuvenescimento eliminar as penalidades da idade, mas não seus benefícios."
+  },
+  {
+   "id": "objetivos-heroicos",
+   "nome": "Objetivos Heroicos",
+   "fonte": "herois",
+   "pagina": 292,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "colecao": "objetivosHeroicos",
+   "texto": "Com esta regra opcional, você pode escolher um objetivo heroico para seu personagem: ascender ao trono de um reino, vingar a morte de seu mestre, tornar-se o líder de uma guilda de ladrões ou outra coisa igualmente grandiosa. Um objetivo heroico deve ser algo que marca uma virada na vida do personagem e que o modificará para sempre.\n\nTodo objetivo heroico deve ser grandioso e específico. Ser admitido na Ordem da Luz não é um objetivo heroico. Tornar-se o Alto Comandante, sim. Da mesma forma, não basta dizer que você deseja “ascender à nobreza” ou “punir um grande vilão”. Você deseja ser o rei de Bielefeld ou prender Dee. Cumprindo um objetivo heroico, você será o líder ou maior expoente de algo, terá revolucionado algum aspecto de Arton. O mestre tem a palavra final sobre o que pode ser um objetivo heroico.\n\nVocê pode escolher seu objetivo durante a construção do personagem ou com a campanha já em andamento. Um objetivo heroico nunca pode começar já estando perto de ser cumprido. Por exemplo, você não pode esperar até estar em Lamnor para decidir que seu objetivo é ser o novo Ayrrak.\n\nEm termos de jogo, um personagem com um objetivo heroico recebe certos benefícios quando se aproxima de seu objetivo e sofre penalidades quando se afasta dele.\n\n**Benefícios de Objetivo**\n\nNo início de qualquer cena diretamente relacionada a seu objetivo, você recebe um benefício de acordo com seu objetivo. Esse benefício conta como uma habilidade e dura até o fim da cena.\n\nVocê só pode receber um benefício de objetivo por aventura. Você pode escolher não receber o benefício em uma cena se achar que a aventura terá outra cena relacionada ao objetivo, que seja mais importante.\n\nO que exatamente significa uma cena diretamente relacionada a seu objetivo fica a critério do mestre. Como regra geral, se ao término da cena você estiver mais perto de seu objetivo, a cena ativa o benefício.\n\n**Penalidades de Objetivo**\n\nSe ao fim de uma cena você estiver mais longe de seu objetivo, sofre uma penalidade ditada por seu objetivo. Você sofre essa penalidade mesmo que seja imune a seu efeito.\n\nEmbora a maior parte das cenas não vá aproximá-lo de seu objetivo, provavelmente também não vai afastá-lo. Assim, cenas não relacionadas ao objetivo não impõem penalidades. Por exemplo, caso seu objetivo seja casar com Vladislav Tpish, uma cena longe da Academia Arcana não o afasta de seu objetivo. Contudo, uma cena em que você briga com ele o afasta.\n\n**Concluindo um Objetivo**\n\nSe você completar seu objetivo, recebe um benefício maior e permanente. A partir desse ponto, não recebe mais benefícios ou penalidades em cenas relacionadas ao objetivo. Você não pode escolher um novo objetivo — afinal, um objetivo heroico é algo que define toda uma vida.\n\n**Tipos de Objetivos**\n\nA seguir estão algumas categorias amplas nas quais seu objetivo pode se enquadrar. Se você quiser um objetivo que não se enquadre em nenhuma delas, você e o mestre podem criar uma nova categoria, usando estas como base.\n\n**Benefício.** Você recebe este benefício em cenas diretamente ligadas ao seu objetivo (mas apenas uma vez por aventura).\n\n**Penalidade.** Você sofre esta penalidade se, ao término de uma cena, estiver mais longe de seu objetivo. A penalidade dura até o fim da aventura.\n\n**Conclusão.** Se alcançar seu objetivo, você recebe este benefício. Ele é permanente."
+  },
+  {
+   "id": "abandonando-um-objetivo",
+   "nome": "Abandonando um Objetivo",
+   "fonte": "herois",
+   "pagina": 293,
+   "categoria": "jogo",
+   "quadro": true,
+   "texto": "Uma vez que um personagem escolha um objetivo, deve se esforçar para cumpri-lo. Alguns objetivos oferecem benefícios significativos apenas por tentar cumpri-los... Mas jogadores espertos podem escolhê-los sem nunca realmente almejar sua conclusão, apenas desfrutando os benefícios de tentar!\n\nSe o mestre julgar que o personagem não está se esforçando para cumprir o objetivo, pode definir que o objetivo foi abandonado. O jogador sofre a penalidade do objetivo por uma aventura, então o perde. Nenhum benefício ou penalidade se aplicam mais, mas ele não pode escolher um novo objetivo."
+  },
+  {
+   "id": "papeis-no-grupo",
+   "nome": "Papéis no Grupo",
+   "fonte": "herois",
+   "pagina": 294,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "colecao": "papeis",
+   "texto": "Grupos de Tormenta20 normalmente se organizam de forma natural e espontânea, de acordo com a personalidade de cada jogador. Cada pessoa na mesa cuida de seu personagem, incluindo tesouro, condições etc., enquanto o mestre fica responsável pelos NPCs e pelo mundo.\n\nContudo, essa forma de organização pode levar a alguns problemas. Um jogador que tenha dificuldade de ordenar suas anotações pode ignorar parte de seu tesouro, ou mesmo algum objetivo que já tinha planejado. Alguém com memória ruim e sem um sistema de controle pode se perder na duração de seus efeitos e nas condições (e bônus!) que afetam seu personagem. O próprio mestre pode se ver sobrecarregado por ter que lembrar de todos os eventos da campanha, além de todas as regras.\n\nPara resolver esse tipo de situação, os jogadores podem se dividir em papéis.\n\nPapéis são funções que cada jogador tem na mesa, auxiliando o bom andamento do jogo. Cada um fica responsável por uma parte “burocrática” ou específica da campanha, garantindo que ninguém acabe sobrecarregado e minimizando os erros. O mestre não tem um papel, já que normalmente cuida de muitos elementos que outros papéis tomam para si.\n\nExiste um número maior de papéis do que a média de jogadores em um grupo. Isso é proposital: provavelmente alguns desses papéis serão divididos entre todos ou ficarão a cargo do mestre. Nenhum jogador pode assumir mais de um papel. Contudo, caso o grupo decida usar esta regra opcional, todos precisam assumir um. Ninguém fica isento de responsabilidades. O grupo como um todo deve decidir quais papéis são necessários e qual jogador é mais adequado para cada um deles.\n\nEmbora os papéis digam respeito a tarefas da vida real, alguns podem se refletir nos personagens. Por exemplo, o cartógrafo pode interpretar um personagem que também mapeia o terreno — assim garantindo que os mapas existam dentro da campanha.\n\nA lista a seguir descreve os papéis disponíveis para personagens jogadores."
+  },
+  {
+   "id": "combate-avancado",
+   "nome": "Combate Avançado",
+   "fonte": "herois",
+   "pagina": 296,
+   "categoria": "jogo",
+   "secoes": [
+    {
+     "nome": "Ações rápidas",
+     "pagina": 296
+    },
+    {
+     "nome": "Armas leves e ágeis",
+     "pagina": 296
+    },
+    {
+     "nome": "Ataques de oportunidade",
+     "pagina": 296
+    },
+    {
+     "nome": "Ataques mirados",
+     "pagina": 297
+    },
+    {
+     "nome": "Cobertura leve e efeitos",
+     "pagina": 297
+    },
+    {
+     "nome": "Defesa progressiva",
+     "pagina": 297
+    },
+    {
+     "nome": "Desafiando a Morte",
+     "pagina": 297
+    },
+    {
+     "nome": "Efeitos críticos",
+     "pagina": 298
+    },
+    {
+     "nome": "Tabela 4-3: Localização",
+     "pagina": 298
+    },
+    {
+     "nome": "Tabela 4-4: Acertos Críticos",
+     "pagina": 298
+    },
+    {
+     "nome": "Escalando criaturas",
+     "pagina": 300
+    },
+    {
+     "nome": "Falhas críticas",
+     "pagina": 300
+    },
+    {
+     "nome": "Morte alternativa",
+     "pagina": 300
+    },
+    {
+     "nome": "Batalhas contra chefes",
+     "pagina": 301
+    },
+    {
+     "nome": "Tabela 4-6: Falhas Críticas",
+     "pagina": 302
+    },
+    {
+     "nome": "Mais ataques, mais azar?",
+     "pagina": 304
+    },
+    {
+     "nome": "Lancinante revisado",
+     "pagina": 304
+    },
+    {
+     "nome": "Lesões",
+     "pagina": 304
+    },
+    {
+     "nome": "Mais armas ágeis",
+     "pagina": 304
+    },
+    {
+     "nome": "Movimento intercalado",
+     "pagina": 304
+    },
+    {
+     "nome": "Posicionamento",
+     "pagina": 304
+    },
+    {
+     "nome": "RD combinada",
+     "pagina": 304
+    },
+    {
+     "nome": "Saque rápido limitado",
+     "pagina": 304
+    }
+   ],
+   "texto": "Esta seção traz diversas regras opcionais para combate. Cada uma altera o funcionamento desse tipo de cena de uma forma específica, deixando suas lutas mais táticas, brutais ou cinematográficas.\n\nAs mecânicas não são necessariamente relacionadas entre si, de modo que você pode usar apenas as que preferir."
+  },
+  {
+   "id": "culinaria-avancada",
+   "nome": "Culinária Avançada",
+   "fonte": "herois",
+   "pagina": 305,
+   "categoria": "jogo",
+   "secoes": [
+    {
+     "nome": "Regras de culinária avançada",
+     "pagina": 305
+    },
+    {
+     "nome": "Tabela 4-7: Ingredientes",
+     "pagina": 305
+    },
+    {
+     "nome": "Tabela 4-8: Pratos Especiais",
+     "pagina": 307
+    },
+    {
+     "nome": "Tempero especial",
+     "pagina": 308
+    },
+    {
+     "nome": "Ás da Cozinha",
+     "pagina": 309
+    },
+    {
+     "nome": "Bom de Garfo",
+     "pagina": 309
+    }
+   ],
+   "texto": "Esta seção traz regras alternativas para culinária em Tormenta20, com mecânicas mais concretas e detalhadas para a fabricação de pratos especiais.\n\nUse estas regras se quiser que a culinária seja um aspecto importante de sua campanha. Caso contrário, as regras do livro básico funcionarão melhor, por serem mais simples. Independentemente de qual versão for usada, as mecânicas básicas se mantêm: um prato especial deve ser consumido ao ser comprado ou fabricado, seu efeito dura 1 dia e você só pode receber um bônus de alimentação por dia."
+  },
+  {
+   "id": "exploracao-de-masmorras",
+   "nome": "Exploração de Masmorras",
+   "fonte": "herois",
+   "pagina": 310,
+   "categoria": "jogo",
+   "secoes": [
+    {
+     "nome": "Encontros aleatórios",
+     "pagina": 310
+    },
+    {
+     "nome": "Luz e escuridão",
+     "pagina": 310
+    },
+    {
+     "nome": "Ruídos e barulho",
+     "pagina": 311
+    },
+    {
+     "nome": "Exemplo: Templo do Conflito Eterno",
+     "pagina": 311
+    },
+    {
+     "nome": "Objetivos de masmorras",
+     "pagina": 312
+    },
+    {
+     "nome": "Gerenciamento de recursos",
+     "pagina": 312
+    },
+    {
+     "nome": "Duração de cenas",
+     "pagina": 312
+    },
+    {
+     "nome": "Sobrevivência em masmorras",
+     "pagina": 313
+    },
+    {
+     "nome": "Espaço de masmorra",
+     "pagina": 313
+    }
+   ],
+   "texto": "Esta seção traz regras opcionais para exploração de masmorras. Nesse tipo de aventura, o grupo percorre cavernas subterrâneas, calabouços amaldiçoados, castelos em ruínas e outros complexos enquanto enfrenta monstros, evita armadilhas e, é claro, busca tesouros.\n\nEste é um estilo de jogo clássico, emocionante e imprevisível. É menos abstrato que o jogo padrão e mais baseado em gerenciamento de recursos — aqui, cada tocha e cada ração de viagem contam para ajudar o grupo a chegar vivo à última sala.\n\nAs regras básicas para masmorras são apresentadas em Tormenta20, p. 263, junto de um guia simples para criar esse tipo de ambiente. A seguir, trazemos mecânicas adicionais para tornar as aventuras em masmorras ainda mais únicas."
+  },
+  {
+   "id": "dominios",
+   "nome": "Domínios",
+   "fonte": "herois",
+   "pagina": 314,
+   "categoria": "jogo",
+   "secoes": [
+    {
+     "nome": "Tornando-se regente",
+     "pagina": 314
+    },
+    {
+     "nome": "Características dos domínios",
+     "pagina": 314
+    },
+    {
+     "nome": "Níveis de domínio",
+     "pagina": 314
+    },
+    {
+     "nome": "Tabela 4-9: Terrenos",
+     "pagina": 316
+    },
+    {
+     "nome": "Corte",
+     "pagina": 315
+    },
+    {
+     "nome": "Popularidade",
+     "pagina": 315
+    },
+    {
+     "nome": "Fortificações",
+     "pagina": 316
+    },
+    {
+     "nome": "Construções",
+     "pagina": 316
+    },
+    {
+     "nome": "Tabela 4-10: Construções",
+     "pagina": 318
+    },
+    {
+     "nome": "Domínios e o grupo",
+     "pagina": 317
+    },
+    {
+     "nome": "Unidades militares",
+     "pagina": 322
+    },
+    {
+     "nome": "Tabela 4-11: Unidades Militares",
+     "pagina": 323
+    },
+    {
+     "nome": "Turnos de domínio",
+     "pagina": 323
+    },
+    {
+     "nome": "Tabela 4-12: Impostos",
+     "pagina": 324
+    },
+    {
+     "nome": "Ações de domínio",
+     "pagina": 324
+    },
+    {
+     "nome": "Domínios místicos",
+     "pagina": 325
+    },
+    {
+     "nome": "Tabela 4-13: Eventos Aleatórios",
+     "pagina": 326
+    },
+    {
+     "nome": "Resolvendo eventos",
+     "pagina": 327
+    },
+    {
+     "nome": "Batalhas simplificadas",
+     "pagina": 327
+    },
+    {
+     "nome": "Revoltas",
+     "pagina": 327
+    },
+    {
+     "nome": "Fim do livro",
+     "pagina": 328
+    }
+   ],
+   "texto": "Em Arton, a bravura é recompensada. Um herói que defenda uma aldeia do ataque de um monstro pode assumir a responsabilidade de protegê-la contra ameaças futuras, tornando-se senhor dessa terra. De forma similar, um aventureiro que realize um serviço valioso para um monarca pode ser recompensado com um título de nobreza e a autoridade sobre um feudo.\n\nTais recompensas conferem a esses indivíduos poder e influência. É claro que, com o poder, também vem a responsabilidade. Regentes precisam estar de prontidão para defender suas terras e seu povo, muitas vezes sacrificando seus interesses pelo bem comum."
+  },
+  {
+   "id": "idade",
+   "nome": "Idade",
+   "fonte": "lb",
+   "pagina": 108,
+   "categoria": "criacao",
+   "basica": true,
+   "afetaFicha": true,
+   "substituidaPor": "idades-variadas",
+   "texto": "Muitos heróis são jovens, mas nem todos precisam ser. Não há idade certa para viver aventuras, perseguir sonhos e combater o mal.\n\n**Idade Inicial**\n\nVocê pode escolher a idade inicial de seu personagem ou determiná-la aleatoriamente, com uma rolagem que varia conforme sua classe.\n\n**Bárbaro, Bucaneiro, Ladino, Lutador.** 1d6+15 anos (para um resultado entre 16 e 21 anos).\n\n**Bardo, Caçador, Cavaleiro, Guerreiro, Nobre, Paladino.** 2d4+15 anos (para um resultado entre 17 e 23 anos).\n\n**Arcanista, Clérigo, Druida, Inventor.** 2d6+15 anos (para um resultado entre 17 e 27 anos).\n\n**Envelhecimento**\n\nConforme envelhecem, personagens recebem os seguintes modificadores.\n\n**Maduro (45 Anos).** For –1, Des –1, Con –1, Int +1, Sab +1, Car +1.\n\n**Velho (70 Anos).** For –2, Des –2, Con –2, Int +1, Sab +1, Car +1.\n\n**Longevidade Máxima.** 70 + 2d20 anos.\n\nOs modificadores são cumulativos. Assim, um personagem velho recebe um total de For –3, Des –3, Con –3, Int +2, Sab +2, Car +2.\n\n**Raças Longevas**\n\nAs categorias de envelhecimento abaixo se aplicam a todas as raças, com exceção de anões, dahllan, elfos, golens, osteon, qareen e sílfides. Essas raças usam a mesma idade inicial, mas multiplicam as categorias de envelhecimento (maduro e velho) e a longevidade máxima pelos seguintes valores.\n\n- **Anões e Qareen.** x2.\n- **Dahllan, Elfos, Golens, Osteon, Sílfides.** x5. Personagens dessas raças não têm longevidade máxima; podem viver para sempre, morrendo apenas de formas violentas ou por razões excepcionais (por exemplo, quando escolhem deixar de viver ou são chamados ao além-vida por sua divindade)."
+  },
+  {
+   "id": "treinamento-variante-do-mestre",
+   "nome": "Treinamento (variante do mestre)",
+   "fonte": "lb",
+   "pagina": 277,
+   "categoria": "jogo",
+   "afetaFicha": true,
+   "texto": "De acordo com o mestre, benefícios de treinamento podem se manter entre os níveis. Isto é, se você tem um benefício de treinamento e sobe de nível, automaticamente ganha um benefício do próximo nível. Se a qualquer momento o personagem acumular quatro benefícios de treinamento, perde todos eles e sobe um nível imediatamente.\n\nIsso pode fazer com que os personagens fiquem com níveis diferentes. Se os jogadores não se importarem com isso, é uma opção interessante. Em termos de história, faz sentido que aventureiros focados em adquirir poder pessoal se tornem mais poderosos que aqueles mais interessados em outras coisas.\n\nComo alternativa, seu benefício de treinamento pode ser trocar uma habilidade escolhida previamente (como um poder ou magia) por outra que poderia ter escolhido naquele momento."
+  },
+  {
+   "id": "custo-de-vida",
+   "nome": "Custo de Vida",
+   "fonte": "lb",
+   "pagina": 277,
+   "categoria": "jogo",
+   "quadro": true,
+   "texto": "Entre uma aventura e outra, heróis precisam comer e comprar roupas, como qualquer pessoa. Mas Tormenta20 é sobre combater o mal, não administrar despesas domésticas!\n\nPara simplificar, em vez de pagar cada estadia ou refeição, você pode pagar um custo mensal que representa o seu sustento. Esse valor inclui despesas mundanas como moradia, comida, roupas e transporte, mas não itens com benefícios mecânicos.\n\nO jogador escolhe um dos custos mensais a seguir. O custo define a condição de descanso padrão do personagem.\n\n- **Pobre (T$ 10).** Você dorme na rua, em celeiros ou nas piores hospedarias. Come pão velho e veste trapos. Alguns clérigos e paladinos vivem assim por opção — doam quase todo o seu dinheiro, mantendo apenas o mínimo para viver. Outros, como bárbaros, caçadores e druidas, não se importam muito com conforto. Condição ruim.\n- **Médio (T$ 50).** Você dorme em estalagens e come em tavernas. Este estilo de vida é caro para pessoas comuns — imagine alguém que viva em hotéis e coma em restaurantes todos os dias —, mas boa parte dos aventureiros pode pagar por isso. Condição normal.\n- **Rico (T$ 100).** Você fica em quartos privativos nas estalagens, alimenta-se bem e veste-se com roupas feitas por alfaiates. Condição confortável.\n- **Luxuoso (T$ 200).** Você dorme nas melhores estalagens — quando não é convidado por um nobre local para ficar em seu castelo — e come banquetes. Seus passeios de carruagem atraem olhares de admiração e inveja. Condição luxuosa."
+  },
+  {
+   "id": "variantes-para-treinamentos-e-buscas",
+   "nome": "Variantes para Treinamentos e Buscas",
+   "fonte": "lb",
+   "pagina": 278,
+   "categoria": "jogo",
+   "quadro": true,
+   "texto": "Em treinamentos, o mestre pode exigir que o personagem tenha acesso a algum elemento de história para treinar, como um mestre ou um livro, ou pague por seu treinamento. Nesse caso, o treino custa T$ 100 por nível de personagem e deve ser pago antes de os testes serem feitos.\n\nEm buscas, o personagem pode se aventurar de forma ousada. Se fizer isso, a CD de todos os testes aumenta em +5. Mas, se ele somar dois ou três sucessos, recebe uma recompensa a mais."
+  },
+  {
+   "id": "parceiros-vulneraveis",
+   "nome": "Parceiros Vulneráveis",
+   "fonte": "lb",
+   "pagina": 262,
+   "categoria": "jogo",
+   "quadro": true,
+   "texto": "Com esta variante, parceiros podem se ferir e morrer. Sempre que um personagem sofre dano, deve rolar um dado para cada parceiro. Com um resultado “1”, o parceiro fica ferido. Por si só, isso não tem efeito em jogo. Porém, caso o jogador role um novo 1 para um parceiro que já esteja ferido, esse parceiro morre. O dado rolado depende do poder do parceiro: d4 para iniciantes, d6 para veteranos e d8 para mestres. Esta variante coloca sobre o jogador a decisão de continuar ou não usando um parceiro ferido — o personagem abre mão da ajuda para não arriscar o amigo?\n\nRecomendamos esta variante apenas para parceiros circunstanciais, não aqueles recebidos por habilidades de classe."
+  },
+  {
+   "id": "devocao-ampla",
+   "nome": "Devoção Ampla",
+   "fonte": "deuses",
+   "pagina": 11,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "novaRegra": true,
+   "texto": "Clérigos e frades do Panteão, druidas de Arton e paladinos do bem não recebem poderes concedidos. Em compensação, por sua devoção ampla, recebem +2 PM por patamar."
+  },
+  {
+   "id": "fundamentalistas",
+   "nome": "Fundamentalistas",
+   "fonte": "deuses",
+   "pagina": 11,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "texto": "Enquanto um devoto normal às vezes questiona sua divindade, até mesmo desafiando-a, o fundamentalista é um seguidor extremo de seus ideais, beirando o fanatismo. Ele acredita que outros devotos são infiéis, que sua igreja tem sido liberal e tolerante demais! Não apenas segue as Obrigações & Restrições padrão à risca, mas também adota dogmas muito mais rígidos. A recompensa divina por tamanha lealdade é maior, assim como o castigo por falhar em cumprir essa doutrina severa.\n\nUm fundamentalista recebe um poder concedido adicional, mas, além das Obrigações & Restrições de sua divindade, deve seguir também seus dogmas. Se violar qualquer deles, perde seus pontos de mana e habilidades de classe divina, só podendo recuperá-los a partir do próximo dia (habilidades são recuperadas após um descanso). Se violar obrigações ou dogmas de novo na mesma aventura, só pode recuperar os PM e habilidades após cumprir uma penitência — que deve ser imposta por outro fundamentalista do mesmo deus. Além disso, fundamentalistas usam apenas a arma favorita de sua divindade. Utilizar qualquer outra arma configura violação de seus dogmas.\n\nNote que alguns dogmas fundamentalistas os tornam inviáveis como personagens jogadores, servindo melhor a NPCs.\n\n**Outros Fundamentalistas.** Quase todos os fundamentalistas em Arton são clérigos, druidas, frades e paladinos: essas são as classes mais próximas dos deuses. São os “mais devotos dos devotos”, por assim dizer. Por isso, embora existam devotos de outras classes, fundamentalistas são muitíssimo raros — mas não impossíveis. É o proverbial leigo que “ensina o evangelho ao vigário”, considera os clérigos frouxos e tolerantes, acredita saber mais sobre sua religião que o próprio sumo-sacerdote! Quase todos são simples fanfarrões — mas, algumas vezes, os deuses decidem retribuir seu fervor com milagres reais.\n\nUm devoto fundamentalista que não seja clérigo, druida, frade ou paladino pode escolher seu dogma entre essas classes, conforme a afinidade. Por exemplo, um guerreiro devoto fundamentalista de Azgher pode adotar o dogma do clérigo (atacar e destruir devotos de Tenebra) ou do paladino (idem, e também atacar e destruir necromantes e mortos-vivos). O benefício mecânico é o mesmo (um poder concedido a mais), bem como a punição por violações. Dogmas de paladinos tendem a ser mais rigorosos, mas o jogador pode escolhê-los como desafio de interpretação."
+  },
+  {
+   "id": "posso-servir-a-mais-de-uma-divindade",
+   "nome": "“Posso servir a mais de uma divindade?”",
+   "fonte": "deuses",
+   "pagina": 11,
+   "categoria": "criacao",
+   "quadro": true,
+   "texto": "Sim. Mas sem poderes, espertinho!\n\nSer devoto significa lealdade e devoção totais para com uma divindade. Os poderes concedidos são uma forma de recompensa divina para aqueles que concordam em atuar como servos de um deus. Apenas um.\n\nQualquer personagem pode seguir as Obrigações & Restrições de duas ou mais divindades, simplesmente como demonstração de respeito. No entanto, embora essa atitude tenha alguma chance de atrair simpatia pontual — por parte das próprias divindades ou de seus devotos —, não concede quaisquer poderes concedidos."
+  },
+  {
+   "id": "mas-e-outro-deus",
+   "nome": "“Mas é outro deus!”",
+   "fonte": "deuses",
+   "pagina": 64,
+   "categoria": "jogo",
+   "quadro": true,
+   "texto": "Grande parte das magias neste capítulo trazem o nome de um deus no título. Isso significa que a magia é tipicamente ofertada (ou foi criada) por aquela divindade. Mas então, sendo devoto de outra fé, ainda posso aprendê-la e lançá-la?\n\nA resposta é sim. Embora existam rivalidades e inimizades, deuses maiores ainda formam um Panteão, são irmãos unidos sob uma mesma liderança. Poderes divinos são exclusivos, mas magias não (exceto quando sua descrição diz o contrário). Além disso, apesar de suas naturezas díspares, deuses são orgulhosos e vaidosos. Ficam satisfeitos quando devotos de outros entoam seu nome, recorrem a seus milagres. A divindade padroeira, contudo, talvez se aborreça um pouquinho...\n\nComo regra opcional, quando você lança uma magia com o nome de um deus inimigo ou rival, o mestre pode estabelecer que essa transgressão cobra um pequeno preço. Se falhar em um teste de Religião (CD 20) para conseguir perdão adequado, você sofre –2 em seu próximo teste de perícia e recebe uma breve visão de sua divindade, levemente desapontada..."
+  },
+  {
+   "id": "racas-para-personagens",
+   "nome": "Raças para Personagens",
+   "fonte": "ameacas",
+   "pagina": 416,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "texto": "Arton é um lugar de oportunidades, onde qualquer um com coragem e determinação suficientes pode se tornar um aventureiro. Assim, não é de espantar que mesmo povos isolados, ou que tradicionalmente não se envolvem nos grandes eventos do mundo, possam dar origem a valorosos heróis ou perigosos vilões. Para representar essa diversidade, várias ameaças descritas neste livro podem ser usadas como personagens jogadores ou parceiros dos aventureiros. Estas criaturas são listadas nas Tabelas A-1 e A-2.\n\n**Parceiros Especiais.** Um parceiro especial fornece os benefícios listados em sua descrição, mas conta como o tipo indicado para habilidades que fornecem um parceiro desse tipo. Por exemplo, uma hiena (um parceiro especial perseguidor) pode ser escolhida por um personagem com o poder Companheiro Animal (que permite escolher um parceiro perseguidor). Alguns parceiros possuem mais de um tipo; nesse caso, seu tipo é definido quando ele é criado e não pode ser alterado posteriormente.\n\n**Natação e Parceiros.** Exceto quando indicado em sua descrição, parceiros que fornecem deslocamento de natação não permitem ao personagem falar ou respirar debaixo d’água nem anulam as penalidades padrão por estar submerso.\n\n**Novo Tipo de Parceiro: Besta de Carga**\n\nUma criatura capaz de carregar peso, como um boi, burro ou mula. Iniciante: pode carregar 10 espaços de itens. Veterano: pode carregar 15 espaços. Mestre: pode carregar 20 espaços de itens.\n\n**Tabela A-1: Raças para Personagens**\n\n| Raça | Modificadores de atributos | Página |\n|---|---|---|\n| Bugbear | For +2, Des +1, Car –1 | 79 |\n| Centauro | Sab +2, For +1, Int –1 | 105 |\n| Ceratops | Con +2, For +1, Des –1, Int –1 | 265 |\n| Elfo-do-mar | Des +2, Con +1, Int –1 | 316 |\n| Finntroll | Int +2, Con +1, For –1 | 339 |\n| Gnoll | Con +2, Sab +1, Int –1 | 115 |\n| Golem | For +1, Car –1, mais especial | 134 |\n| Harpia | Des +2, Car +1, Int –1 | 201 |\n| Hobgoblin | Con +2, Des +1, Car –1 | 84 |\n| Kallyanach | +2 em um atributo ou +1 em dois atributos | 151 |\n| Kaijin | For +2, Con +1, Car –2 | 157 |\n| Kappa | Des +2, Con +1, Car –1 | 158 |\n| Kobolds | Des +2, For –1 | 182 |\n| Mashin | For +1, Car –1, mais especial | 160 |\n| Meio-orc | For +2, +1 em outro atributo (exceto Car) | 31 |\n| Minauro | For +1, +1 em dois atributos | 175 |\n| Moreau | +1 no atributo da herança, +1 em dois atributos | 303 |\n| Nagah | For +1, Des +1, Con +1 (macho), Int +1, Sab +1, Car +1 (fêmea) | 333 |\n| Nezumi | Con +2, Des +1 Int –1 | 162 |\n| Ogro | For +3, Con +2, Int –1, Car –1 | 40 |\n| Orc | For +2, Con +1, Int –1 | 33 |\n| Pteros | Sab +2, Des +1, Int –1 | 267 |\n| Soterrado | +1 em três atributos diferentes (exceto Con), Con –1 | 354 |\n| Tabrachi | Con +2, For +1, Car –1 | 37 |\n| Tengu | Des +2, Int +1 | 164 |\n| Trog anão | Con +2, For +1, Des –1, Int –1 | 39 |\n| Velocis | Des +2, Sab +1, Int –1 | 268 |\n| Voracis | Des +2, Con +1, Int –1 | 270 |\n| Yidishan | +1 em três atributos diferentes (exceto Car), Car –2 | 300 |"
+  },
+  {
+   "id": "trog-anao",
+   "nome": "Raça Variante: Trog Anão",
+   "fonte": "ameacas",
+   "pagina": 39,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "quadro": true,
+   "varianteDe": "trog",
+   "texto": "Trog anão é uma variante da raça trog. Para criar um personagem desta raça, use as habilidades de trog, mas reduza a Destreza em –1 e substitua Reptiliano pela seguinte habilidade.\n\n**Quase Anão.** Você é uma criatura do tipo monstro e recebe visão no escuro e +1 PV por nível. Além disso, seu deslocamento é 6m (em vez de 9m), mas não é reduzido por uso de armadura ou excesso de carga."
+  },
+  {
+   "id": "soterrado",
+   "nome": "Raça Variante: Soterrado",
+   "fonte": "ameacas",
+   "pagina": 354,
+   "categoria": "criacao",
+   "afetaFicha": true,
+   "quadro": true,
+   "varianteDe": "osteon",
+   "texto": "Soterrado é uma variante da raça osteon. Para criar um personagem desta raça, use as habilidades de osteon, mas substitua Armadura Óssea e Memória Póstuma pelas seguintes.\n\n**Abraço Gélido.** Você recebe +2 em testes para agarrar. Além disso, seus ataques desarmados e com armas naturais causam 2 pontos de dano de frio extras.\n\n**Esquife de Gelo.** Você recebe redução de corte e perfuração 5 e redução de frio 10. Entretanto, sofre 1 ponto de dano adicional por dado de dano de fogo."
+  }
+ ],
+ "metodosAtributos": [
+  {
+   "id": "pontos",
+   "nome": "Pontos",
+   "fonte": "lb",
+   "pagina": 17,
+   "basico": true,
+   "texto": "Você começa com todos os atributos em 0 e recebe 10 pontos para aumentá-los. O custo para aumentar cada atributo está descrito na tabela abaixo. Você também pode reduzir um atributo para –1 para receber 1 ponto adicional.\n\n**Tabela 1-1: Atributos**\n\n| Atributo | Custo | Rolagem |\n|---|---|---|\n| –2 | — | 7 ou menos |\n| –1 | –1 ponto | 8-9 |\n| 0 | 0 ponto | 10-11 |\n| 1 | 1 ponto | 12-13 |\n| 2 | 2 pontos | 14-15 |\n| 3 | 4 pontos | 16-17 |\n| 4 | 7 pontos | 18 |"
+  },
+  {
+   "id": "rolagem",
+   "nome": "Rolagens",
+   "fonte": "lb",
+   "pagina": 17,
+   "basico": true,
+   "texto": "Role 4d6, descarte o menor e some os outros três. Anote o resultado. Repita esse processo cinco vezes, até obter um total de seis números. Então, converta esses números em atributos conforme a tabela abaixo. Por exemplo, se você rolar 13, 8, 15, 18, 10 e 9, seus atributos serão 1, –1, 2, 4, 0 e –1. Distribua esses valores entre os seis atributos como quiser. Caso seus atributos não somem pelo menos 6, role novamente o menor valor. Repita esse processo até seus atributos somarem 6 ou mais.\n\n**Tabela 1-1: Atributos**\n\n| Atributo | Custo | Rolagem |\n|---|---|---|\n| –2 | — | 7 ou menos |\n| –1 | –1 ponto | 8-9 |\n| 0 | 0 ponto | 10-11 |\n| 1 | 1 ponto | 12-13 |\n| 2 | 2 pontos | 14-15 |\n| 3 | 4 pontos | 16-17 |\n| 4 | 7 pontos | 18 |\n\n**Atributos Mínimos.** Um valor menor que –5 em um atributo gera um efeito: For ou Des (paralisado), Con (morre), Int ou Sab (inconsciente), Car (torna-se um NPC). Isso ignora imunidades."
+  },
+  {
+   "id": "classica",
+   "nome": "Clássica",
+   "fonte": "herois",
+   "pagina": 280,
+   "texto": "Como a rolagem padrão, mas rolando apenas 3d6 (em vez de 4d6 menos o menor). Este método gera personagens fracos — a maior parte dos atributos ficará entre –1 e 2, com valores 3 e 4 sendo raros — e desequilibrados entre si. É indicado para histórias mais realistas, com clima brutal, nas quais os heróis surgem do povo comum. Se quiser ser muito “raiz”, role os valores em ordem (ou seja, a primeira rolagem será sua Força, a segunda sua Destreza e assim por diante) e dê um jeito de jogar com o que sair!"
+  },
+  {
+   "id": "epica",
+   "nome": "Épica",
+   "fonte": "herois",
+   "pagina": 280,
+   "texto": "Como a rolagem padrão, mas rolando 3d6+6 menos o menor. O oposto do anterior, este método gera personagens mais poderosos, quase certamente sem nenhum ponto fraco e com menos desequilíbrio entre si. É útil para emular histórias nas quais os heróis são “escolhidos” de algum tipo."
+  },
+  {
+   "id": "valkaria",
+   "nome": "Valkaria",
+   "fonte": "herois",
+   "pagina": 281,
+   "texto": "Cada atributo começa em 8 (calma! esse valor será convertido no final). Role 7d6 e aplique cada dado como quiser nos seis atributos. Converta o resultado final para gerar seus atributos, da mesma forma que outros métodos de rolagem, usando a tabela de Tormenta20, p. 17. Você só pode aplicar os dados inteiros (não pode “quebrá-los” em diferentes atributos) e, conforme a tabela, o valor máximo convertido de um atributo é 4, mesmo que o valor inicial seja maior que 18.\n\nExemplo: você rola 7d6 e obtém os resultados 2, 2, 3, 3, 4, 5 e 5. Você decide montar um bárbaro fortão, então aplica os dois 5 em sua Força, para somar 18. Aplica o 4 e o 2 em sua Destreza, para somar 14. Aplica dois 3 em sua Constituição, para somar 14. Por fim, aplica o segundo 2 em sua Sabedoria, para somar 10. Como seus dados acabaram, seus valores de Inteligência e Carisma ficam sendo apenas os 8 iniciais. Assim, seu personagem fica com Força 18 (valor convertido 4), Destreza 14 (2), Constituição 14 (2), Inteligência 8 (–1), Sabedoria 10 (0) e Carisma 8 (–1). Este método pode parecer maluco, mas dá boas chance de o jogador construir um personagem heroico e do jeito que ele quiser."
+  },
+  {
+   "id": "khalmyr",
+   "nome": "Khalmyr",
+   "fonte": "herois",
+   "pagina": 281,
+   "texto": "Distribua os seguintes valores em seus atributos, sem rolar nada: 3, 3, 2, 1, 0 e –1. Isso gera personagens interessantes (com pontos fortes e fracos), mas completamente equilibrados entre si, já que todos do grupo terão os mesmos valores."
+  },
+  {
+   "id": "nimb",
+   "nome": "Nimb",
+   "fonte": "herois",
+   "pagina": 281,
+   "texto": "Se o método Valkaria parecia maluco, este de fato é. Role 7d20 e descarte o menor. Então aplique cada um dos seis valores restantes em um atributo e converta-os usando a tabela, com as seguintes adições: resultados 1, 2 ou 3 geram um atributo –3 (sim, você será muito ruim em alguma coisa); resultados 18 ou 19 geram um atributo 4, e um resultado 20 gera um espantoso atributo 5 — um valor impossível de ser gerado em qualquer outro método. Este método pode gerar personagens muito poderosos (ou muito fracos!) e praticamente garante que o grupo será desequilibrado entre si. Use por sua conta e risco."
+  },
+  {
+   "id": "pontos-variados",
+   "nome": "Pontos Variados",
+   "fonte": "herois",
+   "pagina": 281,
+   "texto": "Por fim, você pode usar o método de pontos do livro básico, mas aumentando ou diminuindo a pontuação, para gerar personagens mais ou menos poderosos. Para campanhas “pé no chão”, use 5 pontos. Já para campanhas épicas e exageradas, 15 pontos."
+  }
+ ],
+ "complicacoes": [
+  {
+   "id": "amaldicoado",
+   "nome": "Amaldiçoado",
+   "fonte": "herois",
+   "pagina": 282,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você foi amaldiçoado por uma entidade poderosa, como um lich, um nobre feérico, um Lorde da Tormenta ou mesmo um deus. No início de cada cena envolvendo qualquer tipo de risco ou perigo, role 1d6. Em um resultado 1, você não consegue usar seus pontos de mana nessa cena."
+  },
+  {
+   "id": "apetitoso",
+   "nome": "Apetitoso",
+   "fonte": "herois",
+   "pagina": 282,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Por algum motivo, feras salivam ao farejá-lo. Animais e monstros recebem +5 em testes de ataque e rolagens de dano contra você."
+  },
+  {
+   "id": "assombrado",
+   "nome": "Assombrado",
+   "fonte": "herois",
+   "pagina": 282,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você é assombrado por um ser desagradável, como o fantasma de um ancestral, uma fada travessa ou um diabrete zombeteiro. Ele conta no seu limite de parceiros, mas não fornece nenhum benefício. Além disso, no início de cada cena envolvendo qualquer tipo de risco ou perigo, role um dado. Em um resultado ímpar, você fica alquebrado até o fim da cena."
+  },
+  {
+   "id": "cabeca-quente",
+   "nome": "Cabeça Quente",
+   "fonte": "herois",
+   "pagina": 282,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Sempre que você sofre dano, seu próximo turno deve ser dedicado a atacar a fonte do dano. Se não puder atacá-la — por exemplo, se a fonte do dano for um inimigo fora do seu alcance ou algo que por definição não possa ser atacado, como um raio proveniente de uma tempestade — você deve gastar sua próxima ação de movimento esbravejando contra o ar."
+  },
+  {
+   "id": "caolho",
+   "nome": "Caolho",
+   "fonte": "herois",
+   "pagina": 282,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você não tem um dos olhos. Você sofre –2 em Iniciativa, Percepção, Pontaria e Reflexos e fica automaticamente flanqueado por dois ou mais oponentes em corpo a corpo."
+  },
+  {
+   "id": "chato",
+   "nome": "Chato",
+   "fonte": "herois",
+   "pagina": 283,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Sempre que você sai de uma aldeia, uma festa acontece. Você sofre –5 em Diplomacia e a atitude inicial de NPCs em relação a você é uma categoria pior."
+  },
+  {
+   "id": "combalido",
+   "nome": "Combalido",
+   "fonte": "herois",
+   "pagina": 283,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Por alguma razão, natural ou sobrenatural, sua saúde é frágil. Você sofre –5 em Fortitude e recebe –1 PV por nível de personagem."
+  },
+  {
+   "id": "covarde",
+   "nome": "Covarde",
+   "fonte": "herois",
+   "pagina": 283,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Seu lema é “aquele que foge hoje vive para lutar amanhã”. Claro, se puder evitar a luta de amanhã também, melhor ainda! Você sofre –5 em testes de resistência contra efeitos de medo e, no início de cada cena envolvendo qualquer tipo de risco ou perigo, deve rolar um dado. Em um resultado ímpar, você fica abalado (mesmo que seja imune a isso)."
+  },
+  {
+   "id": "cria-de-nimb",
+   "nome": "Cria de Nimb",
+   "fonte": "herois",
+   "pagina": 283,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você tem um parafuso a menos (talvez literalmente, se for um golem). Você sofre –5 em testes de perícias baseadas em Carisma. Além disso, no início de cada cena de ação, role 1d6. Com um resultado 1, você fica confuso (mesmo que seja imune a essa condição). Você não pode escolher esta complicação se for devoto de Nimb ou se, por algum outro motivo, seguir suas Obrigações & Restrições."
+  },
+  {
+   "id": "criado-na-cidade",
+   "nome": "Criado na Cidade",
+   "fonte": "herois",
+   "pagina": 283,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você não se dá bem no mato. Você sofre –5 em Sobrevivência e, quando descansa nos ermos, sua recuperação é uma categoria pior (se já era ruim, você recupera apenas 1 PV e 1 PM, independentemente do seu nível)."
+  },
+  {
+   "id": "crise-de-fe",
+   "nome": "Crise de Fé",
+   "fonte": "herois",
+   "pagina": 283,
+   "tipo": "geral",
+   "comportamental": true,
+   "preRequisito": null,
+   "texto": "Você segue um dos deuses do Panteão, mas no fundo se pergunta se isso é o certo a fazer. Você sofre –2 em Vontade e segue as Obrigações & Restrições de um deus, mas não recebe nenhum poder concedido por isso nem conta como devoto dessa divindade para cumprir pré-requisitos. Você não pode ser devoto de outro deus."
+  },
+  {
+   "id": "desprotegido",
+   "nome": "Desprotegido",
+   "fonte": "herois",
+   "pagina": 283,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você nunca aprendeu a se defender. Você sofre –2 na Defesa e em testes de resistência."
+  },
+  {
+   "id": "distraido",
+   "nome": "Distraído",
+   "fonte": "herois",
+   "pagina": 283,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você é muito desligado e... Hein? Do que estávamos falando? Você sofre –5 em Iniciativa e Percepção."
+  },
+  {
+   "id": "emotivo",
+   "nome": "Emotivo",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Fadado a sofrer, você não se beneficia de efeitos que forneçam bônus numéricos (em atributos, testes, Defesa etc.) usados por outros personagens."
+  },
+  {
+   "id": "expurgo-de-wynna",
+   "nome": "Expurgo de Wynna",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Algo em você não agrada à Deusa da Magia. Você sofre –5 em testes de resistência contra efeitos mágicos."
+  },
+  {
+   "id": "fracote",
+   "nome": "Fracote",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você cresceu dentro dos muros de um palácio ou enfurnado na torre de um mago e nunca praticou atividades físicas. Você está permanentemente fraco (mesmo que seja imune a essa condição)."
+  },
+  {
+   "id": "hedonista",
+   "nome": "Hedonista",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você está acostumado a viver no luxo e não aceita nada abaixo disso. Em condições luxuosas, sua recuperação de PV e PM é igual ao seu nível. Em condições confortáveis, sua recuperação é igual à metade do seu nível. Em condições normais ou ruins, você recupera apenas 1 PV e 1 PM, independentemente do seu nível."
+  },
+  {
+   "id": "impio",
+   "nome": "Ímpio",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "comportamental": true,
+   "preRequisito": null,
+   "texto": "Você odeia os deuses — e eles sabem disso. Você sofre –5 em testes de resistência contra magias divinas e não pode se beneficiar de efeitos dessas magias."
+  },
+  {
+   "id": "impulsivo",
+   "nome": "Impulsivo",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você age primeiro e pensa depois (ou nunca). Você sofre –5 em Furtividade e Investigação, e não pode fazer as ações atrasar e preparar."
+  },
+  {
+   "id": "inculto",
+   "nome": "Inculto",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você não teve acesso à educação. Você é analfabeto e recebe duas perícias treinadas a menos (isso pode reduzir as perícias que você pode escolher a zero, mas não afeta as perícias fixas de sua classe)."
+  },
+  {
+   "id": "indolente",
+   "nome": "Indolente",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você é apático e preguiçoso. Você sofre –5 em Reflexos e –3m em seu deslocamento."
+  },
+  {
+   "id": "ingenuo",
+   "nome": "Ingênuo",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Não há maldade em seu coração. Você sofre –5 em Enganação, Intuição, Investigação e Ladinagem."
+  },
+  {
+   "id": "maneta",
+   "nome": "Maneta",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você não tem uma das mãos. Você só pode empunhar um item (e, obviamente, não pode usar armas de duas mãos)."
+  },
+  {
+   "id": "marcado-pelo-passado",
+   "nome": "Marcado pelo Passado",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Um evento em seu passado o deixou taciturno e sombrio. Você sofre –5 em Diplomacia e recebe –1 PM por nível de personagem."
+  },
+  {
+   "id": "matugo",
+   "nome": "Matugo",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você não se dá bem em cidades. Você fica alquebrado em ambientes urbanos e, quando descansa nesses ambientes, sua recuperação é uma categoria pior (se já era ruim, você recupera apenas 1 PV e 1 PM, independentemente do seu nível)."
+  },
+  {
+   "id": "miope",
+   "nome": "Míope",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você tem dificuldade de enxergar objetos distantes. Como alternativa, acha covardia atacar de longe e nunca treinou com armas de ataque à distância. Você sofre –5 em Percepção e Pontaria, e fica desprevenido contra efeitos que se originem além de alcance curto."
+  },
+  {
+   "id": "mouco",
+   "nome": "Mouco",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Sua audição é ruim. Você sofre –2 em Iniciativa, Intuição, Percepção e Reflexos."
+  },
+  {
+   "id": "paladar-infantil",
+   "nome": "Paladar Infantil",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você é chato para comer. Não se beneficia de itens da categoria alimentação, nem de poções. Além disso, sofre –2 em testes de perícias baseadas em Carisma durante situações sociais baseadas em refeições, como um banquete no palácio ou uma noite na taverna."
+  },
+  {
+   "id": "paranoico",
+   "nome": "Paranoico",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você não confia em ninguém, nem em seus aliados. Você precisa passar em um teste de Vontade (CD 20 + seu nível) para aceitar qualquer ajuda — até mesmo cura! Se falhar no teste, recusa a ajuda e, se for ajudado mesmo assim (contra sua vontade), fica alquebrado até o fim da cena. Além disso, você não dorme direito: sua condição de descanso é sempre uma categoria pior do que seria pelas circunstâncias (se já era ruim, você recupera apenas 1 PV e 1 PM, independentemente do seu nível)."
+  },
+  {
+   "id": "temeroso",
+   "nome": "Temeroso",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "Você tem medo de se machucar. Como alternativa, treinou apenas com armas de ataque à distância e não sabe o que fazer quando as coisas ficam mais “pessoais”. Você sofre –5 em Luta e, enquanto estiver adjacente a um inimigo, fica abalado."
+  },
+  {
+   "id": "tolo",
+   "nome": "Tolo",
+   "fonte": "herois",
+   "pagina": 284,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "É fácil enganá-lo e manipulá-lo. Você sofre –5 em Intuição e Vontade."
+  },
+  {
+   "id": "vagaroso",
+   "nome": "Vagaroso",
+   "fonte": "herois",
+   "pagina": 285,
+   "tipo": "geral",
+   "preRequisito": null,
+   "texto": "“Devagar e sempre vence a corrida” é o que você diz. E, se não vencer, pelo menos você não se cansou. Você está permanentemente sob efeito da condição lento (todas as suas formas de deslocamento são reduzidas à metade e você não pode correr ou fazer investidas)."
+  },
+  {
+   "id": "arcanista-de-rotina",
+   "nome": "Arcanista de Rotina",
+   "fonte": "herois",
+   "pagina": 285,
+   "tipo": "classe",
+   "classe": "arcanista",
+   "preRequisito": null,
+   "texto": "Você não está acostumado a lançar magias sob pressão. Se estiver em alcance curto de qualquer ameaça, é considerado sob condição ruim para lançar magias. Se já estiver sob efeito de uma condição ruim ou terrível para conjurar, a CD do teste aumenta em +2."
+  },
+  {
+   "id": "foco-exigente",
+   "nome": "Foco Exigente",
+   "fonte": "herois",
+   "pagina": 285,
+   "tipo": "classe",
+   "classe": "arcanista",
+   "preRequisito": "Bruxo",
+   "texto": "Seu foco o pune quando você falha. Sempre que uma criatura passa em um teste de resistência contra uma magia sua, você perde 1 PV por PM gasto na magia."
+  },
+  {
+   "id": "linhagem-prepotente",
+   "nome": "Linhagem Prepotente",
+   "fonte": "herois",
+   "pagina": 285,
+   "tipo": "classe",
+   "classe": "arcanista",
+   "preRequisito": "Feiticeiro",
+   "texto": "Sua magia inata rejeita auxílio de cacarecos. Você não pode usar catalisadores e itens esotéricos mundanos. Você ainda pode usar itens esotéricos mágicos, já que esses são verdadeiramente imbuídos de magia — como você!"
+  },
+  {
+   "id": "mente-cansada",
+   "nome": "Mente Cansada",
+   "fonte": "herois",
+   "pagina": 285,
+   "tipo": "classe",
+   "classe": "arcanista",
+   "preRequisito": "Mago",
+   "texto": "Quanto mais magias você aprende, mais difícil fica lembrar de todas! Para cada círculo de magia que você pode lançar, o total de magias que pode memorizar diminui em 1."
+  },
+  {
+   "id": "de-peito-aberto",
+   "nome": "De Peito Aberto",
+   "fonte": "herois",
+   "pagina": 285,
+   "tipo": "classe",
+   "classe": "barbaro",
+   "comportamental": true,
+   "adagaSoNaDescricao": true,
+   "preRequisito": null,
+   "texto": "Você tem tatuagens tribais que quer exibir, confia na sua resistência natural ou só acha seu corpo lindo. Seja qual for o motivo, você não pode vestir armaduras e seu limite de itens vestidos diminui em dois."
+  },
+  {
+   "id": "totem-gigante",
+   "nome": "Totem Gigante",
+   "fonte": "herois",
+   "pagina": 285,
+   "tipo": "classe",
+   "classe": "barbaro",
+   "comportamental": true,
+   "preRequisito": null,
+   "texto": "Você interpreta a orientação de levar o totem de sua tribo consigo muito literalmente. Você carrega uma grande coluna de madeira esculpida que jamais pode abandonar. A coluna ocupa 10 espaços e impõe penalidade de armadura –5."
+  },
+  {
+   "id": "estrelismo",
+   "nome": "Estrelismo",
+   "fonte": "herois",
+   "pagina": 286,
+   "tipo": "classe",
+   "classe": "bardo",
+   "preRequisito": null,
+   "texto": "Você é lindo, talentoso e… extremamente egocêntrico. Você sofre –5 em testes de Diplomacia e Intuição. Além disso, sempre que falha em um teste de Atuação, fica alquebrado até o fim da cena."
+  },
+  {
+   "id": "falastrao",
+   "nome": "Falastrão",
+   "fonte": "herois",
+   "pagina": 286,
+   "tipo": "classe",
+   "classe": "bardo",
+   "comportamental": true,
+   "preRequisito": null,
+   "texto": "Você está sempre dando suas palestrinhas. Você não consegue ficar quieto e deve ser sempre o primeiro a falar, por mais inconveniente que isso possa ser. Você sofre –5 em testes de Furtividade e Nobreza e pode se envolver em diversos problemas, especialmente se estiver diante de certas autoridades ou tentando passar discretamente por alguém."
+  },
+  {
+   "id": "coragem-liquida",
+   "nome": "Coragem Líquida",
+   "fonte": "herois",
+   "pagina": 286,
+   "tipo": "classe",
+   "classe": "bucaneiro",
+   "preRequisito": null,
+   "texto": "No início do seu turno, em cenas envolvendo qualquer risco ou perigo, role 1d4. Em um resultado 1, você precisa gastar uma ação de movimento para tomar um gole de bebida. Se não puder, fica pasmo pela rodada (mesmo se for imune a isso). Hic!"
+  },
+  {
+   "id": "esbanjador",
+   "nome": "Esbanjador",
+   "fonte": "herois",
+   "pagina": 286,
+   "tipo": "classe",
+   "classe": "bucaneiro",
+   "preRequisito": null,
+   "texto": "Você tem certas necessidades, que alguns chamam de “luxo” — mas, para você, são o motivo de viver! Para subir de nível, além de acumular XP suficiente, você deve “torrar” tibares em um festas e frivolidades, em um valor igual a 20% da diferença do dinheiro inicial do nível que vai alcançar para o nível atual (por exemplo, T$ 200 para subir para o 5° nível)."
+  },
+  {
+   "id": "limitado-a-criatura",
+   "nome": "Limitado a (Criatura)",
+   "fonte": "herois",
+   "pagina": 286,
+   "tipo": "classe",
+   "classe": "cacador",
+   "preRequisito": null,
+   "texto": "Você se especializou em lutar contra um inimigo específico — e só. Escolha um tipo de criatura do poder Inimigo de (Criatura). O custo base para usar Marca da Presa contra criaturas de outros tipos muda para 3 PM."
+  },
+  {
+   "id": "superprotetor",
+   "nome": "Superprotetor",
+   "fonte": "herois",
+   "pagina": 286,
+   "tipo": "classe",
+   "classe": "cavaleiro",
+   "preRequisito": null,
+   "texto": "Você se preocupa com o bem-estar do seu grupo e faz questão de ficar perto de seus companheiros — mesmo que isso não seja a melhor estratégia! Durante qualquer cena envolvendo qualquer tipo de risco ou perigo, você sempre deve terminar seu turno adjacente a um aliado. Se não fizer isso, fica alquebrado e sofre –2 em seus testes por 1 rodada."
+  },
+  {
+   "id": "divindade-exigente",
+   "nome": "Divindade Exigente",
+   "fonte": "herois",
+   "pagina": 286,
+   "tipo": "classe",
+   "classe": "clerigo",
+   "preRequisito": null,
+   "texto": "Você serve a sua divindade com afinco, mas às vezes ela quer sua atenção exclusiva. Sempre que lançar uma magia divina, role 1d6. Em um resultado 1, você fica frustrado (essa condição é cumulativa)."
+  },
+  {
+   "id": "preparacao-liturgica",
+   "nome": "Preparação Litúrgica",
+   "fonte": "herois",
+   "pagina": 286,
+   "tipo": "classe",
+   "classe": "clerigo",
+   "preRequisito": null,
+   "texto": "Você só pode lançar magias preparadas; suas outras magias não podem ser lançadas, mesmo que você tenha pontos de mana para isso. Para preparar magias, você precisa gastar uma hora de seu dia orando, meditando, entoando mantras ou fazendo qualquer outro tipo de ritual litúrgico. Ao fazer isso, você escolhe metade das magias que conhece (por exemplo, se conhece 5 magias, escolhe 2) e só pode lançar as magias escolhidas.\n\nCaso não possa se preparar, não pode trocar as magias escolhidas no dia anterior."
+  },
+  {
+   "id": "tosco",
+   "nome": "Tosco",
+   "fonte": "herois",
+   "pagina": 287,
+   "tipo": "classe",
+   "classe": "druida",
+   "comportamental": true,
+   "preRequisito": null,
+   "texto": "Você não se dá bem com objetos civilizados. Você não pode usar itens superiores."
+  },
+  {
+   "id": "precavido",
+   "nome": "Precavido",
+   "fonte": "herois",
+   "pagina": 287,
+   "tipo": "classe",
+   "classe": "guerreiro",
+   "preRequisito": null,
+   "texto": "Enquanto não conhece as capacidades do inimigo, você prefere lutar de maneira cautelosa. Tanta preocupação causa –2 em testes de ataque e resistência. A partir da segunda rodada de combate, você pode se livrar dessa penalidade até o fim da cena gastando uma ação de movimento e passando em um teste de Guerra (CD 15 + ND do inimigo mais poderoso na cena)."
+  },
+  {
+   "id": "trabalhador-ocupado",
+   "nome": "Trabalhador Ocupado",
+   "fonte": "herois",
+   "pagina": 287,
+   "tipo": "classe",
+   "classe": "inventor",
+   "preRequisito": null,
+   "texto": "Você está tão ocupado trabalhando para os outros que não tem tempo de fazer seus próprios projetos! Você não recebe a habilidade Protótipo e, quando recebe a habilidade Fabricar Item Superior, não recebe um item gratuito."
+  },
+  {
+   "id": "honra-de-ladrao",
+   "nome": "Honra de Ladrão",
+   "fonte": "herois",
+   "pagina": 287,
+   "tipo": "classe",
+   "classe": "ladino",
+   "comportamental": true,
+   "preRequisito": null,
+   "texto": "Você pode ser um bandido e salafrário, mas tem seus princípios. Você sempre cumpre suas promessas e nunca rouba ou tira vantagem de pessoas com menos recursos que você e seu grupo. O mestre tem a palavra final sobre o que é “tirar vantagem” de alguém."
+  },
+  {
+   "id": "firula",
+   "nome": "Firula",
+   "fonte": "herois",
+   "pagina": 287,
+   "tipo": "classe",
+   "classe": "lutador",
+   "comportamental": true,
+   "preRequisito": null,
+   "texto": "Na primeira rodada de cada combate, você deve gastar uma ação padrão apresentando-se, fazendo uma coreografia ou informando seu peso, altura e cartel."
+  },
+  {
+   "id": "filantropo",
+   "nome": "Filantropo",
+   "fonte": "herois",
+   "pagina": 287,
+   "tipo": "classe",
+   "classe": "nobre",
+   "preRequisito": null,
+   "texto": "Você doa parte de sua riqueza para fazer o bem. Você não recebe a habilidade Espólio e, quando usa sua habilidade Riqueza, recebe apenas metade do valor normal."
+  },
+  {
+   "id": "mimado",
+   "nome": "Mimado",
+   "fonte": "herois",
+   "pagina": 287,
+   "tipo": "classe",
+   "classe": "nobre",
+   "preRequisito": null,
+   "texto": "Bajulado desde criança, você fica desconcertado sempre que percebe que não é tão bom quanto lhe diziam. Na primeira vez em cada cena que falha em um teste de perícia, você perde 1 PM por patamar. Se já estiver sem PM, você fica frustrado por 1 rodada."
+  },
+  {
+   "id": "certinho",
+   "nome": "Certinho",
+   "fonte": "herois",
+   "pagina": 287,
+   "tipo": "classe",
+   "classe": "paladino",
+   "preRequisito": null,
+   "texto": "Você faz tudo do jeito correto e fica desconfortável quando um de seus companheiros não age dessa forma. Sempre que um aliado fizer algo que violaria seu Código do Herói, isso conta como uma violação sua — a menos que você não note, o que exige dele um teste de Enganação ou Furtividade contra a sua Percepção ou Intuição (o que for maior)."
+  }
+ ],
+ "complicacoesIdade": [
+  {
+   "id": "abatido",
+   "nome": "Abatido",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "Seu vigor se foi. Você recebe –2 PV por nível."
+  },
+  {
+   "id": "catarata",
+   "nome": "Catarata",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "Seus olhos já não são os mesmos. Você sofre –5 em Percepção e Pontaria."
+  },
+  {
+   "id": "dedos-tremulos",
+   "nome": "Dedos Trêmulos",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "Você sofre –2 em Luta e Pontaria. Além disso, quando usa um item que esteja empunhando, role 1d4. Em um resultado 1, você derruba esse item."
+  },
+  {
+   "id": "definhamento",
+   "nome": "Definhamento",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "A idade roubou seu peso, deixando-o um fiapo do que era antes. Você sofre –5 em Fortitude e em testes de manobras de combate."
+  },
+  {
+   "id": "desatento",
+   "nome": "Desatento",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "Você já não é mais tão atento quanto outrora. Na primeira rodada de qualquer cena de ação, role um dado. Em um resultado ímpar, você fica surpreendido (mesmo que um efeito possa evitar isso)."
+  },
+  {
+   "id": "devagar-jovem",
+   "nome": "“Devagar, Jovem!”",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "Você já não anda no mesmo ritmo que antes. Seu deslocamento diminui em –3m e você não pode correr ou fazer investidas."
+  },
+  {
+   "id": "gota",
+   "nome": "Gota",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "Sempre que faz um teste de Destreza ou de perícias baseadas nesse atributo você perde 1d6 pontos de vida. Você só pode recuperar esses PV com descanso."
+  },
+  {
+   "id": "juntas-duras",
+   "nome": "Juntas Duras",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "Suas articulações doem. Você sofre –5 em testes de Acrobacia e Reflexos."
+  },
+  {
+   "id": "melancolico",
+   "nome": "Melancólico",
+   "fonte": "herois",
+   "pagina": 290,
+   "texto": "Você já não tem mais tanta motivação para realizar grandes façanhas. Você perde 1 PM por nível."
+  },
+  {
+   "id": "memorias-tristes",
+   "nome": "Memórias Tristes",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Você passou por um trauma, como a perda de um ente querido ou a culpa por um erro que cometeu e pelo qual nunca se perdoou. Sempre que rola um resultado 1 natural em qualquer teste, você fica pasmo por 1 rodada e frustrado até o fim do dia (cumulativo)."
+  },
+  {
+   "id": "no-meu-tempo",
+   "nome": "“No Meu Tempo...”",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Você se prende a visões idealizadas de um passado que nunca existiu e se torna presa fácil para manipulação. Você sofre –5 em Intuição e Vontade."
+  },
+  {
+   "id": "pulmao-ruim",
+   "nome": "Pulmão Ruim",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Quando corre ou prende a respiração, você precisa fazer testes de Fortitude para não ficar fatigado a partir da primeira rodada (normalmente, personagens só precisam fazer esses testes após um número de rodadas igual a sua Constituição +1). Além disso, sempre que faz uma investida, você fica fatigado até o fim da cena."
+  },
+  {
+   "id": "rabugento",
+   "nome": "Rabugento",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Você reclama de tudo. Você sofre –5 em testes de Carisma e de perícias baseadas nesse atributo, exceto Intimidação."
+  },
+  {
+   "id": "recurvado",
+   "nome": "Recurvado",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "A idade dobrou suas costas. Você conta como uma categoria de tamanho menor para alcance natural, modificador de manobras e armas que pode empunhar (mas não para espaço ocupado, modificador de Furtividade ou dano de armas naturais)."
+  },
+  {
+   "id": "sono-ruim",
+   "nome": "Sono Ruim",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Você acorda várias vezes no meio da noite, o que atrapalha seu descanso. Sua recuperação de PM e PV é sempre uma categoria pior. Se a condição de descanso já é ruim, você recupera apenas 1 PM e 1 PV, independentemente do seu nível. Se já recupera apenas 1 PM e 1 PV, não recupera nada!"
+  },
+  {
+   "id": "teimoso",
+   "nome": "Teimoso",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Sempre que falha em um teste de atributo ou de perícia que possa tentar novamente, você é obrigado a tentar pelo menos mais uma vez (mesmo que isso possa prejudicá-lo). Teimoso é quem teima com você!"
+  },
+  {
+   "id": "tosse",
+   "nome": "Tosse",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Em cenas de ação, role 1d6 no início de cada rodada. Num resultado 1, você tem uma crise de tosse e fica atordoado por 1 rodada. Em cenas de interpretação, role 1d6 sempre que fizer um teste de perícia baseada em Carisma. Num resultado 1, você tem uma crise de tosse e sofre uma penalidade de –5 nesse teste."
+  },
+  {
+   "id": "turrao",
+   "nome": "Turrão",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Você faz tudo sempre do seu jeito e tem dificuldade de lidar com coisas nas quais não é perito. Você não recebe o bônus de metade do nível em perícias nas quais não é treinado."
+  },
+  {
+   "id": "velha-ferida",
+   "nome": "Velha Ferida",
+   "fonte": "herois",
+   "pagina": 291,
+   "texto": "Você tem um machucado antigo, que nunca cicatrizou direito. Sempre que você sofre um acerto crítico, o multiplicador de dano aumenta em +1 e você fica fraco (mesmo que seja imune, cumulativo)."
+  }
+ ],
+ "faixasEtarias": [
+  {
+   "id": "crianca",
+   "nome": "Criança",
+   "fonte": "herois",
+   "pagina": 288,
+   "de": 9,
+   "ate": 12,
+   "modificadores": "For –2, Con –1, Sab –1, Tamanho Menor, Protegido dos Deuses, Sem Origem",
+   "texto": "A menor faixa etária possível para personagens jogadores. Obviamente existem pessoas mais novas no mundo, mas não recomendamos jogar com personagens com menos de 9 anos.\n\nCrianças nasceram durante a Guerra Artoniana, ou logo antes, mas eram muito pequenas para terem participado do conflito — provavelmente nem lembram dele. Embora não tenham se envolvido diretamente, podem ter sofrido suas consequências. Por exemplo, podem ser órfãos da guerra ou filhos de refugiados. Ou, se tiverem sorte, filhos de soldados que enriqueceram com espólios, ou mesmo de nobres que ganharam terras com as mudanças políticas.\n\n**Força –2, Constituição –1, Sabedoria –1.** Crianças são fisicamente mais fracas e frágeis que adultos, além de menos capazes de entender as sutilezas do mundo.\n\n**Tamanho Menor.** Você é uma categoria de tamanho menor que o padrão de sua raça (exceto se sua raça já for Minúscula; nesse caso, a mudança é apenas estética).\n\n**Sem Origem.** Você não recebe benefícios de origem. Você está apenas começando a viver os anos que definirão quem você será!\n\n**Protegido dos Deuses.** Você recebe +2 na Defesa e +5 em todos os testes de resistência. Isso é uma mistura de sorte sobrenatural com o fato de que inimigos normalmente ignoram crianças, justamente por serem menos perigosas."
+  },
+  {
+   "id": "adolescente",
+   "nome": "Adolescente",
+   "fonte": "herois",
+   "pagina": 289,
+   "de": 13,
+   "ate": 17,
+   "modificadores": "Sab –1, Ímpeto Juvenil, Origem em Construção",
+   "texto": "Muitos aventureiros começam suas carreiras nesta idade. Adolescentes viram a Guerra Artoniana, mas dificilmente terão participado dela. Esta é a categoria de idade mais velha para um personagem que nasceu em Tamu-ra após a libertação da ilha.\n\n**Sabedoria –1.** Adolescentes são conhecidos por sua impetuosidade.\n\n**Ímpeto Juvenil.** Você recebe +3 pontos de mana. Adolescentes acham que podem fazer qualquer coisa, e essa confiança os torna mais heroicos.\n\n**Origem em Construção.** Você recebe apenas um benefício de origem, em vez de dois (se sua origem possuir um único benefício, comece com uma perícia treinada a menos por sua classe)."
+  },
+  {
+   "id": "jovem",
+   "nome": "Jovem",
+   "fonte": "herois",
+   "pagina": 289,
+   "de": 18,
+   "ate": 24,
+   "modificadores": "Nenhum",
+   "texto": "A idade padrão. Heróis jovens usam as regras básicas de construção de personagem, sem modificadores.\n\nJovens podem ter participado da Guerra Artoniana, mas provavelmente em postos iniciais. Eles podem se lembrar de fatos históricos como as Guerras Táuricas, a Marcha de Arsenal, a batalha dos deuses em Tamura, a Libertação de Valkaria e a coroação de Shivara como Rainha-Imperatriz, mas serão muito novos para terem efetivamente participado desses eventos."
+  },
+  {
+   "id": "adulto",
+   "nome": "Adulto",
+   "fonte": "herois",
+   "pagina": 289,
+   "de": 25,
+   "ate": 39,
+   "modificadores": "Um poder geral extra, uma complicação de idade (opcional)",
+   "texto": "Uma idade comum para aventureiros — pelo menos para aqueles que não morreram em sua primeira caverna infestada de glops! Um personagem adulto pode ter participado dos últimos grandes acontecimentos do mundo, como a Guerra Artoniana, a queda da Flecha de Fogo ou a rebelião de escravos no Império de Tauron. Mesmo que não tenha se envolvido diretamente, pode ter sofrido as consequências deles.\n\nUm personagem desta faixa etária também terá visto acontecimentos mais antigos, como a queda do Paladino de Arton, a primeira batalha contra a Tormenta em Trebuck e a Libertação de Valkaria, mas dificilmente terá participado deles.\n\n**Já Vi Coisas.** Você pode receber um poder geral. Nesse caso, também recebe uma complicação de idade (veja a seguir)."
+  },
+  {
+   "id": "maduro",
+   "nome": "Maduro",
+   "fonte": "herois",
+   "pagina": 289,
+   "de": 40,
+   "ate": 59,
+   "modificadores": "Um nível extra, duas complicações de idade",
+   "texto": "Muitas figuras de autoridade, como burgomestres e capitães da guarda, são desta faixa etária. Elas talvez não tenham o vigor de pessoas mais novas, mas compensam isso com experiência.\n\nUm personagem maduro já terá visto muitas coisas. Além de tudo descrito em “Adulto”, acima, ele poderá se lembrar de eventos como a chegada de Mestre Arsenal ao mundo de Arton, a guerra civil de Bielefeld e o surgimento da Tormenta no Império de Jade. Será muito novo para ter participado desses eventos, mas poderá ter lutado contra Arsenal ou nas Guerras Táuricas, e novamente na Guerra Artoniana, sendo um veterano de diversos grandes conflitos.\n\n**Veterano Calejado.** Você começa o jogo com um nível adicional em relação aos personagens mais novos do grupo. Por exemplo, se o grupo vai começar no 1º nível, você começa no 2º. Contudo, essa experiência tem seu preço — você recebe duas complicações de idade."
+  },
+  {
+   "id": "velho",
+   "nome": "Velho",
+   "fonte": "herois",
+   "pagina": 290,
+   "de": 60,
+   "ate": 79,
+   "modificadores": "For –1, Des –1, Con –1, dois níveis extras, três complicações de idade, Aumento de Atributo bloqueado para atributos físicos",
+   "texto": "Num mundo de problemas como Arton, nem todos chegam a esta idade respeitável. Aqueles que a alcançam muitas vezes assumem posições de respeito, como mestres de guildas, alto sacerdotes ou conselheiros reais. Claro, nem todos atingem tamanha eminência. Alguns, ao chegar a esta idade, serão fazendeiros, artesãos ou estarão descansando em suas casas.\n\nUm artoniano velho terá muitas histórias para contar! Ele poderá se lembrar de eventos considerados lendários na era atual, como o eclipse solar no qual Thwor nasceu e a coroação do Rei-Imperador Thormy. Um personagem desta idade poderia até mesmo ter lutado no Dia dos Gigantes, em Valkaria, uma batalha hoje envolta em lendas e mistérios!\n\n**Ai Minhas Costas.** Você começa o jogo com dois níveis adicionais. Contudo, perde 1 ponto em todos os atributos físicos (Força, Destreza e Constituição) e recebe três complicações de idade. Além disso, não pode escolher o poder Aumento de Atributo para nenhum atributo físico — infelizmente, os tempos de vigor ficaram para trás. A partir deste ponto, mesmo o mais saudável dos aventureiros começa a sentir que a idade é um caminho sem volta…"
+  },
+  {
+   "id": "anciao",
+   "nome": "Ancião",
+   "fonte": "herois",
+   "pagina": 290,
+   "de": 80,
+   "ate": null,
+   "modificadores": "For –2, Des –2, Con –2, três níveis extras, quatro complicações de idade, Aumento de Atributo bloqueado para atributos físicos",
+   "texto": "A última faixa etária. Em Arton, poucas pessoas chegam até aqui — mesmo aqueles que não encontram um fim violento normalmente acabam morrendo de simples velhice antes de se tornarem anciões. Contudo, entre aqueles ricos o bastante para adquirir poções e magias milagrosas (ou tratamento médico de Salistick), atingir este patamar é mais comum.\n\nUm ancião é tão velho quanto o antigo Rei-Imperador Thormy. Ele terá visto diversas mudanças no mundo, como os primeiros contatos formais entre o Reinado e Tamu-ra e a chegada de Lorde Niebling a Arton. As histórias que um ancião escutava quando criança já foram praticamente esquecidas hoje, e falavam sobre o primeiro encontro de Talude e Vectorius, a fundação da Ordem da Luz e a luta contra um antigo deus chamado Sartan.\n\n**O Inverno da Vida.** Você começa o jogo com três níveis adicionais. Porém, perde 2 pontos em todos os atributos físicos (Força, Destreza e Constituição) e recebe quatro complicações de idade. Assim como velhos, você não pode escolher o poder Aumento de Atributo para atributos físicos."
+  }
+ ],
+ "objetivosHeroicos": [
+  {
+   "id": "desafio",
+   "nome": "Desafio",
+   "fonte": "herois",
+   "pagina": 292,
+   "texto": "Você quer fazer algo muito difícil, apenas porque é difícil. Deseja escalar o Monte do Dragão Adormecido sem equipamento, sem magias e vendado; ou vencer Laan numa corrida a pé; ou derrotar Maquius em combate desarmado após ter bebido mais do que ele.",
+   "beneficio": "Você recebe +2d4 PM temporários.",
+   "penalidade": "Você fica fatigado.",
+   "conclusao": "Você recebe +1 em dois atributos diferentes a sua escolha."
+  },
+  {
+   "id": "descoberta",
+   "nome": "Descoberta",
+   "fonte": "herois",
+   "pagina": 293,
+   "texto": "Você deseja aprender um conhecimento específico, formular uma teoria ou desvendar um mistério: quer visitar todos os reinos dos deuses, descobrir como criar uma nova raça de seres vivos ou solucionar o assassinato do Rei de Salistick.",
+   "beneficio": "Você recebe um bônus de +2 em testes de Inteligência e de perícias baseadas nesse atributo.",
+   "penalidade": "Você fica frustrado.",
+   "conclusao": "Você recebe +1 em Inteligência e um poder geral a sua escolha."
+  },
+  {
+   "id": "lideranca",
+   "nome": "Liderança",
+   "fonte": "herois",
+   "pagina": 293,
+   "texto": "Você quer ascender socialmente e conquistar uma posição de destaque: Alto Comandante da Ordem da Luz, irmão mais velho da Companhia dos Irmãos ou o próximo Ayrrak de Lamnor. Você é movido pela ambição, ou talvez seja o legítimo herdeiro de algum título.",
+   "beneficio": "Você recebe +2 em testes de Carisma e de perícias baseadas nesse atributo.",
+   "penalidade": "Você fica alquebrado.",
+   "conclusao": "Você recebe +1 em Carisma e uma estrutura ou benefício equivalente, a critério do mestre."
+  },
+  {
+   "id": "obra",
+   "nome": "Obra",
+   "fonte": "herois",
+   "pagina": 293,
+   "texto": "Você deseja construir uma obra monumental, algo nunca visto em Arton. Por exemplo, uma estátua maior que a de Sckhar, uma ponte ligando os dois continentes ou uma embarcação capaz de cruzar o éter divino.",
+   "beneficio": "Você recebe +2 em testes de resistência e 1d4 PM temporários.",
+   "penalidade": "Você fica abalado.",
+   "conclusao": "Você recebe +1 em Constituição e os benefícios de sua obra (provavelmente uma base, domínio, negócio ou veículo, a critério do mestre)."
+  },
+  {
+   "id": "riqueza",
+   "nome": "Riqueza",
+   "fonte": "herois",
+   "pagina": 293,
+   "texto": "Você quer dinheiro, pura e simplesmente. Não é o mesmo que ascensão social, pois não envolve reconhecimento ou legitimidade. Para cumprir este objetivo, você deve acumular uma quantidade de tibares decidida pelo mestre (provavelmente um milhão!). Equipamento, patrimônio, domínios, propriedades e outros bens não contam para o cumprimento do objetivo, apenas dinheiro vivo!",
+   "beneficio": "O custo em PM de suas habilidades é reduzido em –1.",
+   "penalidade": "Você fica alquebrado.",
+   "conclusao": "Escolha uma habilidade com custo em PM. O custo em PM para usá-la é reduzido em –2 PM (cumulativo com outras reduções). Além disso, agora você pode gastar o dinheiro guardado!"
+  },
+  {
+   "id": "salvacao",
+   "nome": "Salvação",
+   "fonte": "herois",
+   "pagina": 293,
+   "texto": "Você deseja ajudar, encontrar ou resgatar uma pessoa necessitada, perdida ou aprisionada. Como alternativa, pode querer ajudar toda uma população. Por exemplo, quer libertar seu irmão da Fortaleza Hardof, devolver a divindade a Tilliann ou reformar toda a Favela dos Goblins.",
+   "beneficio": "Você recebe +2 na Defesa.",
+   "penalidade": "Você fica vulnerável.",
+   "conclusao": "Você recebe +2 na Defesa e em testes de resistência, além de um parceiro mestre de um tipo a sua escolha."
+  },
+  {
+   "id": "vinganca",
+   "nome": "Vingança",
+   "fonte": "herois",
+   "pagina": 293,
+   "texto": "Você quer matar, prender ou punir uma pessoa ou monstro que lhe fez um grande mal. Seja quem for, deve ser um vilão poderoso: Hermann Von Krauser, Ferren Asloth ou mesmo Gatzvalith!",
+   "beneficio": "Uma vez por rodada, você recebe +5 em uma rolagem de dano.",
+   "penalidade": "Você fica fraco.",
+   "conclusao": "Você recebe +1 em Força e um poder de combate a sua escolha."
+  }
+ ],
+ "papeis": [
+  {
+   "id": "advogado",
+   "nome": "Advogado",
+   "fonte": "herois",
+   "pagina": 294,
+   "bonus": "Se for o advogado, você recebe +1 ponto de mana.",
+   "texto": "O papel do advogado é simples: ajudar o grupo com regras. Ao contrário de outros papéis, o jogador deve conhecer bem o sistema e saber onde encontrar a maior parte das informações. Faz parte de seu trabalho auxiliar jogadores novatos, achar regras no livro quando o mestre pede e até dar palpites (quando for solicitado) sobre otimização de fichas de seus colegas. Em suma, é um auxiliar de regras da mesa toda.\n\nSe for o advogado, você recebe +1 ponto de mana."
+  },
+  {
+   "id": "arquivista",
+   "nome": "Arquivista",
+   "fonte": "herois",
+   "pagina": 294,
+   "bonus": "Se for o arquivista, você recebe +1 em Diplomacia.",
+   "texto": "O arquivista anota nomes de NPCs e lugares, acontecimentos importantes, objetivos que outros jogadores tenham declarado e que possam esquecer (“Se um dia formos a Valkaria, quero procurar Lorde Niebling!”), além das relações entre os coadjuvantes mais importantes. Em suma, ele ajuda o mestre e os jogadores a lembrar de informações da história, impedindo que sejam ignoradas ou confundidas.\n\nSe for o arquivista, você recebe +1 em Diplomacia."
+  },
+  {
+   "id": "bibliotecario",
+   "nome": "Bibliotecário",
+   "fonte": "herois",
+   "pagina": 294,
+   "bonus": "Se for o bibliotecário, você recebe +1 em Conhecimento.",
+   "texto": "O bibliotecário é o guardião das informações que o grupo possui sobre o cenário. O jogador não precisa necessariamente conhecer muito sobre Arton. Contudo, assim que o grupo descobre algo digno de nota (por exemplo, a história da Revolta dos Três ou a estrutura dos exércitos da Supremacia Purista), o bibliotecário faz uma anotação sobre isso, com o livro e a página onde a informação pode ser encontrada para consulta. Grupos que estejam conhecendo o cenário aos poucos podem se beneficiar muito de um bibliotecário.\n\nSe for o bibliotecário, você recebe +1 em Conhecimento."
+  },
+  {
+   "id": "cartografo",
+   "nome": "Cartógrafo",
+   "fonte": "herois",
+   "pagina": 294,
+   "bonus": "Se for o cartógrafo, você recebe +1 em Sobrevivência.",
+   "texto": "O cartógrafo mapeia o terreno onde o grupo está — seja uma masmorra, sejam ermos em que eles possam se perder. Em grupos que não usam mapas de batalha, o cartógrafo deve manter um controle sobre onde cada personagem e NPC está num combate, além de suas posições relativas (para flanquear, por exemplo). Caso a campanha envolva longas viagens, o cartógrafo deve saber a distância aproximada dos principais pontos de interesse. Se o grupo calcular mantimentos de forma rígida, o cartógrafo pode auxiliar o tesoureiro a manter esse controle durante viagens.\n\nSe for o cartógrafo, você recebe +1 em Sobrevivência."
+  },
+  {
+   "id": "enfermeiro",
+   "nome": "Enfermeiro",
+   "fonte": "herois",
+   "pagina": 295,
+   "bonus": "Se for o enfermeiro, você recebe +1 em Cura.",
+   "texto": "O enfermeiro mantém o controle de condições e penalidades que afetam os membros do grupo, totais de PV e suprimentos de cura. Se houver personagens sangrando, ele lembra dos testes de Constituição. Além disso, alerta os demais sobre companheiros prestes a morrer.\n\nSe for o enfermeiro, você recebe +1 em Cura."
+  },
+  {
+   "id": "estrategista",
+   "nome": "Estrategista",
+   "fonte": "herois",
+   "pagina": 295,
+   "bonus": "Se for o estrategista, você recebe +1 em Guerra.",
+   "texto": "O estrategista mantém o controle da iniciativa e das informações dos efeitos que afetam os personagens em combate. É dever dele lembrar os demais de bônus temporários (como pelo poder Comandar ou pela Aura Sagrada do paladino) e ter uma ideia geral dos principais poderes de combate de cada um, para que o grupo não ignore possibilidades em batalha.\n\nSe for o estrategista, você recebe +1 em Guerra."
+  },
+  {
+   "id": "teratologo",
+   "nome": "Teratólogo",
+   "fonte": "herois",
+   "pagina": 295,
+   "bonus": "Se for o teratólogo, você recebe +1 em Misticismo.",
+   "texto": "O teratólogo mantém o controle sobre habilidades e fraquezas de monstros e inimigos que os personagens conheçam. Por exemplo, depois que o grupo encontra pela primeira vez um troll, o teratólogo pode anotar sua habilidade de regeneração, então lembrar a todos do que sabem da próxima vez. Não serve apenas para limitar as ações dos jogadores: também registra estratégias e vulnerabilidades. Este papel também pode ser útil para lembrar o mestre de habilidades e fraquezas de inimigos.\n\nSe for o teratólogo, você recebe +1 em Misticismo."
+  },
+  {
+   "id": "tesoureiro",
+   "nome": "Tesoureiro",
+   "fonte": "herois",
+   "pagina": 295,
+   "bonus": "Se for o tesoureiro, você recebe +1 em Nobreza ou em um Ofício.",
+   "texto": "Responsável por anotar os bens do grupo. Quando o grupo encontra um tesouro, o tesoureiro divide-o entre todos igualmente, tendo a palavra final sobre quem ficará com um item específico. Uma vez que o item esteja com um personagem, não é mais responsabilidade do tesoureiro.\n\nBens de propriedade coletiva são de responsabilidade do tesoureiro. Ele também mantém o controle sobre quanto cada um investiu em uma propriedade coletiva, para garantir que todos estejam contribuindo.\n\nSe for o tesoureiro, você recebe +1 em Nobreza ou em um Ofício."
+  },
+  {
+   "id": "xerife",
+   "nome": "Xerife",
+   "fonte": "herois",
+   "pagina": 295,
+   "bonus": "Se for o xerife, você recebe +1 em Iniciativa.",
+   "texto": "Alguns grupos têm pouco tempo para jogar. Assim, qualquer indecisão exagerada (como demorar uma hora para abrir uma porta) pode prejudicar a sessão. Também podem sofrer outras limitações — jogam online com conexões ruins ou têm muitos jogadores. Outros grupos, mesmo sem nenhum desses problemas, são apenas indecisos demais. Seja pelo motivo que for, às vezes alguns grupos simplesmente perdem muito tempo sem que ninguém se divirta.\n\nO xerife é um jogador que o mestre pode contactar discretamente (pela internet, sussurrando ou por um bilhete) para ajudá-lo a empurrar o grupo para a frente. Não se trata de fazer a história acontecer de uma determinada maneira — apenas de fazê-la acontecer! Por exemplo, o mestre pode dizer ao xerife “Essa porta não tem nada de especial, chega de discutir sobre ela” ou “O velhinho dormindo num canto não é um avatar de Khalmyr”. Outras responsabilidades do xerife podem ser ajudar o mestre a conter o número de piadas (desde que isso não vá prejudicar a diversão do grupo) ou servir de “voz do bom senso”, evitando decisões absurdas ou que resultarão no fim da campanha. Em suma, o xerife é um auxiliar do mestre, alguém que abre mão de algumas surpresas e ajuda o jogo a “andar”.\n\nSe for o xerife, você recebe +1 em Iniciativa."
+  }
+ ]
+}
