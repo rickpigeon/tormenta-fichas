@@ -1,0 +1,38 @@
+{
+ "pistola-de-duelo": [],
+ "revolver": [],
+ "canhao-de-chao": [
+  "desbalanceada"
+ ],
+ "escopeta": [],
+ "rifle": [],
+ "bumerangue": [
+  "arremesso"
+ ],
+ "lamina-retratil": [
+  "agil"
+ ],
+ "piolet": [
+  "agil"
+ ],
+ "sabre-flexivel": [
+  "agil"
+ ],
+ "yedo": [
+  "versatil",
+  "leve"
+ ],
+ "foice-e-corrente": [
+  "agil",
+  "alongada",
+  "dupla",
+  "arremesso"
+ ],
+ "wol-do": [
+  "alongada",
+  "leve"
+ ],
+ "leque-skyfall": [
+  "agil"
+ ]
+}
