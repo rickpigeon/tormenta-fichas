@@ -18,6 +18,7 @@ App local (abre `index.html` por `file://`, scripts clássicos, sem build), irm�
 | `atlas` | Atlas de Arton | impressa (PDF − 2) |
 | `cdr` | Coração de Rubi | impressa (PDF − 1) |
 | `skyfall` | Skyfall RPG: O Mundo das Quedas (HTML) | o "p. N" que aparece no texto |
+| `skyfall` + `mesa: true` | material da mesa para o Skyfall, que não está no livro (hoje só a maldição Retornado, em `skyfall-mesa.texto.json`); entra com o Skyfall e aparece como "regra da mesa" | sem página |
 | `guia` | Guia de Deuses Menores v1.1 (texto lido do documento da mesa, `deuses-menores.texto.json`); livro que se liga no Início, como os outros | impressa (PDF − 2) |
 
 Ferramentas da skill (pasta `~/.claude/skills/tormenta`, rode de lá): `node scripts/buscar.mjs "termo" [--livro x]`, `node scripts/pagina.mjs <livro> <pág> [<pág-final>]`, `references/indice.tsv` (índice de nomes com tipo e página), `references/resumos/*.md` (resumos por capítulo, com as erratas em "Observações do leitor"). O **texto bruto é a fonte da verdade**; os resumos ajudam a achar e conferir.
@@ -60,6 +61,7 @@ Um objeto com as coleções do seu domínio. Campos comuns a toda entrada: `id`,
 - `melhorias`, `materiais`, `encantos`: `{id, nome, fonte, pagina, para, preRequisito, texto}` (`para`: array de `arma armadura escudo esoterico ferramenta vestuario`).
 - `itensMagicos`: `{id, nome, fonte, pagina, tipo, categoria, preco, texto}` (`tipo`: `arma armadura escudo acessorio pocao pergaminho esoterico outro`; `categoria`: `menor medio maior`).
 - `distincoes`: `{id, nome, fonte, pagina, conceito, admissao, marca:{nome, pagina, texto}, preRequisitos:{classes, racas, deuses, outros}, poderes:[{id, nome, pagina, texto, preRequisito}]}`.
+- `maldicoes` (Skyfall): `{id, nome, fonte, pagina, descricao, habilidades:[{id, nome, pagina, texto}], poderes:[{id, nome, pagina, texto, preRequisito, execucao?}], prejuizos?:[{id, nome, texto}]}`. As da mesa levam também `mesa: true` e `nomeOriginal` (o nome no documento de apoio), vêm sem `pagina` e ficam depois das do livro. `execucao` ("Passivo", "Reação • 2 PM") aparece na lista de poderes; `prejuizos` aparecem no passo Raça e no anexo do PDF.
 - `pericias`, `condicoes`, `regrasOpcionais`, coleções do Skyfall: ver a tarefa de cada domínio.
 
 ## Mecânica (`js/dados/mec-<dominio>.js`)
@@ -125,7 +127,7 @@ Condições opcionais em qualquer efeito: `semPesada: true`, `soPesada: true`, `
 
 ### Escolhas `{ id, tipo, rotulo, ... }`
 
-`atributos {quantidade, valor, excluir?}` · `pericias {quantidade, lista?}` (lista = ids; sem lista = qualquer) · `pericia {lista?}` · `poder {grupo?, rotulo}` (poder geral do grupo) · `magia {circulo, tipoMagia: 'arcana'|'divina'|'qualquer', escolas?, atributos?}` · `opcao {opcoes: [textos]}` · `oficio` · `arma {filtro?}` · `armadura` · `proficiencia` · `itemLivre {limiteTS}` · `idiomas {quantidade}`. Precisou de outra coisa: `opcao` ou `resumo`; não invente tipo novo.
+`atributos {quantidade, valor, excluir?}` · `pericias {quantidade, lista?}` (lista = ids; sem lista = qualquer) · `pericia {lista?}` · `poder {grupo?, rotulo}` (poder geral do grupo; com `fontes: ['legado'|'concedido'|…]`, só as abas dessas fontes, como na Memória Póstuma do Retornado) · `magia {circulo, tipoMagia: 'arcana'|'divina'|'qualquer', escolas?, atributos?}` · `opcao {opcoes: [textos]}` · `oficio` · `arma {filtro?}` · `armadura` · `proficiencia` · `itemLivre {limiteTS}` · `idiomas {quantidade}`. Precisou de outra coisa: `opcao` ou `resumo`; não invente tipo novo.
 
 ### Por domínio
 

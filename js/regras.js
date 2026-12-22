@@ -55,6 +55,8 @@
 
   // ---------- livros e regras opcionais ligados ----------
   // o Skyfall começa desligado; os outros livros (o Guia de Deuses Menores incluído) começam ligados
+// material da mesa para o Skyfall (mesa: true): não está no livro; aparece assim no lugar de "Skyfall p. N"
+const LIVRO_MESA = 'Skyfall, regra da mesa';
 const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'skyfall' ? !!(estado.fontes || {}).skyfall : (estado.fontes || {})[fonte] !== false);
   const ativo = (estado, x) => !!x && livroAtivo(estado, x.fonte);
   const opcional = (estado, id) => !!(estado.opcionais || {})[id];
@@ -405,7 +407,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     // maldição (Skyfall p. 22): as habilidades da maldição; os poderes vêm pelas vagas de nível
     const maldicao = sky ? d.maldicoesPorId[estado.maldicao] || null : null;
     if (maldicao) maldicao.habilidades.forEach((h) => add({
-      chave: 'maldicao.' + h.id, tipo: 'maldicao', nome: h.nome, pagina: h.pagina || maldicao.pagina, livro: 'Skyfall', resumo: val(h.resumo, nivel, E), texto: h.texto,
+      chave: 'maldicao.' + h.id, tipo: 'maldicao', nome: h.nome, pagina: h.pagina || maldicao.pagina, livro: maldicao.mesa ? LIVRO_MESA : 'Skyfall', mesa: !!maldicao.mesa, resumo: val(h.resumo, nivel, E), texto: h.texto,
       efeitos: val(h.efeitos, nivel, E), escolhas: comChave('maldicao.' + h.id, val(h.escolhas, nivel, E)), porPoderDeMaldicao: h.porPoderDeMaldicao || null, maldicaoId: maldicao.id,
     }));
 
@@ -677,7 +679,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         const inst = fontes.filter((f) => f.poder && f.poder.id === p.id).length;
         const prefixo = inst ? `poder.${p.id}#${inst + 1}` : 'poder.' + p.id;
         criadas.push(add({
-          chave: 'poder.' + pe.chave, tipo: tipoFonte, nome, pagina: p.pagina, livro: d.sigla(p.fonte || p.livro), resumo: val(p.resumo, nivelP, E, c) || (unico && unico.resumo) || null, texto: p.texto,
+          chave: 'poder.' + pe.chave, tipo: tipoFonte, nome, pagina: p.pagina, livro: p.mesa ? LIVRO_MESA : d.sigla(p.fonte || p.livro), mesa: !!p.mesa, resumo: val(p.resumo, nivelP, E, c) || (unico && unico.resumo) || null, texto: p.texto,
           efeitos, escolhas: comChave(prefixo, [...lista(val(p.escolhas, nivelP, E, c)), ...lista(unico && val(unico.escolhas, nivel, E))]), poder: p, param: pe.param, de: pe.de, escolhaChave: pe.chave,
           nivelVaga: pe.nivelVaga || null, classeId: pe.deClasse || null, deOrigem: !!pe.deOrigem, concedidoDevocao: !!pe.concedidoDevocao, deSlot: !!pe.deSlot, unico, concede, concedidoPor: pe.concedidoPor || null,
         }));

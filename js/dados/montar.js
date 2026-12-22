@@ -151,13 +151,15 @@
   const racas = [...racasLivros, ...legados];
   const racasPorId = porId(racas);
   const mecMaldicoes = mec.maldicoes || {};
-  const maldicoes = lista(ger.maldicoes).map((t) => montarRaca(t, mecMaldicoes[t.id] || {}, { fonte: 'skyfall', skyfall: true, maldicao: true }));
+  // as do livro primeiro; as da mesa (mesa: true, dados/fonte/skyfall-mesa.texto.json) depois
+  const maldicoes = lista(ger.maldicoes).map((t) => montarRaca(t, mecMaldicoes[t.id] || {}, { fonte: 'skyfall', skyfall: true, maldicao: true }))
+    .sort((x, y) => (x.mesa ? 1 : 0) - (y.mesa ? 1 : 0));
   const maldicoesPorId = porId(maldicoes);
 
   // poderes de legados e maldições (Skyfall): mecânica em mec.poderesSkyfall (mapa único)
   const poderesSkyfall = [];
   [...legados, ...maldicoes].forEach((r) => r.poderesTexto.forEach((p) => {
-    poderesSkyfall.push(comMec(p, (mec.poderesSkyfall || {})[p.id], { grupo: r.legado ? 'legado' : 'maldicao', de: r.id, fonte: 'skyfall', livro: 'skyfall' }));
+    poderesSkyfall.push(comMec(p, (mec.poderesSkyfall || {})[p.id], { grupo: r.legado ? 'legado' : 'maldicao', de: r.id, fonte: 'skyfall', livro: 'skyfall', ...(r.mesa ? { mesa: true } : {}) }));
   }));
   const poderesSkyfallPorId = porId(poderesSkyfall);
 

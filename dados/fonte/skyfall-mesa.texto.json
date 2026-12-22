@@ -1,0 +1,74 @@
+{
+  "_sobre": "Material da mesa para o Skyfall (não está no livro do Skyfall). Maldição Retornado: texto literal do PDF do usuário \"Maldição: Esqueleto\" (v4, \"Adaptação de Maldição para Mundo das Quedas (baseado em Skyfall RPG)\", material de apoio para mesa), recebido em 22/12/2026. A pedido do usuário, a maldição passou a se chamar Retornado: trocado só o nome dela (título e \"Um Esqueleto conserva\" → \"Um Retornado conserva\"); o resto (Natureza Esquelética, Manipulação Esquelética, \"partes do próprio esqueleto\") ficou como no PDF. Sem página: o app mostra \"regra da mesa\" no lugar do link para o livro.",
+  "maldicoes": [
+    {
+      "id": "retornado",
+      "nome": "Retornado",
+      "fonte": "skyfall",
+      "mesa": true,
+      "nomeOriginal": "Esqueleto",
+      "descricao": "Quando a morte não encerra a história, o corpo pode retornar apenas como arma, ruína ou memória teimosa. Um Retornado conserva consciência, técnica e vontade própria, mas sua existência é sustentada por uma maldição que troca calor, sustento e estabilidade por resistência incomum e truques anatômicos.",
+      "habilidades": [
+        {
+          "id": "natureza-esqueletica",
+          "nome": "Natureza Esquelética",
+          "texto": "Você é uma criatura do tipo morto-vivo, recebe visão no escuro e é imune a efeitos de cansaço, metabólicos, de trevas e de veneno, além de não precisar respirar, alimentar-se ou dormir. Em contrapartida, efeitos mágicos de cura de luz causam dano a você, você não se beneficia de itens da categoria alimentação e dano de trevas recupera seus PV (o mestre pode limitar a conversão por cena para evitar abusos)."
+        },
+        {
+          "id": "preco-da-nao-vida",
+          "nome": "Preço da Não Vida",
+          "texto": "Você precisa passar oito horas sob a luz de estrelas ou no subterrâneo. Se cumprir isso, recupera PV e PM por descanso em condições normais (sem ser afetado por condições boas ou ruins de descanso); caso contrário, sofre os efeitos de fome/exaustão da maldição."
+        }
+      ],
+      "poderes": [
+        {
+          "id": "armadura-ossea-retornado",
+          "nome": "Armadura Óssea",
+          "execucao": "Passivo",
+          "texto": "Você recebe redução de corte, frio e perfuração 5.",
+          "preRequisito": null
+        },
+        {
+          "id": "explosao-ossea-retornado",
+          "nome": "Explosão Óssea",
+          "execucao": "Reação • 2 PM",
+          "texto": "Sempre que sofrer dano, você pode gastar 2 PM para soltar partes do próprio esqueleto e absorver o impacto, reduzindo o dano sofrido à metade. Você também pode usar essa reação para negar uma manobra de combate contra você (como agarrar, empurrar ou derrubar). Isso deixa você fraco de forma cumulativa (duas vezes: debilitado; três vezes: inconsciente), até recolher os ossos (uma ação completa) ou até o fim do dia.",
+          "preRequisito": null
+        },
+        {
+          "id": "manipulacao-esqueletica-retornado",
+          "nome": "Manipulação Esquelética",
+          "execucao": "Ação de Movimento • 1 PM",
+          "texto": "Você pode gastar uma ação de movimento e 1 PM para estender os braços (+1,5m de alcance natural), alongar as pernas (+3m de deslocamento terrestre) ou transformar-se numa pilha de ossos (+5 em Furtividade; nessa forma você só pode fazer reações ou cancelar esse efeito). A manipulação dura até o fim da cena, até você usar outra manipulação ou até cancelar o efeito como uma ação livre.",
+          "preRequisito": null
+        },
+        {
+          "id": "memoria-postuma-retornado",
+          "nome": "Memória Póstuma",
+          "execucao": "Passivo",
+          "texto": "Você se torna treinado em uma perícia (não precisa ser da sua classe) ou recebe um poder de legado ou um poder concedido da sua deidade à sua escolha.",
+          "preRequisito": null
+        },
+        {
+          "id": "ossos-afiados-retornado",
+          "nome": "Ossos Afiados",
+          "execucao": "Passivo",
+          "texto": "Você recebe +2 em Intimidação e +2 em rolagens de dano com armas naturais e ataques desarmados.",
+          "preRequisito": null
+        }
+      ],
+      "prejuizos": [
+        {
+          "id": "corpo-instavel",
+          "nome": "Corpo Instável",
+          "texto": "Usar Explosão Óssea em sequência cobra um preço severo na sua integridade física, e o odor/silhueta de ossada dificultam passar despercebido entre vivos sem disfarce ou cobertura."
+        },
+        {
+          "id": "sem-refeicoes-nem-luz-amiga",
+          "nome": "Sem Refeições nem Luz Amiga",
+          "texto": "Poções alimentícias não funcionam e magias de cura ligadas à luz punem sua estrutura."
+        }
+      ]
+    }
+  ]
+}

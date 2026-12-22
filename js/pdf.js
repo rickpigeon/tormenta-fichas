@@ -44,6 +44,8 @@
     return (s) => {
       let out = '';
       for (const ch of String(s ?? '')) {
+        // quebra de linha dos campos multilinha: a Helvetica não codifica "\n", mas o campo precisa dela (senão vira "?")
+        if (ch === '\n') { out += ch; continue; }
         if (cache.has(ch)) { out += cache.get(ch); continue; }
         let r = TROCAS[ch];
         if (r === undefined) {
@@ -243,7 +245,8 @@
     const linhasProf = [];
     linhasProf.push(['Armas simples', ...ficha.proficiencias.map((x) => x.toLowerCase())].join(', ') + '.');
     if (ficha.sentidos.length) linhasProf.push('Sentidos: ' + ficha.sentidos.join(', ') + '.');
-    if (ficha.rd) linhasProf.push(`RD ${ficha.rdTexto || ficha.rd}.`);
+    // RD só de alguns tipos (Armadura Óssea do osteon e do Retornado) também entra: rd geral é 0, rdTexto traz os tipos
+    if (ficha.rd || ficha.rdTexto) linhasProf.push(`RD ${ficha.rdTexto || ficha.rd}.`);
     if ((ficha.imunidades || []).length) linhasProf.push('Imunidade: ' + ficha.imunidades.join(', ') + '.');
     if ((ficha.idiomas || []).length) linhasProf.push('Idiomas: ' + ficha.idiomas.join(', ') + '.');
     if (ficha.limiteVestidos !== 4) linhasProf.push(`Itens vestidos: até ${ficha.limiteVestidos}.`);
@@ -430,9 +433,11 @@
     }
 
     if (ficha.raca) {
-      secao((ficha.raca.skyfall ? 'Legado: ' : 'Raça: ') + ficha.raca.nome);
+      secao((ficha.raca.skyfall ? 'Legado: ' : 'Raça: ') + ficha.raca.nome + (ficha.maldicao ? ' · maldição ' + ficha.maldicao.nome : ''));
       texto(`${ficha.raca.atributos || ''}. ${ficha.raca.livro || ''} p. ${ficha.raca.pagina}.`, { fonte: helvI, tamanho: 7.5, cor: cinza, depois: 4 });
       ficha.fontes.filter((f) => ['habilidade-raca', 'legado-poder', 'maldicao'].includes(f.tipo)).forEach((f) => item(f.nome, f.texto, ref(f)));
+      // prejuízos e contrapesos da maldição (os da mesa, como o Retornado, trazem esta parte à parte)
+      if (ficha.maldicao) (ficha.maldicao.prejuizos || []).forEach((p) => item(`${p.nome} (prejuízo de ${ficha.maldicao.nome})`, p.texto, ficha.maldicao.mesa ? 'Skyfall, regra da mesa' : 'Skyfall'));
     }
     // uma seção por classe; em multiclasse cada uma com o seu nível de classe (LB p. 35)
     ficha.classes.forEach(({ classe: c, nivel: nc }, i) => {

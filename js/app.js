@@ -246,6 +246,12 @@
     return p ? `<span class="pag">${esc(s)}\u00a0p.\u00a0${esc(p)}</span>` : '';
   }
   const textoPag = (fonte, p) => (p ? `${siglaDe(fonte)}\u00a0p.\u00a0${p}` : siglaDe(fonte));
+  // material da mesa para o Skyfall (mesa: true, como a maldição Retornado): não está no livro, então sem link nem página
+  const MESA = 'regra da mesa';
+  const pagMesa = () => `<span class="pag" title="Material da mesa: não está no livro do Skyfall">${MESA}</span>`;
+  const pagDe = (x, fonte, p, ancora) => (x && x.mesa ? pagMesa() : pag(fonte, p, ancora));
+  const textoPagDe = (x, fonte, p) => (x && x.mesa ? MESA : textoPag(fonte, p));
+  const tagDe = (x) => (x && x.mesa ? '<span class="fonte-tag sky" title="Material da mesa para o Skyfall (não está no livro)">Mesa</span>' : fonteTag(x && x.fonte));
 
   function descreverEfeito(e) {
     switch (e.t) {
@@ -393,7 +399,7 @@
   const LIVROS_LIGAVEIS = ['herois', 'deuses', 'guia', 'ameacas', 'atlas', 'cdr'];
   /** O que cada livro acrescenta, contado nos próprios dados. */
   function conteudoDoLivro(f) {
-    const c = (xs) => xs.filter((x) => x.fonte === f).length;
+    const c = (xs) => xs.filter((x) => x.fonte === f && !x.mesa).length;
     const partes = [
       [c(D.racas.filter((r) => !r.legado)), 'raça', 'raças'], [c(D.racas.filter((r) => r.legado)), 'legado', 'legados'], [c(D.maldicoes), 'maldição', 'maldições'],
       [c(D.classes), 'classe', 'classes'], [c(D.origens), 'origem', 'origens'], [c(D.poderes) + c(D.poderesSkyfall), 'poder', 'poderes'],
@@ -415,9 +421,11 @@
   function cartaoSkyfall() {
     const on = sky();
     const ad = conteudoDoLivro('skyfall');
+    const daMesa = D.maldicoes.filter((m) => m.mesa).map((m) => m.nome);
+    const txtMesa = daMesa.length ? ` (mais ${daMesa.length === 1 ? 'a maldição' : 'as maldições'} ${daMesa.join(' e ')}, material da mesa que não está no livro)` : '';
     return `<section class="cartao-skyfall ${on ? 'ligado' : ''}" aria-labelledby="tit-skyfall">
       <label class="check grande"><input type="checkbox" data-mudar="skyfall" ${on ? 'checked' : ''} data-foco="skyfall"> <span id="tit-skyfall"><b>Estou usando o Skyfall RPG</b> <small>suplemento de Tormenta20 (Capycat Games)</small></span></label>
-      <p class="dica">${on ? 'Ligado: o Skyfall entra junto com Tormenta20.' : 'Marque para jogar com o Skyfall junto com Tormenta20.'} Ele acrescenta ${esc(ad)}, além dos Pontos de Sombra e de Catarse, dos idiomas de Opath e das linhagens novas do feiticeiro (Skyfall pp. 5–49). Legados ficam no passo Raça, a maldição também; trilhas no passo Trilha, que aparece na barra (valem a partir do 2º nível); deusas no passo Devoção. Cada deusa oferece também os poderes concedidos dos deuses de Arton que o mapa da mesa põe sob ela: os do Panteão e os deuses menores dos livros ligados (Deuses de Arton e Guia de Deuses Menores).</p>
+      <p class="dica">${on ? 'Ligado: o Skyfall entra junto com Tormenta20.' : 'Marque para jogar com o Skyfall junto com Tormenta20.'} Ele acrescenta ${esc(ad)}, além dos Pontos de Sombra e de Catarse, dos idiomas de Opath e das linhagens novas do feiticeiro (Skyfall pp. 5–49). Legados ficam no passo Raça, a maldição também${esc(txtMesa)}; trilhas no passo Trilha, que aparece na barra (valem a partir do 2º nível); deusas no passo Devoção. Cada deusa oferece também os poderes concedidos dos deuses de Arton que o mapa da mesa põe sob ela: os do Panteão e os deuses menores dos livros ligados (Deuses de Arton e Guia de Deuses Menores).</p>
       <div class="exportar"><a class="btn" href="${esc(D.SKYFALL_URL)}" target="_blank" rel="noopener" data-skyfall="1">${ic('livro')}Abrir o livro do Skyfall</a>${on ? '<span class="dica">Todo “Skyfall p. N” do app abre a página certa do livro, ao lado.</span>' : ''}</div>
     </section>`;
   }
@@ -630,9 +638,10 @@
     const m = D.maldicoesPorId[estado.maldicao];
     return `<section class="detalhe sem-anim" style="margin-top:20px"><h2 style="font-size:22px">Maldição <small class="pag">opcional</small></h2><div class="sub">${pag('skyfall', 22, 'maldicoes')}</div>
       <p class="dica">Uma maldição dá habilidades próprias; os poderes de maldição entram nas vagas de nível, no passo Poderes, e alguns pioram a maldição.</p>
-      <div class="radio-cartas"><button class="radio-carta" data-acao="maldicao" data-id="" aria-pressed="${!m}" data-foco="mald-"><b>Nenhuma</b><span>sem maldição</span></button>${D.maldicoes.map((x) => `<button class="radio-carta" data-acao="maldicao" data-id="${x.id}" aria-pressed="${m && m.id === x.id}" data-foco="mald-${x.id}"><b>${esc(x.nome)}</b><span>${esc((x.atributosTexto || x.descricao || '').replace(/\s+/g, ' ').slice(0, 110))}…</span></button>`).join('')}</div>
-      ${m ? `<div class="desc regra" style="margin-top:12px">${md(m.descricao)}</div>
-        ${m.habilidades.map((h) => { const f = ficha.fontes.find((x) => x.chave === 'maldicao.' + h.id); return `<section class="hab"><div class="hab-cab"><h3>${esc(h.nome)}</h3>${pag('skyfall', h.pagina || m.pagina, m.id)}</div>${f && f.resumo ? `<p class="hab-agora">${esc(f.resumo)}</p>` : ''}<div class="regra">${md(h.texto)}</div></section>`; }).join('')}
+      <div class="radio-cartas"><button class="radio-carta" data-acao="maldicao" data-id="" aria-pressed="${!m}" data-foco="mald-"><b>Nenhuma</b><span>sem maldição</span></button>${D.maldicoes.map((x) => `<button class="radio-carta" data-acao="maldicao" data-id="${x.id}" aria-pressed="${m && m.id === x.id}" data-foco="mald-${x.id}"><b>${esc(x.nome)}${x.mesa ? ' ' + tagDe(x) : ''}</b><span>${esc((x.atributosTexto || x.descricao || '').replace(/\s+/g, ' ').slice(0, 110))}…</span></button>`).join('')}</div>
+      ${m ? `${m.mesa ? `<div class="nota info" style="margin-top:12px">${ic('info')}<div><strong>${esc(m.nome)}</strong> é material da mesa, não está no livro do Skyfall${m.nomeOriginal ? ` (no documento de apoio ela se chama ${esc(m.nomeOriginal)})` : ''}. Segue as regras de maldição do livro (${pag('skyfall', 22, 'maldicoes')}): as duas habilidades vêm junto e os poderes entram nas vagas de nível.</div></div>` : ''}<div class="desc regra" style="margin-top:12px">${md(m.descricao)}</div>
+        ${m.habilidades.map((h) => { const f = ficha.fontes.find((x) => x.chave === 'maldicao.' + h.id); return `<section class="hab"><div class="hab-cab"><h3>${esc(h.nome)}</h3>${pagDe(m, 'skyfall', h.pagina || m.pagina, m.id)}</div>${f && f.resumo ? `<p class="hab-agora">${esc(f.resumo)}</p>` : ''}<div class="regra">${md(h.texto)}</div></section>`; }).join('')}
+        ${lista(m.prejuizos).length ? `<h3 class="secao" style="margin-top:16px">Prejuízos e contrapesos</h3>${lista(m.prejuizos).map((p) => `<section class="hab"><div class="hab-cab"><h3>${esc(p.nome)}</h3>${pagDe(m, 'skyfall', m.pagina, m.id)}</div><div class="regra">${md(p.texto)}</div></section>`).join('')}` : ''}
         ${escolhasDe((f) => f.chave.startsWith('maldicao.')) ? `<div class="escolhas-bloco"><h3>Suas escolhas</h3>${escolhasDe((f) => f.chave.startsWith('maldicao.'))}</div>` : ''}` : ''}
     </section>`;
   }
@@ -1087,6 +1096,7 @@
       if (e.tipo === 'poder') {
         const fontes = [];
         if (e.lista) fontes.push('lista');
+        else if (e.fontes) fontes.push(...lista(e.fontes));
         else {
           if (e.deClasse || e.classe) {
             const cids = e.deClasse ? (f.classeId ? [f.classeId] : ficha.progressao.ordem.filter((cid) => (ficha.progressao.niveis[cid] || 0) >= (e.excluirGrupos ? 2 : 1))) : [];
@@ -1251,7 +1261,7 @@
       const st = statusDoPoder(p, p.id, vg);
       corpo = `<div class="escolhido"><div class="slot-cab"><strong class="poder-nome">${esc(p.nome)}</strong><span class="tag-fonte ${esc((aba || '').split(':')[0])}">${esc(rotuloPoder(aba, p, val))}</span><span class="prereq ${st.cls}">${ic(st.icone)}${esc(st.txt)}</span></div>
         ${p.parametro ? controleParametro(p, vg, val) : ''}${escolhasDoPoder(vg)}
-        <details data-id="pe-${esc(vg.id)}"><summary>ler regra · ${pag(p.fonte || p.livro, p.pagina, p.id)}</summary><div class="regra">${md(p.texto)}</div></details>
+        <details data-id="pe-${esc(vg.id)}"><summary>ler regra · ${pagDe(p, p.fonte || p.livro, p.pagina, p.id)}</summary><div class="regra">${md(p.texto)}</div></details>
         ${aberto ? '' : `<div class="slot-acoes"><button class="btn peq" data-acao="abrir-vaga" data-id="${esc(vg.id)}">Trocar</button><button class="btn peq discreto" data-acao="poder" ${attrs} data-id="">Desfazer</button></div>`}</div>`;
     } else if (!aberto) {
       corpo = `<div class="slot-acoes"><button class="btn primario peq" data-acao="abrir-vaga" data-id="${esc(vg.id)}" data-foco="av-${esc(vg.id)}">${ic('mais')}Escolher poder</button></div>`;
@@ -1341,7 +1351,7 @@
       ${filtros2 ? `<div class="filtros">${filtros2}</div>` : ''}
       <div class="lista-itens" data-rolagem="lp-${esc(id)}">${itens.map(({ x, st, repetido }) => `<div class="it ${x.id === val.id && aba === abaVal ? 'marcado' : ''} ${st.cls === 'nao' || repetido ? 'bloqueado' : ''}">
         <div class="it-linha"><button class="marcador redondo" data-acao="poder" ${attrs} data-id="${x.id}" data-fonte="${fonteVal}" data-classe="${classeVal}" data-colecao="${colecao}" data-de="${esc(deDaAba || '')}" aria-pressed="${x.id === val.id}" ${repetido ? 'disabled' : ''} aria-label="Escolher ${esc(x.nome)}" data-foco="pd-${esc(id)}-${x.id}">${ic('check')}</button>
-          <span><span class="titulo">${esc(x.nome)}</span>${fonteTag(x.fonte)} <span class="meta">${aba === 'geral' ? (GRUPOS[x.grupo] || '') + ' · ' : ''}${deDeus(aba, x)}${x.entrada ? 'entrada · ' : ''}${esc(textoPag(x.fonte || x.livro, x.pagina))}${repetido ? ' · já escolhido' : ''}${x.repetivel ? ' · pode repetir' : ''}${x.magico ? ' · mágico' : ''}</span></span>
+          <span><span class="titulo">${esc(x.nome)}</span>${tagDe(x)} <span class="meta">${aba === 'geral' ? (GRUPOS[x.grupo] || '') + ' · ' : ''}${deDeus(aba, x)}${x.entrada ? 'entrada · ' : ''}${x.execucao ? esc(x.execucao) + ' · ' : ''}${esc(textoPagDe(x, x.fonte || x.livro, x.pagina))}${repetido ? ' · já escolhido' : ''}${x.repetivel ? ' · pode repetir' : ''}${x.magico ? ' · mágico' : ''}</span></span>
           <span class="prereq ${st.cls}" title="${esc(st.txt)}">${ic(st.icone)}<span class="oculto">${esc(st.txt)}</span></span></div>
         <details data-id="pd-${esc(id)}-${x.id}"><summary>${x.preRequisito ? `Pré-requisito: ${esc(x.preRequisito)} · ` : x.resumo ? esc(x.resumo) + ' · ' : ''}ler regra</summary><div class="texto-regra">${md(x.texto)}<p class="prereq ${st.cls}">${ic(st.icone)}${esc(st.txt)}</p></div></details></div>`).join('') || `<p class="dica" style="padding:12px 14px">${aba === 'distincao' && !deDaAba ? 'Escolha a distinção acima.' : 'Nenhum poder com esse filtro.'}</p>`}</div></div>`;
   }

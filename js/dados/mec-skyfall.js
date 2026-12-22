@@ -224,6 +224,16 @@
         'distante-da-morte': { resumo: 'Testes para estabilizar com CD 7 (em vez de 10)' },
       },
     },
+    // Retornado: material da mesa (dados/fonte/skyfall-mesa.texto.json), não está no livro
+    retornado: {
+      habilidades: {
+        'natureza-esqueletica': {
+          resumo: 'Morto-vivo; visão no escuro; imune a cansaço, metabolismo, trevas e veneno; não respira, não come, não dorme; cura de luz causa dano, itens de alimentação não funcionam, dano de trevas recupera PV',
+          efeitos: [{ t: 'tipoCriatura', v: 'morto-vivo' }, { t: 'sentido', v: 'visão no escuro' }, { t: 'imunidade', v: 'cansaço, efeitos metabólicos, trevas e veneno' }],
+        },
+        'preco-da-nao-vida': { resumo: 'Descanso de 8 h sob as estrelas ou no subterrâneo: recupera PV e PM sempre como em condição normal; senão, sofre a fome/exaustão da maldição' },
+      },
+    },
   };
 
   // ---------------------------------------------------------------- poderes de legado, de maldição e concedidos
@@ -356,6 +366,22 @@
     'cauda-funcional': { resumo: 'Saca um item com a cauda (1/turno); segura um escudo leve (sem atacar nem ceder o bônus)' },
     'manto-da-mae-sombra': { resumo: '+2 em Furtividade e Intimidação; alguém em alcance médio gasta PS: você rola dois dados no próximo teste', efeitos: [per('furtividade', 2), per('intimidacao', 2)] },
     'pacto-com-o-diabo': { resumo: '1 PM e ritual de 5 min: outra criatura define um curso de ação e gasta 1 PS; você ganha 1 PS temporário para ele (só um por vez)' },
+    // Retornado (material da mesa): ids com "-retornado" para não confundir com os poderes de osteon de Heróis
+    'armadura-ossea-retornado': { resumo: 'Redução de corte, frio e perfuração 5', efeitos: [{ t: 'rd', v: 5, tipo: 'corte' }, { t: 'rd', v: 5, tipo: 'frio' }, { t: 'rd', v: 5, tipo: 'perfuração' }] },
+    'explosao-ossea-retornado': { resumo: 'Reação + 2 PM ao sofrer dano: dano à metade, ou nega uma manobra contra você; fica fraco (cumulativo: 2× debilitado, 3× inconsciente) até recolher os ossos (completa) ou o fim do dia' },
+    'manipulacao-esqueletica-retornado': { resumo: 'Movimento + 1 PM (cena): +1,5m de alcance natural, +3m de deslocamento ou pilha de ossos (+5 em Furtividade, só reações)' },
+    'memoria-postuma-retornado': (() => {
+      const OP = ['Treinado em uma perícia', 'Um poder de legado', 'Um poder concedido da sua divindade'];
+      const v = (E) => escPod(E, 'memoria-postuma-retornado', 'memoria');
+      return {
+        resumo: (n, E) => ({ [OP[0]]: 'Treinado em uma perícia (de qualquer lista)', [OP[1]]: 'Um poder do seu legado', [OP[2]]: 'Um poder concedido da sua divindade' })[v(E)] || 'Treinado em uma perícia (de qualquer lista), um poder de legado ou um poder concedido da sua divindade',
+        escolhas: (n, E) => [{ id: 'memoria', tipo: 'opcao', opcoes: OP, rotulo: 'Memória Póstuma: o que recebe' }]
+          .concat(v(E) === OP[0] ? [{ id: 'pericias', tipo: 'pericias', quantidade: 1, rotulo: 'Memória Póstuma: perícia treinada (de qualquer lista)' }] : [])
+          .concat(v(E) === OP[1] ? [{ id: 'poder', tipo: 'poder', fontes: ['legado'], rotulo: 'Memória Póstuma: poder de legado' }] : [])
+          .concat(v(E) === OP[2] ? [{ id: 'poder', tipo: 'poder', fontes: ['concedido'], rotulo: 'Memória Póstuma: poder concedido' }] : []),
+      };
+    })(),
+    'ossos-afiados-retornado': { resumo: '+2 em Intimidação; +2 no dano com armas naturais e ataques desarmados', efeitos: [per('intimidacao', 2), { t: 'armaCond', alvo: 'natural', dano: 2 }] },
 
     // Poderes concedidos (pp. 43–44): um poder só pode ser recebido uma vez seguindo um dogma (p. 39)
     'a-civilidade-e-o-equilibrio': { resumo: 'Imune a efeitos de encantamento; +5 em Intuição para perceber mentiras; –5 em Enganação para mentir', efeitos: [{ t: 'imunidade', v: 'encantamento' }] },

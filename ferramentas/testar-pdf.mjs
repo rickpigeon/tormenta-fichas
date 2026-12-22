@@ -97,5 +97,18 @@ s.fontes = { ...s.fontes, skyfall: true };
   if (!/Sombra/i.test(tudo)) erros.push('Skyfall: PS/PC não aparecem na ficha');
 }
 
+// 5. maldição da mesa (Retornado), com anexo: habilidades no campo racial e o anexo gerado
+{
+  const r = JSON.parse(JSON.stringify(s));
+  r.maldicao = 'retornado'; r.nivel = 2;
+  r.escolhas[R.chaveVaga(2)] = { id: 'armadura-ossea-retornado', fonte: 'maldicao', colecao: 'skyfall' };
+  const { txt, doc } = await gerar('retornado', r, { anexo: true });
+  const tudo = ['Habilidades de Raça e Origem', 'caracteristicas', 'Anotações'].map((n) => { try { return txt(n); } catch (e) { return ''; } }).join(' ').replace(/\s+/g, ' ');
+  for (const n of ['Natureza Esquelética', 'Preço da Não Vida', 'Armadura Óssea']) if (!tudo.includes(n)) erros.push(`Retornado: "${n}" não aparece na ficha`);
+  if (doc.getPageCount() < 3) erros.push('Retornado: anexo não foi gerado');
+  if (!/RD corte 5; frio 5; perfuração 5/.test(txt('caracteristicas').replace(/\s+/g, ' '))) erros.push('Retornado: RD por tipo não aparece nas proficiências');
+  if (/\?/.test(txt('Habilidades de Raça e Origem'))) erros.push('quebra de linha virou "?" no campo multilinha');
+}
+
 if (erros.length) { console.log('FALHOU:\n - ' + erros.join('\n - ')); process.exit(1); }
 console.log('PDF ok.');

@@ -252,6 +252,40 @@ caso('Skyfall: trilha no passo próprio (Skyfall p. 24)', () => {
   igual('5º nível: pendência de continuar ou trocar no passo Trilha', f.pendencias.some((p) => p.passo === 'trilha' && /5º nível/.test(p.texto)), true);
 });
 
+caso('Skyfall: maldição Retornado (material da mesa)', () => {
+  const e = R.estadoNovo();
+  e.fontes = { ...e.fontes, skyfall: true };
+  const legado = D.racas.find((r) => r.legado);
+  e.raca = legado.id; e.classe = 'guerreiro'; e.origem = 'soldado'; e.maldicao = 'retornado'; e.nivel = 3;
+  e.escolhas[R.chaveVaga(2)] = { id: 'armadura-ossea-retornado', fonte: 'maldicao', colecao: 'skyfall' };
+  e.escolhas[R.chaveVaga(3)] = { id: 'memoria-postuma-retornado', fonte: 'maldicao', colecao: 'skyfall' };
+  e.escolhas['poder.memoria-postuma-retornado:memoria'] = 'Treinado em uma perícia';
+  e.escolhas['poder.memoria-postuma-retornado:pericias'] = ['misticismo'];
+  let f = R.calcular(e);
+  igual('as do livro vêm antes (Retornado por último)', D.maldicoes.map((m) => m.id), ['aetherideo', 'gorgon', 'sombrio', 'retornado']);
+  igual('maldição na ficha', f.maldicao && f.maldicao.nome, 'Retornado');
+  igual('duas habilidades da maldição', f.fontes.filter((x) => x.chave.startsWith('maldicao.')).map((x) => x.nome), ['Natureza Esquelética', 'Preço da Não Vida']);
+  igual('marcada como regra da mesa', f.fontes.filter((x) => x.chave.startsWith('maldicao.')).map((x) => x.livro), ['Skyfall, regra da mesa', 'Skyfall, regra da mesa']);
+  igual('visão no escuro', f.sentidos.includes('visão no escuro'), true);
+  igual('imunidades da Natureza Esquelética', f.imunidades.some((x) => /cansaço/.test(x)), true);
+  igual('Armadura Óssea: redução 5 de corte, frio e perfuração', ['corte', 'frio', 'perfuração'].every((t) => new RegExp(t + '[^,;]*5|5[^,;]*' + t).test(f.rdTexto || '')), true);
+  igual('Memória Póstuma: Misticismo treinada', f.pericia('misticismo').treinada, true);
+  igual('sem aviso de poder de outra maldição', f.avisos.filter((a) => /maldição/.test(a)), []);
+  e.escolhas['poder.memoria-postuma-retornado:memoria'] = 'Um poder de legado';
+  const pLeg = D.poderesSkyfall.find((p) => p.grupo === 'legado' && p.de === legado.id);
+  e.escolhas['poder.memoria-postuma-retornado:poder'] = { id: pLeg.id, fonte: 'legado', colecao: 'skyfall' };
+  f = R.calcular(e);
+  igual('Memória Póstuma: poder de legado entra', f.fontes.some((x) => x.poder && x.poder.id === pLeg.id), true);
+  igual('Memória Póstuma: a perícia saiu', f.pericia('misticismo').treinada, false);
+  e.fontes = { ...e.fontes, skyfall: false };
+  f = R.calcular(e);
+  igual('sem Skyfall, as habilidades da maldição saem', f.fontes.some((x) => x.chave.startsWith('maldicao.')), false);
+  igual('sem Skyfall, poder do Retornado esquecido na vaga gera aviso', f.avisos.some((a) => /Armadura Óssea é de Skyfall/.test(a)), true);
+  // o app limpa as vagas de maldição ao desligar o Skyfall
+  delete e.escolhas[R.chaveVaga(2)]; delete e.escolhas[R.chaveVaga(3)];
+  igual('sem Skyfall e sem as vagas, sem maldição', R.calcular(e).maldicao, null);
+});
+
 caso('Tabela 3-1 inteira (LB p. 140)', () => {
   igual('dinheiro por nível', D.dinheiroPorNivel, { 2: 300, 3: 600, 4: 1000, 5: 2000, 6: 3000, 7: 5000, 8: 7000, 9: 10000, 10: 13000, 11: 19000, 12: 27000, 13: 36000, 14: 49000, 15: 66000, 16: 88000, 17: 110000, 18: 150000, 19: 200000, 20: 260000 });
 });
