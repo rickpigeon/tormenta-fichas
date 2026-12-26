@@ -375,6 +375,89 @@ caso('Origem Duplo Feérico (Atlas p. 474)', () => {
   igual('mudou para a classe escolhida: a escolha deixa de valer', f.fontes.some((x) => x.chave === 'origem' && x.efeitos.some((y) => y.t === 'pm')), false);
 });
 
+caso('Skyfall: Devoto Verdadeiro dá os poderes da deusa e Oração Devota guarda a magia (Skyfall p. 30)', () => {
+  const e = R.estadoNovo();
+  e.fontes = { ...e.fontes, skyfall: true };
+  e.raca = 'humano'; e.classe = 'clerigo'; e.origem = 'acolito'; e.divindade = 'a-vida'; e.nivel = 2;
+  e.escolhas['trilha:2'] = 'devoto-verdadeiro';
+  e.escolhas['trilha.devoto-verdadeiro:deusa'] = 'A Vida';
+  const deusa = D.divindades.find((x) => x.id === 'a-vida').poderes;
+  let f = R.calcular(e);
+  const v1 = escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-1');
+  const v2 = escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-2');
+  igual('2º nível: duas vagas de poder concedido', [!!v1, !!v2], [true, true]);
+  igual('as vagas listam os poderes d’A Vida', [...(v1.lista || [])].sort(), [...deusa].sort());
+  igual('vagas vazias: pendência', f.pendencias.filter((p) => /Devoto Verdadeiro/.test(p.texto)).length, 2);
+  e.escolhas['trilha.devoto-verdadeiro:concedido-1'] = { id: deusa[0], fonte: 'lista' };
+  e.escolhas['trilha.devoto-verdadeiro:concedido-2'] = { id: deusa[1], fonte: 'lista' };
+  f = R.calcular(e);
+  igual('escolhidos: sem pendência da trilha', f.pendencias.filter((p) => /Devoto Verdadeiro/.test(p.texto)), []);
+  igual('escolhidos: sem aviso de poder concedido fora da devoção', f.avisos.filter((a) => /concedido/.test(a)), []);
+  igual('a 2ª vaga não repete a 1ª', escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-2').lista.includes(deusa[0]), false);
+  e.escolhas['devocao:poderes'] = [{ id: deusa[0] }];
+  delete e.escolhas['trilha.devoto-verdadeiro:concedido-1']; delete e.escolhas['trilha.devoto-verdadeiro:concedido-2'];
+  f = R.calcular(e);
+  const w2 = escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-2');
+  igual('já tinha um poder da deusa: a 2ª vaga vira poder geral', !!w2 && !w2.lista, true);
+  igual('a 1ª vaga deixa de fora o que já tinha', escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-1').lista.includes(deusa[0]), false);
+  e.nivel = 5; e.escolhas['trilha:5'] = 'devoto-verdadeiro';
+  f = R.calcular(e);
+  igual('5º nível: Devoto Verdadeiro Avançado abre a 3ª vaga', !!escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro.avancado:concedido-3'), true);
+  e.escolhas[R.chaveVaga(3)] = { id: 'oracao-devota', fonte: 'trilha', colecao: 'trilha', de: 'devoto-verdadeiro' };
+  f = R.calcular(e);
+  igual('Oração Devota sem magia: pendência', f.pendencias.some((p) => /Orar|Oração Devota/.test(p.texto)), true);
+  const pm = f.pm;
+  e.escolhas[R.chaveVaga(3)] = { ...e.escolhas[R.chaveVaga(3)], param: 'bencao' };
+  f = R.calcular(e);
+  igual('Oração Devota com magia: sem pendência', f.pendencias.some((p) => /Orar|Oração Devota/.test(p.texto)), false);
+  igual('Oração Devota: a magia entra na ficha', f.magias.some((m) => m.id === 'bencao'), true);
+  igual('Oração Devota: +1 PM por nível continua', f.pm, pm);
+});
+
+caso('Correções de 23/12: variante na complicação de classe, Tesoureiro, trilha +2, poções compradas, item à mão com preço, carga da mesa', () => {
+  const e = R.estadoNovo();
+  e.fontes = { ...e.fontes, skyfall: true };
+  e.opcionais = { complicacoes: true, 'papeis-no-grupo': true };
+  e.raca = 'humano'; e.classe = 'alquimista'; e.origem = 'acolito'; e.nivel = 5;
+  e.complicacao = 'trabalhador-ocupado';
+  let f = R.calcular(e);
+  igual('alquimista conta como inventor na complicação de classe (Heróis p. 22, 282)', f.avisos.filter((a) => /metade dos níveis/.test(a)), []);
+  e.papel = 'tesoureiro'; e.escolhas['classe:pericias'] = ['cura', 'fortitude', 'misticismo', 'oficio:cozinheiro'];
+  const tes = escolhaDoTipo(R.calcular(e), (x) => x.chave === 'papel:pericia');
+  igual('Tesoureiro: as opções são Ofícios específicos (Heróis p. 295)', tes.opcoes.includes('oficio') || !tes.opcoes.includes('oficio:cozinheiro'), false);
+  e.escolhas['papel:pericia'] = 'oficio:cozinheiro';
+  f = R.calcular(e);
+  const bonus = (id) => (f.pericias.find((p) => p.id === id) || { detalhes: [] }).detalhes.filter((d) => /Tesoureiro/.test(d.de)).length;
+  igual('Tesoureiro: +1 só no Ofício escolhido', [bonus('oficio:cozinheiro'), bonus('oficio:alquimista')], [1, 0]);
+
+  const n = R.estadoNovo();
+  n.fontes = { ...n.fontes, skyfall: true };
+  n.raca = 'humano'; n.classe = 'nobre'; n.origem = 'acolito'; n.nivel = 2;
+  n.escolhas['classe:pericias'] = ['guerra', 'intimidacao', 'nobreza', 'percepcao'];
+  n.escolhas['trilha:2'] = 'comandante';
+  f = R.calcular(n);
+  const g = f.pericias.find((p) => p.id === 'guerra');
+  igual('Guerra da classe + Comandante: sem aviso de repetida', f.avisos.filter((a) => /Guerra foi escolhida/.test(a)), []);
+  igual('Guerra da classe + Comandante: +2 da trilha (Skyfall p. 24)', g.detalhes.some((d) => d.v === 2 && /Comandante/.test(d.de)), true);
+
+  const dinheiro = f.equipamento.dinheiro;
+  n.equipamento = { ...n.equipamento, possuidos: [{ magico: 'pocao-de-curar-ferimentos-2d8-2-pv', qtd: 3, pagar: true }, { magico: 'manto-do-fascinio', pagar: false }] };
+  f = R.calcular(n);
+  const pocao = f.equipamento.itens.find((i) => i.chave === 'possuido.0');
+  igual('poção comprada: quantidade, preço e espaços', [pocao.qtd, pocao.valor, pocao.espacos], [3, 90, 1.5]);
+  igual('poção comprada sai do dinheiro; item mágico não marcado, não', f.equipamento.dinheiro, dinheiro - 90);
+  n.equipamento.possuidos[1].pagar = true;
+  igual('item mágico com preço, marcado: sai do dinheiro', R.calcular(n).equipamento.dinheiro, dinheiro - 90 - 4500);
+  n.equipamento = { ...n.equipamento, possuidos: [], extras: [{ nome: 'emulsão fabricada', espacos: 0.5, preco: 250 }, { nome: 'carta', espacos: 0 }] };
+  igual('item anotado com preço sai do dinheiro', R.calcular(n).equipamento.dinheiro, dinheiro - 250);
+  n.equipamento.extras = [{ nome: 'pedras', espacos: 60 }];
+  f = R.calcular(n);
+  igual('60 espaços de pedra: aviso de carga', f.avisos.some((a) => /Carga|Sobrecarregado/.test(a)), true);
+  n.equipamento.ignorarCarga = true;
+  f = R.calcular(n);
+  igual('não contar carga (regra da mesa): sem aviso e sem sobrecarga', [f.avisos.some((a) => /Carga|Sobrecarregado/.test(a)), f.sobrecarregado, f.cargaIgnorada], [false, false, true]);
+});
+
 caso('Tabela 3-1 inteira (LB p. 140)', () => {
   igual('dinheiro por nível', D.dinheiroPorNivel, { 2: 300, 3: 600, 4: 1000, 5: 2000, 6: 3000, 7: 5000, 8: 7000, 9: 10000, 10: 13000, 11: 19000, 12: 27000, 13: 36000, 14: 49000, 15: 66000, 16: 88000, 17: 110000, 18: 150000, 19: 200000, 20: 260000 });
 });

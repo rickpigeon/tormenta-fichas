@@ -361,7 +361,7 @@
           const grupos = [...new Set(e.cartas.map((c) => c.grupo))];
           return `<h3>${rotulo}</h3>${grupos.map((g) => `<p class="grupo-lista">${esc(g)}</p><div class="radio-cartas">${e.cartas.filter((c) => c.grupo === g).map((c) => `<button class="radio-carta" data-acao="escolha" data-chave="${e.chave}" data-v="${esc(c.v)}" aria-pressed="${v === c.v}" data-foco="${e.chave}|${esc(c.v)}"><b>${esc(c.nome)}</b><span>${esc(textoPag(c.fonte, c.pagina))} · ${esc(c.resumo || '')}</span></button>`).join('')}</div>`).join('')}`;
         }
-        return `<h3>${rotulo}</h3>${chipsUma(e.chave, (e.opcoes || []).map((o) => ({ v: o, n: primeiraMaiuscula(o) })), v)}`;
+        return `<h3>${rotulo}</h3>${chipsUma(e.chave, (e.opcoes || []).map((o) => ({ v: o, n: /^oficio:/.test(o) ? nomePer(o) : primeiraMaiuscula(o) })), v)}`;
       case 'magia': {
         const val = v || {};
         const ms = magiasDaEscolha(e).filter((x) => !(e.excluirMagias || []).includes(x.id));
@@ -1533,7 +1533,8 @@
     const lim = ficha.limiteCarga;
     const extras = lista(ficha.limiteCargaDet).slice(1).filter((x) => x.v);
     b.push(`<h2 class="secao">Mochila</h2>
-      <div class="carga"><span>Carga <strong class="num">${dec(carga)}</strong> de ${lim} espaços${ficha.sobrecarregado ? ' · <strong style="color:var(--sangue)">sobrecarregado</strong>' : ''}</span><div class="carga-barra ${ficha.sobrecarregado ? 'sobre' : ''}"><i style="transform:scaleX(${Math.min(1, carga / (lim * 2)).toFixed(3)})"></i></div><span class="pag">${extras.length ? `Limite: ${esc(lista(ficha.limiteCargaDet).map((x) => x.de + ' ' + num(x.v)).join(', '))}. ` : ''}10 espaços + 2 por ponto de Força (–1 por ponto negativo); acima disso, sobrecarregado (penalidade de armadura –5 e –3m), até o dobro (LB p. 141).</span></div>
+      <div class="carga"><span>Carga <strong class="num">${dec(carga)}</strong> de ${lim} espaços${ficha.sobrecarregado ? ' · <strong style="color:var(--sangue)">sobrecarregado</strong>' : ficha.cargaIgnorada ? ' · não contada (regra da mesa)' : ''}</span><div class="carga-barra ${ficha.sobrecarregado ? 'sobre' : ''}"><i style="transform:scaleX(${Math.min(1, carga / (lim * 2)).toFixed(3)})"></i></div><span class="pag">${extras.length ? `Limite: ${esc(lista(ficha.limiteCargaDet).map((x) => x.de + ' ' + num(x.v)).join(', '))}. ` : ''}10 espaços + 2 por ponto de Força (–1 por ponto negativo); acima disso, sobrecarregado (penalidade de armadura –5 e –3m), até o dobro (LB p. 141).</span></div>
+      <label class="check" style="margin:4px 0 10px"><input type="checkbox" data-mudar="ignorar-carga" ${estado.equipamento.ignorarCarga ? 'checked' : ''} data-foco="ignorar-carga"> <span>Não contar carga <span class="pag">(regra da mesa)</span><small class="bloco">Para a mesa que ignora peso, ou para quem guarda tudo numa mochila de carga sem fundo: a carga fica anotada, sem sobrecarga nem aviso.</small></span></label>
       <div class="rolavel"><table class="tabela"><thead><tr><th>Item</th><th class="n">Qtd</th><th class="n">Espaços</th><th>De onde</th><th></th></tr></thead><tbody>
       ${e2.itens.map((it) => {
         let acoes = '';
@@ -1544,7 +1545,7 @@
         if (mx) acoes += `<button class="btn peq discreto" data-acao="extra-remover" data-i="${mx[1]}" aria-label="Remover ${esc(it.nome)}">${ic('x')}</button>`;
         return `<tr><td>${esc(it.nome)}${metaItem(it.dados) ? ` <span class="pag">${esc(metaItem(it.dados))}</span>` : ''}</td><td class="n">${it.qtd}</td><td class="n">${dec(it.espacos)}</td><td class="pag">${esc(it.origem)}</td><td style="white-space:nowrap">${acoes}</td></tr>`;
       }).join('')}</tbody></table></div>
-      <div class="extra-linha"><label class="campo"><span>Anotar item à mão</span><input type="text" id="extra-nome" placeholder="ex.: carta da irmã"></label><label class="campo estreito"><span>Espaços</span><input type="number" id="extra-esp" min="0" step="0.5" value="0"></label><button class="btn" data-acao="extra-add">${ic('mais')}Anotar</button></div>`);
+      <div class="extra-linha"><label class="campo"><span>Anotar item à mão</span><input type="text" id="extra-nome" placeholder="ex.: carta da irmã"></label><label class="campo estreito"><span>Espaços</span><input type="number" id="extra-esp" min="0" step="0.5" value="0"></label><label class="campo estreito"><span>T$ pagos</span><input type="number" id="extra-preco" min="0" step="1" value="0" title="Sai do dinheiro. Deixe 0 se ele já tinha o item."></label><button class="btn" data-acao="extra-add">${ic('mais')}Anotar</button></div>`);
     b.push(blocoPossuidos());
     return moldura('equipamento', 'Equipamento', 'Itens iniciais, os da origem, o dinheiro e as compras. No fim, os itens que o personagem já tem: superiores, de material especial e mágicos. O que eles dão entra direto na ficha.', b.join(''));
   }
@@ -1625,6 +1626,8 @@
       }
       if (it.valor) editar += `<label class="check"><input type="checkbox" data-mudar="poss-pagar" data-i="${i}" ${p.pagar ? 'checked' : ''} data-foco="ppg-${i}"> Descontar ${ts(it.valor)} do dinheiro (comprado agora)</label>`;
     }
+    // item mágico com preço de tabela: pode ser comprado agora; poção e pergaminho também têm quantidade (LB p. 333)
+    if (it.comPreco) editar += `<div class="linha-campos" style="align-items:center">${it.consumivel ? `<span class="campo"><span>Quantidade</span><span class="passador"><button data-acao="poss-qtd" data-i="${i}" data-d="-1" aria-label="Menos" data-foco="pq-${i}-" ${it.qtd <= 1 ? 'disabled' : ''}>${ic('menos')}</button><output class="num">${it.qtd}</output><button data-acao="poss-qtd" data-i="${i}" data-d="1" aria-label="Mais" data-foco="pq-${i}+">${ic('mais')}</button></span></span>` : ''}<label class="check"><input type="checkbox" data-mudar="poss-pagar" data-i="${i}" ${p.pagar ? 'checked' : ''} data-foco="ppg-${i}"> Descontar ${ts(it.valor)} do dinheiro (comprado agora)</label></div>`;
     const texto = mag ? mag.texto : base ? base.texto : '';
     const textoMelhorias = [...lista(it.melhorias), ...(it.material ? [it.material] : []), ...lista(it.encantos)].map((id) => D.melhoriasPorId[id]).filter(Boolean);
     return `<article class="slot poss" id="poss-${i}">
@@ -2384,8 +2387,9 @@
     'extra-add': () => {
       const nome = document.getElementById('extra-nome').value.trim();
       const espacos = Number(String(document.getElementById('extra-esp').value).replace(',', '.')) || 0;
+      const preco = Math.max(0, Number(String(document.getElementById('extra-preco').value).replace(',', '.')) || 0);
       if (!nome) { document.getElementById('extra-nome').focus(); voo('Escreva o nome do item.'); return; }
-      atualizar((s) => { s.equipamento.extras = [...lista(s.equipamento.extras), { nome, espacos }]; });
+      atualizar((s) => { s.equipamento.extras = [...lista(s.equipamento.extras), preco ? { nome, espacos, preco } : { nome, espacos }]; });
     },
     'extra-remover': (el) => atualizar((s) => { s.equipamento.extras = s.equipamento.extras.filter((_, i) => i !== Number(el.dataset.i)); }),
     'poss-cat': (el) => { ui.poss.cat = el.dataset.v; renderCorpo(); },
@@ -2397,6 +2401,7 @@
       const alvo = document.getElementById('poss-' + (estado.equipamento.possuidos.length - 1));
       if (alvo) alvo.scrollIntoView({ block: 'nearest' });
     },
+    'poss-qtd': (el) => atualizar((s) => { const p = s.equipamento.possuidos[Number(el.dataset.i)]; p.qtd = Math.max(1, (Number(p.qtd) || 1) + Number(el.dataset.d)); }),
     'poss-remover': (el) => atualizar((s) => { s.equipamento.possuidos = s.equipamento.possuidos.filter((_, i) => i !== Number(el.dataset.i)); }),
     'poss-melhoria': (el) => atualizar((s) => {
       const p = s.equipamento.possuidos[Number(el.dataset.i)];
@@ -2603,6 +2608,7 @@
       else v[el.dataset.campo] = el.value || null;
       if (daEscolha) s.escolhas[alvo.slice(4)] = v; else s.equipamento.origem = { ...s.equipamento.origem, [alvo.split('.')[1]]: v };
     }),
+    'ignorar-carga': (el) => atualizar((s) => { s.equipamento.ignorarCarga = el.checked; }),
     'em-uso': (el) => atualizar((s) => {
       const m = /^possuido\.(\d+)$/.exec(el.dataset.chave);
       if (m) s.equipamento.possuidos[Number(m[1])].emUso = el.checked;

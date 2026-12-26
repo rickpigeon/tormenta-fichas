@@ -216,7 +216,8 @@
     estrategista: { efeitos: [per('guerra', 1)], resumo: '+1 em Guerra' },
     teratologo: { efeitos: [per('misticismo', 1)], resumo: '+1 em Misticismo' },
     // bônus de +1 (não treino) em Nobreza ou em um Ofício: o motor converte a opção em { t: 'pericia', p, v: 1 }
-    tesoureiro: { escolhas: [{ id: 'pericia', tipo: 'opcao', opcoes: ['nobreza', 'oficio'], valor: 1, rotulo: 'Tesoureiro: +1 em Nobreza ou em um Ofício' }], resumo: '+1 em Nobreza ou em um Ofício' },
+    // "um Ofício": cada especialidade é uma perícia (LB p. 121); a opção antiga 'oficio' dava +1 em todos
+    tesoureiro: { escolhas: [{ id: 'pericia', tipo: 'opcao', opcoes: ['nobreza', ...['alquimista', 'armeiro', 'artesao', 'alfaiate', 'cozinheiro', 'carpinteiro', 'escriba', 'escultor', 'estalajadeiro', 'fazendeiro', 'ourives', 'pedreiro', 'pescador', 'pintor'].map((o) => 'oficio:' + o)], valor: 1, rotulo: 'Tesoureiro: +1 em Nobreza ou em um Ofício' }], resumo: '+1 em Nobreza ou em um Ofício' },
     xerife: { efeitos: [per('iniciativa', 1)], resumo: '+1 em Iniciativa' },
   };
 

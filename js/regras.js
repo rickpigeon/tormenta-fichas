@@ -837,7 +837,13 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       add({ ...it, chave: 'compra.' + i, qtd: Number(c.qtd) || 1, origem: 'Comprado' });
       gasto += (it.dados.preco || 0) * (Number(c.qtd) || 1);
     });
-    (eq.extras || []).forEach((x, i) => { if (x.nome) add({ nome: x.nome, espacosUn: Number(x.espacos) || 0, categoria: 'item', chave: 'extra.' + i, origem: 'Anotado à mão' }); });
+    // item anotado à mão; com preço, sai do dinheiro (fabricado, encomendado, fora do catálogo)
+    (eq.extras || []).forEach((x, i) => {
+      if (!x.nome) return;
+      const preco = Math.max(0, Number(x.preco) || 0);
+      add({ nome: x.nome, espacosUn: Number(x.espacos) || 0, categoria: 'item', chave: 'extra.' + i, origem: preco ? `Anotado à mão, T$ ${milhar(preco)}` : 'Anotado à mão' });
+      gasto += preco;
+    });
     // itens que o personagem já tinha (superiores, de material especial, mágicos); só saem do dinheiro se marcados
     (eq.possuidos || []).forEach((p, i) => {
       const it = montarPossuido(p, i);
@@ -1029,15 +1035,21 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     const nome = mag ? mag.nome + (base && !/\b/.test('') ? '' : '') : base.nome + matNome + encNome + (nomes.length ? ` (${nomes.join(', ')})` : '');
     let valor = null;
     let valorTexto = '';
-    if (mag) valorTexto = mag.preco ? `T$ ${milhar(mag.preco)}` : mag.categoria ? `item ${mag.categoria}` : '';
+    // item mágico com preço de tabela pode sair do dinheiro, se marcado (comprado agora; LB p. 326 e 333);
+    // poção e pergaminho (T$ 30 × PM²) também têm quantidade
+    const comPreco = !!(mag && Number(mag.preco) > 0);
+    const consumivel = comPreco && (mag.tipo === 'pocao' || mag.tipo === 'pergaminho');
+    const qtd = consumivel ? Math.max(1, Math.floor(Number(p.qtd) || 1)) : 1;
+    if (comPreco) { valor = mag.preco * qtd; valorTexto = `T$ ${milhar(valor)}${qtd > 1 ? ` (${qtd} × T$ ${milhar(mag.preco)})` : ''}`; }
+    else if (mag) valorTexto = mag.preco ? `T$ ${milhar(mag.preco)}` : mag.categoria ? `item ${mag.categoria}` : '';
     else {
       valor = valorSuperior(base, melhoriasIds.length, material);
       valorTexto = `T$ ${milhar(valor)}${encantos.length ? ' + encantos (preço com o mestre)' : ''}`;
     }
     return {
-      chave: 'possuido.' + i, indice: i, possuido: true, origem: 'Já tinha', nome, ref: baseRef, categoria, dados, espacosUn, qtd: 1,
+      chave: 'possuido.' + i, indice: i, possuido: true, origem: !!p.pagar && comPreco ? 'Comprado' : 'Já tinha', nome, ref: baseRef, categoria, dados, espacosUn, qtd, consumivel, comPreco,
       magico: mag, melhorias: melhoriasIds, material, encantos,
-      uso, efeitosItem, eso: eso.length ? eso : null, mods, notas, valor, valorTexto, pagar: !!p.pagar && !mag && !encantos.length, emUsoSalvo: p.emUso,
+      uso, efeitosItem, eso: eso.length ? eso : null, mods, notas, valor, valorTexto, pagar: !!p.pagar && (!mag || comPreco) && !encantos.length, emUsoSalvo: p.emUso,
       param: p.param || null, parametro: mec.parametro || null, catMelhoria: mag ? null : catM,
     };
   }
@@ -1385,7 +1397,9 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     const fasesTreino = [
       efeitos.filter((e) => e.t === 'treino' && e.fixa),
       efeitos.filter((e) => e.t === 'treino' && e.fonte.origem),
-      efeitos.filter((e) => e.t === 'treino' && !e.fixa && !e.fonte.origem),
+      efeitos.filter((e) => e.t === 'treino' && !e.fixa && !e.fonte.origem && !e.ouMais2),
+      // a trilha vem no 2º nível, depois das perícias do 1º: já treinada, vira +2 (Skyfall p. 24)
+      efeitos.filter((e) => e.t === 'treino' && !e.fixa && !e.fonte.origem && e.ouMais2),
     ];
     fasesTreino.forEach((l) => l.forEach((e) => {
       if (treinadas.includes(e.p)) {
@@ -1449,8 +1463,11 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     efeitos.filter((e) => e.t === 'cargaAtr').forEach((e) => limiteCargaDet.push({ de: `${ABREV[e.a]} (${e.fonte ? e.fonte.nome : ''})`, v: atributos[e.a] }));
     const limiteCarga = limiteCargaDet.reduce((s, x) => s + x.v, 0);
     const carga = eq.itens.reduce((s, i) => s + (i.espacos || 0), 0);
-    const sobrecarregado = carga > limiteCarga;
-    if (carga > 2 * limiteCarga) avisos.push(`Carga ${dec(carga)} passa do dobro do limite (${2 * limiteCarga}): impossível carregar tudo.`);
+    // regra da mesa, opcional: não contar carga (a mesa ignora peso); a carga continua anotada, sem penalidade
+    const cargaIgnorada = !!(estado.equipamento && estado.equipamento.ignorarCarga);
+    const sobrecarregado = !cargaIgnorada && carga > limiteCarga;
+    if (cargaIgnorada) { /* sem aviso */ }
+    else if (carga > 2 * limiteCarga) avisos.push(`Carga ${dec(carga)} passa do dobro do limite (${2 * limiteCarga}): impossível carregar tudo.`);
     else if (sobrecarregado) avisos.push(`Sobrecarregado: ${dec(carga)} de ${limiteCarga} espaços (penalidade de armadura –5 e –3m de deslocamento).`);
 
     // penalidade de armadura
@@ -1942,7 +1959,9 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     if (opcional(estado, 'complicacoes') && estado.complicacao) {
       const c = d.opcionais.complicacoesPorId[estado.complicacao];
       // poder de complicação de classe: metade dos níveis na classe (Heróis p. 282)
-      if (c && c.classe && (prog.niveis[c.classe] || 0) * 2 < nivel) avisos.push(`${c.nome} é complicação de ${(d.classesPorId[c.classe] || { nome: c.classe }).nome}: o poder dela só vale com pelo menos metade dos níveis nessa classe (Heróis p. 282).`);
+      // a variante conta como a classe-base (o alquimista é inventor: Heróis p. 22)
+      const niveisNaClasse = c && c.classe ? prog.ordem.filter((cid) => cid === c.classe || (d.classesPorId[cid] || {}).varianteDe === c.classe).reduce((s, cid) => s + (prog.niveis[cid] || 0), 0) : 0;
+      if (c && c.classe && niveisNaClasse * 2 < nivel) avisos.push(`${c.nome} é complicação de ${(d.classesPorId[c.classe] || { nome: c.classe }).nome}: o poder dela só vale com pelo menos metade dos níveis nessa classe (Heróis p. 282).`);
       if (c && c.classe && c.classe !== prog.principal && c.classe !== (classe && classe.varianteDe)) avisos.push(`${c.nome} é complicação de outra classe: escolha uma geral ou da classe do 1º nível.`);
     }
     if (faixa && !faixa.opcional && (faixa.complicacoesIdade || 0) > lista(estado.complicacoesIdade).length) pendencias.push({ passo: 'inicio', texto: `${faixa.nome}: escolha ${faixa.complicacoesIdade - lista(estado.complicacoesIdade).length} complicação(ões) de idade` });
@@ -2134,6 +2153,8 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       classes: classesFicha, rotuloClasses, multiclasse: prog.multiclasse, progressao: prog, conjuracoes,
       raca: raca ? { ...raca, livro: d.sigla(raca.fonte) } : null, classe, origem, maldicao: fontes.some((f) => f.tipo === 'maldicao') ? d.maldicoesPorId[estado.maldicao] : null,
       heranca: herancaEscolhida(estado), caminho: caminhoNome, trilha: trilhaF ? d.trilhasPorId[trilhaF.trilhaId] : null,
+      // quem trocou de trilha no 5º nível tem as duas (Skyfall p. 24)
+      trilhas: [...new Set(fontes.filter((f) => f.tipo === 'trilha').map((f) => f.trilhaId))].map((id) => d.trilhasPorId[id]).filter(Boolean),
       divindade: dev.deus ? { ...dev.deus, livro: d.sigla(dev.deus.fonte) } : dev.especial ? { ...dev.especial, livro: d.sigla(dev.especial.fonte) } : null, devocao: dev, poderesConcedidos: concedidos,
       fontes, efeitos, treinadas, treinoBonus: treinoV, pericias: linhasPericia, pericia, especialistas, qtdEspecialista,
       treinadasPor: (tipo) => treinadas.filter((p) => treinoChave[p] === tipo),
@@ -2143,7 +2164,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       ataques, ataquesManuais, linhasAtaque, ataquesNaFicha, linhasAtaquePDF: LINHAS_PDF, acoesExtras,
       formasParaMontar: (chaveArma) => { const at = ataques.find((a) => a.chave === chaveArma); return at ? formasDisponiveis.filter((x) => valeNaArma(x, at)).map((x) => ({ id: x.forma.id, nome: x.forma.nome, grupo: x.forma.grupo || null, situacao: !!x.forma.de.situacao, pagina: x.forma.pagina, quando: textoQuando(x, at) })) : []; },
       magias: magiasConhecidas, ajusteDaMagia, atrMagia, cdBase, cdMagiasClasse, conjurador, circuloMax, qtdMagias, magiasForaPermitidas,
-      habilidades, poderes, vagasNivel, contextoNoNivel, equipamento: eq, carga, limiteCarga, limiteCargaDet, sobrecarregado, limiteVestidos, vestidos: doItens.vestidos,
+      habilidades, poderes, vagasNivel, contextoNoNivel, equipamento: eq, carga, limiteCarga, limiteCargaDet, sobrecarregado, cargaIgnorada, limiteVestidos, vestidos: doItens.vestidos,
       itensComEfeito: eq.itens.filter((i) => i.usavel && (i.relatorio || (i.notas || []).length)),
       qtdInt, qtdClasse, avisos, pendencias,
       idade: { faixa: faixa ? { ...faixa, niveis: faixa.niveisExtras || 0 } : null, complicacoes: fontes.filter((f) => f.deIdade).map((f) => ({ nome: f.complicacao.nome, id: f.complicacao.id })) },

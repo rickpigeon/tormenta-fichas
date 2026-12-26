@@ -479,6 +479,33 @@
     if (g && g.opath) lst(g.opath.deuses).forEach((id) => lst((d.divindadesPorId[id] || {}).poderes).forEach((p) => { if (!ids.includes(p)) ids.push(p); }));
     return ids;
   };
+  // Devoto Verdadeiro (p. 29): "receba dois dos três poderes concedidos" da deusa escolhida; se a devoção já deu um deles,
+  // recebe o outro e um poder geral; se já deu dois, dois poderes gerais. O avançado recebe o terceiro (ou um geral, se já
+  // tinha os três). A trilha já faz do personagem devoto da deusa, então essas vagas não pedem outra devoção (semDevocao).
+  const DV = 'trilha.devoto-verdadeiro';
+  const poderesDaDeusa = (E) => { const d = T.dados || { divindades: [] }; const g = d.divindades.find((x) => x.deusa && x.nome === deusaDe(E)); return g ? lst(g.poderes) : []; };
+  const idsEm = (E, chaves) => chaves.map((k) => E && E[k]).filter((v) => v && v.id).map((v) => v.id);
+  const vagaDevoto = (E, id, rotulo, livres) => livres.length
+    ? { id, tipo: 'poder', lista: livres, semDevocao: true, rotulo: `${rotulo}: poder concedido d’${deusaDe(E)}` }
+    : { id, tipo: 'poder', rotulo: `${rotulo}: poder geral (já tinha os poderes d’${deusaDe(E)})` };
+  const vagasDevoto = (E) => {
+    if (!deusaDe(E)) return [];
+    const ps = poderesDaDeusa(E);
+    const ja = lst(E && E['devocao:poderes']).filter((x) => x && ps.includes(x.id)).map((x) => x.id);
+    const livres = ps.filter((id) => !ja.includes(id));
+    // quantos dos dois vêm da lista da deusa: 2 sem nenhum, 1 se já tinha um, 0 se já tinha dois
+    const daLista = Math.max(0, 2 - ja.length);
+    return [1, 2].map((i) => {
+      const outro = idsEm(E, [`${DV}:concedido-${3 - i}`]);
+      return i <= daLista ? vagaDevoto(E, 'concedido-' + i, `Devoto Verdadeiro (${i}º)`, livres.filter((id) => !outro.includes(id))) : vagaDevoto(E, 'concedido-' + i, `Devoto Verdadeiro (${i}º)`, []);
+    });
+  };
+  const vagaDevotoAvancado = (E) => {
+    if (!deusaDe(E)) return [];
+    const ps = poderesDaDeusa(E);
+    const tem = new Set([...lst(E && E['devocao:poderes']).filter((x) => x && x.id).map((x) => x.id), ...idsEm(E, [`${DV}:concedido-1`, `${DV}:concedido-2`])]);
+    return [vagaDevoto(E, 'concedido-3', 'Devoto Verdadeiro Avançado', ps.filter((id) => !tem.has(id)))];
+  };
   // as escolhas de cada linhagem ficam separadas (trilha.herdeiro-ancestral:feerica-magia…): trocar de linhagem não leva
   // a magia ou o poder de uma para a outra
   const slugLin = (op) => String(op).normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -643,10 +670,9 @@
       proficiencias: [], pericia: { p: 'religiao' },
       habilidade: {
         resumo: (n, E) => `Devoto Verdadeiro ${deusaDe(E) ? 'd’' + deusaDe(E) : 'da Deusa'}: dois dos três poderes concedidos e segue os dogmas (já tinha 1: o outro + 1 poder geral; já tinha 2: 2 poderes gerais)`,
-        escolhas: [{ id: 'deusa', tipo: 'opcao', opcoes: DEUSAS, rotulo: 'Devoto Verdadeiro: Deusa' }],
-        concedidos: 2,
+        escolhas: (n, E) => [{ id: 'deusa', tipo: 'opcao', opcoes: DEUSAS, rotulo: 'Devoto Verdadeiro: Deusa' }, ...vagasDevoto(E)],
       },
-      avancado: { resumo: 'O terceiro poder concedido da Deusa (ou um poder geral, se já tinha os três); poder Inspiração Divina', concedidos: 1, concedePoderes: ['inspiracao-divina'] },
+      avancado: { resumo: 'O terceiro poder concedido da Deusa (ou um poder geral, se já tinha os três); poder Inspiração Divina', escolhas: (n, E) => vagaDevotoAvancado(E), concedePoderes: ['inspiracao-divina'] },
       poderes: {
         'abencoar-arma-skyfall': {
           resumo: 'Proficiência com a arma preferida da Deusa; movimento + 3 PM com ela: dano mágico +1 passo e Sab (ou atributo-chave) no ataque e dano (cena)',
@@ -656,7 +682,9 @@
         'conhecedor-do-canone': { resumo: '+2 em Religião; +2 de dano de luz contra mortos-vivos', efeitos: [per('religiao', 2)] },
         'golpe-devoto': { resumo: 'Poder Golpe Divino (paladino); se já tinha, dano +1d8', concede: { classe: 'paladino', id: 'golpe-divino', tipo: 'habilidade' } },
         'o-peso-da-devocao': { resumo: 'Ataque com a arma preferida, 1 PM: derrubar o mesmo alvo como ação livre' },
-        'oracao-devota': { resumo: 'Poder Orar (paladino); +1 PM por nível', efeitos: [{ t: 'pmNivel', v: 1 }], concede: { classe: 'paladino', id: 'orar', tipo: 'poder' } },
+        // "recebe o poder Orar, de paladino": a magia do Orar (LB p. 83, atributo-chave Sab) é escolhida na própria vaga,
+        // porque um poder concedido por outro não tem vaga onde guardar o parâmetro
+        'oracao-devota': { resumo: 'Poder Orar (paladino): uma magia divina de 1º círculo (Sab); +1 PM por nível', efeitos: [{ t: 'pmNivel', v: 1 }], parametro: { tipo: 'magiaDivina1', rotulo: 'Magia divina de 1º círculo (Orar)', atr: 'sab' } },
         'ritualista-bruxolico': { resumo: 'O símbolo sagrado vira seu foco arcano; empunhando-o, movimento: +2 na CD da próxima magia até seu próximo turno' },
       },
       poderesAvancado: { 'inspiracao-divina': { resumo: 'Após descanso, completa + 3 PM, Religião CD 20: um aliado recebe um poder concedido da sua Deusa até o próximo descanso (+1 aliado a cada 10 acima)' } },

@@ -110,5 +110,15 @@ s.fontes = { ...s.fontes, skyfall: true };
   if (/\?/.test(txt('Habilidades de Raça e Origem'))) erros.push('quebra de linha virou "?" no campo multilinha');
 }
 
+// 6. anexo com item de material especial e poção comprada (antes, o material derrubava o anexo)
+{
+  const m = JSON.parse(JSON.stringify(s));
+  m.equipamento = { ...m.equipamento, possuidos: [{ ref: 'escudo-pesado', melhorias: [], material: 'ferro-varmahniano', emUso: true }, { magico: 'pocao-de-curar-ferimentos-2d8-2-pv', qtd: 4, pagar: true }] };
+  try {
+    const { doc } = await gerar('material', m, { anexo: true });
+    if (doc.getPageCount() < 3) erros.push('material especial: anexo não foi gerado');
+  } catch (e) { erros.push('material especial derruba o PDF: ' + e.message); }
+}
+
 if (erros.length) { console.log('FALHOU:\n - ' + erros.join('\n - ')); process.exit(1); }
 console.log('PDF ok.');

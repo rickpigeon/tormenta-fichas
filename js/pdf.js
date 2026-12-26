@@ -155,7 +155,8 @@
     set('Raca', rotuloRaca, 8);
     set('Origem', ficha.origem ? ficha.origem.nome : '', 8);
     let classe = ficha.classe ? (ficha.multiclasse ? ficha.rotuloClasses : ficha.classe.nome + (ficha.caminho ? ` (${ficha.caminho})` : '')) : '';
-    if (ficha.trilha) classe += ' · ' + ficha.trilha.nome;
+    if ((ficha.trilhas || []).length > 1) classe += ' · ' + ficha.trilhas.map((t) => t.nome).join(' e ');
+    else if (ficha.trilha) classe += ' · ' + ficha.trilha.nome;
     const larguraClasse = (retangulo('Classe') || { width: 120 }).width - 4;
     let tamClasse = 7;
     for (const t of [10, 9, 8, 7]) if (helv.widthOfTextAtSize(limpar(classe), t) <= larguraClasse) { tamClasse = t; break; }
@@ -499,7 +500,7 @@
       const notas = [...(i.notas || []), ...((i.mods && i.mods.notas) || [])];
       if (notas.length) sub('também: ' + notas.join('; '));
     });
-    texto(`Dinheiro: T$ ${moeda(ficha.equipamento.dinheiro)} · Carga ${dec(ficha.carga)}/${ficha.limiteCarga} · Itens vestidos ${ficha.vestidos}/${ficha.limiteVestidos}`, { fonte: helvB, tamanho: 8, depois: 4 });
+    texto(`Dinheiro: T$ ${moeda(ficha.equipamento.dinheiro)} · Carga ${dec(ficha.carga)}/${ficha.limiteCarga}${ficha.cargaIgnorada ? ' (não contada: regra da mesa)' : ''} · Itens vestidos ${ficha.vestidos}/${ficha.limiteVestidos}`, { fonte: helvB, tamanho: 8, depois: 4 });
     const especiais = ficha.equipamento.itens.filter((i) => i.possuido && (i.magico || (i.melhorias || []).length || i.material));
     if (especiais.length) {
       secao('Itens mágicos e superiores');
@@ -507,7 +508,7 @@
         const partes = [];
         if (i.magico) partes.push(i.magico.texto);
         (i.melhorias || []).map((id) => d.melhoriasPorId[id]).filter(Boolean).forEach((m) => partes.push(`${m.nome}. ${m.texto}`));
-        if (i.material && d.materiaisPorId[i.material]) partes.push(`${d.materiaisPorId[i.material].nome}. ${d.materiaisPorId[i.material].texto}`);
+        if (i.material && d.melhoriasPorId[i.material]) partes.push(`${d.melhoriasPorId[i.material].nome}. ${d.melhoriasPorId[i.material].texto}`);
         const extra = i.magico ? `Item mágico · ${i.magico.livro || ''} p. ${i.magico.pagina}` : `Item superior${i.valorTexto ? ' · ' + i.valorTexto : ''}`;
         item(i.nome, partes.join('\n'), extra);
       });
