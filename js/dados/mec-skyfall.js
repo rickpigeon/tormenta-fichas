@@ -482,27 +482,29 @@
   // Devoto Verdadeiro (p. 29): "receba dois dos três poderes concedidos" da deusa escolhida; se a devoção já deu um deles,
   // recebe o outro e um poder geral; se já deu dois, dois poderes gerais. O avançado recebe o terceiro (ou um geral, se já
   // tinha os três). A trilha já faz do personagem devoto da deusa, então essas vagas não pedem outra devoção (semDevocao).
+  // Regra da mesa (documento "Deusas de Skyfall x Deuses de Tormenta20 e Deuses Menores"): a lista da deusa traz também os
+  // poderes dos deuses do Panteão e dos deuses menores que o mapa põe sob ela (ctx.concedidos = R.concedidosDe, só com os
+  // livros ligados). Com essa lista maior, cada vaga oferece o que ainda não tem; só vira poder geral quando a lista acaba.
   const DV = 'trilha.devoto-verdadeiro';
-  const poderesDaDeusa = (E) => { const d = T.dados || { divindades: [] }; const g = d.divindades.find((x) => x.deusa && x.nome === deusaDe(E)); return g ? lst(g.poderes) : []; };
+  const deusaObj = (E) => { const d = T.dados || { divindades: [] }; return d.divindades.find((x) => x.deusa && x.nome === deusaDe(E)) || null; };
+  const poderesDaDeusa = (E, ctx) => { const g = deusaObj(E); if (!g) return []; return ctx && ctx.concedidos ? lst(ctx.concedidos(g)) : lst(g.poderes); };
   const idsEm = (E, chaves) => chaves.map((k) => E && E[k]).filter((v) => v && v.id).map((v) => v.id);
   const vagaDevoto = (E, id, rotulo, livres) => livres.length
-    ? { id, tipo: 'poder', lista: livres, semDevocao: true, rotulo: `${rotulo}: poder concedido d’${deusaDe(E)}` }
+    ? { id, tipo: 'poder', lista: livres, deus: (deusaObj(E) || {}).id || null, semDevocao: true, rotulo: `${rotulo}: poder concedido d’${deusaDe(E)}` }
     : { id, tipo: 'poder', rotulo: `${rotulo}: poder geral (já tinha os poderes d’${deusaDe(E)})` };
-  const vagasDevoto = (E) => {
+  const vagasDevoto = (E, ctx) => {
     if (!deusaDe(E)) return [];
-    const ps = poderesDaDeusa(E);
+    const ps = poderesDaDeusa(E, ctx);
     const ja = lst(E && E['devocao:poderes']).filter((x) => x && ps.includes(x.id)).map((x) => x.id);
     const livres = ps.filter((id) => !ja.includes(id));
-    // quantos dos dois vêm da lista da deusa: 2 sem nenhum, 1 se já tinha um, 0 se já tinha dois
-    const daLista = Math.max(0, 2 - ja.length);
     return [1, 2].map((i) => {
       const outro = idsEm(E, [`${DV}:concedido-${3 - i}`]);
-      return i <= daLista ? vagaDevoto(E, 'concedido-' + i, `Devoto Verdadeiro (${i}º)`, livres.filter((id) => !outro.includes(id))) : vagaDevoto(E, 'concedido-' + i, `Devoto Verdadeiro (${i}º)`, []);
+      return vagaDevoto(E, 'concedido-' + i, `Devoto Verdadeiro (${i}º)`, livres.filter((id) => !outro.includes(id)));
     });
   };
-  const vagaDevotoAvancado = (E) => {
+  const vagaDevotoAvancado = (E, ctx) => {
     if (!deusaDe(E)) return [];
-    const ps = poderesDaDeusa(E);
+    const ps = poderesDaDeusa(E, ctx);
     const tem = new Set([...lst(E && E['devocao:poderes']).filter((x) => x && x.id).map((x) => x.id), ...idsEm(E, [`${DV}:concedido-1`, `${DV}:concedido-2`])]);
     return [vagaDevoto(E, 'concedido-3', 'Devoto Verdadeiro Avançado', ps.filter((id) => !tem.has(id)))];
   };
@@ -669,10 +671,10 @@
     'devoto-verdadeiro': {
       proficiencias: [], pericia: { p: 'religiao' },
       habilidade: {
-        resumo: (n, E) => `Devoto Verdadeiro ${deusaDe(E) ? 'd’' + deusaDe(E) : 'da Deusa'}: dois dos três poderes concedidos e segue os dogmas (já tinha 1: o outro + 1 poder geral; já tinha 2: 2 poderes gerais)`,
-        escolhas: (n, E) => [{ id: 'deusa', tipo: 'opcao', opcoes: DEUSAS, rotulo: 'Devoto Verdadeiro: Deusa' }, ...vagasDevoto(E)],
+        resumo: (n, E) => `Devoto Verdadeiro ${deusaDe(E) ? 'd’' + deusaDe(E) : 'da Deusa'}: dois poderes concedidos da lista da deusa (os três dela e, pelo mapa da mesa, os dos deuses de Arton sob ela) e segue os dogmas`,
+        escolhas: (n, E, ctx) => [{ id: 'deusa', tipo: 'opcao', opcoes: DEUSAS, rotulo: 'Devoto Verdadeiro: Deusa' }, ...vagasDevoto(E, ctx)],
       },
-      avancado: { resumo: 'O terceiro poder concedido da Deusa (ou um poder geral, se já tinha os três); poder Inspiração Divina', escolhas: (n, E) => vagaDevotoAvancado(E), concedePoderes: ['inspiracao-divina'] },
+      avancado: { resumo: 'Mais um poder concedido da lista da Deusa (um poder geral, se a lista acabou); poder Inspiração Divina', escolhas: (n, E, ctx) => vagaDevotoAvancado(E, ctx), concedePoderes: ['inspiracao-divina'] },
       poderes: {
         'abencoar-arma-skyfall': {
           resumo: 'Proficiência com a arma preferida da Deusa; movimento + 3 PM com ela: dano mágico +1 passo e Sab (ou atributo-chave) no ataque e dano (cena)',

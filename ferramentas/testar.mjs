@@ -381,12 +381,18 @@ caso('Skyfall: Devoto Verdadeiro dá os poderes da deusa e Oração Devota guard
   e.raca = 'humano'; e.classe = 'clerigo'; e.origem = 'acolito'; e.divindade = 'a-vida'; e.nivel = 2;
   e.escolhas['trilha:2'] = 'devoto-verdadeiro';
   e.escolhas['trilha.devoto-verdadeiro:deusa'] = 'A Vida';
-  const deusa = D.divindades.find((x) => x.id === 'a-vida').poderes;
+  // regra da mesa: a lista d’A Vida tem os 3 dela e os de Lena, Thyatis e dos deuses menores do mapa
+  const deusa = R.concedidosDe(e, D.divindadesPorId['a-vida']);
   let f = R.calcular(e);
   const v1 = escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-1');
   const v2 = escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-2');
   igual('2º nível: duas vagas de poder concedido', [!!v1, !!v2], [true, true]);
-  igual('as vagas listam os poderes d’A Vida', [...(v1.lista || [])].sort(), [...deusa].sort());
+  igual('as vagas listam os poderes d’A Vida e dos deuses do mapa', [...(v1.lista || [])].sort(), [...deusa].sort());
+  igual('a lista tem os 3 d’A Vida, Cura Gentil (Lena), Dom da Profecia (Thyatis) e Sono Reparador (Neruíte)', ['abraco-d-a-vida', 'corpo-sao-e-mente-sana', 'misericordia-com-os-fracos', 'cura-gentil', 'dom-da-profecia', 'sono-reparador'].every((id) => v1.lista.includes(id)), true);
+  igual('a vaga sabe a deusa (filtro por deus na tela)', v1.deus, 'a-vida');
+  e.fontes = { ...e.fontes, guia: false };
+  igual('Guia de Deuses Menores desligado: Sono Reparador sai da lista', escolhaDoTipo(R.calcular(e), (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-1').lista.includes('sono-reparador'), false);
+  e.fontes = { ...e.fontes, guia: true };
   igual('vagas vazias: pendência', f.pendencias.filter((p) => /Devoto Verdadeiro/.test(p.texto)).length, 2);
   e.escolhas['trilha.devoto-verdadeiro:concedido-1'] = { id: deusa[0], fonte: 'lista' };
   e.escolhas['trilha.devoto-verdadeiro:concedido-2'] = { id: deusa[1], fonte: 'lista' };
@@ -398,8 +404,15 @@ caso('Skyfall: Devoto Verdadeiro dá os poderes da deusa e Oração Devota guard
   delete e.escolhas['trilha.devoto-verdadeiro:concedido-1']; delete e.escolhas['trilha.devoto-verdadeiro:concedido-2'];
   f = R.calcular(e);
   const w2 = escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-2');
-  igual('já tinha um poder da deusa: a 2ª vaga vira poder geral', !!w2 && !w2.lista, true);
+  igual('já tinha um poder da lista: a 2ª vaga continua na lista, sem ele', !!w2 && !!w2.lista && !w2.lista.includes(deusa[0]), true);
   igual('a 1ª vaga deixa de fora o que já tinha', escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-1').lista.includes(deusa[0]), false);
+  e.escolhas['devocao:poderes'] = deusa.slice(1).map((id) => ({ id }));
+  e.escolhas['trilha.devoto-verdadeiro:concedido-1'] = { id: deusa[0], fonte: 'lista' };
+  f = R.calcular(e);
+  const w3 = escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro:concedido-2');
+  igual('a lista acabou: a 2ª vaga vira poder geral', !!w3 && !w3.lista, true);
+  e.escolhas['devocao:poderes'] = [{ id: deusa[0] }];
+  delete e.escolhas['trilha.devoto-verdadeiro:concedido-1'];
   e.nivel = 5; e.escolhas['trilha:5'] = 'devoto-verdadeiro';
   f = R.calcular(e);
   igual('5º nível: Devoto Verdadeiro Avançado abre a 3ª vaga', !!escolhaDoTipo(f, (x) => x.chave === 'trilha.devoto-verdadeiro.avancado:concedido-3'), true);

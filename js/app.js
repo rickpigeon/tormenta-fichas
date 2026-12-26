@@ -1128,7 +1128,7 @@
           }
           if (!(e.deClasse || e.classe) || e.geral) fontes.push('geral');
         }
-        vagas.push({ id: e.chave, chave: e.chave, k: 1, rotulo: e.rotulo || 'Poder geral', grupo: e.grupo || null, lista: e.lista || null, excluirGrupos: e.excluirGrupos || null, origemUnico: !!e.origemUnico, de: 'vem de ' + f.nome, valor: estado.escolhas[e.chave], fontes });
+        vagas.push({ id: e.chave, chave: e.chave, k: 1, rotulo: e.rotulo || 'Poder geral', grupo: e.grupo || null, lista: e.lista || null, deus: e.deus || null, semDevocao: !!e.semDevocao, excluirGrupos: e.excluirGrupos || null, origemUnico: !!e.origemUnico, de: 'vem de ' + f.nome, valor: estado.escolhas[e.chave], fontes });
       }
       if (e.tipo === 'versatil' && (estado.escolhas[e.chave] || {}).troca) vagas.push({ id: e.chave + '.poder', chave: e.chave, sub: 'poder', k: 1, rotulo: 'Poder geral (Versátil)', de: 'vem de ' + f.nome, valor: (estado.escolhas[e.chave] || {}).poder, fontes: ['geral'] });
     }));
@@ -1179,7 +1179,8 @@
   }
   /** Pré-requisito do poder mais as regras que o texto não traz: concedido só do seu deus (LB p. 96), poder único só da sua origem (LB p. 85). */
   function statusDoPoder(p, ignorar, vg) {
-    if (p.grupo === 'concedido') {
+    // vaga que dá o poder concedido sem pedir devoção (Devoto Verdadeiro, Linhagem Abençoada): a própria lista já é a do deus
+    if (p.grupo === 'concedido' && !(vg && vg.semDevocao)) {
       const deus = ficha.devocao.deus;
       if (!deus) {
         const de = lista(p.deuses).map((id) => D.divindadesPorId[id]).filter(Boolean);
@@ -1306,23 +1307,18 @@
     if (aba === 'trilha') return 'Trilha · ' + ((D.trilhasPorId[val.de] || {}).nome || '');
     if (aba === 'legado') return 'Poder de legado';
     if (aba === 'maldicao') return 'Poder de maldição';
+    if (aba === 'lista' && p.grupo === 'concedido') return 'Poder concedido';
     return `Poder geral${GRUPOS[p.grupo] ? ' · ' + GRUPOS[p.grupo] : ''}`;
   }
   /** Poderes de uma aba da vaga, já filtrados pelo grupo e pelas restrições da escolha. */
   function baseDaAba(aba, vg, grupo) {
     const E = estado.escolhas;
     if (aba.startsWith('classe:')) { const c = D.classesPorId[aba.slice(7)]; return c ? c.poderesClasse.filter((p) => livroOn(p.fonte || c.fonte)) : []; }
-    if (aba === 'lista') return lista(vg.lista).map((id) => D.poderesPorId[id] || D.poderesSkyfallPorId[id]).filter(Boolean);
+    if (aba === 'lista') return porDeusDoMapa(lista(vg.lista).map((id) => D.poderesPorId[id] || D.poderesSkyfallPorId[id]).filter(Boolean), deusDaAba(aba, vg), vg);
     if (aba === 'concedido') {
       const deus = ficha.devocao.deus;
       if (!deus) return [];
-      const xs = R.concedidosDe(estado, deus).map((id) => D.poderesPorId[id] || D.poderesSkyfallPorId[id]).filter((p) => p && ativo(p));
-      // deusa de Opath: filtro pelo deus do mapa (a deusa, um deus do Panteão ou os deuses menores)
-      const sel = (vg && ui.deusPoder[vg.id]) || '';
-      if (!sel || !deusaComMapa(deus)) return xs;
-      const doDeus = (gid) => lista((D.divindadesPorId[gid] || {}).poderes);
-      const ids = sel === 'menores' ? lista(deus.opath.menores).flatMap(doDeus) : doDeus(sel);
-      return xs.filter((p) => ids.includes(p.id));
+      return porDeusDoMapa(R.concedidosDe(estado, deus).map((id) => D.poderesPorId[id] || D.poderesSkyfallPorId[id]).filter((p) => p && ativo(p)), deus, vg);
     }
     if (aba === 'distincao') { const d = D.distincoesPorId[ui.distPoder[vg.id] || (vg.valor && vg.valor.colecao === 'distincao' && vg.valor.de) || '']; return d ? d.poderes.map((p) => ({ ...p, fonte: p.fonte || d.fonte })) : []; }
     if (aba === 'trilha') { const ts = trilhasNoNivel(vg.k); const t = ts.find((x) => x.id === ui.distPoder[vg.id]) || ts.find((x) => vg.valor && x.id === vg.valor.de) || ts[0]; return t ? t.poderes.map((p) => ({ ...p, fonte: 'skyfall' })) : []; }
@@ -1332,12 +1328,27 @@
     const grupos = lista(vg.grupo);
     return D.poderes.filter((p) => ativo(p) && (!grupos.length || grupos.includes(p.grupo)) && (!grupo || p.grupo === grupo) && !lista(vg.excluirGrupos).includes(p.grupo) && (!p.origem || vg.origemUnico || p.origem === estado.origem));
   }
+  /** Divindade cuja lista a aba mostra: a da devoção (aba Concedidos) ou a da vaga (Devoto Verdadeiro: a deusa da trilha). */
+  function deusDaAba(aba, vg) {
+    if (aba === 'concedido') return ficha.devocao.deus || null;
+    if (aba === 'lista' && vg && vg.deus) return D.divindadesPorId[vg.deus] || null;
+    return null;
+  }
+  /** Deusa de Opath: filtro pelo deus do mapa (a deusa, um deus do Panteão ou os deuses menores). */
+  function porDeusDoMapa(xs, deus, vg) {
+    const sel = (vg && ui.deusPoder[vg.id]) || '';
+    if (!sel || !deusaComMapa(deus)) return xs;
+    const doDeus = (gid) => lista((D.divindadesPorId[gid] || {}).poderes);
+    const ids = sel === 'menores' ? lista(deus.opath.menores).flatMap(doDeus) : doDeus(sel);
+    return xs.filter((p) => ids.includes(p.id));
+  }
   /** Na lista de concedidos de uma deusa de Opath: de quem vem o poder ("de Tanna-Toh · "). */
-  function deDeus(aba, x) {
-    const deus = ficha.devocao.deus;
-    if (aba !== 'concedido' || !deusaComMapa(deus)) return '';
+  function deDeus(aba, x, vg) {
+    const deus = deusDaAba(aba, vg);
+    if (!deusaComMapa(deus)) return '';
     const de = R.deusesDoConcedido(estado, deus, x.id);
-    return de.length ? 'de ' + esc(de.map((g) => g.nome).join(', ')) + ' · ' : '';
+    const nomes = de.map((g) => g.nome).join(', ');
+    return de.length ? (/^[AO] /.test(nomes) ? 'd’' : 'de ') + esc(nomes) + ' · ' : '';
   }
   function listaDePoderes(vg, val, atual, ocupados) {
     const id = vg.id;
@@ -1363,8 +1374,8 @@
       filtros2 = `<label class="campo" style="max-width:420px;margin:0"><span>Distinção</span><select data-mudar="dist-poder" data-id="${esc(id)}" data-foco="dp-${esc(id)}"><option value="">Escolha a distinção…</option>${dists.map((x) => `<option value="${x.id}" ${x.id === deDaAba ? 'selected' : ''}>${esc(x.nome)} (${esc(sigla(x.fonte))} p. ${x.pagina})</option>`).join('')}</select></label>
         ${d ? `<details class="regra-det" data-id="dist-${d.id}"><summary>${esc(d.nome)}: conceito, admissão e marca · ${esc(textoPag(d.fonte, d.pagina))}</summary><div class="regra">${md(d.conceito)}<p><strong>Admissão.</strong></p>${md(d.admissao)}${d.marca ? `<p><strong>Marca da distinção: ${esc(d.marca.nome || '')}.</strong></p>${md(d.marca.texto || d.marca)}` : ''}</div></details>
           <p class="dica">A admissão acontece em jogo, com o mestre: começar num nível alto não dá distinção automática (Heróis p. 104). O app marca os pré-requisitos mecânicos; o primeiro poder (o de entrada) costuma pedir a admissão.</p>` : '<p class="dica">Poderes de distinção valem como poderes gerais, a partir do 5º nível, para quem foi admitido (Heróis p. 104).</p>'}`;
-    } else if (aba === 'concedido' && deusaComMapa(ficha.devocao.deus)) {
-      const dz = ficha.devocao.deus;
+    } else if (deusaComMapa(deusDaAba(aba, vg))) {
+      const dz = deusDaAba(aba, vg);
       const sel = ui.deusPoder[id] || '';
       const ops = [['', 'Todos'], [dz.id, dz.nome], ...lista(dz.opath.deuses).map((g) => D.divindadesPorId[g]).filter((g) => g && ativo(g)).map((g) => [g.id, g.nome]), ...(lista(dz.opath.menores).some((g) => D.divindadesPorId[g] && ativo(D.divindadesPorId[g])) ? [['menores', 'Deuses menores']] : [])];
       filtros2 = `<div class="segmentos discretos quebra" role="group" aria-label="Deus que concede">${ops.map(([k, n]) => `<button data-acao="deus-poder" data-id="${esc(id)}" data-v="${esc(k)}" aria-pressed="${sel === k}" data-foco="dpz-${esc(id)}-${esc(k)}">${esc(n)}</button>`).join('')}</div>`;
@@ -1380,7 +1391,7 @@
       ${filtros2 ? `<div class="filtros">${filtros2}</div>` : ''}
       <div class="lista-itens" data-rolagem="lp-${esc(id)}">${itens.map(({ x, st, repetido }) => `<div class="it ${x.id === val.id && aba === abaVal ? 'marcado' : ''} ${st.cls === 'nao' || repetido ? 'bloqueado' : ''}">
         <div class="it-linha"><button class="marcador redondo" data-acao="poder" ${attrs} data-id="${x.id}" data-fonte="${fonteVal}" data-classe="${classeVal}" data-colecao="${colecao}" data-de="${esc(deDaAba || '')}" aria-pressed="${x.id === val.id}" ${repetido ? 'disabled' : ''} aria-label="Escolher ${esc(x.nome)}" data-foco="pd-${esc(id)}-${x.id}">${ic('check')}</button>
-          <span><span class="titulo">${esc(x.nome)}</span>${tagDe(x)} <span class="meta">${aba === 'geral' ? (GRUPOS[x.grupo] || '') + ' · ' : ''}${deDeus(aba, x)}${x.entrada ? 'entrada · ' : ''}${x.execucao ? esc(x.execucao) + ' · ' : ''}${esc(textoPagDe(x, x.fonte || x.livro, x.pagina))}${repetido ? ' · já escolhido' : ''}${x.repetivel ? (typeof x.repetivel === 'number' ? ` · até ${x.repetivel} vezes` : ' · pode repetir') : ''}${x.magico ? ' · mágico' : ''}</span></span>
+          <span><span class="titulo">${esc(x.nome)}</span>${tagDe(x)} <span class="meta">${aba === 'geral' ? (GRUPOS[x.grupo] || '') + ' · ' : ''}${deDeus(aba, x, vg)}${x.entrada ? 'entrada · ' : ''}${x.execucao ? esc(x.execucao) + ' · ' : ''}${esc(textoPagDe(x, x.fonte || x.livro, x.pagina))}${repetido ? ' · já escolhido' : ''}${x.repetivel ? (typeof x.repetivel === 'number' ? ` · até ${x.repetivel} vezes` : ' · pode repetir') : ''}${x.magico ? ' · mágico' : ''}</span></span>
           <span class="prereq ${st.cls}" title="${esc(st.txt)}">${ic(st.icone)}<span class="oculto">${esc(st.txt)}</span></span></div>
         <details data-id="pd-${esc(id)}-${x.id}"><summary>${x.preRequisito ? `Pré-requisito: ${esc(x.preRequisito)} · ` : resumoDe(x) ? esc(resumoDe(x)) + ' · ' : ''}ler regra</summary><div class="texto-regra">${md(x.texto)}<p class="prereq ${st.cls}">${ic(st.icone)}${esc(st.txt)}</p></div></details></div>`).join('') || `<p class="dica" style="padding:12px 14px">${aba === 'distincao' && !deDaAba ? 'Escolha a distinção acima.' : 'Nenhum poder com esse filtro.'}</p>`}</div></div>`;
   }

@@ -503,8 +503,9 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
 
     // Skyfall: trilha a partir do 2º nível; no 5º, continua (avançado) ou troca de trilha (Skyfall p. 24)
     if (sky && nivel >= 2) {
-      // ctx: livros ligados (o Herdeiro Ancestral só oferece a Linhagem Abençoada com Deuses de Arton)
-      const ctxTrilha = { ativo: (fonte) => livroAtivo(estado, fonte) };
+      // ctx: livros ligados (o Herdeiro Ancestral só oferece a Linhagem Abençoada com Deuses de Arton) e a lista de
+      // poderes concedidos de uma divindade com o mapa da mesa (Devoto Verdadeiro)
+      const ctxTrilha = { ativo: (fonte) => livroAtivo(estado, fonte), concedidos: (g) => concedidosDe(estado, g) };
       const t1 = d.trilhasPorId[E['trilha:2']] || null;
       const id5 = nivel >= 5 ? E['trilha:5'] : null;
       const avancado = !!(t1 && id5 && id5 === t1.id);
