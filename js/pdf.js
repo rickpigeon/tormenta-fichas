@@ -356,7 +356,7 @@
     }
     if (ficha.idade && ficha.idade.faixa) {
       la.push('========Idade========');
-      la.push(`- ${ficha.idade.faixa.nome}${ficha.idade.faixa.niveis ? ` (${sinal(ficha.idade.faixa.niveis)} nível${Math.abs(ficha.idade.faixa.niveis) > 1 ? 'is' : ''})` : ''}`);
+      la.push(`- ${ficha.idade.faixa.nome}${ficha.idade.faixa.niveis ? ` (${sinal(ficha.idade.faixa.niveis)} ${Math.abs(ficha.idade.faixa.niveis) > 1 ? 'níveis' : 'nível'})` : ''}`);
       (ficha.idade.complicacoes || []).forEach((c) => la.push(`- ${c.nome}`));
       la.push('');
     }

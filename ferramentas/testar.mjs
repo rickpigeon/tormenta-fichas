@@ -475,5 +475,38 @@ caso('Tabela 3-1 inteira (LB p. 140)', () => {
   igual('dinheiro por nível', D.dinheiroPorNivel, { 2: 300, 3: 600, 4: 1000, 5: 2000, 6: 3000, 7: 5000, 8: 7000, 9: 10000, 10: 13000, 11: 19000, 12: 27000, 13: 36000, 14: 49000, 15: 66000, 16: 88000, 17: 110000, 18: 150000, 19: 200000, 20: 260000 });
 });
 
+caso('Linhagem Abençoada do feiticeiro (Deuses p. 33; nível de classe, LB p. 35)', () => {
+  const e = R.estadoNovo();
+  e.raca = 'humano'; e.classe = 'paladino'; e.origem = 'acolito'; e.divindade = 'lena'; e.nivel = 4;
+  e.classeNoNivel = { 4: 'arcanista' };
+  const E = e.escolhas;
+  E['classe.caminho-do-arcanista:caminho'] = 'feiticeiro';
+  E['classe.linhagens-sobrenaturais:linhagem'] = 'abençoada';
+  let f = R.calcular(e);
+  const lin = () => escolhaDoTipo(R.calcular(e), (x) => x.chave === 'classe.linhagens-sobrenaturais:deus');
+  igual('abençoada: pede o deus maior', !!lin(), true);
+  igual('a lista de deuses traz Khalmyr e não traz deus menor', [lin().opcoes.includes('Khalmyr'), lin().opcoes.some((n) => (D.divindades.find((g) => g.nome === n) || {}).menor)], [true, false]);
+  E['classe.linhagens-sobrenaturais:deus'] = 'Khalmyr';
+  E['classe.linhagens-sobrenaturais:magia'] = { id: 'consagrar' };
+  f = R.calcular(e);
+  igual('a magia divina da linhagem entra com Car', f.magias.filter((m) => m.id === 'consagrar').map((m) => [m.tipo, m.atributo]), [['divina', 'car']]);
+  const l = R.listaDeMagiasDaClasse(e, D.classesPorId.arcanista);
+  igual('lista do feiticeiro abençoado: arcanas e divinas de 1º círculo', [l.ids.includes('armadura-arcana'), l.ids.includes('escudo-da-fe'), l.ids.includes('perdicao')], [true, true, true]);
+  e.magiasDe = { arcanista: ['escudo-da-fe', 'perdicao', 'armadura-arcana'] };
+  f = R.calcular(e);
+  igual('divinas aprendidas como de feiticeiro: sem aviso de fora da lista', f.avisos.filter((a) => /lista de magias/.test(a)), []);
+  igual('a divina continua divina; a arcana, arcana', ['escudo-da-fe', 'armadura-arcana'].map((id) => f.magias.find((m) => m.id === id).tipo), ['divina', 'arcana']);
+  igual('1º nível de arcanista: ainda sem o poder concedido', escolhaDoTipo(f, (x) => x.chave === 'classe.linhagens-sobrenaturais:poder'), undefined);
+  e.nivel = 5; e.classeNoNivel = { 4: 'arcanista', 5: 'arcanista' };
+  f = R.calcular(e);
+  const v = escolhaDoTipo(f, (x) => x.chave === 'classe.linhagens-sobrenaturais:poder');
+  igual('2º nível de arcanista: poder concedido de Khalmyr, sem devoção', [!!v, v && v.semDevocao, v && v.lista.includes('coragem-total')], [true, true, true]);
+  const outro = R.estadoNovo();
+  outro.raca = 'humano'; outro.classe = 'paladino'; outro.origem = 'acolito'; outro.divindade = 'lena';
+  igual('paladino sem arcanista: lista divina não muda', R.listaDeMagiasDaClasse(outro, D.classesPorId.arcanista).ids.includes('escudo-da-fe'), false);
+  e.fontes = { ...e.fontes, deuses: false };
+  igual('Deuses de Arton desligado: aviso', R.calcular(e).avisos.some((a) => /Linhagem Abençoada/.test(a)), true);
+});
+
 console.log(`\n${total - falhas} de ${total} verificações passaram.`);
 process.exit(falhas ? 1 : 0);

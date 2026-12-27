@@ -32,6 +32,10 @@
   const ehFeiticeiro = (E) => (E || {})[CAMINHO] === 'feiticeiro';
   const linhagemDe = (E) => (ehFeiticeiro(E) ? (E || {})[LINHAGEM] : null);
   const tipoDraconico = (E) => TIPO_DANO[(E || {})[TIPO_DRACONICO]] || null;
+  // Linhagem Abençoada (Deuses p. 33): um deus maior (permanente), uma magia divina de 1º círculo e, "no 2º nível", um poder
+  // concedido dele sem ser devoto. Habilidade de classe conta o nível na classe (LB p. 35): o poder vem no 2º nível de arcanista.
+  const DEUS_ABENCOADA = 'classe.linhagens-sobrenaturais:deus';
+  const deusAbencoada = (E) => { const nome = (E || {})[DEUS_ABENCOADA]; return nome && M.deusesMaiores ? M.deusesMaiores().find((g) => g.nome === nome) || null : null; };
   // magias conhecidas pelo caminho (LB p. 37): bruxo 3 + 1/nível; feiticeiro 3 + 1 nos níveis ímpares a partir do 3º;
   // mago 4 + 1/nível + 1 a cada círculo novo
   const magiasArcanista = (n, E) => {
@@ -73,7 +77,8 @@
         desde: 1,
         resumo: (n, E, c) => {
           const atr = ehFeiticeiro(E) ? 'Car' : 'Int';
-          return `Magias arcanas até o ${c || circulo5(n)}º círculo (${atr}, soma nos PM); ${magiasArcanista(n, E)} magias conhecidas no ${n}º nível`;
+          const div = linhagemDe(E) === 'abençoada' ? ' (e divinas, pela Linhagem Abençoada)' : '';
+          return `Magias arcanas${div} até o ${c || circulo5(n)}º círculo (${atr}, soma nos PM); ${magiasArcanista(n, E)} magias conhecidas no ${n}º nível`;
         },
       },
       'poder-de-arcanista': poderDe('arcanista'),
@@ -84,11 +89,17 @@
         soCom: { escolha: CAMINHO, valor: 'feiticeiro' },
         escolhas: (n, E) => {
           if (!ehFeiticeiro(E)) return [];
-          const l = [{ id: 'linhagem', tipo: 'opcao', opcoes: ['dracônica', 'feérica', 'rubra'], rotulo: 'Linhagem sobrenatural (feiticeiro)' }];
+          const l = [{ id: 'linhagem', tipo: 'opcao', opcoes: ['dracônica', 'feérica', 'rubra', 'abençoada'], rotulo: 'Linhagem sobrenatural (feiticeiro; abençoada: Deuses de Arton)' }];
           const lin = E[LINHAGEM];
           if (lin === 'dracônica') l.push({ id: 'tipo', tipo: 'opcao', opcoes: Object.keys(TIPO_DANO), rotulo: 'Linhagem Dracônica: tipo de dano' });
           if (lin === 'feérica') l.push({ id: 'magia', tipo: 'magia', circulo: 1, tipoMagia: 'qualquer', escolas: ['encantamento', 'ilusao'], atributos: ['car'], rotulo: 'Linhagem Feérica: magia de 1º círculo de encantamento ou ilusão (arcana ou divina)' });
           if (lin === 'rubra') l.push({ id: 'poder', tipo: 'poder', grupo: 'tormenta', rotulo: 'Linhagem Rubra: poder da Tormenta' });
+          if (lin === 'abençoada') {
+            const g = deusAbencoada(E);
+            l.push({ id: 'deus', tipo: 'opcao', opcoes: (M.deusesMaiores ? M.deusesMaiores() : []).map((x) => x.nome), rotulo: 'Linhagem Abençoada: deus maior (permanente)' });
+            l.push({ id: 'magia', tipo: 'magia', circulo: 1, tipoMagia: 'divina', atributos: ['car'], rotulo: 'Linhagem Abençoada: magia divina de 1º círculo' });
+            if (g && n >= 2) l.push({ id: 'poder', tipo: 'poder', lista: M.concedidosDoDeus(g), deus: g.id, semDevocao: true, rotulo: `Linhagem Abençoada: poder concedido de ${g.nome} (sem ser devoto)` });
+          }
           return l;
         },
         resumo: (n, E) => {
@@ -97,7 +108,8 @@
           if (lin === 'dracônica') return `Dracônica (básica): soma Car nos PV iniciais e RD 5 contra ${E[TIPO_DRACONICO] || 'o tipo escolhido'}`;
           if (lin === 'feérica') return 'Feérica (básica): treinado em Enganação e uma magia de 1º círculo de encantamento ou ilusão';
           if (lin === 'rubra') return 'Rubra (básica): um poder da Tormenta; pode perder outro atributo em vez de Car por poderes da Tormenta';
-          return 'Escolha a linhagem: dracônica, feérica ou rubra';
+          if (lin === 'abençoada') { const g = deusAbencoada(E); return `Abençoada (básica, Deuses p. 33): ${g ? g.nome : 'um deus maior (permanente)'}; uma magia divina de 1º círculo e pode aprender magias divinas de 1º círculo como magias de feiticeiro; ${n >= 2 ? 'um poder concedido dele, sem ser devoto' : 'no 2º nível de arcanista, um poder concedido dele, sem ser devoto'}`; }
+          return 'Escolha a linhagem: dracônica, feérica, rubra ou abençoada';
         },
         efeitos: (n, E) => {
           const lin = linhagemDe(E);
@@ -328,13 +340,14 @@
     'poder-magico': { efeitos: [{ t: 'pmNivel', v: 1 }] }, // conferir: é +1 PM por nível DE ARCANISTA (multiclasse)
     // heranças (LB p. 39): dependem da linhagem escolhida em Linhagens Sobrenaturais
     'heranca-aprimorada': {
-      resumo: 'Dracônica: magias do tipo escolhido –1 PM e +1 dano por dado. Feérica: +2 na CD e –1 PM em encantamento e ilusão. Rubra: uma magia por poder da Tormenta custa –1 PM',
+      resumo: 'Dracônica: magias do tipo escolhido –1 PM e +1 dano por dado. Feérica: +2 na CD e –1 PM em encantamento e ilusão. Rubra: uma magia por poder da Tormenta custa –1 PM. Abençoada: magias divinas de círculo até a sua Sab custam –1 PM; aprende divinas de 2º e 3º círculos como de feiticeiro',
       efeitos: (n, E) => (linhagemDe(E) === 'feérica' ? [{ t: 'custoMagias', v: 1, escolas: ['encantamento', 'ilusao'] }] : []),
     },
     'heranca-superior': {
-      resumo: 'Dracônica: soma o dobro de Car nos PV iniciais e fica imune ao tipo escolhido; PM temporários ao derrubar com magia dele. Feérica: +2 em Car; alquebrado se resistirem a seu encantamento/ilusão. Rubra: +4 PM por poder da Tormenta',
+      resumo: 'Dracônica: soma o dobro de Car nos PV iniciais e fica imune ao tipo escolhido; PM temporários ao derrubar com magia dele. Feérica: +2 em Car; alquebrado se resistirem a seu encantamento/ilusão. Rubra: +4 PM por poder da Tormenta. Abençoada: +1 em Sab; uma magia divina de cada círculo que lança (limitado pela Sab), trocável a cada descanso; aprende divinas de 4º e 5º círculos',
       efeitos: (n, E) => {
         const lin = linhagemDe(E);
+        if (lin === 'abençoada') return [{ t: 'atr', a: 'sab', v: 1 }];
         if (lin === 'dracônica') { const t = tipoDraconico(E); return [{ t: 'pvAtr', a: 'car' }, ...(t ? [{ t: 'imunidade', v: 'dano de ' + (E[TIPO_DRACONICO]) }] : [])]; } // 2º pvAtr = o dobro
         if (lin === 'feérica') return [{ t: 'atr', a: 'car', v: 2 }];
         return []; // rubra: +4 PM por poder da Tormenta (o integrador conta os poderes)

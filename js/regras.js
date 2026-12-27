@@ -1532,7 +1532,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         const v = q * Math.max(1, c.pvNivel + con);
         total += v;
         const cada = `${c.pvNivel} ${con >= 0 ? '+' : '–'} ${Math.abs(con)} Con cada${c.pvNivel + con < 1 ? ', mínimo 1' : ''}`;
-        pvDet.push({ de: prog.multiclasse ? `${c.nome}, ${q} nível${q > 1 ? 'is' : ''}${c.id === classe.id ? ' seguinte' + (q > 1 ? 's' : '') : ''} (${cada})` : `Níveis 2 a ${nivel} (${cada})`, v });
+        pvDet.push({ de: prog.multiclasse ? `${c.nome}, ${q} ${q > 1 ? 'níveis' : 'nível'}${c.id === classe.id ? ' seguinte' + (q > 1 ? 's' : '') : ''} (${cada})` : `Níveis 2 a ${nivel} (${cada})`, v });
       });
       efeitos.filter((e) => e.t === 'pv1' || e.t === 'pv').forEach((e) => { total += e.v; pvDet.push({ de: e.fonte.nome, v: e.v }); });
       efeitos.filter((e) => e.t === 'pvNivel').forEach((e) => { const v = e.v * nivelDoEfeito(e); total += v; pvDet.push({ de: e.fonte.nome, v }); });
@@ -1739,11 +1739,14 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         const circ = m.circulo || 1;
         const naLista = !cj.lista || cj.lista.ids.includes(id);
         if (magiasConhecidas.find((x) => x.id === id)) avisos.push(`${m.nome} foi escolhida em duas classes; troque uma delas no passo Magias.`);
-        magiasConhecidas.push({ id, nome: m.nome, circulo: circ, custo: CUSTO_CIRCULO[circ], atributo: cj.atr, cd: cj.cd, de: c.nome, classeId: c.id, magia: m, foraDaLista: !naLista, tipo: cj.tipo });
+        // divina aprendida pela Linhagem Abençoada: continua divina (fora da lista arcana daquele círculo)
+        const soDivina = cj.tipo === 'arcana' && !lista((d.listas.arcana || {})[String(circ)]).includes(id) && lista((d.listas.divina || {})[String(circ)]).includes(id);
+        magiasConhecidas.push({ id, nome: m.nome, circulo: circ, custo: CUSTO_CIRCULO[circ], atributo: cj.atr, cd: cj.cd, de: c.nome, classeId: c.id, magia: m, foraDaLista: !naLista, tipo: soDivina ? 'divina' : cj.tipo });
         if (circ > cj.circuloMax) avisos.push(`${m.nome} é de ${circ}º círculo; ${quando} você lança até o ${cj.circuloMax}º.`);
         else if (!naLista && cj.lista) { foraUsadas++; if (foraUsadas > cj.foraPermitidas) avisos.push(`${m.nome} não está na sua lista de magias (${cj.lista.nome}).`); }
         if (!ativo(estado, m)) avisos.push(`${m.nome} é de ${d.sigla(m.fonte)}, que está desligado.`);
       });
+      if (c.id === 'arcanista' && divinasDaLinhagemAbencoada(estado) && !livroAtivo(estado, 'deuses')) avisos.push('A Linhagem Abençoada é de Deuses de Arton, que está desligado.');
       if (cj.escolhidas.length < cj.qtd) pendencias.push({ passo: 'magias', texto: `Escolha ${cj.qtd - cj.escolhidas.length} magia(s)${deQuem}` });
       if (cj.escolhidas.length > cj.qtd) avisos.push(`Você escolheu ${cj.escolhidas.length} magias${deQuem}, mas conhece ${cj.qtd} ${quando}.`);
     });
@@ -2190,8 +2193,21 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     const max = circuloMax || Math.max(1, circuloNoNivel(classe, prog.niveis[classe.id] || 0, estado.escolhas));
     const porCirculo = {};
     for (let c = 1; c <= max; c++) porCirculo[c] = magiasDoCirculo(m.tipo, c, estado).filter((id) => !escolas || !escolas.length || escolas.includes(d.magias[id].escola));
-    const nome = (m.tipo === 'arcana' ? 'arcanas' : 'divinas') + (escolas && escolas.length ? ' de ' + escolas.map((e) => ESCOLAS[e] || e).join(', ') : '');
+    let nome = (m.tipo === 'arcana' ? 'arcanas' : 'divinas') + (escolas && escolas.length ? ' de ' + escolas.map((e) => ESCOLAS[e] || e).join(', ') : '');
+    const ate = classe.id === 'arcanista' ? divinasDaLinhagemAbencoada(estado) : 0;
+    if (ate && m.tipo === 'arcana') {
+      for (let c = 1; c <= Math.min(max, ate); c++) porCirculo[c] = [...new Set([...porCirculo[c], ...magiasDoCirculo('divina', c, estado)])];
+      nome += ` e divinas até o ${ate}º círculo (Linhagem Abençoada)`;
+    }
     return { id: m.tipo, nome, ids: Object.values(porCirculo).flat(), porCirculo, escolas };
+  }
+  /** Linhagem Abençoada (Deuses p. 33): até que círculo o feiticeiro aprende magias divinas como de feiticeiro (0 = não é abençoado).
+   *  Básica: 1º; Herança Aprimorada: 2º e 3º; Herança Superior: 4º e 5º. */
+  function divinasDaLinhagemAbencoada(estado) {
+    const E = estado.escolhas || {};
+    if (E['classe.caminho-do-arcanista:caminho'] !== 'feiticeiro' || E['classe.linhagens-sobrenaturais:linhagem'] !== 'abençoada') return 0;
+    const tem = (id) => Object.values(E).some((v) => v && v.id === id);
+    return tem('heranca-superior') ? 5 : tem('heranca-aprimorada') ? 3 : 1;
   }
   /** Magias de um círculo numa lista (arcana ou divina; as universais estão nas duas), dos livros ligados. */
   function magiasDoCirculo(tipo, circulo, estado) {

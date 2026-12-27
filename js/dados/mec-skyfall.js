@@ -479,6 +479,9 @@
     if (g && g.opath) lst(g.opath.deuses).forEach((id) => lst((d.divindadesPorId[id] || {}).poderes).forEach((p) => { if (!ids.includes(p)) ids.push(p); }));
     return ids;
   };
+  // a Linhagem Abençoada do feiticeiro (mec-classes-lb1, Deuses p. 33) usa as mesmas listas
+  M.deusesMaiores = deusesMaiores;
+  M.concedidosDoDeus = concedidosDoDeus;
   // Devoto Verdadeiro (p. 29): "receba dois dos três poderes concedidos" da deusa escolhida; se a devoção já deu um deles,
   // recebe o outro e um poder geral; se já deu dois, dois poderes gerais. O avançado recebe o terceiro (ou um geral, se já
   // tinha os três). A trilha já faz do personagem devoto da deusa, então essas vagas não pedem outra devoção (semDevocao).
