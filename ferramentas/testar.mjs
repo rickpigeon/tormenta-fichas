@@ -544,27 +544,46 @@ caso('Vender itens iniciais (metade do preço, LB p. 140; riquezas pelo valor de
   igual('possuído vendido sai da ficha e soma no dinheiro', [f.equipamento.itens.filter((i) => i.possuido).length, f.equipamento.recebido], [1, 157.5]);
 });
 
-caso('Papéis no grupo, regra da mesa de 28/12: mais de um papel, perícia treinada por papel e o Poder extra (só pro chicoteado)', () => {
+caso('Papéis no grupo, regras de 28/12: mais de um papel (mesa), Poder extra (só pro chicoteado) e a regra da casa (treinamento no lugar do bônus)', () => {
   const e = R.estadoNovo();
   e.opcionais = { 'papeis-no-grupo': true };
   e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'acolito'; e.nivel = 1;
-  e.papeis = ['arquivista', 'xerife', 'poder-extra'];
+  e.papeis = ['arquivista', 'xerife', 'tesoureiro', 'advogado', 'poder-extra'];
   let f = R.calcular(e);
-  igual('três papéis marcados viram três fontes', f.fontes.filter((x) => x.tipo === 'papel').map((x) => x.chave), ['papel.arquivista', 'papel.xerife', 'papel.poder-extra']);
-  const treino = escolhaDoTipo(f, (x) => x.chave === 'papel.arquivista:treino');
-  igual('a perícia do papel treina; a lista tem os Ofícios por especialidade, sem o Ofício genérico', [!!treino.treina, treino.lista.includes('oficio'), treino.lista.includes('oficio:alquimista'), treino.lista.includes('diplomacia')], [true, false, true, true]);
-  igual('Poder extra: pede um poder geral e nenhuma perícia', [!!escolhaDoTipo(f, (x) => x.chave === 'papel.poder-extra:poder'), !!escolhaDoTipo(f, (x) => x.chave === 'papel.poder-extra:treino')], [true, false]);
-  igual('sem escolher: uma pendência por papel', f.pendencias.filter((p) => /treinar uma perícia|Poder extra/.test(p.texto)).length, 3);
-  e.escolhas['papel.arquivista:treino'] = 'conhecimento';
-  e.escolhas['papel.xerife:treino'] = 'percepcao';
+  const de = (id, re) => (f.pericias.find((p) => p.id === id) || { detalhes: [] }).detalhes.filter((d) => re.test(d.de)).length;
+  const fonte = (id) => f.fontes.find((x) => x.chave === 'papel.' + id);
+  igual('cinco papéis marcados viram cinco fontes', f.fontes.filter((x) => x.tipo === 'papel').map((x) => x.chave), ['papel.arquivista', 'papel.xerife', 'papel.tesoureiro', 'papel.advogado', 'papel.poder-extra']);
+  igual('sem a regra da casa: vale o bônus do livro (Arquivista +1 Diplomacia, Xerife +1 Iniciativa; Heróis pp. 294–295)', [de('diplomacia', /Arquivista/), de('iniciativa', /Xerife/), fonte('advogado').efeitos.length], [1, 1, 1]);
+  igual('sem a regra da casa: nenhum treinamento; o Tesoureiro escolhe Nobreza ou Ofício', [!!escolhaDoTipo(f, (x) => x.tipo === 'treinamento'), !!escolhaDoTipo(f, (x) => x.chave === 'papel.tesoureiro:pericia')], [false, true]);
+  igual('Poder extra: pede um poder geral e nenhum treinamento', [!!escolhaDoTipo(f, (x) => x.chave === 'papel.poder-extra:poder'), !!escolhaDoTipo(f, (x) => x.chave === 'papel.poder-extra:treino')], [true, false]);
+
+  e.papeisCasa = true;
+  f = R.calcular(e);
+  igual('regra da casa: os papéis do livro não dão o bônus', [de('diplomacia', /Arquivista/), de('iniciativa', /Xerife/), fonte('advogado').efeitos.length, !!escolhaDoTipo(f, (x) => x.chave === 'papel.tesoureiro:pericia')], [0, 0, 0, false]);
+  const tr = escolhaDoTipo(f, (x) => x.chave === 'papel.arquivista:treino');
+  igual('regra da casa: um treinamento por papel do livro; a lista de perícias tem os Ofícios por especialidade, sem o genérico', [tr && tr.tipo, tr.listaPericias.includes('oficio'), tr.listaPericias.includes('oficio:alquimista'), tr.listaPericias.includes('diplomacia')], ['treinamento', false, true, true]);
+  igual('regra da casa: o Poder extra continua dando o poder, sem treinamento', [!!escolhaDoTipo(f, (x) => x.chave === 'papel.poder-extra:poder'), !!escolhaDoTipo(f, (x) => x.chave === 'papel.poder-extra:treino')], [true, false]);
+  igual('sem escolher: uma pendência por papel', f.pendencias.filter((p) => /treinamento \(regra da casa\)|Poder extra/.test(p.texto)).length, 5);
+  e.escolhas['papel.arquivista:treino'] = 'pericia:conhecimento';
+  e.escolhas['papel.xerife:treino'] = 'prof:pesada';
+  e.escolhas['papel.tesoureiro:treino'] = 'arma:';
+  e.escolhas['papel.advogado:treino'] = 'oficio:alquimista'; // sem prefixo: conta como perícia
   e.escolhas['papel.poder-extra:poder'] = { id: 'vitalidade' };
   f = R.calcular(e);
-  const de = (id, re) => (f.pericias.find((p) => p.id === id) || { detalhes: [] }).detalhes.filter((d) => re.test(d.de)).length;
-  igual('Arquivista: +1 em Diplomacia (Heróis p. 294) e Conhecimento treinada', [de('diplomacia', /Arquivista/), f.pericia('conhecimento').treinada], [1, true]);
-  igual('Xerife: +1 em Iniciativa (Heróis p. 295) e Percepção treinada', [de('iniciativa', /Xerife/), f.pericia('percepcao').treinada], [1, true]);
+  igual('perícia: Conhecimento treinada; texto sem prefixo também treina (Ofício alquimista)', [f.pericia('conhecimento').treinada, f.pericia('oficio:alquimista').treinada], [true, true]);
+  igual('proficiência: armaduras pesadas', f.prof.has('pesada'), true);
+  igual('arma exótica sem a arma escolhida ainda é pendência', f.pendencias.some((p) => /Tesoureiro: treinamento/.test(p.texto)), true);
+  e.escolhas['papel.tesoureiro:treino'] = 'arma:espada-bastarda';
+  f = R.calcular(e);
+  igual('arma exótica: proficiência com a espada bastarda; o guerreiro tem marciais, então sem aviso', [f.prof.has('espada-bastarda'), f.avisos.some((a) => /arma exótica só para quem/.test(a))], [true, false]);
   igual('Poder extra: o poder escolhido entra na ficha', f.fontes.some((x) => x.chave === 'poder.papel.poder-extra:poder'), true);
-  igual('com tudo escolhido, sem pendência de papel', f.pendencias.filter((p) => /treinar uma perícia|Poder extra/.test(p.texto)), []);
-  igual('a ficha avisa a regra da mesa', f.notasOpcionais.some((n) => /Regra da mesa: mais de um papel/.test(n)), true);
+  igual('com tudo escolhido, sem pendência de papel', f.pendencias.filter((p) => /treinamento \(regra da casa\)|Poder extra/.test(p.texto)), []);
+  igual('a ficha avisa as duas regras', f.notasOpcionais.some((n) => /Regra da mesa: mais de um papel\. Regra da casa: cada papel do livro dá um treinamento/.test(n)), true);
+  const a = R.estadoNovo();
+  a.opcionais = { 'papeis-no-grupo': true }; a.papeisCasa = true;
+  a.raca = 'humano'; a.classe = 'arcanista'; a.origem = 'acolito'; a.nivel = 1;
+  a.papeis = ['xerife']; a.escolhas['papel.xerife:treino'] = 'arma:espada-bastarda';
+  igual('arma exótica sem armas marciais: avisa (como o poder Proficiência, LB p. 129)', R.calcular(a).avisos.some((x) => /arma exótica só para quem já é proficiente em armas marciais/.test(x)), true);
   e.opcionais = {};
   igual('regra opcional desligada: os papéis não contam', R.calcular(e).fontes.filter((x) => x.tipo === 'papel').length, 0);
   // ficha antiga: um papel só (papel: 'id') e escolha 'papel:pericia'

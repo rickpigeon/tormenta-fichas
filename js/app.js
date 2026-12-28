@@ -382,6 +382,18 @@
       }
       case 'proficiencia':
         return `<h3>${rotulo || 'Proficiência'}</h3>${chipsUma(e.chave, Object.entries(R.PROFICIENCIAS).map(([k, n]) => ({ v: k, n })), v)}`;
+      case 'treinamento': {
+        // regra da casa dos papéis: uma perícia treinada ou uma proficiência, com as opções do poder Proficiência
+        // (LB p. 129); a arma exótica é uma arma só, para quem já tem armas marciais
+        const [t, x] = R.treinamentoDe(v);
+        const atual = t === 'arma' ? 'arma:' : t ? t + ':' + x : null;
+        const opsPer = opcoesPericias(e.listaPericias).map((o) => ({ v: 'pericia:' + o.v, n: o.n, motivo: atual !== 'pericia:' + o.v ? treinadaFora(o.v, (y) => y.fonte.chave === fonte.chave) : null }));
+        const opsProf = Object.entries(R.PROFICIENCIAS).filter(([k]) => k !== 'exotica').map(([k, n]) => ({ v: 'prof:' + k, n, motivo: atual !== 'prof:' + k && ficha.prof.has(k) ? 'já tem' : null }));
+        opsProf.push({ v: 'arma:', n: 'Uma arma exótica', motivo: ficha.prof.has('marcial') ? null : 'só com proficiência em armas marciais' });
+        const exoticas = t === 'arma' ? D.armas.filter((a) => ativo(a) && a.proficiencia === 'exotica' && (a.id === x || !ficha.prof.has(a.id))).sort(porNome) : [];
+        const selArma = t === 'arma' ? `<label class="campo" style="max-width:380px;margin-top:8px"><span>Arma exótica</span><select data-mudar="escolha-select" data-chave="${e.chave}" data-foco="${e.chave}|arma"><option value="arma:">Escolha a arma…</option>${exoticas.map((a) => `<option value="arma:${a.id}" ${x === a.id ? 'selected' : ''}>${esc(a.nome)} (${esc(a.dano)})</option>`).join('')}</select></label>` : '';
+        return `<h3>${rotulo}</h3><p class="grupo-lista">Perícia treinada</p>${chipsUma(e.chave, opsPer, atual)}<p class="grupo-lista">Proficiência</p>${chipsUma(e.chave, opsProf, atual)}${selArma}`;
+      }
       case 'proficiencias':
         return `<h3>${rotulo}</h3>${chipsLista({ chave: e.chave, opcoes: Object.entries(R.PROFICIENCIAS).map(([k, n]) => ({ v: k, n })), max: 99, valor: lista(v) })}`;
       case 'versatil': return `<div class="nota info">${ic('info')}<div>As perícias de <strong>Versátil</strong> ficam no passo Perícias. ${irBtn('pericias')}</div></div>`;
@@ -429,7 +441,7 @@
     ['complicacoes', 'Complicações', 'Uma restrição ou penalidade (só uma) que dá um poder geral extra.'],
     ['idades-variadas', 'Idades variadas', 'Faixa etária de criança a ancião, com modificadores, níveis a mais e complicações de idade. Substitui o Envelhecimento do LB p. 108.'],
     ['objetivos-heroicos', 'Objetivos heroicos', 'Uma meta grandiosa e específica que dá um benefício quando concluída.'],
-    ['papeis-no-grupo', 'Papéis no grupo', 'Funções no grupo (tesoureiro, cartógrafo…) com o bônus de cada uma. Regra da mesa: mais de uma função, e cada uma também treina uma perícia.'],
+    ['papeis-no-grupo', 'Papéis no grupo', 'Funções no grupo (tesoureiro, cartógrafo…) com o bônus de cada uma. Regra da mesa: mais de uma função; com a regra da casa, cada uma dá um treinamento no lugar do bônus.'],
   ];
   function cartaoSkyfall() {
     const on = sky();
@@ -506,15 +518,20 @@
       ${o ? `<div class="regra">${md(o.texto)}${o.textoBeneficio ? `<p><strong>Benefício:</strong> ${inline(o.textoBeneficio)}</p>` : ''}${o.textoPenalidade ? `<p><strong>Penalidade:</strong> ${inline(o.textoPenalidade)}</p>` : ''}${o.textoConclusao ? `<p><strong>Conclusão:</strong> ${inline(o.textoConclusao)}</p>` : ''}<p>${pag(o.fonte, o.pagina)}</p></div>
         <label class="check"><input type="checkbox" data-mudar="objetivo-concluido" ${estado.objetivo.concluido ? 'checked' : ''} data-foco="obj-concl"> Objetivo concluído (aplica a recompensa na ficha)</label>${escolhasDe((f) => f.chave === 'objetivo')}` : ''}`;
   }
-  // regra da mesa: mais de um papel (o livro dá um só, Heróis p. 294); cada papel do livro também treina uma perícia
+  // regra da mesa: mais de um papel (o livro dá um só, Heróis p. 294). Regra da casa (caixa): o papel do livro não dá
+  // o bônus, e sim um treinamento à escolha (perícia ou proficiência)
   function blocoPapel() {
+    const casa = !!estado.papeisCasa;
     const marcados = lista(estado.papeis).map((id) => D.opcionais.papeisPorId[id]).filter((p) => p && ativo(p));
     const on = (id) => marcados.some((p) => p.id === id);
-    const cartas = D.opcionais.papeis.filter(ativo).map((x) => `<button class="radio-carta" data-acao="papel" data-id="${x.id}" aria-pressed="${on(x.id)}" data-foco="papel-${x.id}"><b>${esc(x.nome)}</b><span>${esc(x.resumo || x.bonus || '')}${x.mesa ? ' · regra da mesa' : ''}</span></button>`).join('');
+    const resumoCarta = (x) => (x.mesa ? `${x.resumo || ''} · regra da mesa` : casa ? 'Um treinamento à escolha · regra da casa' : x.resumo || x.bonus || '');
+    const cartas = D.opcionais.papeis.filter(ativo).map((x) => `<button class="radio-carta" data-acao="papel" data-id="${x.id}" aria-pressed="${on(x.id)}" data-foco="papel-${x.id}"><b>${esc(x.nome)}</b><span>${esc(resumoCarta(x))}</span></button>`).join('');
     const fonteDe = (p) => (p.mesa ? '<span class="pag" title="Função da mesa: não está no livro">regra da mesa</span>' : pag(p.fonte, p.pagina));
-    const detalhe = (p) => `<div style="margin-top:20px"><h3>${esc(p.nome)}</h3><div class="regra">${md(p.texto)}<p>${fonteDe(p)}</p></div>${escolhasDe((f) => f.chave === 'papel.' + p.id)}</div>`;
+    const notaCasa = (p) => (casa && !p.mesa ? '<p class="dica">Regra da casa: este papel não dá o bônus do texto acima, e sim o treinamento escolhido abaixo.</p>' : '');
+    const detalhe = (p) => `<div style="margin-top:20px"><h3>${esc(p.nome)}</h3><div class="regra">${md(p.texto)}<p>${fonteDe(p)}</p></div>${notaCasa(p)}${escolhasDe((f) => f.chave === 'papel.' + p.id)}</div>`;
     return `<h2 class="secao">Papéis no grupo <small>Heróis p. 294</small></h2>
-      <p class="dica">Regra da mesa: dá para marcar mais de um papel (o livro deixa um só por jogador, Heróis p. 294), e cada papel do livro também treina uma perícia à sua escolha.</p>
+      <p class="dica">Regra da mesa: dá para marcar mais de um papel (o livro deixa um só por jogador, Heróis p. 294).</p>
+      <label class="check" style="margin:4px 0 12px"><input type="checkbox" data-mudar="papeis-casa" ${casa ? 'checked' : ''} data-foco="papeis-casa"> <span>Regra da casa<small class="bloco">Os papéis do livro não dão o bônus deles. Cada um dá um treinamento à escolha: uma perícia, ou proficiência com armas marciais, armas de fogo, armaduras pesadas, escudos ou uma arma exótica (esta só para quem já tem armas marciais).</small></span></label>
       <div class="radio-cartas"><button class="radio-carta" data-acao="papel" data-id="" aria-pressed="${!marcados.length}" data-foco="papel-"><b>Nenhum</b><span>sem papel definido</span></button>${cartas}</div>
       ${marcados.map(detalhe).join('')}`;
   }
@@ -2665,6 +2682,8 @@
       if (daEscolha) s.escolhas[alvo.slice(4)] = v; else s.equipamento.origem = { ...s.equipamento.origem, [alvo.split('.')[1]]: v };
     }),
     'ignorar-carga': (el) => atualizar((s) => { s.equipamento.ignorarCarga = el.checked; }),
+    // regra da casa dos papéis: as escolhas dos dois modos ficam guardadas, para voltar sem perder nada
+    'papeis-casa': (el) => atualizar((s) => { s.papeisCasa = el.checked; }),
     'em-uso': (el) => atualizar((s) => {
       const m = /^possuido\.(\d+)$/.exec(el.dataset.chave);
       if (m) s.equipamento.possuidos[Number(m[1])].emUso = el.checked;

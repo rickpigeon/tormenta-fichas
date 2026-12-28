@@ -207,8 +207,9 @@
   };
 
   /* ---------- Papéis no grupo (Heróis pp. 294–295) ----------
-   * O livro dá um papel por jogador; a regra da mesa (28/12/2026) deixa assumir mais de um, e cada papel do livro
-   * também treina uma perícia à escolha (a escolha "treino" é montada em montar.js, com a lista de perícias). */
+   * O livro dá um papel por jogador; a regra da mesa (28/12/2026) deixa assumir mais de um. Com a regra da casa
+   * (caixa no bloco dos papéis), o papel do livro troca o bônus por um treinamento: a escolha "treinamento" é montada
+   * em montar.js (escolhasCasa), com a lista de perícias e as proficiências do poder Proficiência (LB p. 129). */
   const OFICIOS_PAPEL = ['alquimista', 'armeiro', 'artesao', 'alfaiate', 'cozinheiro', 'carpinteiro', 'escriba', 'escultor', 'estalajadeiro', 'fazendeiro', 'ourives', 'pedreiro', 'pescador', 'pintor'].map((o) => 'oficio:' + o);
   M.oficiosPapel = OFICIOS_PAPEL;
   // função da mesa, não está no livro: aparece com "regra da mesa" no lugar da página
@@ -243,7 +244,7 @@
     'idades-variadas': { resumo: 'Faixas etárias da Tabela 4-2; substitui o envelhecimento do LB p. 108', colecao: 'faixasEtarias', padrao: 'jovem', substitui: 'idade' },
     'o-peso-da-idade': { resumo: 'Complicações de idade por faixa (1/2/3/4), cumulativas, sem poder geral próprio', colecao: 'complicacoes', filtro: 'idade' },
     'objetivos-heroicos': { resumo: 'Um objetivo por personagem; benefício 1×/aventura, penalidade até o fim da aventura, conclusão permanente', colecao: 'objetivosHeroicos' },
-    'papeis-no-grupo': { resumo: 'No livro, cada jogador assume exatamente um papel; regra da mesa: pode assumir mais de um, e cada papel do livro também treina uma perícia', colecao: 'papeis', maximo: null, maximoLivro: 1 },
+    'papeis-no-grupo': { resumo: 'No livro, cada jogador assume exatamente um papel; regra da mesa: pode assumir mais de um; regra da casa (caixa): o papel do livro troca o bônus por um treinamento (perícia ou proficiência)', colecao: 'papeis', maximo: null, maximoLivro: 1 },
     fundamentalistas: { resumo: 'Devoto fundamentalista: +1 poder concedido; segue também os dogmas; só usa a arma preferida do deus', poderesConcedidosExtras: 1, soArmaPreferida: true },
     'devocao-ampla': {
       resumo: 'Clérigos e frades do Panteão, druidas de Arton e paladinos do bem: sem poderes concedidos, +2 PM por patamar',

@@ -60,6 +60,13 @@ const LIVRO_MESA = 'Skyfall, regra da mesa';
 const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'skyfall' ? !!(estado.fontes || {}).skyfall : (estado.fontes || {})[fonte] !== false);
   const ativo = (estado, x) => !!x && livroAtivo(estado, x.fonte);
   const opcional = (estado, id) => !!(estado.opcionais || {})[id];
+  /** Escolha "treinamento" da regra da casa dos papéis: "pericia:<id>", "prof:<proficiência>" ou "arma:<arma exótica>".
+   *  Texto sem prefixo conhecido conta como perícia. Devolve [tipo, valor]; valor vazio = falta escolher. */
+  const treinamentoDe = (v) => {
+    if (typeof v !== 'string' || !v) return [null, ''];
+    const m = /^(pericia|prof|arma):(.*)$/.exec(v);
+    return m ? [m[1], m[2]] : ['pericia', v];
+  };
   const skyfallLigado = (estado) => !!(estado.fontes || {}).skyfall;
 
   /** Faixa etária (Idades Variadas, Heróis p. 288), ou null quando a regra está desligada. */
@@ -137,7 +144,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       raca: null, classe: null, origem: null, maldicao: null, divindade: null, fundamentalista: false,
       classeNoNivel: {},
       escolhas: {},
-      complicacao: null, complicacoesIdade: [], idade: { faixa: 'jovem' }, objetivo: { id: null, concluido: false }, papeis: [],
+      complicacao: null, complicacoesIdade: [], idade: { faixa: 'jovem' }, objetivo: { id: null, concluido: false }, papeis: [], papeisCasa: false,
       idiomas: '', skyfall: { ps: 5, pc: 0 },
       equipamento: { armaSimples: null, armaMarcial: null, armadura: null, dinheiroInicial: null, origem: {}, compras: [], emUso: {}, extras: [], possuidos: [], vendidos: {} },
       magias: [],
@@ -172,6 +179,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       }
     }
     delete r.papel;
+    r.papeisCasa = !!e.papeisCasa;
     return r;
   }
 
@@ -581,14 +589,19 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         add({ chave: 'objetivo', tipo: 'objetivo', nome: 'Objetivo heroico: ' + o.nome + (fim ? ' (concluído)' : ''), pagina: o.pagina, livro: d.sigla(o.fonte), resumo: o.resumo, texto: o.texto, efeitos: fim ? val((o.conclusao || {}).efeitos, nivel, E) : [], escolhas: fim ? comChave('objetivo', val((o.conclusao || {}).escolhas, nivel, E)) : [] });
       }
     }
-    // regra da mesa: mais de um papel (o livro dá um só, Heróis p. 294); cada papel do livro também treina uma perícia,
-    // e o papel da mesa "Poder extra (só pro chicoteado)" dá um poder geral
+    // regra da mesa: mais de um papel (o livro dá um só, Heróis p. 294); o papel da mesa "Poder extra (só pro chicoteado)"
+    // dá um poder geral. Regra da casa (estado.papeisCasa): o papel do livro não dá o bônus, e sim um treinamento à escolha
     if (opcional(estado, 'papeis-no-grupo')) {
       lista(estado.papeis).forEach((id) => {
         const p = d.opcionais.papeisPorId[id];
         if (!p || !livroAtivo(estado, p.fonte || 'herois')) return;
         const chave = 'papel.' + id;
-        add({ chave, tipo: 'papel', nome: 'Papel no grupo: ' + p.nome, pagina: p.pagina, livro: p.mesa ? 'Regra da mesa' : d.sigla(p.fonte), mesa: !!p.mesa, resumo: p.resumo, texto: p.texto, efeitos: val(p.efeitos, nivel, E), escolhas: comChave(chave, val(p.escolhas, nivel, E)) });
+        const casa = !!estado.papeisCasa && !p.mesa;
+        add({
+          chave, tipo: 'papel', nome: 'Papel no grupo: ' + p.nome, pagina: p.pagina, livro: p.mesa ? 'Regra da mesa' : d.sigla(p.fonte), mesa: !!p.mesa,
+          resumo: casa ? 'Regra da casa: um treinamento à escolha (perícia ou proficiência) no lugar do bônus' : p.resumo, texto: p.texto,
+          efeitos: casa ? [] : val(p.efeitos, nivel, E), escolhas: comChave(chave, casa ? lista(p.escolhasCasa) : val(p.escolhas, nivel, E)),
+        });
       });
     }
 
@@ -608,6 +621,12 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         else if (e.tipo === 'oficio' && v) f.efeitos.push({ t: 'treino', p: String(v).startsWith('oficio') ? v : 'oficio:' + v });
         else if (e.tipo === 'proficiencias') [...new Set(lista(v))].forEach((p) => f.efeitos.push({ t: 'proficiencia', v: p, doMestre: true }));
         else if (e.tipo === 'proficiencia' && v) f.efeitos.push({ t: 'proficiencia', v });
+        else if (e.tipo === 'treinamento' && typeof v === 'string') {
+          // regra da casa dos papéis: "pericia:<id>" treina; "prof:<proficiência>" ou "arma:<arma exótica>" dá a proficiência
+          const [t, x] = treinamentoDe(v);
+          if (x && t === 'pericia') f.efeitos.push({ t: 'treino', p: x, escolhida: true });
+          else if (x) f.efeitos.push({ t: 'proficiencia', v: x });
+        }
         else if (e.tipo === 'magia' && v && v.id && !(e.excluirMagias || []).includes(v.id)) f.efeitos.push({ t: 'magia', id: v.id, atr: v.atr || (e.atributos || ['chave'])[0] });
         else if (e.tipo === 'poder' && v && v.id) poderesEscolhidos.push({ chave: e.chave, id: v.id, param: v.param, deClasse: v.classe || null, colecao: v.colecao || null, de: f.nome, deOrigem: !!f.deOrigem, semDevocao: !!e.semDevocao });
         else if (e.tipo === 'opcao' && typeof v === 'string') {
@@ -1430,6 +1449,11 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     const prof = new Set();
     (classe ? classe.proficiencias : []).forEach((p) => prof.add(p));
     efeitos.filter((e) => e.t === 'proficiencia').forEach((e) => prof.add(e.v));
+    // regra da casa dos papéis: arma exótica só para quem já tem armas marciais (como o poder Proficiência, LB p. 129)
+    fontes.filter((f) => f.tipo === 'papel').forEach((f) => f.escolhas.filter((e) => e.tipo === 'treinamento').forEach((e) => {
+      const [t, x] = treinamentoDe(E[e.chave]);
+      if (t === 'arma' && x && !prof.has('marcial')) avisos.push(`${f.nome}: arma exótica só para quem já é proficiente em armas marciais (regra da casa, como o poder Proficiência, LB p. 129).`);
+    }));
 
     // magia: atributo-chave e círculo de cada classe que lança magias
     const altArcana = efeitos.find((e) => e.t === 'atrMagiaArcana');
@@ -1981,6 +2005,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       else if (e.tipo === 'itemLivre') { if (!v || !(v.texto || v.ref)) faltando(); }
       else if (e.tipo === 'magia') { if (!v || !v.id || (e.excluirMagias || []).includes(v.id)) faltando(); }
       else if (e.tipo === 'poder') { if (!v || !v.id) faltando(); }
+      else if (e.tipo === 'treinamento') { if (typeof v !== 'string' || !treinamentoDe(v)[1]) faltando(); }
       // opção salva que saiu da lista (livro desligado, classe trocada): conta como não escolhida
       else if (e.tipo === 'opcao' && Array.isArray(e.opcoes) && v != null && v !== '' && !e.opcoes.includes(v)) faltando();
       else if (v == null || v === '' || (Array.isArray(v) && !v.length)) faltando();
@@ -2217,7 +2242,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     if (opcional(estado, 'atributos-variados') && !['pontos', 'rolagem', 'livre'].includes(metodo)) notasOpcionais.push(`Atributos variados: ${(metodoInfo(metodo).nome || metodo)} (Heróis p. 280)`);
     if (opcional(estado, 'racas-abertas')) notasOpcionais.push('Raças abertas (Heróis p. 281)');
     if (opcional(estado, 'devocoes-abertas')) notasOpcionais.push('Devoções abertas (Heróis p. 281)');
-    if (opcional(estado, 'papeis-no-grupo') && fontes.some((f) => f.tipo === 'papel')) notasOpcionais.push('Papéis no grupo (Heróis p. 294). Regra da mesa: mais de um papel, e cada papel do livro também treina uma perícia');
+    if (opcional(estado, 'papeis-no-grupo') && fontes.some((f) => f.tipo === 'papel')) notasOpcionais.push('Papéis no grupo (Heróis p. 294). Regra da mesa: mais de um papel' + (estado.papeisCasa ? '. Regra da casa: cada papel do livro dá um treinamento à escolha (perícia ou proficiência) no lugar do bônus' : ''));
     if (dev.ampla) notasOpcionais.push(`Devoção Ampla: +${2 * patamarIndice(nivel)} PM (Deuses p. 11)`);
     if (dev.fundamentalista) notasOpcionais.push('Fundamentalista: +1 poder concedido; segue os dogmas (Deuses p. 11)');
     if (faixa) notasOpcionais.push(`Idades variadas: ${faixa.nome}${faixa.niveisExtras ? ` (personagem ${nivel}º nível, grupo ${nivelDoGrupo(estado)}º)` : ''} (Heróis p. 288)`);
@@ -2294,6 +2319,6 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     converterRolagem, converterNimb, pontosGastos, pontosDoMetodo, atributosBase, metodoDe, rolarMetodo, ehRolagem, treinoBonus, sinal, rolar, patamar, patamarIndice, nivelDe, nivelDoGrupo, faixaDe, chaveVaga, progressao, vagasDaProgressao, magiasEscolhidasDe,
     melhoriasDoItem, dependentesDe, montarPossuido, valorSuperior, circuloNoNivel, magiasDaClasseNoNivel, magiasDe, chaveEscolas, dinheiroInicialDoNivel, parametroCompleto, resolverPoder,
     livroAtivo, ativo, opcional, skyfallLigado, racaAtiva, devocaoDe, concedidosDe, deusesDoConcedido, podeSerDevotoDe, deusesDaClasse, herancaEscolhida, atributoChaveDaClasse,
-    estadoNovo, normalizarEstado, calcular, coletarFontes, passoDano, avaliarPreRequisito, listaDeMagiasDaClasse, magiasDoCirculo, nomePericia, rotuloParametro, efeitosDoParametro,
+    estadoNovo, normalizarEstado, treinamentoDe, calcular, coletarFontes, passoDano, avaliarPreRequisito, listaDeMagiasDaClasse, magiasDoCirculo, nomePericia, rotuloParametro, efeitosDoParametro,
   };
 })(typeof window !== 'undefined' ? window : globalThis);
