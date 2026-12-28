@@ -134,6 +134,7 @@
     eq.extras = lista(eq.extras);
     eq.possuidos = lista(eq.possuidos);
     eq.emUso = eq.emUso || {};
+    eq.vendidos = eq.vendidos && typeof eq.vendidos === 'object' && !Array.isArray(eq.vendidos) ? eq.vendidos : {};
     return n;
   }
   function carregar() {
@@ -428,7 +429,7 @@
     ['complicacoes', 'Complicações', 'Uma restrição ou penalidade (só uma) que dá um poder geral extra.'],
     ['idades-variadas', 'Idades variadas', 'Faixa etária de criança a ancião, com modificadores, níveis a mais e complicações de idade. Substitui o Envelhecimento do LB p. 108.'],
     ['objetivos-heroicos', 'Objetivos heroicos', 'Uma meta grandiosa e específica que dá um benefício quando concluída.'],
-    ['papeis-no-grupo', 'Papéis no grupo', 'Uma função no grupo (líder, tesoureiro, cartógrafo…) com o bônus dela.'],
+    ['papeis-no-grupo', 'Papéis no grupo', 'Funções no grupo (tesoureiro, cartógrafo…) com o bônus de cada uma. Regra da mesa: mais de uma função, e cada uma também treina uma perícia.'],
   ];
   function cartaoSkyfall() {
     const on = sky();
@@ -505,11 +506,17 @@
       ${o ? `<div class="regra">${md(o.texto)}${o.textoBeneficio ? `<p><strong>Benefício:</strong> ${inline(o.textoBeneficio)}</p>` : ''}${o.textoPenalidade ? `<p><strong>Penalidade:</strong> ${inline(o.textoPenalidade)}</p>` : ''}${o.textoConclusao ? `<p><strong>Conclusão:</strong> ${inline(o.textoConclusao)}</p>` : ''}<p>${pag(o.fonte, o.pagina)}</p></div>
         <label class="check"><input type="checkbox" data-mudar="objetivo-concluido" ${estado.objetivo.concluido ? 'checked' : ''} data-foco="obj-concl"> Objetivo concluído (aplica a recompensa na ficha)</label>${escolhasDe((f) => f.chave === 'objetivo')}` : ''}`;
   }
+  // regra da mesa: mais de um papel (o livro dá um só, Heróis p. 294); cada papel do livro também treina uma perícia
   function blocoPapel() {
-    const p = D.opcionais.papeisPorId[estado.papel];
-    return `<h2 class="secao">Papel no grupo <small>Heróis p. 294</small></h2>
-      <div class="radio-cartas"><button class="radio-carta" data-acao="papel" data-id="" aria-pressed="${!p}" data-foco="papel-"><b>Nenhum</b><span>sem papel definido</span></button>${D.opcionais.papeis.filter(ativo).map((x) => `<button class="radio-carta" data-acao="papel" data-id="${x.id}" aria-pressed="${p && p.id === x.id}" data-foco="papel-${x.id}"><b>${esc(x.nome)}</b><span>${esc(x.resumo || x.bonus || '')}</span></button>`).join('')}</div>
-      ${p ? `<div class="regra" style="margin-top:12px">${md(p.texto)}<p>${pag(p.fonte, p.pagina)}</p></div>${escolhasDe((f) => f.chave === 'papel')}` : ''}`;
+    const marcados = lista(estado.papeis).map((id) => D.opcionais.papeisPorId[id]).filter((p) => p && ativo(p));
+    const on = (id) => marcados.some((p) => p.id === id);
+    const cartas = D.opcionais.papeis.filter(ativo).map((x) => `<button class="radio-carta" data-acao="papel" data-id="${x.id}" aria-pressed="${on(x.id)}" data-foco="papel-${x.id}"><b>${esc(x.nome)}</b><span>${esc(x.resumo || x.bonus || '')}${x.mesa ? ' · regra da mesa' : ''}</span></button>`).join('');
+    const fonteDe = (p) => (p.mesa ? '<span class="pag" title="Função da mesa: não está no livro">regra da mesa</span>' : pag(p.fonte, p.pagina));
+    const detalhe = (p) => `<div style="margin-top:20px"><h3>${esc(p.nome)}</h3><div class="regra">${md(p.texto)}<p>${fonteDe(p)}</p></div>${escolhasDe((f) => f.chave === 'papel.' + p.id)}</div>`;
+    return `<h2 class="secao">Papéis no grupo <small>Heróis p. 294</small></h2>
+      <p class="dica">Regra da mesa: dá para marcar mais de um papel (o livro deixa um só por jogador, Heróis p. 294), e cada papel do livro também treina uma perícia à sua escolha.</p>
+      <div class="radio-cartas"><button class="radio-carta" data-acao="papel" data-id="" aria-pressed="${!marcados.length}" data-foco="papel-"><b>Nenhum</b><span>sem papel definido</span></button>${cartas}</div>
+      ${marcados.map(detalhe).join('')}`;
   }
 
   // ---------- passo: atributos ----------
@@ -1468,6 +1475,12 @@
       <label class="campo"><span>${v.ref ? 'Detalhe (opcional)' : 'Descrição do item'}</span><input type="text" value="${esc(v.texto || '')}" placeholder="${v.ref ? 'ex.: com o brasão da família' : 'ex.: anel de sinete do avô'}" data-mudar="item-livre" data-alvo="${esc(alvo)}" data-campo="texto" data-foco="il-t-${esc(alvo)}"></label>
       ${v.ref ? '' : `<label class="campo" style="max-width:120px"><span>Espaços</span><input type="number" min="0" step="0.5" value="${esc(v.espacos == null ? '' : v.espacos)}" data-mudar="item-livre" data-alvo="${esc(alvo)}" data-campo="espacos" data-foco="il-e-${esc(alvo)}"></label>`}</div></div>`;
   }
+  /** Dica do botão Vender: de onde vem o valor (LB p. 140 ou p. 330) e o bônus de Negociação/Comerciante. */
+  function textoVenda(it) {
+    const v = ficha.equipamento.venda || { de: [] };
+    const extra = v.de.length ? `, +${v.de.length * 10}% de ${v.de.join(' e ')}` : '';
+    return it.riqueza ? `Riqueza: vendida pelo valor de venda (LB p. 330)${extra}` : `Metade do preço de tabela (LB p. 140)${extra}`;
+  }
   /** Itens da origem na mesma ordem do motor: os da origem e, se o poder único foi escolhido, os dele. */
   function itensDaOrigem() {
     const o = ficha.origem;
@@ -1554,8 +1567,13 @@
         if (mc) acoes += `<span class="passador" style="margin-left:6px"><button data-acao="compra-qtd" data-i="${mc[1]}" data-d="-1" aria-label="Menos" data-foco="cq-${mc[1]}-">${ic('menos')}</button><output class="num">${it.qtd}</output><button data-acao="compra-qtd" data-i="${mc[1]}" data-d="1" aria-label="Mais" data-foco="cq-${mc[1]}+">${ic('mais')}</button></span>`;
         const mx = /^extra\.(\d+)$/.exec(it.chave);
         if (mx) acoes += `<button class="btn peq discreto" data-acao="extra-remover" data-i="${mx[1]}" aria-label="Remover ${esc(it.nome)}">${ic('x')}</button>`;
-        return `<tr><td>${esc(it.nome)}${metaItem(it.dados) ? ` <span class="pag">${esc(metaItem(it.dados))}</span>` : ''}</td><td class="n">${it.qtd}</td><td class="n">${dec(it.espacos)}</td><td class="pag">${esc(it.origem)}</td><td style="white-space:nowrap">${acoes}</td></tr>`;
+        if (it.vendaUn > 0) acoes += it.possuido
+          ? `<button class="btn peq discreto vender" data-acao="poss-vender" data-i="${it.indice}" title="${esc(textoVenda(it))}" data-foco="v-${esc(it.chave)}">Vender<span class="v-preco">${ts(it.vendaUn * it.qtd)}</span></button>`
+          : `<button class="btn peq discreto vender" data-acao="vender" data-chave="${esc(it.chave)}" data-id="${esc(it.idVenda)}" title="${esc(textoVenda(it))}" data-foco="v-${esc(it.chave)}">Vender${it.qtd > 1 ? ' 1' : ''}<span class="v-preco">${ts(it.vendaUn)}</span></button>`;
+        return `<tr><td>${esc(it.nome)}${metaItem(it.dados) ? ` <span class="pag">${esc(metaItem(it.dados))}</span>` : ''}</td><td class="n">${it.qtd}</td><td class="n">${dec(it.espacos)}</td><td class="pag">${esc(it.origem)}</td><td class="acoes-item">${acoes}</td></tr>`;
       }).join('')}</tbody></table></div>
+      <p class="dica" style="margin-top:8px">Vender: o que o personagem já começa tendo (kit, armas e armadura iniciais, itens da origem, os que já tinha) sai pela metade do preço (LB p. 140); joias, gemas e mercadorias da origem, pelo valor de venda delas (LB p. 330)${e2.venda.de.length ? `, com +${e2.venda.de.length * 10}% de ${esc(e2.venda.de.join(' e '))}` : ''}. O dinheiro entra no saldo. Barganha (Diplomacia, LB p. 118) pede teste e fica com o mestre.</p>
+      ${e2.vendidos.length ? `<h3 class="sub-vendidos">Vendidos <small class="pag">+${ts(e2.recebido)}</small></h3><div class="lista-itens">${e2.vendidos.map((v) => `<div class="it"><div class="it-linha" style="grid-template-columns:1fr auto auto"><span><span class="titulo">${esc(v.nome)}${v.qtd > 1 ? ' ×' + v.qtd : ''}</span> <span class="meta">${esc([v.possuido ? 'Já tinha' : v.origem, v.riqueza ? 'valor de venda (LB p. 330)' : 'metade do preço (LB p. 140)'].filter(Boolean).join(' · '))}</span></span><span class="num">+${ts(v.total)}</span><button class="btn peq discreto" data-acao="${v.possuido ? 'poss-desvender' : 'desvender'}" ${v.possuido ? `data-i="${v.indice}"` : `data-chave="${esc(v.chave)}"`} aria-label="Desfazer a venda de ${esc(v.nome)}" data-foco="dv-${esc(v.chave)}">Desfazer</button></div></div>`).join('')}</div>` : ''}
       <div class="extra-linha"><label class="campo"><span>Anotar item à mão</span><input type="text" id="extra-nome" placeholder="ex.: carta da irmã"></label><label class="campo estreito"><span>Espaços</span><input type="number" id="extra-esp" min="0" step="0.5" value="0"></label><label class="campo estreito"><span>T$ pagos</span><input type="number" id="extra-preco" min="0" step="1" value="0" title="Sai do dinheiro. Deixe 0 se ele já tinha o item."></label><button class="btn" data-acao="extra-add">${ic('mais')}Anotar</button></div>`);
     b.push(blocoPossuidos());
     return moldura('equipamento', 'Equipamento', 'Itens iniciais, os da origem, o dinheiro e as compras. No fim, os itens que o personagem já tem: superiores, de material especial e mágicos. O que eles dão entra direto na ficha.', b.join(''));
@@ -1642,7 +1660,7 @@
     const texto = mag ? mag.texto : base ? base.texto : '';
     const textoMelhorias = [...lista(it.melhorias), ...(it.material ? [it.material] : []), ...lista(it.encantos)].map((id) => D.melhoriasPorId[id]).filter(Boolean);
     return `<article class="slot poss" id="poss-${i}">
-      <div class="slot-cab"><h3>${esc(it.nome)}</h3><div class="poss-acoes">${uso}<button class="btn peq discreto" data-acao="poss-remover" data-i="${i}" aria-label="Remover ${esc(it.nome)}" data-foco="pr-${i}">${ic('x')}Remover</button></div></div>
+      <div class="slot-cab"><h3>${esc(it.nome)}</h3><div class="poss-acoes">${uso}${it.vendaUn > 0 ? `<button class="btn peq discreto" data-acao="poss-vender" data-i="${i}" title="${esc(textoVenda(it))}" data-foco="pv-${i}">Vender · ${ts(it.vendaUn * it.qtd)}</button>` : ''}<button class="btn peq discreto" data-acao="poss-remover" data-i="${i}" aria-label="Remover ${esc(it.nome)}" data-foco="pr-${i}">${ic('x')}Remover</button></div></div>
       <p class="pag poss-meta">${esc(meta)}</p>
       ${linhas.join('')}
       ${editar}
@@ -2179,7 +2197,14 @@
       if (i >= 0) { arr.splice(i, 1); limparEscolhas(['idade.' + id + ':']); } else if (arr.length < max) arr.push(id);
       s.complicacoesIdade = arr;
     }),
-    papel: (el) => atualizar((s) => { s.papel = el.dataset.id || null; limparEscolhas(['papel:']); }),
+    // papéis no grupo: cada cartão liga e desliga o seu papel; "Nenhum" limpa todos
+    papel: (el) => atualizar((s) => {
+      const id = el.dataset.id || '';
+      const atual = lista(s.papeis);
+      if (!id) { s.papeis = []; limparEscolhas(['papel.']); return; }
+      if (atual.includes(id)) { s.papeis = atual.filter((x) => x !== id); limparEscolhas(['papel.' + id + ':']); }
+      else s.papeis = [...atual, id];
+    }),
     // atributos
     metodo: (el) => atualizar((s) => {
       const antes = R.metodoDe(s);
@@ -2403,6 +2428,26 @@
       atualizar((s) => { s.equipamento.extras = [...lista(s.equipamento.extras), preco ? { nome, espacos, preco } : { nome, espacos }]; });
     },
     'extra-remover': (el) => atualizar((s) => { s.equipamento.extras = s.equipamento.extras.filter((_, i) => i !== Number(el.dataset.i)); }),
+    // venda (LB p. 140): guarda a chave do item e o que estava nela; se a escolha mudar, a venda antiga deixa de valer
+    vender: (el) => {
+      const k = el.dataset.chave;
+      const id = el.dataset.id;
+      const nome = (ficha.equipamento.itens.find((x) => x.chave === k) || { nome: 'Item' }).nome;
+      atualizar((s) => {
+        const v = s.equipamento.vendidos || (s.equipamento.vendidos = {});
+        const ant = v[k] && v[k].id === id ? Number(v[k].qtd) || 0 : 0;
+        v[k] = { id, qtd: ant + 1 };
+      });
+      voo(`${nome} vendido. Saldo: ${ts(ficha.equipamento.dinheiro)}.`);
+    },
+    desvender: (el) => atualizar((s) => { delete s.equipamento.vendidos[el.dataset.chave]; }),
+    'poss-vender': (el) => {
+      const i = Number(el.dataset.i);
+      const nome = (ficha.equipamento.itens.find((x) => x.possuido && x.indice === i) || { nome: 'Item' }).nome;
+      atualizar((s) => { s.equipamento.possuidos[i].vendido = true; });
+      voo(`${nome} vendido. Saldo: ${ts(ficha.equipamento.dinheiro)}.`);
+    },
+    'poss-desvender': (el) => atualizar((s) => { delete s.equipamento.possuidos[Number(el.dataset.i)].vendido; }),
     'poss-cat': (el) => { ui.poss.cat = el.dataset.v; renderCorpo(); },
     'poss-add': (el) => {
       const novo = el.dataset.magico ? { magico: el.dataset.magico } : { ref: el.dataset.ref, melhorias: [] };

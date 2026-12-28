@@ -206,7 +206,20 @@
     vinganca: { penalidade: { condicao: 'fraco' }, conclusao: { efeitos: [{ t: 'atr', a: 'for', v: 1 }], escolhas: [{ id: 'poder', tipo: 'poder', grupo: 'combate', rotulo: 'Poder de combate (Vingança)' }] }, resumo: 'Conclusão: For +1 e um poder de combate' },
   };
 
-  /* ---------- Papéis no grupo (Heróis pp. 294–295): um papel por jogador ---------- */
+  /* ---------- Papéis no grupo (Heróis pp. 294–295) ----------
+   * O livro dá um papel por jogador; a regra da mesa (28/12/2026) deixa assumir mais de um, e cada papel do livro
+   * também treina uma perícia à escolha (a escolha "treino" é montada em montar.js, com a lista de perícias). */
+  const OFICIOS_PAPEL = ['alquimista', 'armeiro', 'artesao', 'alfaiate', 'cozinheiro', 'carpinteiro', 'escriba', 'escultor', 'estalajadeiro', 'fazendeiro', 'ourives', 'pedreiro', 'pescador', 'pintor'].map((o) => 'oficio:' + o);
+  M.oficiosPapel = OFICIOS_PAPEL;
+  // função da mesa, não está no livro: aparece com "regra da mesa" no lugar da página
+  M.papeisMesa = [
+    {
+      id: 'poder-extra', nome: 'Poder extra (só pro chicoteado)', fonte: 'herois', mesa: true,
+      resumo: 'Um poder geral à escolha',
+      texto: 'Função da mesa, não está no livro. Só o chicoteado pode marcar esta função. Ela dá um poder geral à escolha, com os pré-requisitos normais.',
+      escolhas: [{ id: 'poder', tipo: 'poder', rotulo: 'Poder extra (só pro chicoteado)' }],
+    },
+  ];
   M.papeis = {
     advogado: { efeitos: [{ t: 'pm', v: 1 }], resumo: '+1 PM' },
     arquivista: { efeitos: [per('diplomacia', 1)], resumo: '+1 em Diplomacia' },
@@ -217,7 +230,7 @@
     teratologo: { efeitos: [per('misticismo', 1)], resumo: '+1 em Misticismo' },
     // bônus de +1 (não treino) em Nobreza ou em um Ofício: o motor converte a opção em { t: 'pericia', p, v: 1 }
     // "um Ofício": cada especialidade é uma perícia (LB p. 121); a opção antiga 'oficio' dava +1 em todos
-    tesoureiro: { escolhas: [{ id: 'pericia', tipo: 'opcao', opcoes: ['nobreza', ...['alquimista', 'armeiro', 'artesao', 'alfaiate', 'cozinheiro', 'carpinteiro', 'escriba', 'escultor', 'estalajadeiro', 'fazendeiro', 'ourives', 'pedreiro', 'pescador', 'pintor'].map((o) => 'oficio:' + o)], valor: 1, rotulo: 'Tesoureiro: +1 em Nobreza ou em um Ofício' }], resumo: '+1 em Nobreza ou em um Ofício' },
+    tesoureiro: { escolhas: [{ id: 'pericia', tipo: 'opcao', opcoes: ['nobreza', ...OFICIOS_PAPEL], valor: 1, rotulo: 'Tesoureiro: +1 em Nobreza ou em um Ofício' }], resumo: '+1 em Nobreza ou em um Ofício' },
     xerife: { efeitos: [per('iniciativa', 1)], resumo: '+1 em Iniciativa' },
   };
 
@@ -230,7 +243,7 @@
     'idades-variadas': { resumo: 'Faixas etárias da Tabela 4-2; substitui o envelhecimento do LB p. 108', colecao: 'faixasEtarias', padrao: 'jovem', substitui: 'idade' },
     'o-peso-da-idade': { resumo: 'Complicações de idade por faixa (1/2/3/4), cumulativas, sem poder geral próprio', colecao: 'complicacoes', filtro: 'idade' },
     'objetivos-heroicos': { resumo: 'Um objetivo por personagem; benefício 1×/aventura, penalidade até o fim da aventura, conclusão permanente', colecao: 'objetivosHeroicos' },
-    'papeis-no-grupo': { resumo: 'Cada jogador assume exatamente um papel', colecao: 'papeis', maximo: 1 },
+    'papeis-no-grupo': { resumo: 'No livro, cada jogador assume exatamente um papel; regra da mesa: pode assumir mais de um, e cada papel do livro também treina uma perícia', colecao: 'papeis', maximo: null, maximoLivro: 1 },
     fundamentalistas: { resumo: 'Devoto fundamentalista: +1 poder concedido; segue também os dogmas; só usa a arma preferida do deus', poderesConcedidosExtras: 1, soArmaPreferida: true },
     'devocao-ampla': {
       resumo: 'Clérigos e frades do Panteão, druidas de Arton e paladinos do bem: sem poderes concedidos, +2 PM por patamar',

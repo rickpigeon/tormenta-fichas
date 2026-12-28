@@ -436,7 +436,8 @@ caso('Correções de 23/12: variante na complicação de classe, Tesoureiro, tri
   let f = R.calcular(e);
   igual('alquimista conta como inventor na complicação de classe (Heróis p. 22, 282)', f.avisos.filter((a) => /metade dos níveis/.test(a)), []);
   e.papel = 'tesoureiro'; e.escolhas['classe:pericias'] = ['cura', 'fortitude', 'misticismo', 'oficio:cozinheiro'];
-  const tes = escolhaDoTipo(R.calcular(e), (x) => x.chave === 'papel:pericia');
+  // ficha no formato antigo (papel único, escolha 'papel:pericia'): o motor converte para papeis/'papel.<id>:…'
+  const tes = escolhaDoTipo(R.calcular(e), (x) => x.chave === 'papel.tesoureiro:pericia');
   igual('Tesoureiro: as opções são Ofícios específicos (Heróis p. 295)', tes.opcoes.includes('oficio') || !tes.opcoes.includes('oficio:cozinheiro'), false);
   e.escolhas['papel:pericia'] = 'oficio:cozinheiro';
   f = R.calcular(e);
@@ -506,6 +507,72 @@ caso('Linhagem Abençoada do feiticeiro (Deuses p. 33; nível de classe, LB p. 3
   igual('paladino sem arcanista: lista divina não muda', R.listaDeMagiasDaClasse(outro, D.classesPorId.arcanista).ids.includes('escudo-da-fe'), false);
   e.fontes = { ...e.fontes, deuses: false };
   igual('Deuses de Arton desligado: aviso', R.calcular(e).avisos.some((a) => /Linhagem Abençoada/.test(a)), true);
+});
+
+caso('Vender itens iniciais (metade do preço, LB p. 140; riquezas pelo valor de venda, LB p. 330)', () => {
+  const e = R.estadoNovo();
+  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'aristocrata'; e.nivel = 1;
+  const eq = e.equipamento;
+  eq.dinheiroInicial = 12; eq.armaSimples = 'adaga'; eq.armadura = 'couro-batido';
+  let f = R.calcular(e);
+  const item = (ch) => f.equipamento.itens.find((i) => i.chave === ch);
+  igual('sem vender: preço de venda já calculado (couro batido T$ 35 → 17,5; joia T$ 300 inteira)', [item('inicial.armadura').vendaUn, item('origem.0').vendaUn, item('origem.0').riqueza], [17.5, 300, true]);
+  igual('clava (preço zero) e traje da corte da origem: só o que tem preço pode ser vendido', [item('kit.mochila').vendaUn > 0, item('origem.1').vendaUn > 0], [true, true]);
+  eq.vendidos = { 'inicial.armadura': { id: 'couro-batido', qtd: 1 }, 'origem.0': { id: 'Joia de família (T$ 300)', qtd: 1 } };
+  f = R.calcular(e);
+  igual('vendidos saem da mochila e entram no dinheiro', [!!item('inicial.armadura'), !!item('origem.0'), f.equipamento.recebido, f.equipamento.dinheiro], [false, false, 317.5, 329.5]);
+  igual('armadura vendida não dá Defesa', f.defesa.total, R.calcular({ ...e, equipamento: { ...eq, armadura: null, vendidos: {} } }).defesa.total);
+  eq.armadura = 'gibao-de-peles';
+  f = R.calcular(e);
+  igual('trocou a armadura depois de vender: a venda antiga deixa de valer', [!!item('inicial.armadura'), f.equipamento.recebido], [true, 300]);
+  // Mercador inventor 3: Negociação (origem) + Comerciante (inventor) = +20% (fontes diferentes, LB p. 226)
+  const m = R.estadoNovo();
+  m.raca = 'humano'; m.classe = 'inventor'; m.origem = 'mercador'; m.nivel = 3;
+  m.escolhas['origem:beneficios'] = [{ tipo: 'poder', id: 'negociacao' }, { tipo: 'pericia', id: 'diplomacia' }];
+  m.equipamento.vendidos = { 'origem.0': { id: 'carroca', qtd: 1 }, 'origem.2': { id: 'Mercadorias para vender (T$ 100)', qtd: 1 } };
+  f = R.calcular(m);
+  igual('Negociação + Comerciante: carroça 75 → 90, mercadorias 100 → 120', [f.equipamento.venda.de, f.equipamento.vendidos.map((v) => v.total), f.equipamento.dinheiro], [['Negociação', 'Comerciante'], [90, 120], 810]);
+  // item que já tinha: vende pelo valor; comprado agora, não
+  const p = R.estadoNovo();
+  p.raca = 'humano'; p.classe = 'guerreiro'; p.origem = 'aristocrata'; p.nivel = 5;
+  p.equipamento.possuidos = [{ ref: 'espada-longa', melhorias: ['certeira'] }, { ref: 'espada-longa', melhorias: [], pagar: true }];
+  f = R.calcular(p);
+  const poss = f.equipamento.itens.filter((i) => i.possuido);
+  igual('já tinha: espada longa certeira (T$ 15 + 300) → 157,5; comprada agora: sem venda', [poss[0].vendaUn, !!poss[1].vendaUn], [157.5, false]);
+  p.equipamento.possuidos[0].vendido = true;
+  f = R.calcular(p);
+  igual('possuído vendido sai da ficha e soma no dinheiro', [f.equipamento.itens.filter((i) => i.possuido).length, f.equipamento.recebido], [1, 157.5]);
+});
+
+caso('Papéis no grupo, regra da mesa de 28/12: mais de um papel, perícia treinada por papel e o Poder extra (só pro chicoteado)', () => {
+  const e = R.estadoNovo();
+  e.opcionais = { 'papeis-no-grupo': true };
+  e.raca = 'humano'; e.classe = 'guerreiro'; e.origem = 'acolito'; e.nivel = 1;
+  e.papeis = ['arquivista', 'xerife', 'poder-extra'];
+  let f = R.calcular(e);
+  igual('três papéis marcados viram três fontes', f.fontes.filter((x) => x.tipo === 'papel').map((x) => x.chave), ['papel.arquivista', 'papel.xerife', 'papel.poder-extra']);
+  const treino = escolhaDoTipo(f, (x) => x.chave === 'papel.arquivista:treino');
+  igual('a perícia do papel treina; a lista tem os Ofícios por especialidade, sem o Ofício genérico', [!!treino.treina, treino.lista.includes('oficio'), treino.lista.includes('oficio:alquimista'), treino.lista.includes('diplomacia')], [true, false, true, true]);
+  igual('Poder extra: pede um poder geral e nenhuma perícia', [!!escolhaDoTipo(f, (x) => x.chave === 'papel.poder-extra:poder'), !!escolhaDoTipo(f, (x) => x.chave === 'papel.poder-extra:treino')], [true, false]);
+  igual('sem escolher: uma pendência por papel', f.pendencias.filter((p) => /treinar uma perícia|Poder extra/.test(p.texto)).length, 3);
+  e.escolhas['papel.arquivista:treino'] = 'conhecimento';
+  e.escolhas['papel.xerife:treino'] = 'percepcao';
+  e.escolhas['papel.poder-extra:poder'] = { id: 'vitalidade' };
+  f = R.calcular(e);
+  const de = (id, re) => (f.pericias.find((p) => p.id === id) || { detalhes: [] }).detalhes.filter((d) => re.test(d.de)).length;
+  igual('Arquivista: +1 em Diplomacia (Heróis p. 294) e Conhecimento treinada', [de('diplomacia', /Arquivista/), f.pericia('conhecimento').treinada], [1, true]);
+  igual('Xerife: +1 em Iniciativa (Heróis p. 295) e Percepção treinada', [de('iniciativa', /Xerife/), f.pericia('percepcao').treinada], [1, true]);
+  igual('Poder extra: o poder escolhido entra na ficha', f.fontes.some((x) => x.chave === 'poder.papel.poder-extra:poder'), true);
+  igual('com tudo escolhido, sem pendência de papel', f.pendencias.filter((p) => /treinar uma perícia|Poder extra/.test(p.texto)), []);
+  igual('a ficha avisa a regra da mesa', f.notasOpcionais.some((n) => /Regra da mesa: mais de um papel/.test(n)), true);
+  e.opcionais = {};
+  igual('regra opcional desligada: os papéis não contam', R.calcular(e).fontes.filter((x) => x.tipo === 'papel').length, 0);
+  // ficha antiga: um papel só (papel: 'id') e escolha 'papel:pericia'
+  const velha = { ...R.estadoNovo(), opcionais: { 'papeis-no-grupo': true }, papel: 'tesoureiro', escolhas: { 'papel:pericia': 'nobreza' } };
+  delete velha.papeis;
+  const n = R.normalizarEstado(velha);
+  igual('ficha antiga: o papel vira lista e a escolha muda de chave', [n.papeis, n.escolhas['papel.tesoureiro:pericia'], 'papel' in n, 'papel:pericia' in n.escolhas], [['tesoureiro'], 'nobreza', false, false]);
+  igual('a conversão não mexe no objeto original', velha.escolhas['papel:pericia'], 'nobreza');
 });
 
 console.log(`\n${total - falhas} de ${total} verificações passaram.`);

@@ -33,6 +33,8 @@
   const atrPode = (a, ...ps) => ps.map((p) => ({ t: 'atrPericiaMax', p, a }));
   const prof = (...vs) => vs.map((v) => ({ t: 'proficiencia', v }));
   const ref = (id, extra) => ({ ref: id, ...(extra || {}) });
+  // venda: riqueza com valor de venda próprio (joias, gemas, mercadorias; LB p. 330), vendida pelo valor cheio;
+  // preco: item com preço, vendido pela metade como o resto do equipamento (LB p. 140)
   const obj = (nome, espacos, extra) => ({ nome, espacos, ...(extra || {}) });
   const arma = (rotulo, filtro, extra) => ({ escolha: 'arma', filtro, rotulo, ...(extra || {}) });
   const instr = (oficio, nome, extra) => ({ ref: 'instrumentos-de-oficio', nome: nome || `Instrumentos de Ofício (${oficio})`, oficio, ...(extra || {}) });
@@ -88,7 +90,7 @@
     aristocrata: {
       beneficios: { pericias: ['diplomacia', 'enganacao', 'nobreza'], poderes: ['comandar', 'sangue-azul'] },
       poderUnico: { id: 'sangue-azul', resumo: 'Influência política: leniência da guarda, audiência com o nobre local etc.' },
-      itens: [obj('Joia de família (T$ 300)', 0.5), ref('traje-da-corte')],
+      itens: [obj('Joia de família (T$ 300)', 0.5, { venda: 300 }), ref('traje-da-corte')],
     },
     artesao: {
       beneficios: { pericias: ['oficio', 'vontade'], poderes: ['frutos-do-trabalho', 'sortudo'] },
@@ -209,12 +211,12 @@
       beneficios: { pericias: ['diplomacia', 'intuicao', 'oficio'], poderes: ['negociacao', 'proficiencia', 'sortudo'] },
       poderUnico: { id: 'negociacao', resumo: 'Vende itens 10% mais caro (não cumulativo com barganha)' },
       // conferir: o livro não dá os espaços das mercadorias; 2, como as tranqueiras de T$ 100 do Catador da Cidade Velha (Atlas p. 472)
-      itens: [ref('carroca'), ref('trobo'), obj('Mercadorias para vender (T$ 100)', 2)],
+      itens: [ref('carroca'), ref('trobo'), obj('Mercadorias para vender (T$ 100)', 2, { venda: 100 })],
     },
     minerador: {
       beneficios: { pericias: ['atletismo', 'fortitude', 'oficio:minerador'], poderes: ['ataque-poderoso', 'escavador', 'sentidos-agucados'] },
       poderUnico: { id: 'escavador', resumo: 'Proficiente em picaretas e +1 de dano com elas; terreno difícil em masmorras e subterrâneos não o afeta', efeitos: [{ t: 'proficiencia', v: 'picareta' }] },
-      itens: [obj('Gemas preciosas (T$ 100)', 0.5), ref('picareta')],
+      itens: [obj('Gemas preciosas (T$ 100)', 0.5, { venda: 100 }), ref('picareta')],
     },
     nomade: {
       beneficios: { pericias: ['cavalgar', 'pilotagem', 'sobrevivencia'], poderes: ['lobo-solitario', 'mochileiro', 'sentidos-agucados'] },
@@ -365,7 +367,7 @@
       fixo: true, resumo: 'Treinado em Ofício (cozinheiro); +T$ 10 num prato especial: cobertura de gorad dá 2 PM temporários por patamar',
       efeitos: tr('oficio:cozinheiro'),
       // conferir: espaços dos ingredientes não estão no livro
-      itens: [instr('cozinheiro', 'Instrumentos de cozinheiro'), obj('Ingredientes para gorad quente (T$ 36)', 1)],
+      itens: [instr('cozinheiro', 'Instrumentos de cozinheiro'), obj('Ingredientes para gorad quente (T$ 36)', 1, { preco: 36 })],
     },
     insciente: {
       fixo: true, resumo: 'Treinado em Sobrevivência; resistência a magia +5',
@@ -493,12 +495,12 @@
     'barao-arruinado': {
       fixo: true, resumo: 'Treinado em Nobreza; falha com consequência negativa: +2 na mesma perícia até o fim da cena',
       efeitos: tr('nobreza'),
-      itens: [obj('Anel com o símbolo da família (T$ 200)', 0.5), obj('Títulos de terras expirados (+2 em Diplomacia com nobres e burocratas)', 0.5), ref('traje-da-corte')],
+      itens: [obj('Anel com o símbolo da família (T$ 200)', 0.5, { venda: 200 }), obj('Títulos de terras expirados (+2 em Diplomacia com nobres e burocratas)', 0.5), ref('traje-da-corte')],
     },
     'catador-da-cidade-velha': {
       fixo: true, resumo: 'Treinado em Fortitude e Percepção; 1 PM: natação igual ao deslocamento (ou +3m) por uma cena, e dobra o fôlego',
       efeitos: tr('fortitude', 'percepcao'),
-      itens: [ref('luneta'), ref('luva-de-pelica'), obj('Tranqueiras resgatadas do mar (valor de venda T$ 100)', 2)],
+      itens: [ref('luneta'), ref('luva-de-pelica'), obj('Tranqueiras resgatadas do mar (valor de venda T$ 100)', 2, { venda: 100 })],
     },
     'cativo-das-fadas': {
       fixo: true, resumo: 'Resistência a espíritos e magia +2; +1 PV por nível',
@@ -513,7 +515,7 @@
     cosmopolita: {
       fixo: true, resumo: 'Um poder geral ou de classe com 2+ níveis (não concedido nem da Tormenta); troca 1/aventura após descanso',
       escolhas: [{ id: 'poder', tipo: 'poder', deClasse: true, geral: true, excluirGrupos: ['concedido', 'tormenta'], rotulo: 'Poder geral ou de uma classe com 2 ou mais níveis (exceto concedidos e da Tormenta)' }],
-      itens: [ref('equipamento-de-viagem'), ref('traje-de-viajante'), obj('Item artístico de origem cultural indefinida (T$ 100)', 0.5)],
+      itens: [ref('equipamento-de-viagem'), ref('traje-de-viajante'), obj('Item artístico de origem cultural indefinida (T$ 100)', 0.5, { venda: 100 })],
     },
     'cria-da-favela': {
       fixo: true, resumo: '+1 em Constituição; recuperação no descanso sempre pelo menos normal',
@@ -589,7 +591,7 @@
       fixo: true, resumo: '+2 em Furtividade e Vontade; pode usar Sabedoria em Enganação',
       efeitos: [...mais(2, 'furtividade', 'vontade'), ...atrPode('sab', 'enganacao')],
       // conferir: espaços das peças não estão no livro
-      itens: [armaM(), obj('Peças sobressalentes (T$ 100 para vender ou construir engenhocas)', 1)],
+      itens: [armaM(), obj('Peças sobressalentes (T$ 100 para vender ou construir engenhocas)', 1, { venda: 100 })],
     },
     'emissario-ubaneri': {
       fixo: true, resumo: 'Alikunhá (parceiro iniciante fora do limite); pode usar Sabedoria em Misticismo',
@@ -681,12 +683,12 @@
     'liricista-de-lenorienn': {
       fixo: true, resumo: 'Treinado em Atuação e +2 nela; pode usar Carisma em Misticismo',
       efeitos: [...tr('atuacao'), { t: 'pericia', p: 'atuacao', v: 2 }, ...atrPode('car', 'misticismo')],
-      itens: [ref('alaude-elfico'), obj('Réplica de uma peça artística élfica (T$ 50)', 1)],
+      itens: [ref('alaude-elfico'), obj('Réplica de uma peça artística élfica (T$ 50)', 1, { venda: 50 })],
     },
     'membro-do-principado': {
       fixo: true, resumo: 'Treinado em Diplomacia e Intuição; 1ª vez numa cidade por aventura, Diplomacia CD 20: 10% de desconto lá',
       efeitos: tr('diplomacia', 'intuicao'),
-      itens: [ref('carroca'), obj('Mercadorias sortidas (T$ 400)', 8)],
+      itens: [ref('carroca'), obj('Mercadorias sortidas (T$ 400)', 8, { venda: 400 })],
     },
     // "traje de seda" = veste de seda do LB (conferir)
     nitamuraniano: {
@@ -708,7 +710,7 @@
     'pescador-parrudo': {
       fixo: true, resumo: '+2 em Atletismo, Fortitude e Sobrevivência; +3 PV; nadando avança o deslocamento inteiro',
       efeitos: [...mais(2, 'atletismo', 'fortitude', 'sobrevivencia'), { t: 'pv1', v: 3 }],
-      itens: [obj('Vara de pesca (permite usar Sobrevivência para sustento)', 1), obj('Peixes raros salgados para revenda (T$ 50)', 1)],
+      itens: [obj('Vara de pesca (permite usar Sobrevivência para sustento)', 1), obj('Peixes raros salgados para revenda (T$ 50)', 1, { venda: 50 })],
     },
     'plebeu-arcano': {
       fixo: true, resumo: '+2 PM; 1/rodada, falhou em resistência contra efeito mágico: 1 PM para rolar de novo',
@@ -743,7 +745,7 @@
     },
     'receptador-das-nuvens': {
       fixo: true, resumo: 'Com contatos, 1 dia: aparato de 1 espaço que lança uma magia de 1º círculo (Int); até 2 aparatos',
-      itens: [obj('Mercadorias raras e variadas (T$ 300)', 2)],
+      itens: [obj('Mercadorias raras e variadas (T$ 300)', 2, { venda: 300 })],
     },
     'recruta-arcano': {
       fixo: true, resumo: '+1 na CD de suas magias arcanas e +1 de dano com elas',

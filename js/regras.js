@@ -137,9 +137,9 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       raca: null, classe: null, origem: null, maldicao: null, divindade: null, fundamentalista: false,
       classeNoNivel: {},
       escolhas: {},
-      complicacao: null, complicacoesIdade: [], idade: { faixa: 'jovem' }, objetivo: { id: null, concluido: false }, papel: null,
+      complicacao: null, complicacoesIdade: [], idade: { faixa: 'jovem' }, objetivo: { id: null, concluido: false }, papeis: [],
       idiomas: '', skyfall: { ps: 5, pc: 0 },
-      equipamento: { armaSimples: null, armaMarcial: null, armadura: null, dinheiroInicial: null, origem: {}, compras: [], emUso: {}, extras: [], possuidos: [] },
+      equipamento: { armaSimples: null, armaMarcial: null, armadura: null, dinheiroInicial: null, origem: {}, compras: [], emUso: {}, extras: [], possuidos: [], vendidos: {} },
       magias: [],
       magiasDe: {},
       ataquesManuais: [],
@@ -160,6 +160,18 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     r.objetivo = { ...n.objetivo, ...(e.objetivo || {}) };
     r.skyfall = { ...n.skyfall, ...(e.skyfall || {}) };
     r.escolhas = e.escolhas || {};
+    // papéis no grupo: a ficha antiga guardava um só (papel: 'id', escolhas 'papel:…'); hoje é uma lista
+    // (papeis: [...], escolhas 'papel.<id>:…'), pela regra da mesa de mais de um papel
+    r.papeis = [...new Set((Array.isArray(e.papeis) ? e.papeis : []).filter((x) => typeof x === 'string' && x))];
+    if (typeof e.papel === 'string' && e.papel) {
+      if (!r.papeis.includes(e.papel)) r.papeis.unshift(e.papel);
+      const velhas = Object.keys(r.escolhas).filter((k) => k.startsWith('papel:'));
+      if (velhas.length) {
+        r.escolhas = { ...r.escolhas };
+        velhas.forEach((k) => { const nova = 'papel.' + e.papel + k.slice(5); if (r.escolhas[nova] == null) r.escolhas[nova] = r.escolhas[k]; delete r.escolhas[k]; });
+      }
+    }
+    delete r.papel;
     return r;
   }
 
@@ -569,9 +581,15 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         add({ chave: 'objetivo', tipo: 'objetivo', nome: 'Objetivo heroico: ' + o.nome + (fim ? ' (concluído)' : ''), pagina: o.pagina, livro: d.sigla(o.fonte), resumo: o.resumo, texto: o.texto, efeitos: fim ? val((o.conclusao || {}).efeitos, nivel, E) : [], escolhas: fim ? comChave('objetivo', val((o.conclusao || {}).escolhas, nivel, E)) : [] });
       }
     }
-    if (opcional(estado, 'papeis-no-grupo') && estado.papel) {
-      const p = d.opcionais.papeisPorId[estado.papel];
-      if (p) add({ chave: 'papel', tipo: 'papel', nome: 'Papel no grupo: ' + p.nome, pagina: p.pagina, livro: d.sigla(p.fonte), resumo: p.resumo, texto: p.texto, efeitos: val(p.efeitos, nivel, E), escolhas: comChave('papel', val(p.escolhas, nivel, E)) });
+    // regra da mesa: mais de um papel (o livro dá um só, Heróis p. 294); cada papel do livro também treina uma perícia,
+    // e o papel da mesa "Poder extra (só pro chicoteado)" dá um poder geral
+    if (opcional(estado, 'papeis-no-grupo')) {
+      lista(estado.papeis).forEach((id) => {
+        const p = d.opcionais.papeisPorId[id];
+        if (!p || !livroAtivo(estado, p.fonte || 'herois')) return;
+        const chave = 'papel.' + id;
+        add({ chave, tipo: 'papel', nome: 'Papel no grupo: ' + p.nome, pagina: p.pagina, livro: p.mesa ? 'Regra da mesa' : d.sigla(p.fonte), mesa: !!p.mesa, resumo: p.resumo, texto: p.texto, efeitos: val(p.efeitos, nivel, E), escolhas: comChave(chave, val(p.escolhas, nivel, E)) });
+      });
     }
 
     // escolhas que viram efeitos ou poderes
@@ -761,7 +779,8 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
   function nomePericia(id) {
     const [base, esp] = String(id).split(':');
     const p = D().periciasPorId[base];
-    return (p ? p.nome : base) + (esp ? ' (' + (NOME_OFICIO[esp] || esp) + ')' : '');
+    // especialidade fora da lista (carpinteiro, escultor, digitada à mão…): inicial maiúscula, como as da lista
+    return (p ? p.nome : base) + (esp ? ' (' + (NOME_OFICIO[esp] || esp.charAt(0).toUpperCase() + esp.slice(1)) + ')' : '');
   }
 
   // ---------- equipamento ----------
@@ -804,8 +823,8 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         const sufixo = it.deEscolha && E['origem:' + it.deEscolha] ? ' (' + (typeof E['origem:' + it.deEscolha] === 'string' ? nomeDaEscolha(E['origem:' + it.deEscolha]) : '') + ')' : '';
         if (it.ref) { const c = doCatalogo(it.ref); if (c) add(comEfeitos({ ...c, ...o, chave: k, qtd: it.qtd || 1, nome: (it.nome || c.nome) + sufixo, melhorias: it.melhorias || null }, it.efeitos)); else add({ nome: it.nome || it.ref, espacosUn: 1, categoria: 'item', ...o, chave: k }); }
         else if (it.arma) { const c = doCatalogo(it.arma); if (c) add({ ...c, ...o, chave: k, nome: it.nome || c.nome }); }
-        else if (it.nome) add(comEfeitos({ nome: it.nome + sufixo, espacosUn: it.espacos != null ? it.espacos : 1, categoria: 'item', ...o, chave: k, qtd: it.qtd || 1 }, it.efeitos));
-        else if (it.escolha) { if (esc && d.catalogo[esc]) add({ ...doCatalogo(esc), ...o, chave: k, nome: d.catalogo[esc].nome + (it.superior ? ' (superior)' : '') }); }
+        else if (it.nome) add(comEfeitos({ nome: it.nome + sufixo, espacosUn: it.espacos != null ? it.espacos : 1, categoria: 'item', ...o, chave: k, qtd: it.qtd || 1, venda: it.venda, precoTabela: it.preco }, it.efeitos));
+        else if (it.escolha) { if (esc && d.catalogo[esc]) add({ ...doCatalogo(esc), ...o, chave: k, nome: d.catalogo[esc].nome + (it.superior ? ' (superior)' : ''), superior: !!it.superior }); }
         else if (it.alternativa) {
           if (esc != null && it.alternativa[esc]) it.alternativa[esc].forEach((a, j) => {
             const ch = k + '.' + j;
@@ -825,7 +844,9 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     ctx.fontes.forEach((f) => f.escolhas.filter((e) => e.tipo === 'itemLivre' && f.tipo !== 'origem').forEach((e) => {
       const esc = E[e.chave];
       if (!esc || !(esc.texto || esc.ref)) return;
-      add(esc.ref && d.catalogo[esc.ref] ? { ...doCatalogo(esc.ref), chave: 'livre.' + e.chave, origem: f.nome, nome: d.catalogo[esc.ref].nome + (esc.texto ? ' — ' + esc.texto : '') } : { nome: esc.texto, espacosUn: Number(esc.espacos) || 0, categoria: 'item', chave: 'livre.' + e.chave, origem: f.nome });
+      // só um item comum do catálogo pode ser vendido pelo preço dele (Espólio); item superior ou lote de itens alquímicos, não
+      const vendavel = !e.superior && !e.melhorias && !e.quantidade && !/superior|alquímicos/i.test(e.rotulo || '');
+      add(esc.ref && d.catalogo[esc.ref] ? { ...doCatalogo(esc.ref), chave: 'livre.' + e.chave, origem: f.nome, nome: d.catalogo[esc.ref].nome + (esc.texto ? ' — ' + esc.texto : ''), vendavel } : { nome: esc.texto, espacosUn: Number(esc.espacos) || 0, categoria: 'item', chave: 'livre.' + e.chave, origem: f.nome });
     }));
     // armas naturais e itens de habilidades (montaria do cavaleiro)
     ctx.efeitos.filter((e) => e.t === 'armaNatural').forEach((e, i) => add({ nome: e.nome, espacosUn: 0, categoria: 'arma', dados: { id: 'natural-' + i, nome: e.nome, dano: e.dano, critico: e.critico || 'x2', tipo: e.tipo || '', proposito: 'corpo', empunhadura: 'leve', proficiencia: 'natural', propriedades: e.propriedades || [] }, chave: 'natural.' + i + '.' + (e.fonte ? e.fonte.chave : ''), origem: e.fonte ? e.fonte.nome : 'natural', natural: true }));
@@ -853,6 +874,31 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       if (it.pagar && it.valor) gasto += it.valor;
     });
 
+    // venda do que o personagem já começa tendo (kit, armas e armadura iniciais, itens da origem, Espólio, itens que já tinha)
+    const venda = taxaDeVenda(ctx);
+    const vendidosE = eq.vendidos || {};
+    const vendidos = [];
+    let recebido = 0;
+    for (let k = itens.length - 1; k >= 0; k--) {
+      const it = itens[k];
+      const base = valorDeVenda(it);
+      if (!base) continue;
+      it.vendaUn = Math.floor(base.un * venda.mult * 10 + 1e-6) / 10;
+      it.riqueza = base.riqueza;
+      it.idVenda = it.ref || it.nome;
+      if (!(it.vendaUn > 0)) { it.vendaUn = 0; continue; }
+      let q = 0;
+      if (it.possuido) q = (eq.possuidos[it.indice] || {}).vendido ? it.qtd : 0;
+      else { const v = vendidosE[it.chave]; if (v && v.id === it.idVenda) q = Math.min(it.qtd, Math.max(0, Math.floor(Number(v.qtd) || 0))); }
+      if (!q) continue;
+      const total = Math.round(it.vendaUn * q * 10) / 10;
+      recebido += total;
+      vendidos.unshift({ chave: it.chave, nome: it.nome, qtd: q, un: it.vendaUn, total, riqueza: base.riqueza, possuido: !!it.possuido, indice: it.indice, origem: it.origem });
+      it.qtd -= q;
+      if (it.qtd <= 0) itens.splice(k, 1);
+    }
+    if (recebido) { recebido = Math.round(recebido * 10) / 10; dinheiro += recebido; partesDinheiro.push({ de: `Itens vendidos (${vendidos.reduce((s, v) => s + v.qtd, 0)})`, v: recebido }); }
+
     itens.forEach((it) => {
       it.espacos = (it.espacosUn || 0) * it.qtd;
       if (!it.possuido) {
@@ -868,7 +914,33 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       it.usavel = usavel;
       if (usavel) it.emUso = it.possuido ? it.emUsoSalvo !== false : eq.emUso[it.chave] !== undefined ? !!eq.emUso[it.chave] : true;
     });
-    return { itens, dinheiro: Math.round((dinheiro - gasto) * 10) / 10, gasto, dinheiroBruto: dinheiro, partesDinheiro };
+    return { itens, dinheiro: Math.round((dinheiro - gasto) * 10) / 10, gasto, dinheiroBruto: dinheiro, partesDinheiro, vendidos, recebido, venda };
+  }
+  /** Quanto rende vender: metade do preço (LB p. 140); Negociação (Mercador, LB p. 93) e Comerciante (inventor, LB p. 70)
+   *  vendem 10% mais caro. São fontes diferentes, então se somam (LB p. 226). Barganha pede teste e fica com o mestre. */
+  function taxaDeVenda(ctx) {
+    const de = [];
+    if (ctx.fontes.some((f) => (f.poder && f.poder.id === 'negociacao') || (f.unico && f.unico.id === 'negociacao'))) de.push('Negociação');
+    if (ctx.fontes.some((f) => f.habId === 'comerciante')) de.push('Comerciante');
+    return { mult: 1 + 0.1 * de.length, de };
+  }
+  /** Valor de venda de um item com que o personagem começa, por unidade, antes de Negociação: { un, riqueza } ou null.
+   *  Equipamento sai pela metade do preço (LB p. 140); riqueza da origem (joia, gemas, mercadorias) tem valor de venda
+   *  próprio (LB p. 330). Compras e itens anotados à mão não entram: o jogador desfaz a compra ou apaga a linha. */
+  function valorDeVenda(it) {
+    if (it.natural) return null;
+    const ch = String(it.chave || '');
+    if (it.possuido) {
+      if (it.pagar || !it.valor || lista(it.encantos).length) return null;
+      return { un: it.valor / (it.qtd || 1) / 2, riqueza: false };
+    }
+    const inicial = /^(kit|inicial|origem)\./.test(ch);
+    if (!inicial && !(ch.startsWith('livre.') && it.vendavel)) return null;
+    if (it.venda != null) return { un: Number(it.venda) || 0, riqueza: true };
+    if (it.superior) return null;
+    let preco = it.precoTabela != null ? Number(it.precoTabela) : it.dados && it.dados.preco != null ? Number(it.dados.preco) : null;
+    if (preco != null && lista(it.melhorias).length && it.dados) preco = valorSuperior(it.dados, lista(it.melhorias).length);
+    return preco > 0 ? { un: preco / 2, riqueza: false } : null;
   }
   /** Rótulo de uma escolha guardada como id (perícia, ofício, item) ou texto. */
   function nomeDaEscolha(v) {
@@ -2145,6 +2217,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     if (opcional(estado, 'atributos-variados') && !['pontos', 'rolagem', 'livre'].includes(metodo)) notasOpcionais.push(`Atributos variados: ${(metodoInfo(metodo).nome || metodo)} (Heróis p. 280)`);
     if (opcional(estado, 'racas-abertas')) notasOpcionais.push('Raças abertas (Heróis p. 281)');
     if (opcional(estado, 'devocoes-abertas')) notasOpcionais.push('Devoções abertas (Heróis p. 281)');
+    if (opcional(estado, 'papeis-no-grupo') && fontes.some((f) => f.tipo === 'papel')) notasOpcionais.push('Papéis no grupo (Heróis p. 294). Regra da mesa: mais de um papel, e cada papel do livro também treina uma perícia');
     if (dev.ampla) notasOpcionais.push(`Devoção Ampla: +${2 * patamarIndice(nivel)} PM (Deuses p. 11)`);
     if (dev.fundamentalista) notasOpcionais.push('Fundamentalista: +1 poder concedido; segue os dogmas (Deuses p. 11)');
     if (faixa) notasOpcionais.push(`Idades variadas: ${faixa.nome}${faixa.niveisExtras ? ` (personagem ${nivel}º nível, grupo ${nivelDoGrupo(estado)}º)` : ''} (Heróis p. 288)`);

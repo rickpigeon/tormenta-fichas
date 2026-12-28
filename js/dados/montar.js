@@ -270,7 +270,15 @@
     faixasEtarias: lista(ger.faixasEtarias).map((f) => ({ ...f, ...((mec.faixasEtarias || {})[f.id] || {}) })),
     metodosAtributos: lista(ger.metodosAtributos).map((x) => ({ ...x, ...((mec.metodosAtributos || {})[x.id] || {}) })),
     objetivosHeroicos: lista(ger.objetivosHeroicos).map((x) => ({ ...x, textoConclusao: x.conclusao, textoBeneficio: x.beneficio, textoPenalidade: x.penalidade, ...((mec.objetivosHeroicos || {})[x.id] || {}) })),
-    papeis: lista(ger.papeis).map((x) => ({ ...x, ...((mec.papeis || {})[x.id] || {}) })),
+    // regra da mesa: cada papel do livro também treina uma perícia (Ofício só por especialidade); os papéis da mesa vêm depois
+    papeis: [
+      ...lista(ger.papeis).map((x) => {
+        const m = { ...x, ...((mec.papeis || {})[x.id] || {}) };
+        const listaTreino = [...pericias.filter((p) => p.id !== 'oficio').map((p) => p.id), ...lista(mec.oficiosPapel)];
+        return { ...m, escolhas: [...lista(m.escolhas), { id: 'treino', tipo: 'pericia', treina: true, lista: listaTreino, rotulo: `${m.nome}: treinar uma perícia (regra da mesa)` }] };
+      }),
+      ...lista(mec.papeisMesa),
+    ],
     longevidade: mec.longevidade || null,
     idadeBasica: mec.idadeBasica || null,
     converter: (mec.metodosAtributos || {}).converter,
