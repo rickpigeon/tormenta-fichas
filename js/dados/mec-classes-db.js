@@ -29,14 +29,13 @@
 
   M.classes = M.classes || {};
   M.classes.samurai = {
-    // atributo-chave: a página não diz. Sab primeiro porque todas as CDs da classe são "CD Sab" (Kiai Estremecedor,
-    // Avalanche Súbita, Venha Cá...); For porque Luta é a perícia de ataque da classe. [Adição]
-    atributo: 'Sab e For', pv1: 20, pvNivel: 5, pmNivel: 3,
+    // atributo-chave: a página não diz. Sabedoria por decisão da mesa (28/12): todas as CDs da classe são "CD Sab"
+    // (Kiai Estremecedor, Avalanche Súbita, Venha Cá...).
+    atributo: 'Sab', pv1: 20, pvNivel: 5, pmNivel: 3,
     fixas: ['Luta', 'Vontade'], ou: [], quantidade: 2,
     lista: 'Acrobacia, Adestramento, Atletismo, Cavalgar, Conhecimento, Diplomacia, Fortitude, Guerra, Iniciativa, Intimidação, Intuição, Nobreza, Ofício, Percepção, Pontaria',
     proficiencias: ['marcial', 'pesada'],
     ancestral: { arma: 'katana', daisho: 'espada-curta', melhorias: melhoriasAncestral, encantos: encantosAncestral, precoInicial: 500 },
-    nota: 'Samurai: classe da revista Dragão Brasil com o texto do Tormenta Collab Wiki (CC-BY-SA), que não diz a edição nem o atributo-chave; o app usa Sab e For (as CDs da classe são por Sab). Confirme com o mestre.',
     habilidades: {
       'arma-ancestral': {
         desde: 1,

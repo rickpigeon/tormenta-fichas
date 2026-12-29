@@ -2152,17 +2152,16 @@
     tVoo = setTimeout(() => { elVoo.hidden = true; }, 3600);
   }
 
-  // ---------- tema: segue o sistema até a pessoa escolher; a escolha fica neste navegador ----------
+  // ---------- tema: o gótico é o padrão até a pessoa escolher outro; a escolha fica neste navegador ----------
   // o botão passa pelos três em roda (claro, noturno, gótico) e mostra o ícone do próximo
   const CHAVE_TEMA = 'tormenta-fichas:tema';
   const TEMAS = ['claro', 'escuro', 'gotico'];
   const TEMA_INFO = { claro: { ic: 'sol', nome: 'o tema claro' }, escuro: { ic: 'lua', nome: 'o tema noturno' }, gotico: { ic: 'g_portal', nome: 'o tema gótico' } };
-  const temaSistema = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   let temaEscolhido = (() => { try { return localStorage.getItem(CHAVE_TEMA); } catch (e) { return null; } })();
-  const temaDoSistema = () => (temaSistema && temaSistema.matches ? 'escuro' : 'claro');
+  const TEMA_PADRAO = 'gotico';
   const proximoTema = (t) => TEMAS[(TEMAS.indexOf(t) + 1) % TEMAS.length];
   function aplicarTema() {
-    const t = TEMAS.includes(temaEscolhido) ? temaEscolhido : temaDoSistema();
+    const t = TEMAS.includes(temaEscolhido) ? temaEscolhido : TEMA_PADRAO;
     document.documentElement.dataset.tema = t;
     const b = document.querySelector('[data-acao="tema"]');
     if (!b) return;
@@ -2172,7 +2171,6 @@
     b.setAttribute('aria-label', rotulo);
     b.title = rotulo;
   }
-  if (temaSistema && temaSistema.addEventListener) temaSistema.addEventListener('change', aplicarTema);
 
   // ---------- arquivos e dados ----------
   function baixar(blob, nome) {
@@ -2271,8 +2269,8 @@
     abrir: () => document.getElementById('arquivo').click(),
     tema: () => {
       const atual = document.documentElement.dataset.tema;
-      const novo = proximoTema(TEMAS.includes(atual) ? atual : 'claro');
-      temaEscolhido = novo === temaDoSistema() ? null : novo;
+      const novo = proximoTema(TEMAS.includes(atual) ? atual : TEMA_PADRAO);
+      temaEscolhido = novo === TEMA_PADRAO ? null : novo;
       try { if (temaEscolhido) localStorage.setItem(CHAVE_TEMA, temaEscolhido); else localStorage.removeItem(CHAVE_TEMA); } catch (e) { /* sem armazenamento */ }
       aplicarTema();
     },
