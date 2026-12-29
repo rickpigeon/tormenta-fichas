@@ -3,7 +3,8 @@
 //   node ferramentas/icones.mjs <pasta do repositório kubai-icons>
 //
 // Usa o desenho de cada ícone em icons-line/<nome>.json e o lineMarkup de packages/core
-// (variante line-duo). Escreve dois mapas entre os marcadores // <ícones> e // </ícones>:
+// (variante line-duo). Os ícones do tema gótico (g_*) são desenho próprio deste app, no mesmo
+// formato, em ferramentas/icones-goticos/ (fonte: gotico.mjs, feito com o kit Kubai Line). Escreve dois mapas entre os marcadores // <ícones> e // </ícones>:
 //   IC        traço 2, ao lado de texto normal (o CSS sobe para 2,25 ao lado de texto médio: mesma
 //             geometria, só as larguras mudam);
 //   IC_FORTE  traço 2,5, com a geometria própria desse traço, ao lado de negrito (passo atual na
@@ -19,7 +20,9 @@ if (!raiz || !fs.existsSync(path.join(raiz, 'icons-line'))) {
   console.error('uso: node ferramentas/icones.mjs <pasta do repositório kubai-icons>');
   process.exit(1);
 }
-const APP = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'js', 'app.js');
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const APP = path.join(AQUI, '..', 'js', 'app.js');
+const GOTICOS = path.join(AQUI, 'icones-goticos');
 const { lineMarkup } = await import(pathToFileURL(path.join(raiz, 'packages', 'core', 'src', 'line.js')).href);
 
 // nome no app → ícone Kubai
@@ -32,13 +35,19 @@ const ICONES = {
   mochila: 'backpack', varinha: 'wand', machado: 'axe', pena: 'feather', pergaminho: 'scroll', placa: 'signpost',
   // tema
   lua: 'moon', sol: 'sun',
+  // tema gótico: desenho próprio, um por passo (ferramentas/icones-goticos)
+  g_portal: 'gotico/portal', g_d20: 'gotico/d20', g_brasao: 'gotico/brasao', g_elmo: 'gotico/elmo', g_carta: 'gotico/carta',
+  g_calice: 'gotico/calice', g_lanterna: 'gotico/lanterna', g_chave: 'gotico/chave-mestra', g_chama: 'gotico/chama',
+  g_bau: 'gotico/bau', g_grimorio: 'gotico/grimorio', g_espada: 'gotico/espada', g_ampulheta: 'gotico/ampulheta', g_coroa: 'gotico/coroa',
 };
 // os que aparecem ao lado de negrito: os ícones dos passos
-const FORTES = ['castelo', 'dado', 'pessoas', 'escudo', 'mapa', 'vela', 'placa', 'alvo', 'raio', 'mochila', 'varinha', 'machado', 'pena', 'pergaminho'];
+const FORTES = ['castelo', 'dado', 'pessoas', 'escudo', 'mapa', 'vela', 'placa', 'alvo', 'raio', 'mochila', 'varinha', 'machado', 'pena', 'pergaminho',
+  'g_portal', 'g_d20', 'g_brasao', 'g_elmo', 'g_carta', 'g_calice', 'g_lanterna', 'g_chave', 'g_chama', 'g_bau', 'g_grimorio', 'g_espada', 'g_ampulheta', 'g_coroa'];
 
 const CLARO = '@CLARO@';
 function marcacao(slug, s) {
-  const def = JSON.parse(fs.readFileSync(path.join(raiz, 'icons-line', slug + '.json'), 'utf8'));
+  const arq = slug.startsWith('gotico/') ? path.join(GOTICOS, slug.slice(7) + '.json') : path.join(raiz, 'icons-line', slug + '.json');
+  const def = JSON.parse(fs.readFileSync(arq, 'utf8'));
   let m = lineMarkup(def, { s, variant: 'line-duo', colors: { dark: 'currentColor', light: CLARO, fill: 'none' } });
   m = m.replace(/ pathLength="1"/g, '');
   // como o lineStill do pacote: sem as marcas de animação (<g data-l>) e sem as partes que só
@@ -82,6 +91,7 @@ const bloco = [
   '  // <ícones> Gerado por ferramentas/icones.mjs; não edite à mão.',
   '  // Ícones Kubai Line (variante line-duo): cor escura = currentColor, clara = --ic-claro (css/estilo.css).',
   '  // Kubai Icons (c) 2026 Kubai087 e colaboradores, licença MIT: assets/LICENSE-kubai-icons.txt.',
+  '  // g_*: ícones do tema gótico, desenho próprio deste app (ferramentas/icones-goticos).',
   '  const IC = {',
   ...Object.entries(ICONES).map(([nome, slug]) => linha(nome, slug, 2)),
   '  };',
