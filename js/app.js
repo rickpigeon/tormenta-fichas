@@ -1952,12 +1952,13 @@
   function renderNav() {
     const pend = {};
     pendencias().forEach((p) => { pend[p.passo] = (pend[p.passo] || 0) + 1; });
-    elNav.innerHTML = `<ol>${passos().map((p) => {
+    // lista e rodapé num bloco só, preso no alto: antes só a lista grudava e o rodapé passava por baixo dela
+    elNav.innerHTML = `<div class="nav-fixa"><ol>${passos().map((p) => {
       const n = pend[p.id] || 0;
       const feito = !n && passoCompleto(p.id) && p.id !== 'resumo';
       return `<li class="${feito ? 'feito' : ''} ${p.id === passoAtual ? 'atual' : ''}"><button data-acao="ir" data-passo="${p.id}" ${p.id === passoAtual ? 'aria-current="step"' : ''}><span class="ic-passo">${ic(ICONE_PASSO[p.id], p.id === passoAtual)}</span><span class="nome-passo">${p.nome}</span>${n ? `<span class="pend" title="${n} pendência(s)">${n}</span>` : feito ? `<span class="ok-passo" title="Passo completo">${ic('check')}</span>` : ''}</button></li>`;
     }).join('')}</ol>
-    <div class="rodape-nav">Regras de <em>Tormenta20</em> (Jambô)${sky() ? ' e de <em>Skyfall RPG</em> (Capycat Games, OGL)' : ''}.</div>`;
+    <div class="rodape-nav">Regras de <em>Tormenta20</em> (Jambô)${sky() ? ' e de <em>Skyfall RPG</em> (Capycat Games, OGL)' : ''}.</div></div>`;
   }
   function centralizarPasso() {
     const atual = elNav.querySelector('.atual');
@@ -2027,6 +2028,10 @@
         if (sel && el.setSelectionRange) { try { el.setSelectionRange(sel[0], sel[1]); } catch (e) { /* tipo sem seleção */ } }
       }
     }
+    if (ui.tocou) {
+      const t = [...elCorpo.querySelectorAll('[data-foco]')].find((x) => x.dataset.foco === ui.tocou);
+      if (t && t.getAttribute('aria-pressed') === 'true') t.classList.add('tocou');
+    }
     if (irAoTopo) {
       window.scrollTo(0, 0); elCorpo.focus({ preventScroll: true });
       elCorpo.classList.remove('entrando'); void elCorpo.offsetWidth; elCorpo.classList.add('entrando');
@@ -2067,17 +2072,22 @@
   }
 
   // ---------- tema: segue o sistema até a pessoa escolher; a escolha fica neste navegador ----------
+  // o botão passa pelos três em roda (claro, noturno, gótico) e mostra o ícone do próximo
   const CHAVE_TEMA = 'tormenta-fichas:tema';
+  const TEMAS = ['claro', 'escuro', 'gotico'];
+  const TEMA_INFO = { claro: { ic: 'sol', nome: 'o tema claro' }, escuro: { ic: 'lua', nome: 'o tema noturno' }, gotico: { ic: 'castelo', nome: 'o tema gótico' } };
   const temaSistema = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   let temaEscolhido = (() => { try { return localStorage.getItem(CHAVE_TEMA); } catch (e) { return null; } })();
   const temaDoSistema = () => (temaSistema && temaSistema.matches ? 'escuro' : 'claro');
+  const proximoTema = (t) => TEMAS[(TEMAS.indexOf(t) + 1) % TEMAS.length];
   function aplicarTema() {
-    const t = temaEscolhido === 'escuro' || temaEscolhido === 'claro' ? temaEscolhido : temaDoSistema();
+    const t = TEMAS.includes(temaEscolhido) ? temaEscolhido : temaDoSistema();
     document.documentElement.dataset.tema = t;
     const b = document.querySelector('[data-acao="tema"]');
     if (!b) return;
-    const rotulo = t === 'escuro' ? 'Usar o tema claro' : 'Usar o tema noturno';
-    b.innerHTML = ic(t === 'escuro' ? 'sol' : 'lua');
+    const prox = TEMA_INFO[proximoTema(t)];
+    const rotulo = 'Usar ' + prox.nome;
+    b.innerHTML = ic(prox.ic);
     b.setAttribute('aria-label', rotulo);
     b.title = rotulo;
   }
@@ -2179,7 +2189,8 @@
     },
     abrir: () => document.getElementById('arquivo').click(),
     tema: () => {
-      const novo = document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro';
+      const atual = document.documentElement.dataset.tema;
+      const novo = proximoTema(TEMAS.includes(atual) ? atual : 'claro');
       temaEscolhido = novo === temaDoSistema() ? null : novo;
       try { if (temaEscolhido) localStorage.setItem(CHAVE_TEMA, temaEscolhido); else localStorage.removeItem(CHAVE_TEMA); } catch (e) { /* sem armazenamento */ }
       aplicarTema();
@@ -2721,7 +2732,12 @@
     const el = ev.target.closest('[data-acao]');
     if (!el || el.disabled) return;
     const fn = ACOES[el.dataset.acao];
-    if (fn) { ev.preventDefault(); fn(el, ev); }
+    if (fn) {
+      ev.preventDefault();
+      // o botão tocado: se ele sair do redesenho marcado, ganha .tocou (um pulinho de confirmação)
+      ui.tocou = el.dataset.foco || null;
+      try { fn(el, ev); } finally { ui.tocou = null; }
+    }
   });
   document.addEventListener('change', (ev) => {
     const el = ev.target;
