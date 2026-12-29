@@ -9,7 +9,8 @@ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const so = process.argv[2];
 const erros = [], avisos = [];
 // 'guia': Guia de Deuses Menores, lido do documento do usuário (livro que se liga no Início)
-const FONTES = new Set(['lb', 'herois', 'deuses', 'ameacas', 'atlas', 'cdr', 'skyfall', 'guia']);
+// 'db': Dragão Brasil, texto do Tormenta Collab Wiki (Samurai)
+const FONTES = new Set(['lb', 'herois', 'deuses', 'ameacas', 'atlas', 'cdr', 'skyfall', 'guia', 'db']);
 const PERICIAS = new Set('acrobacia adestramento atletismo atuacao cavalgar conhecimento cura diplomacia enganacao fortitude furtividade guerra iniciativa intimidacao intuicao investigacao jogatina ladinagem luta misticismo nobreza oficio percepcao pilotagem pontaria reflexos religiao sobrevivencia vontade'.split(' '));
 const ATRS = new Set(['for', 'des', 'con', 'int', 'sab', 'car', 'chave']);
 const EFEITOS = new Set('atr pericia treino pv1 pvNivel pvNivelSeguinte pvAtr pvAtrNivel pm pmNivel pmMeioNivel pmAtr defesa defesaAtrAlternativo defesaAtrLimitado defesaAtrPesada desloc deslocBase deslocTipo semReducaoArmadura ataque danoCorpo danoTodos resist resistContra rd imunidade atrPericia atrPericiaMax somaAtrPericia magia magiasExtras cdMagias cdHabilidades custoMagias sentido tamanho tipoCriatura vestidos carga proficiencia idioma armaNatural nota limitePMAtr cargaAtr meioEspacoQuarto armaCond saqueRapido acuidade arremessoPotente escudoBonus semReducaoArmaduraPesada criticoCorpo danoAtrLimitado solidez equipamentoPadrao magiasForaLista cdMagiaFortalecida'.split(' '));

@@ -30,7 +30,7 @@
   const ESCOLAS = { abjuracao: 'Abjuração', adivinhacao: 'Adivinhação', convocacao: 'Convocação', encantamento: 'Encantamento', evocacao: 'Evocação', ilusao: 'Ilusão', necromancia: 'Necromancia', transmutacao: 'Transmutação' };
   const TAMANHOS = ['Minúsculo', 'Pequeno', 'Médio', 'Grande', 'Enorme', 'Colossal'];
   const NIVEL_MAX = 20;
-  const LIVROS_LIGAVEIS = ['herois', 'deuses', 'ameacas', 'atlas', 'cdr'];
+  const LIVROS_LIGAVEIS = ['herois', 'deuses', 'ameacas', 'atlas', 'cdr', 'db'];
 
   const dec = (n) => String(Math.round(n * 100) / 100).replace('.', ',');
   const treinoBonus = (nivel) => (nivel >= 15 ? 6 : nivel >= 7 ? 4 : 2); // Tabela 1-4, LB p. 35
@@ -52,6 +52,9 @@
   const patamar = (n) => (n <= 4 ? 'Iniciante' : n <= 10 ? 'Veterano' : n <= 16 ? 'Campeão' : 'Lenda');
   const patamarIndice = (n) => (n <= 4 ? 1 : n <= 10 ? 2 : n <= 16 ? 3 : 4);
   const chaveVaga = (k) => `nivel.${k}:poder`;
+  /** Nome de melhoria, material ou encanto comparável com o texto de um pré-requisito: "banhada em ouro" = "Banhado a ouro". */
+  const normTraco = (nome) => D().semAcento(String(nome || '').toLowerCase().replace(/\s*\(.*?\)/g, '')).replace(/[^a-z]+/g, ' ').split(' ')
+    .filter((w) => w && !['a', 'o', 'de', 'da', 'do', 'em'].includes(w)).map((w) => w.replace(/s$/, '').replace(/[ao]$/, '')).join(' ');
 
   // ---------- livros e regras opcionais ligados ----------
   // o Skyfall começa desligado; os outros livros (o Guia de Deuses Menores incluído) começam ligados
@@ -138,7 +141,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       versao: 1,
       nivel: 1,
       // livros ligados; o LB é sempre usado. Skyfall começa desligado (marque no passo Início)
-      fontes: { herois: true, deuses: true, guia: true, ameacas: true, atlas: true, cdr: true, skyfall: false },
+      fontes: { herois: true, deuses: true, guia: true, ameacas: true, atlas: true, cdr: true, db: true, skyfall: false },
       opcionais: {},
       atributos: { metodo: 'pontos', base: { for: 0, des: 0, con: 0, int: 0, sab: 0, car: 0 }, rolagens: [], atribuicao: {}, pontosTotal: null, dados: [], distribuicao: {} },
       raca: null, classe: null, origem: null, maldicao: null, divindade: null, fundamentalista: false,
@@ -950,7 +953,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     if (it.natural) return null;
     const ch = String(it.chave || '');
     if (it.possuido) {
-      if (it.pagar || !it.valor || lista(it.encantos).length) return null;
+      if (it.ancestral || it.pagar || !it.valor || lista(it.encantos).length) return null;
       return { un: it.valor / (it.qtd || 1) / 2, riqueza: false };
     }
     const inicial = /^(kit|inicial|origem)\./.test(ch);
@@ -1124,7 +1127,9 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     if (uso === 'sem' && (efeitosItem.length || notas.length)) uso = 'vestido';
     const matNome = material ? ' de ' + d.melhoriasPorId[material].nome.toLowerCase() : '';
     const encNome = encantos.length ? ' ' + encantos.map((id) => d.melhoriasPorId[id].nome.toLowerCase()).join(' ') : '';
-    const nome = mag ? mag.nome + (base && !/\b/.test('') ? '' : '') : base.nome + matNome + encNome + (nomes.length ? ` (${nomes.join(', ')})` : '');
+    // arma ancestral do samurai (DB): "Katana ancestral", "Wakizashi ancestral"
+    const nomeBase = p.ancestral && base ? (p.nome || base.nome) + ' ancestral' : base ? base.nome : '';
+    const nome = mag ? mag.nome + (base && !/\b/.test('') ? '' : '') : nomeBase + matNome + encNome + (nomes.length ? ` (${nomes.join(', ')})` : '');
     let valor = null;
     let valorTexto = '';
     // item mágico com preço de tabela pode sair do dinheiro, se marcado (comprado agora; LB p. 326 e 333);
@@ -1139,9 +1144,12 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       valorTexto = `T$ ${milhar(valor)}${encantos.length ? ' + encantos (preço com o mestre)' : ''}`;
     }
     return {
-      chave: 'possuido.' + i, indice: i, possuido: true, origem: !!p.pagar && comPreco ? 'Comprado' : 'Já tinha', nome, ref: baseRef, categoria, dados, espacosUn, qtd, consumivel, comPreco,
+      chave: 'possuido.' + i, indice: i, possuido: true, origem: p.ancestral ? 'Arma ancestral' : !!p.pagar && comPreco ? 'Comprado' : 'Já tinha', nome, ref: baseRef, categoria, dados, espacosUn, qtd, consumivel, comPreco,
+      ancestral: !mag && p.ancestral ? p.ancestral : null,
+      // melhorias da arma ancestral: o material especial é uma melhoria (LB p. 166), mesmo sem a marcada
+      qtdMelhorias: melhoriasIds.length + (material && !melhoriasIds.includes('material-especial') ? 1 : 0),
       magico: mag, melhorias: melhoriasIds, material, encantos,
-      uso, efeitosItem, eso: eso.length ? eso : null, mods, notas, valor, valorTexto, pagar: !!p.pagar && (!mag || comPreco) && !encantos.length, emUsoSalvo: p.emUso,
+      uso, efeitosItem, eso: eso.length ? eso : null, mods, notas, valor, valorTexto: p.ancestral && !mag ? 'arma ancestral, não sai do dinheiro' : valorTexto, pagar: !p.ancestral && !!p.pagar && (!mag || comPreco) && !encantos.length, emUsoSalvo: p.emUso,
       param: p.param || null, parametro: mec.parametro || null, catMelhoria: mag ? null : catM,
     };
   }
@@ -1268,6 +1276,18 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     const faltas = [];
     const desconhecidos = [];
     const d = D();
+    // "arma ancestral profana ou sagrada", "arma ancestral congelante, corrosiva, elétrica, flamejante ou tumular" (samurai, DB):
+    // uma das armas ancestrais com uma dessas melhorias, materiais ou encantos. Sai do texto antes de separar as cláusulas.
+    let txt = texto;
+    const mAnc = /arma ancestral (.+?)(?=,\s*Ronin\b|\.?\s*$)/i.exec(texto);
+    if (mAnc) {
+      txt = (texto.slice(0, mAnc.index) + texto.slice(mAnc.index + mAnc[0].length)).replace(/,\s*,/g, ',').replace(/^\s*,\s*|\s*,\s*$/g, '').trim();
+      const alts = mAnc[1].split(/\s*,\s*|\s+ou\s+/).map(normTraco).filter(Boolean);
+      const armas = lista(f.ancestrais);
+      const tem = armas.some((tr) => tr.some((t) => alts.some((a) => t === a || t.startsWith(a + ' '))));
+      if (!tem) faltas.push('arma ancestral ' + mAnc[1] + (armas.length ? '' : ' (crie a arma ancestral no passo Equipamento)'));
+      if (!txt) return { ok: faltas.length === 0, faltas, desconhecidos };
+    }
     const treinado = (nome) => {
       const n = d.semAcento(nome.trim()).toLowerCase();
       const of = /^oficio\s*\((.+)\)$/.exec(n);
@@ -1377,7 +1397,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       if (k) return k.ok ? true : c;
       return null;
     };
-    const clausulas = texto.replace(/\.$/, '').replace(/°/g, 'º').replace(/(\d+º nível (?:de |em )?)([a-zà-ú]+) ou ([a-zà-ú]+)\b/gi, '$1$2 ou $1$3').split(/,\s*|;\s*|\s+e\s+(?=(?:For|Des|Con|Int|Sab|Car|treinad|\d+º|devoto|poder)\b)/);
+    const clausulas = txt.replace(/\.$/, '').replace(/°/g, 'º').replace(/(\d+º nível (?:de |em )?)([a-zà-ú]+) ou ([a-zà-ú]+)\b/gi, '$1$2 ou $1$3').split(/,\s*|;\s*|\s+e\s+(?=(?:For|Des|Con|Int|Sab|Car|treinad|\d+º|devoto|poder)\b)/);
     for (const c0 of clausulas) {
       const c = c0.trim().replace(/ com a arma escolhida$/, '').replace(/^e\s+/, '');
       if (!c) continue;
@@ -1755,8 +1775,9 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         if (v) { danoBonus += v; notas.push(`${e.fonte.nome} +${v}`); }
       });
       efeitos.filter((e) => e.t === 'armaBonus' && e.arma === w.id).forEach((e) => { teste += e.ataque || 0; danoBonus += e.dano || 0; });
-      const tipoArma = { todas: true, disparo: distancia && !arremesso, duasMaos: !distancia && w.empunhadura === 'duas', alongada: props.includes('alongada'), arremesso, exotica: w.proficiencia === 'exotica', fogo: w.proficiencia === 'fogo' || w.categoriaArma === 'fogo', umaMaoCorpo: !distancia && !i.natural && (w.empunhadura === 'leve' || w.empunhadura === 'uma'), natural: !!i.natural, corpo: !distancia, distancia, leve: w.empunhadura === 'leve' };
+      const tipoArma = { todas: true, disparo: distancia && !arremesso, duasMaos: !distancia && w.empunhadura === 'duas', alongada: props.includes('alongada'), arremesso, exotica: w.proficiencia === 'exotica', fogo: w.proficiencia === 'fogo' || w.categoriaArma === 'fogo', umaMaoCorpo: !distancia && !i.natural && (w.empunhadura === 'leve' || w.empunhadura === 'uma'), natural: !!i.natural, corpo: !distancia, distancia, leve: w.empunhadura === 'leve', ancestral: !!i.ancestral, ancestralCorpo: !!i.ancestral && !distancia };
       let margemPoderes = 0;
+      let multPoderes = 0;
       efeitos.filter((e) => e.t === 'armaCond').forEach((e) => {
         const nome = e.fonte ? e.fonte.nome : '';
         const at = e.ataque || 0;
@@ -1764,6 +1785,17 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         const partes = (x, y) => [x ? `${sinal(x)} no ataque` : '', y ? `${sinal(y)} no dano` : ''].filter(Boolean).join(' e ');
         if (!tipoArma[e.alvo]) return;
         if (e.nota) { notas.push(`${nome}: ${e.nota}`); return; }
+        // outro atributo no teste de ataque, se for maior (Kyudo: Sab em vez de Des à distância)
+        if (e.atrAtaque) { if (atributos[e.atrAtaque] > atributos[atrAtaque]) { teste += atributos[e.atrAtaque] - atributos[atrAtaque]; notas.push(`${nome}: ${ABREV[e.atrAtaque]} no ataque`); atrAtaque = e.atrAtaque; } return; }
+        // atributo no dano, limitado pelo nível (Ataque Disciplinado); duasMaos: só empunhando com as duas mãos (Avalanche das Três Mãos)
+        if (e.danoAtrLim) {
+          const v = Math.max(0, Math.min(atributos[e.danoAtrLim], nivel));
+          if (!v) return;
+          if (e.duasMaos && w.empunhadura !== 'duas') { if (String(w.dano).includes('/')) notas.push(`${nome}: +${v} no dano usando com as duas mãos`); return; }
+          danoBonus += v; notas.push(`${nome} +${v} no dano`); return;
+        }
+        // multiplicador de crítico (Espírito Incisivo, Shogun)
+        if (e.mult) { multPoderes += e.mult; notas.push(`${nome}: multiplicador +${e.mult}`); return; }
         teste += at; danoBonus += dn; margemPoderes += e.margem || 0;
         const txt = [partes(at, dn), e.margem ? `margem de ameaça +${e.margem}` : ''].filter(Boolean).join(', ');
         if (txt) notas.push(`${nome} ${txt}`);
@@ -1784,6 +1816,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       if (margemPoderes) critico = aumentarMargem(critico, margemPoderes);
       if (critMais && (!distancia || arremesso)) critico = aumentarMultiplicador(critico, critMais);
       if (mods.mult) critico = aumentarMultiplicador(critico, mods.mult);
+      if (multPoderes) critico = aumentarMultiplicador(critico, multPoderes);
       if (props.includes('arremessavel')) notas.push(`arremesso: Pontaria ${sinal(pontaria.total - atributos[pontaria.atributo] + atributos[acuidade && atributos.des > atributos.for ? 'des' : 'des'] + ataqueGeral + (mods.ataque || 0))}`);
       return {
         nome: i.nome, teste, testeTexto: sinal(teste), dano, critico, alcance: passoAlcance(w.alcance, mods.alcance) || '—',
@@ -1894,6 +1927,8 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     const magiasIds = magiasConhecidas.map((m) => m.id);
     const idsDePoder = (k) => poderes.filter((f) => (f.nivelVaga || 1) < k || (f.nivelVaga || 1) === 1).map((f) => f.poder.id);
     const caminho = d.slug(E['classe.caminho-do-arcanista:caminho'] || '') || null;
+    // armas ancestrais (samurai, DB): os nomes das melhorias, do material e dos encantos de cada uma
+    const tracosAncestrais = eq.itens.filter((i) => i.ancestral).map((i) => [...lista(i.melhorias), ...(i.material ? [i.material] : []), ...lista(i.encantos)].map((id) => normTraco((d.melhoriasPorId[id] || {}).nome || id)));
     function contextoNoNivel(k) {
       const atrs = { ...atributos };
       efeitos.filter((e) => e.t === 'atr' && e.fonte.nivelVaga && e.fonte.nivelVaga >= k).forEach((e) => { atrs[e.a] -= e.v; });
@@ -1909,7 +1944,7 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
         poderesIds: idsDePoder(k), magiasIds, escolhas: E, raca, divindade: dev.deus || dev.especial || null, caminho,
         qtdTormenta: poderesAntes.filter((f) => f.poder.grupo === 'tormenta' || f.poder.tormenta).length, poderesDeClasse,
         habilidadesIds: fontes.filter((f) => f.habId && (!f.nivelGanho || f.nivelGanho <= k || f.nivelGanho < 0)).map((f) => f.habId).concat(fontes.filter((f) => f.tipo === 'habilidade-raca').map((f) => f.chave.split('.').pop())),
-        heranca: herancaEscolhida(estado), poderesAntes,
+        heranca: herancaEscolhida(estado), poderesAntes, ancestrais: tracosAncestrais,
         tiposMagia: [...new Set([...lancadoras.map((cid) => magiasDe(d.classesPorId[cid], E).tipo), ...magiasConhecidas.filter((x) => x.concedida).map((x) => x.tipo)])],
       };
     }
@@ -1963,6 +1998,14 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
     // repetível com limite (repetivel: N): aviso a partir da (N+1)ª vez
     const vezes = {};
     poderes.forEach((p) => { if (typeof p.poder.repetivel !== 'number') return; vezes[p.poder.id] = (vezes[p.poder.id] || 0) + 1; if (vezes[p.poder.id] === p.poder.repetivel + 1) avisos.push(`${p.poder.nome} pode ser escolhido no máximo ${p.poder.repetivel} vezes.`); });
+    // grupo de poderes que só se escolhe uma vez por patamar (Despertar Ancestral do samurai, DB)
+    const porPatamar = {};
+    poderes.filter((p) => p.poder.porPatamar).forEach((p) => {
+      const k = p.poder.porPatamar + '|' + patamar(p.nivelVaga || 1);
+      const curto = (nm) => nm.replace(/^[^:]+:\s*/, ''); // "Despertar: Essência Fluida" -> "Essência Fluida"
+      if (porPatamar[k]) avisos.push(`${p.poder.porPatamar}: só um por patamar (${curto(porPatamar[k])} e ${curto(p.poder.nome)} no patamar ${patamar(p.nivelVaga || 1)}).`);
+      else porPatamar[k] = p.poder.nome;
+    });
     // Aumento de Atributo: uma vez por patamar para o mesmo atributo (LB p. 37)
     const aumentos = {};
     poderes.filter((p) => p.poder.id === 'aumento-de-atributo' && p.param).forEach((p) => {
@@ -2087,6 +2130,36 @@ const livroAtivo = (estado, fonte) => !fonte || fonte === 'lb' || (fonte === 'sk
       });
     }
     if (eq.dinheiro < 0) avisos.push(`As compras custam mais do que você tem (faltam T$ ${dec(-eq.dinheiro)}).`);
+
+    // arma ancestral (samurai, DB): uma katana superior que ganha melhorias no 1º, 4º, 6º e 8º nível na classe e encantos no 10º, 12º e 14º
+    const ancestrais = eq.itens.filter((i) => i.ancestral);
+    const clsAnc = prog.ordem.map((cid) => d.classesPorId[cid]).find((c) => c && c.ancestral);
+    if (clsAnc) {
+      const an = clsAnc.ancestral;
+      const nA = prog.niveis[clsAnc.id] || 0;
+      const maxM = an.melhorias(nA);
+      const maxE = an.encantos(nA);
+      const temPoderDaClasse = (id) => fontes.some((f) => f.poder && f.poder.classe === clsAnc.id && f.poder.id === id);
+      const ronin = temPoderDaClasse('ronin');
+      const nomeArma = (id) => ((d.catalogo[id] || {}).nome || id).toLowerCase();
+      const vagas = { principal: 1, adicional: temPoderDaClasse('arma-ancestral-adicional') ? 1 : 0, daisho: temPoderDaClasse('daisho') ? 1 : 0 };
+      const ROTULO = { principal: 'a arma ancestral', adicional: 'a arma ancestral adicional', daisho: 'a wakizashi do Daisho' };
+      Object.keys(vagas).forEach((tipo) => {
+        const q = ancestrais.filter((i) => i.ancestral === tipo).length;
+        if (q < vagas[tipo]) pendencias.push({ passo: 'equipamento', texto: `Crie ${ROTULO[tipo]} (${clsAnc.nome.toLowerCase()})` });
+        if (q > vagas[tipo]) avisos.push(vagas[tipo] ? `Arma ancestral: só uma do tipo "${tipo}"; remova a sobra no passo Equipamento.` : `${ROTULO[tipo][0].toUpperCase() + ROTULO[tipo].slice(1)} exige o poder ${tipo === 'daisho' ? 'Daisho' : 'Arma Ancestral Adicional'}.`);
+      });
+      ancestrais.forEach((it) => {
+        if (it.qtdMelhorias > maxM) avisos.push(`${it.nome}: ${it.qtdMelhorias} melhorias; no ${nA}º nível de ${clsAnc.nome.toLowerCase()} a arma ancestral tem ${maxM}.`);
+        else if (it.qtdMelhorias < maxM) pendencias.push({ passo: 'equipamento', texto: `${it.nome}: escolha mais ${maxM - it.qtdMelhorias} melhoria${maxM - it.qtdMelhorias > 1 ? 's' : ''}` });
+        const qE = lista(it.encantos).length;
+        if (qE > maxE) avisos.push(`${it.nome}: ${qE} encanto${qE > 1 ? 's' : ''}; ${maxE ? `no ${nA}º nível a Arma Espiritual dá ${maxE}` : 'encantos só a partir do 10º nível (Arma Espiritual)'}.`);
+        else if (qE < maxE) pendencias.push({ passo: 'equipamento', texto: `${it.nome}: escolha mais ${maxE - qE} encanto${maxE - qE > 1 ? 's' : ''} (Arma Espiritual)` });
+        if (it.ancestral === 'principal' && it.ref !== an.arma && !ronin) avisos.push(`${it.nome}: a arma ancestral é uma ${nomeArma(an.arma)}; outro tipo só com o poder Ronin.`);
+        if (it.ancestral === 'daisho' && it.ref !== an.daisho) avisos.push(`${it.nome}: a arma do Daisho é uma wakizashi (${nomeArma(an.daisho)}).`);
+        if (nA < 4 && it.ancestral === 'principal' && it.valor > an.precoInicial) avisos.push(`${it.nome}: a arma ancestral começa com preço total de até T$ ${an.precoInicial}; esta vale T$ ${milhar(it.valor)}.`);
+      });
+    } else if (ancestrais.length) avisos.push(`${ancestrais[0].nome}: arma ancestral sem níveis de samurai; funciona como uma arma comum.`);
 
     // notas de regra das escolhas
     classesFicha.forEach((x) => { if (x.classe.nota) avisos.push(x.classe.nota); });

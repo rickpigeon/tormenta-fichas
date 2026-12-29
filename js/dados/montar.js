@@ -23,8 +23,12 @@
     skyfall: { sigla: 'Skyfall', nome: 'Skyfall RPG: O Mundo das Quedas' },
     // os 60 deuses menores do Guia (texto lido do documento do usuário "Deusas de Skyfall × Deuses de Tormenta20"); livro que se liga no Início
     guia: { sigla: 'Guia', nome: 'Guia de Deuses Menores' },
+    // classes da revista Dragão Brasil, com o texto do Tormenta Collab Wiki (a página não diz a edição nem a página)
+    db: { sigla: 'DB', nome: 'Dragão Brasil (Tormenta Collab Wiki)' },
   };
   const sigla = (f) => (LIVROS[f] || { sigla: f || 'LB' }).sigla;
+  // a página do wiki de onde veio o texto do Samurai (a única classe 'db' por enquanto)
+  const DB_URL = 'https://tormenta-collab.fandom.com/pt-br/wiki/Samurai_(Drag%C3%A3o_Brasil)';
 
   // ---- Skyfall: página HTML com âncoras por título (rickpigeon.github.io/skyfallpdf) ----
   const SKYFALL_URL = 'https://rickpigeon.github.io/skyfallpdf/';
@@ -298,7 +302,7 @@
   const dinheiroPorNivel = mec.dinheiroPorNivel || Object.fromEntries(Object.entries(ger.dinheiroInicial || {}).filter(([, v]) => typeof v === 'number'));
 
   T.dados = {
-    LIVROS, sigla, skyfallUrl, SKYFALL_URL,
+    LIVROS, sigla, skyfallUrl, SKYFALL_URL, DB_URL,
     pericias, periciasPorId, magias, listaMagias: lista(ger.magias), listas, regrasMagia: lista(ger.regrasMagia),
     armas, armaduras, itens, catalogo, efeitosItens, melhorias, melhoriasPorId, itensMagicos, itensMagicosPorId: porId(itensMagicos),
     equipamento, kitInicial: mec.kitInicial || [], armadurasIniciais: mec.armadurasIniciais || [],

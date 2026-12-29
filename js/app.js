@@ -278,6 +278,8 @@
   function pag(fonte, p, ancora) {
     const s = siglaDe(fonte);
     if (s === 'Skyfall') return `<a class="pag" href="${esc(D.skyfallUrl(ancora, p))}" target="_blank" rel="noopener" title="Abrir no livro do Skyfall (nova aba)">Skyfall${p ? '\u00a0p.\u00a0' + esc(p) : ''}</a>`;
+    // Dragão Brasil: a página não diz a edição; o link abre o texto no Tormenta Collab Wiki
+    if (fonte === 'db' || s === 'DB') return `<a class="pag" href="${esc(D.DB_URL)}" target="_blank" rel="noopener" title="Abrir a página no Tormenta Collab Wiki (nova aba)">DB${p ? '\u00a0p.\u00a0' + esc(p) : ''}</a>`;
     return p ? `<span class="pag">${esc(s)}\u00a0p.\u00a0${esc(p)}</span>` : '';
   }
   const textoPag = (fonte, p) => (p ? `${siglaDe(fonte)}\u00a0p.\u00a0${p}` : siglaDe(fonte));
@@ -455,7 +457,7 @@
   }
 
   // ---------- passo: início ----------
-  const LIVROS_LIGAVEIS = ['herois', 'deuses', 'guia', 'ameacas', 'atlas', 'cdr'];
+  const LIVROS_LIGAVEIS = ['herois', 'deuses', 'guia', 'ameacas', 'atlas', 'cdr', 'db'];
   /** O que cada livro acrescenta, contado nos próprios dados. */
   function conteudoDoLivro(f) {
     const c = (xs) => xs.filter((x) => x.fonte === f && !x.mesa).length;
@@ -660,7 +662,7 @@
   }
 
   // ---------- passo: raça ----------
-  const ORDEM_LIVROS = ['lb', 'herois', 'deuses', 'ameacas', 'atlas', 'cdr', 'skyfall'];
+  const ORDEM_LIVROS = ['lb', 'herois', 'deuses', 'ameacas', 'atlas', 'cdr', 'db', 'skyfall'];
   function passoRaca() {
     const termo = D.semAcento(ui.buscaRaca.trim().toLowerCase());
     const casa = (x) => !termo || D.semAcento((x.nome + ' ' + (x.atributosTexto || '')).toLowerCase()).includes(termo);
@@ -757,6 +759,7 @@
         <h3>Perícias</h3><div class="regra">${md(c.textoPericias || '')}</div>
         <h3>Proficiências</h3><div class="regra">${md(c.textoProficiencias || 'Nenhuma além de armas simples e armaduras leves.')}</div>
         ${blocoHabilidades(c, nc)}
+        ${lista(c.quadros).map((q) => `<details class="regra-det" data-id="quadro-${c.id}-${q.id}"><summary>${esc(q.nome)} ${pag(c.fonte, q.pagina)}</summary><div class="regra">${md(q.texto)}</div></details>`).join('')}
       </article>`;
       det = `<div class="pilha-classes">${principal}${ficha.classes.filter((x) => x.classe.id !== c.id).map((x) => artigoMulticlasse(x.classe, x.nivel)).join('')}</div>`;
     }
@@ -1595,6 +1598,7 @@
     // itens livres das habilidades (Espólio do nobre, Protótipo do inventor...)
     const livres = ficha.fontes.filter((f) => f.tipo !== 'origem').flatMap((f) => f.escolhas.filter((e) => e.tipo === 'itemLivre').map((e) => ({ e, f })));
     livres.forEach(({ e, f }) => b.push(`<h2 class="secao">${esc(f.nome)} <small>${esc(textoPag(f.livro, f.pagina))}</small></h2>${controleItemLivre('esc:' + e.chave, estado.escolhas[e.chave], e.limiteTS != null ? e.limiteTS : null, e.rotulo || 'Um item')}`));
+    b.push(blocoAncestral());
     // loja
     const termo = D.semAcento(ui.loja.busca.trim().toLowerCase());
     const cat = CATS.find((x) => x[0] === ui.loja.cat) || CATS[0];
@@ -1645,8 +1649,46 @@
   const ROTULO_CAT = { arma: 'Arma', armadura: 'Armadura', escudo: 'Escudo', esoterico: 'Esotérico', ferramenta: 'Ferramenta', vestuario: 'Vestuário' };
   const chaveMaterial = (base) => (base && base.categoria === 'armadura' ? (base.peso === 'pesada' ? 'armaduraPesada' : 'armaduraLeve') : base ? base.catMelhoria : null);
 
+  /** Classe com arma ancestral (samurai, DB): nível nela, limites de melhorias e encantos, vagas de arma. */
+  function infoAncestral() {
+    const x = ficha.classes.find((y) => y.classe.ancestral);
+    if (!x) return null;
+    const c = x.classe;
+    const temPoder = (id) => ficha.fontes.some((f) => f.poder && f.poder.classe === c.id && f.poder.id === id);
+    return { classe: c, n: x.nivel, maxM: c.ancestral.melhorias(x.nivel), maxE: c.ancestral.encantos(x.nivel), ronin: temPoder('ronin'), adicional: temPoder('arma-ancestral-adicional'), daisho: temPoder('daisho') };
+  }
+  /** Cria uma arma ancestral (entra em equipamento.possuidos, marcada; sem preço e sem venda). */
+  function criarAncestral(tipo, ref, nome) {
+    if (!D.catalogo[ref]) return;
+    atualizar((s) => { s.equipamento.possuidos = [...lista(s.equipamento.possuidos), { ref, ancestral: tipo, melhorias: [], ...(nome ? { nome } : {}) }]; });
+    voo(`Arma ancestral criada: ${nome || D.catalogo[ref].nome}. Escolha as melhorias.`);
+    const alvo = document.getElementById('poss-' + (estado.equipamento.possuidos.length - 1));
+    if (alvo) alvo.scrollIntoView({ block: 'nearest' });
+  }
+  function blocoAncestral() {
+    const inf = infoAncestral();
+    const itens = ficha.equipamento.itens.filter((i) => i.possuido && i.ancestral);
+    if (!inf && !itens.length) return '';
+    if (!inf) return `<h2 class="secao" id="ancestral">Arma ancestral</h2><p class="dica">Sem níveis de samurai, a arma ancestral funciona como uma arma comum.</p>${itens.map(cartaoPossuido).join('')}`;
+    const c = inf.classe;
+    const an = c.ancestral;
+    const nomeC = c.nome.toLowerCase();
+    const tem = (t) => itens.some((i) => i.ancestral === t);
+    const criar = [];
+    const qualquer = () => true;
+    if (!tem('principal')) criar.push(inf.ronin
+      ? selectArma('data-mudar="anc-criar" data-tipo="principal" data-foco="anc-principal"', qualquer, '', 'Arma ancestral (Ronin: qualquer tipo)')
+      : `<button class="btn" data-acao="anc-criar" data-tipo="principal" data-ref="${an.arma}" data-foco="anc-principal">${ic('mais')}Criar a ${esc((D.catalogo[an.arma] || { nome: an.arma }).nome.toLowerCase())} ancestral</button>`);
+    if (inf.adicional && !tem('adicional')) criar.push(selectArma('data-mudar="anc-criar" data-tipo="adicional" data-foco="anc-adicional"', qualquer, '', 'Arma Ancestral Adicional: tipo de arma'));
+    if (inf.daisho && !tem('daisho')) criar.push(`<button class="btn" data-acao="anc-criar" data-tipo="daisho" data-ref="${an.daisho}" data-nome="Wakizashi" data-foco="anc-daisho">${ic('mais')}Criar a wakizashi ancestral (Daisho)</button>`);
+    const prog = `${inf.maxM} melhoria${inf.maxM > 1 ? 's' : ''}${inf.maxE ? ` e ${inf.maxE} encanto${inf.maxE > 1 ? 's' : ''}` : ''} no ${inf.n}º nível de ${esc(nomeC)}`;
+    return `<h2 class="secao" id="ancestral">Arma ancestral ${pag(c.fonte, c.pagina)}</h2>
+      <p class="dica">Uma ${esc((D.catalogo[an.arma] || { nome: an.arma }).nome.toLowerCase())} superior que cresce com você: uma melhoria no 1º nível (preço total de até T$ ${an.precoInicial}), mais uma no 4º, 6º e 8º; a partir do 10º, a Arma Espiritual dá um encanto, e mais um no 12º e 14º. Agora: <strong>${prog}</strong>. Material especial conta como melhoria (LB p. 166). A arma ancestral não sai do dinheiro e não se vende; o que ela dá entra na ficha e no ataque.</p>
+      ${itens.map(cartaoPossuido).join('')}
+      ${criar.length ? `<div class="exportar" style="align-items:end">${criar.join('')}</div>` : ''}`;
+  }
   function blocoPossuidos() {
-    const itens = ficha.equipamento.itens.filter((i) => i.possuido);
+    const itens = ficha.equipamento.itens.filter((i) => i.possuido && !i.ancestral);
     const termo = D.semAcento(ui.poss.busca.trim().toLowerCase());
     const casa = (nome) => !termo || D.semAcento(nome.toLowerCase()).includes(termo);
     const cat = CATS_POSS.find((x) => x[0] === ui.poss.cat) || CATS_POSS[0];
@@ -1685,9 +1727,12 @@
     if (notas.length) linhas.push(`<p class="poss-linha">${ic('info')}<span><b>Também:</b> ${esc(notas.join('; '))}</span></p>`);
     let editar = '';
     if (!mag && it.catMelhoria) {
-      const ops = R.melhoriasDoItem(p);
-      const qtd = lista(p.melhorias).length;
-      editar += `<div class="campo"><span>Melhorias <small class="pag">${qtd} de 4 · Tabela 3-7, LB p. 164</small></span><div class="radio-cartas melhorias">${ops.map((m) => `<button class="radio-carta" data-acao="poss-melhoria" data-i="${i}" data-m="${m.id}" aria-pressed="${m.on}" ${m.motivo ? 'disabled' : ''} data-foco="pm-${i}-${m.id}"><b>${esc(m.nome.replace(/\s*\(.*\)$/, ''))}</b>${fonteTag(m.melhoria.fonte)}<span>${esc(m.motivo ? m.motivo : m.resumo || '')}</span></button>`).join('')}</div></div>`;
+      // arma ancestral (samurai, DB): o limite de melhorias vem do nível na classe; Ronin e a arma adicional escolhem o tipo
+      const anc = it.ancestral ? infoAncestral() : null;
+      if (anc && (it.ancestral === 'adicional' || (it.ancestral === 'principal' && anc.ronin))) editar += selectArma(`data-mudar="anc-ref" data-i="${i}" data-foco="anc-ref-${i}"`, () => true, p.ref, 'Tipo de arma');
+      const ops = R.melhoriasDoItem(p).map((m) => (anc && !m.on && !m.motivo && it.qtdMelhorias >= anc.maxM ? { ...m, motivo: `a arma ancestral tem ${anc.maxM} no ${anc.n}º nível` } : m));
+      const qtd = anc ? it.qtdMelhorias : lista(p.melhorias).length;
+      editar += `<div class="campo"><span>Melhorias <small class="pag">${qtd} de ${anc ? anc.maxM : 4} · Tabela 3-7, LB p. 164</small></span><div class="radio-cartas melhorias">${ops.map((m) => `<button class="radio-carta" data-acao="poss-melhoria" data-i="${i}" data-m="${m.id}" aria-pressed="${m.on}" ${m.motivo ? 'disabled' : ''} data-foco="pm-${i}-${m.id}"><b>${esc(m.nome.replace(/\s*\(.*\)$/, ''))}</b>${fonteTag(m.melhoria.fonte)}<span>${esc(m.motivo ? m.motivo : m.resumo || '')}</span></button>`).join('')}</div></div>`;
       const linhaExtra = [];
       const chM = chaveMaterial(base);
       const materiais = D.melhorias.filter((m) => m.material && ativo(m) && lista(m.cat).includes(it.catMelhoria) && !(m.preco && typeof m.preco === 'object' && chM && m.preco[chM] === null));
@@ -1700,11 +1745,13 @@
       if (linhaExtra.length) editar += `<div class="linha-campos">${linhaExtra.join('')}</div>`;
       // encantos: tornam o item mágico (LB p. 333); preço e fabricação com o mestre
       const encantos = D.melhorias.filter((m) => m.encanto && ativo(m) && lista(m.para || m.cat).includes(it.catMelhoria));
-      if (encantos.length) {
-        const sel = lista(p.encantos);
-        editar += `<details class="regra-det" data-id="enc-${i}" ${sel.length ? 'open' : ''}><summary>Encantos ${sel.length ? `<small class="pag">${sel.length}</small>` : ''} · tornam o item mágico (LB p. 333)</summary><div class="chips">${encantos.sort(porNome).map((m) => `<button class="chip" data-acao="poss-encanto" data-i="${i}" data-m="${m.id}" aria-pressed="${sel.includes(m.id)}" title="${esc(m.resumo || '')}" data-foco="pe-${i}-${m.id}">${sel.includes(m.id) ? ic('check') : ''}${esc(m.nome)}${m.fonte !== 'lb' ? ` <small>${esc(sigla(m.fonte))}</small>` : ''}</button>`).join('')}</div><p class="dica">Um encanto custa T$ 18.000 e dois, T$ 36.000, além do item (Tabela 8-7, LB p. 333); o app não desconta encantos do dinheiro.</p></details>`;
+      const selE = lista(p.encantos);
+      if (encantos.length && (!anc || anc.maxE || selE.length)) {
+        const sel = selE;
+        const cheio = (id) => anc && !sel.includes(id) && sel.length >= anc.maxE;
+        editar += `<details class="regra-det" data-id="enc-${i}" ${sel.length || (anc && anc.maxE) ? 'open' : ''}><summary>Encantos ${anc ? `<small class="pag">${sel.length} de ${anc.maxE}</small> · Arma Espiritual` : `${sel.length ? `<small class="pag">${sel.length}</small>` : ''} · tornam o item mágico (LB p. 333)`}</summary><div class="chips">${encantos.sort(porNome).map((m) => `<button class="chip" data-acao="poss-encanto" data-i="${i}" data-m="${m.id}" aria-pressed="${sel.includes(m.id)}" ${cheio(m.id) ? 'disabled' : ''} title="${esc(m.resumo || '')}" data-foco="pe-${i}-${m.id}">${sel.includes(m.id) ? ic('check') : ''}${esc(m.nome)}${m.fonte !== 'lb' ? ` <small>${esc(sigla(m.fonte))}</small>` : ''}</button>`).join('')}</div><p class="dica">${anc ? 'A Arma Espiritual torna a arma ancestral mágica: os encantos dela não custam dinheiro.' : 'Um encanto custa T$ 18.000 e dois, T$ 36.000, além do item (Tabela 8-7, LB p. 333); o app não desconta encantos do dinheiro.'}</p></details>`;
       }
-      if (it.valor) editar += `<label class="check"><input type="checkbox" data-mudar="poss-pagar" data-i="${i}" ${p.pagar ? 'checked' : ''} data-foco="ppg-${i}"> Descontar ${ts(it.valor)} do dinheiro (comprado agora)</label>`;
+      if (it.valor && !it.ancestral) editar += `<label class="check"><input type="checkbox" data-mudar="poss-pagar" data-i="${i}" ${p.pagar ? 'checked' : ''} data-foco="ppg-${i}"> Descontar ${ts(it.valor)} do dinheiro (comprado agora)</label>`;
     }
     // item mágico com preço de tabela: pode ser comprado agora; poção e pergaminho também têm quantidade (LB p. 333)
     if (it.comPreco) editar += `<div class="linha-campos" style="align-items:center">${it.consumivel ? `<span class="campo"><span>Quantidade</span><span class="passador"><button data-acao="poss-qtd" data-i="${i}" data-d="-1" aria-label="Menos" data-foco="pq-${i}-" ${it.qtd <= 1 ? 'disabled' : ''}>${ic('menos')}</button><output class="num">${it.qtd}</output><button data-acao="poss-qtd" data-i="${i}" data-d="1" aria-label="Mais" data-foco="pq-${i}+">${ic('mais')}</button></span></span>` : ''}<label class="check"><input type="checkbox" data-mudar="poss-pagar" data-i="${i}" ${p.pagar ? 'checked' : ''} data-foco="ppg-${i}"> Descontar ${ts(it.valor)} do dinheiro (comprado agora)</label></div>`;
@@ -2511,6 +2558,7 @@
     },
     'poss-desvender': (el) => atualizar((s) => { delete s.equipamento.possuidos[Number(el.dataset.i)].vendido; }),
     'poss-cat': (el) => { ui.poss.cat = el.dataset.v; renderCorpo(); },
+    'anc-criar': (el) => criarAncestral(el.dataset.tipo, el.dataset.ref, el.dataset.nome),
     'poss-add': (el) => {
       const novo = el.dataset.magico ? { magico: el.dataset.magico } : { ref: el.dataset.ref, melhorias: [] };
       atualizar((s) => { s.equipamento.possuidos = [...lista(s.equipamento.possuidos), novo]; });
@@ -2737,6 +2785,8 @@
     'poss-uso': (el) => atualizar((s) => { s.equipamento.possuidos[Number(el.dataset.i)].emUso = el.checked; }),
     'poss-material': (el) => atualizar((s) => { s.equipamento.possuidos[Number(el.dataset.i)].material = el.value || null; }),
     'poss-param': (el) => atualizar((s) => { s.equipamento.possuidos[Number(el.dataset.i)].param = el.value || null; }),
+    'anc-criar': (el) => { if (el.value) criarAncestral(el.dataset.tipo, el.value); },
+    'anc-ref': (el) => { if (el.value && D.catalogo[el.value]) atualizar((s) => { s.equipamento.possuidos[Number(el.dataset.i)].ref = el.value; }); },
     'poss-pagar': (el) => atualizar((s) => { s.equipamento.possuidos[Number(el.dataset.i)].pagar = el.checked; }),
     anexo: (el) => { ui.anexo = el.checked; },
     'atq-campo': (el) => atualizar((s) => {

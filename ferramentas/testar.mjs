@@ -594,5 +594,63 @@ caso('Papéis no grupo, regras de 28/12: mais de um papel (mesa), Poder extra (s
   igual('a conversão não mexe no objeto original', velha.escolhas['papel:pericia'], 'nobreza');
 });
 
+caso('Samurai (Dragão Brasil, Tormenta Collab Wiki), 10º nível: arma ancestral, poderes e Despertar Ancestral', () => {
+  const e = R.estadoNovo();
+  e.atributos.base = { for: 3, des: 1, con: 2, int: 0, sab: 3, car: -1 }; // 4 + 1 + 2 + 0 + 4 – 1 = 10 pontos
+  e.raca = 'humano'; e.classe = 'samurai'; e.origem = 'soldado'; e.nivel = 10;
+  e.escolhas['raca:atributos'] = ['for', 'con', 'sab'];
+  e.escolhas['raca.versatil:versatil'] = { pericias: ['atletismo', 'intimidacao'] };
+  e.escolhas['classe:pericias'] = ['iniciativa', 'intuicao'];
+  e.escolhas['origem:beneficios'] = [{ tipo: 'pericia', id: 'guerra' }, { tipo: 'poder', id: 'influencia-militar' }];
+  const vaga = (k, id, param) => { e.escolhas[R.chaveVaga(k)] = { id, fonte: 'classe', classe: 'samurai', ...(param ? { param } : {}) }; };
+  vaga(2, 'honra-inabalavel'); vaga(3, 'emblema-do-imperio-de-jade'); vaga(4, 'espirito-incisivo'); vaga(5, 'ataque-disciplinado');
+  vaga(6, 'iaijutsu'); vaga(7, 'aumento-de-atributo', 'for'); vaga(8, 'daisho'); vaga(9, 'serenidade-dos-kami'); vaga(10, 'despertar-essencia-fluida');
+  e.equipamento = { ...e.equipamento, armaSimples: 'lanca', armaMarcial: 'espada-longa', armadura: 'couro-batido', dinheiroInicial: 14, origem: { 0: 'machado-de-batalha' } };
+  e.equipamento.possuidos = [
+    { ref: 'katana', ancestral: 'principal', melhorias: ['precisa', 'certeira', 'material-especial', 'equilibrada'], material: 'mitral', encantos: ['flamejante'] },
+    { ref: 'espada-curta', ancestral: 'daisho', nome: 'Wakizashi', melhorias: [] },
+  ];
+  let f = R.calcular(e);
+  igual('a classe e o livro (DB) existem', [D.classesPorId.samurai.fonte, D.LIVROS.db.sigla], ['db', 'DB']);
+  igual('PV: 20 + Con 3, 9 × (5 + 3), Honra Inabalável + Sab 4', f.pv, 23 + 72 + 4);
+  igual('PM: 3 por nível', f.pm, 30);
+  igual('Honra Inabalável: imune a medo', f.imunidades.includes('medo'), true);
+  igual('Olhar Assustador +2 no 9º: Intimidação 9 – 1 + 2', f.pericia('intimidacao').total, 10);
+  igual('Emblema do Império de Jade: Diplomacia 5 – 1 + Sab 4', f.pericia('diplomacia').total, 8);
+  igual('Iaijutsu: Iniciativa 9 + Des 1 + Sab 4', f.pericia('iniciativa').total, 14);
+  igual('proficiência com katana (Arma Ancestral)', f.prof.has('katana'), true);
+  const k = f.ataques.find((x) => /^Katana ancestral/.test(x.nome));
+  igual('katana ancestral: Luta 9 + For 5 + certeira 1', k && k.testeTexto, '+15');
+  igual('dano: For 5 + Ataque Disciplinado (Sab 4) + flamejante', k && k.dano, '1d8/1d10+9+1d6');
+  igual('crítico: 19, precisa e mitral +1 cada, Espírito Incisivo x3', k && k.critico, '17/x3');
+  igual('a arma ancestral não se vende nem sai do dinheiro', f.equipamento.itens.filter((x) => x.ancestral).map((x) => [x.vendaUn || 0, x.pagar]), [[0, false], [0, false]]);
+  igual('4 melhorias (o material conta pela melhoria material especial) e 1 encanto no 10º: sem pendência da arma', f.pendencias.filter((p) => /ancestral|Wakizashi|Katana/.test(p.texto)).map((p) => p.texto), ['Wakizashi ancestral: escolha mais 4 melhorias', 'Wakizashi ancestral: escolha mais 1 encanto (Arma Espiritual)']);
+  const fluida = f.fontes.find((x) => x.poder && x.poder.id === 'despertar-essencia-fluida');
+  igual('Despertar: Essência Fluida cumpre "arma ancestral de mitral"', fluida && fluida.preReq.ok, true);
+  igual('sem aviso de pré-requisito', f.avisos.filter((x) => /pré-requisito/.test(x)), []);
+  // outro material, outro Despertar no mesmo patamar, melhoria demais
+  e.equipamento.possuidos[0].material = 'adamante';
+  e.equipamento.possuidos[0].melhorias = [...e.equipamento.possuidos[0].melhorias, 'cruel'];
+  vaga(9, 'despertar-essencia-invencivel');
+  f = R.calcular(e);
+  igual('sem mitral, Essência Fluida não cumpre o pré-requisito', f.avisos.some((x) => /Essência Fluida \(10º nível\): pré-requisito não cumprido \(arma ancestral de mitral\)/.test(x)), true);
+  igual('Despertar Ancestral: só um por patamar', f.avisos.some((x) => /^Despertar Ancestral: só um por patamar \(Essência Invencível e Essência Fluida no patamar Veterano\)/.test(x)), true);
+  igual('5 melhorias passam do limite do 10º nível (4)', f.avisos.some((x) => /5 melhorias; no 10º nível de samurai a arma ancestral tem 4/.test(x)), true);
+  igual('pré-requisito com alternativas: "congelante, corrosiva, elétrica, flamejante ou tumular"', R.avaliarPreRequisito('10º nível de samurai, arma ancestral congelante, corrosiva, elétrica, flamejante ou tumular', f.contextoNoNivel(10)).ok, true);
+  igual('pré-requisito "arma ancestral de matéria vermelha, Ronin": faltam os dois', R.avaliarPreRequisito('arma ancestral de matéria vermelha, Ronin', f.contextoNoNivel(10)).faltas.length, 2);
+  // 1º nível: katana com 1 melhoria até T$ 500; sem a arma, pendência
+  const e1 = JSON.parse(JSON.stringify(e)); e1.nivel = 1; e1.escolhas = { ...e1.escolhas };
+  for (let k2 = 2; k2 <= 10; k2++) delete e1.escolhas[R.chaveVaga(k2)];
+  e1.equipamento.possuidos = [{ ref: 'katana', ancestral: 'principal', melhorias: ['material-especial'], material: 'adamante' }];
+  f = R.calcular(e1);
+  igual('1º nível: katana de adamante passa de T$ 500', f.avisos.some((x) => /começa com preço total de até T\$ 500; esta vale T\$ 3\.400/.test(x)), true);
+  igual('Grito de Kiai +1d4 no 1º nível', (f.fontes.find((x) => x.habId === 'grito-de-kiai') || {}).resumo.includes('+1d4'), true);
+  e1.equipamento.possuidos = [];
+  f = R.calcular(e1);
+  igual('sem arma ancestral: pendência no passo Equipamento', f.pendencias.filter((p) => p.passo === 'equipamento' && /arma ancestral/.test(p.texto)).map((p) => p.texto), ['Crie a arma ancestral (samurai)']);
+  e1.fontes = { ...e1.fontes, db: false };
+  igual('com o livro DB desligado, a ficha avisa', R.calcular(e1).avisos.includes('Samurai (classe) é de DB, que está desligado no passo Início.'), true);
+});
+
 console.log(`\n${total - falhas} de ${total} verificações passaram.`);
 process.exit(falhas ? 1 : 0);

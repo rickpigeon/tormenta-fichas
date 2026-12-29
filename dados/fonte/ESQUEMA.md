@@ -20,6 +20,7 @@ App local (abre `index.html` por `file://`, scripts clássicos, sem build), irm�
 | `skyfall` | Skyfall RPG: O Mundo das Quedas (HTML) | o "p. N" que aparece no texto |
 | `skyfall` + `mesa: true` | material da mesa para o Skyfall, que não está no livro (hoje só a maldição Retornado, em `skyfall-mesa.texto.json`); entra com o Skyfall e aparece como "regra da mesa" | sem página |
 | `guia` | Guia de Deuses Menores v1.1 (texto lido do documento da mesa, `deuses-menores.texto.json`); livro que se liga no Início, como os outros | impressa (PDF − 2) |
+| `db` | Dragão Brasil: o samurai, transcrito da página do Tormenta Collab Wiki (CC-BY-SA, `classes-db.texto.json`); a página não diz a edição. A sigla "DB" abre a página do wiki | sem página (`pagina: null`) |
 
 Ferramentas da skill (pasta `~/.claude/skills/tormenta`, rode de lá): `node scripts/buscar.mjs "termo" [--livro x]`, `node scripts/pagina.mjs <livro> <pág> [<pág-final>]`, `references/indice.tsv` (índice de nomes com tipo e página), `references/resumos/*.md` (resumos por capítulo, com as erratas em "Observações do leitor"). O **texto bruto é a fonte da verdade**; os resumos ajudam a achar e conferir.
 
@@ -122,6 +123,7 @@ Regras de ouro:
 | `idioma` | `v` | idioma |
 | `armaNatural` | `nome, dano, critico, tipo` | arma natural |
 | `nota` | `v` | texto que vai para a ficha (use pouco) |
+| `armaCond` | `alvo`, `ataque?`, `dano?`, `danoAtr?`, `margem?`, `nota?`, `mult?`, `danoAtrLim?`, `duasMaos?`, `atrAtaque?` | bônus nas armas do tipo `alvo` (`todas disparo duasMaos alongada arremesso exotica fogo umaMaoCorpo natural corpo distancia leve ancestral ancestralCorpo`); `mult` soma no multiplicador de crítico; `danoAtrLim` soma o atributo no dano, limitado pelo nível (com `duasMaos`, só em arma de duas mãos; em arma de dano "x/y" vira nota); `atrAtaque` usa o atributo no teste de ataque quando for maior |
 
 Condições opcionais em qualquer efeito: `semPesada: true`, `soPesada: true`, `comArmadura: true`, `armadura: '<id>'`, `semArmadura: true`.
 
@@ -133,6 +135,7 @@ Condições opcionais em qualquer efeito: `semPesada: true`, `soPesada: true`, `
 
 - Raças: `M.racas[id] = {atributos, efeitos?, escolhas?, tamanho, deslocamento, tipo, habilidades: {hid: {resumo, efeitos?, escolhas?}}}` (as chaves de `habilidades` = os `id` do texto).
 - Classes: `M.classes[id] = {atributo, pv1, pvNivel, pmNivel, fixas: ['Vontade'], ou: [['Diplomacia','Intimidação']], quantidade, lista: 'Adestramento, ...', proficiencias: ['marcial','pesada','escudo'], magias?: {tipo, atributo, iniciais, aprende, circulos, escolas?}, escolhas?, habilidades: {hid: {desde, resumo, efeitos?, escolhas?, poder?: true}}}`. `magias.aprende`: `'todo'` (uma por nível), `'impar'`, `'par'` ou número; `circulos`: nível em que libera o 2º, 3º, 4º, 5º círculo (`[5, 9, 13, 17]`); `escolas`: quantas escolas ele escolhe (bardo, druida), ou omita. Poderes: `M.poderesClasse[classeId][poderId] = {efeitos?, parametro?: {tipo, rotulo}, resumo?}` (só os que têm efeito ou parâmetro).
+- Samurai (DB): `classe.ancestral = {arma, daisho, melhorias(n), encantos(n), precoInicial}` liga a arma ancestral (as armas ficam em `estado.equipamento.possuidos` com `ancestral: 'principal'|'adicional'|'daisho'`, sem preço e sem venda); `poder.porPatamar = '<grupo>'` avisa quando dois poderes do grupo caem no mesmo patamar. Os `quadros` de uma classe (`{id, nome, pagina, texto}`, como Músicas de Bardo) aparecem no fim do passo Classe.
 - Origens: comum `M.origens[id] = {beneficios: {pericias: [ids], poderes: [ids de poderes gerais ou do poderUnico]}, poderUnico?: {id, resumo, efeitos?}, itens: [...]}`; heroica/regional `M.origens[id] = {fixo: true, resumo, efeitos?, escolhas?, itens: [...]}`. Itens no estilo do Ghanor (`{ref: 'id-do-item'}`, `{nome, espacos}`, `{escolha: 'arma', filtro}`, `{livre: true, limiteTS, rotulo}`, `{dinheiro: '2d6'}`).
 - Poderes gerais: `M.poderes[id] = {efeitos?, parametro?: {tipo, rotulo}, resumo?}`.
 - Itens: como `efeitosItens`, `itensMagicos` e `melhorias` do Ghanor.

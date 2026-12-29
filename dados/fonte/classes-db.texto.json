@@ -1,0 +1,693 @@
+{
+  "_fonte": "Samurai (Dragão Brasil), transcrito em 28/12/2026 de um print da página https://tormenta-collab.fandom.com/pt-br/wiki/Samurai_(Drag%C3%A3o_Brasil) (Tormenta Collab Wiki, conteúdo sob CC-BY-SA). A página não diz o número da revista nem a página; pagina = null em tudo.",
+  "_correcoes": [
+    "\"corpo à corpo\" → \"corpo a corpo\"",
+    "\"melhor resultado, Se acertar\" → \"melhor resultado. Se acertar\"",
+    "\"+ 1d4\" → \"+1d4\"",
+    "\"+ 1d6\" → \"+1d6\"",
+    "\"+ 1 em\" → \"+1 em\"",
+    "\"+ 1 no\" → \"+1 no\"",
+    "\"Guerra é Nobreza\" → \"Guerra e Nobreza\"",
+    "\"(CD) 10)\" → \"(CD 10)\"",
+    "\"multiplicador de critico\" → \"multiplicador de crítico\"",
+    "\"Meditação Artistica\" → \"Meditação Artística\"",
+    "\"Ofício (caligrafo)\" → \"Ofício (calígrafo)\"",
+    "\"aumenta em um passo,\" → \"aumenta em um passo.\"",
+    "\"metade dos PV gastos,\" → \"metade dos PV gastos.\"",
+    "\"gastar 1 PM projetar\" → \"gastar 1 PM para projetar\"",
+    "\"de lanajuste .\" → \"de lanajuste.\"",
+    "\"de prata .\" → \"de prata.\"",
+    "\"penetrante*.\" → \"penetrante.\"",
+    "\"Pré- requisito\" → \"Pré-requisito\""
+  ],
+  "classes": [
+    {
+      "id": "samurai",
+      "nome": "Samurai",
+      "fonte": "db",
+      "pagina": null,
+      "descricao": "Classe publicada na revista *Dragão Brasil*. O texto vem da página \"Samurai (Dragão Brasil)\" do Tormenta Collab Wiki (CC-BY-SA), que não traz introdução, atributo-chave nem o número da revista.",
+      "pvInicial": 20,
+      "pvNivel": 5,
+      "pmNivel": 3,
+      "pvTexto": "Um samurai começa com 20 pontos de vida + Constituição e ganha 5 PV + Constituição por nível.",
+      "pmTexto": "3 PM por nível.",
+      "periciasTexto": "Luta (For) e Vontade (Sab), mais 2 a sua escolha entre Acrobacia (Des), Adestramento (Car), Atletismo (For), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Nobreza (Int), Ofício (Int), Percepção (Sab) e Pontaria (Des).",
+      "proficienciasTexto": "Armas marciais e armaduras pesadas.",
+      "tabela": [
+        {
+          "nivel": 1,
+          "habilidades": "Arma ancestral (1 Melhoria), Código do Samurai, Grito de kiai (+1d4)"
+        },
+        {
+          "nivel": 2,
+          "habilidades": "Poder de samurai"
+        },
+        {
+          "nivel": 3,
+          "habilidades": "Olhar assustador +1, Poder de samurai"
+        },
+        {
+          "nivel": 4,
+          "habilidades": "Arma ancestral (2 Melhoria), Poder de samurai"
+        },
+        {
+          "nivel": 5,
+          "habilidades": "Grito de kiai (+1d6), Poder de samurai"
+        },
+        {
+          "nivel": 6,
+          "habilidades": "Arma ancestral (3 Melhoria), Poder de samurai"
+        },
+        {
+          "nivel": 7,
+          "habilidades": "Poder de samurai"
+        },
+        {
+          "nivel": 8,
+          "habilidades": "Arma ancestral (4 Melhoria), Poder de samurai"
+        },
+        {
+          "nivel": 9,
+          "habilidades": "Grito de kiai (+1d8), Olhar assustador +2, Poder de samurai"
+        },
+        {
+          "nivel": 10,
+          "habilidades": "Arma espiritual (1 Encanto), Poder de samurai"
+        },
+        {
+          "nivel": 11,
+          "habilidades": "Poder de samurai"
+        },
+        {
+          "nivel": 12,
+          "habilidades": "Arma espiritual (2 Encantos), Poder de samurai"
+        },
+        {
+          "nivel": 13,
+          "habilidades": "Grito de kiai (+1d10), Poder de samurai"
+        },
+        {
+          "nivel": 14,
+          "habilidades": "Arma espiritual (3 Encantos), Poder de samurai"
+        },
+        {
+          "nivel": 15,
+          "habilidades": "Olhar assustador +3, Poder de samurai"
+        },
+        {
+          "nivel": 16,
+          "habilidades": "Poder de samurai"
+        },
+        {
+          "nivel": 17,
+          "habilidades": "Grito de kiai (+1d12), Poder de samurai"
+        },
+        {
+          "nivel": 18,
+          "habilidades": "Poder de samurai"
+        },
+        {
+          "nivel": 19,
+          "habilidades": "Poder de samurai"
+        },
+        {
+          "nivel": 20,
+          "habilidades": "Poder de samurai, shogun"
+        }
+      ],
+      "habilidades": [
+        {
+          "id": "arma-ancestral",
+          "nome": "Arma Ancestral",
+          "pagina": null,
+          "texto": "Você recebe proficiência em Katana e começa o jogo com uma arma ancestral, uma katana superior com uma melhoria com preço total de até T$ 500. Nos níveis 4, 6 e 8, sua arma ancestral recebe uma nova melhoria à sua escolha. Nas mãos de qualquer outra pessoa, sua arma ancestral funciona como uma arma normal (sem benefícios por melhorias ou encantamentos). Se perder sua arma ancestral, você perde todos os seus PM e só pode recuperá-los no dia seguinte. Você pode reforjar uma arma ancestral perdida ou destruída com uma semana de trabalho e o gasto de tibares em valor igual ao preço básico da arma."
+        },
+        {
+          "id": "codigo-do-samurai",
+          "nome": "Código do Samurai",
+          "pagina": null,
+          "texto": "Você deve sempre manter sua palavra e nunca pode recusar um pedido de ajuda de alguém inocente. Além disso, nunca pode mentir, trapacear ou roubar. Se violar o código, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia."
+        },
+        {
+          "id": "grito-de-kiai",
+          "nome": "Grito de Kiai",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo, você pode gastar 2 PM para rolar dois dados e usar o melhor resultado. Se acertar esse ataque, você recebe +1d4 na rolagem de dano. Esse dano extra é multiplicado em caso de acerto crítico. A cada quatro níveis, o bônus de dano aumenta conforme indicado na tabela da classe."
+        },
+        {
+          "id": "poder-de-samurai",
+          "nome": "Poder de Samurai",
+          "pagina": null,
+          "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir."
+        },
+        {
+          "id": "olhar-assustador",
+          "nome": "Olhar Assustador",
+          "pagina": null,
+          "texto": "No 3º nível, você recebe +1 em Intimidação e Intuição. A cada seis níveis, esse bônus aumenta em +1."
+        },
+        {
+          "id": "arma-espiritual",
+          "nome": "Arma Espiritual",
+          "pagina": null,
+          "texto": "No 10º nível, sua arma ancestral se torna uma arma mágica com um encanto à sua escolha. Nos níveis 12 e 14 ela recebe um novo encanto a sua escolha."
+        },
+        {
+          "id": "shogun",
+          "nome": "Shogun",
+          "pagina": null,
+          "texto": "No 20º nível, o multiplicador de crítico da sua arma ancestral aumenta em dois. Além disso, recupera uma quantidade de pontos de vida igual a esse dano extra."
+        }
+      ],
+      "poderes": [
+        {
+          "id": "arma-ancestral-adicional",
+          "nome": "Arma Ancestral Adicional",
+          "pagina": null,
+          "texto": "Você recebe uma arma ancestral adicional de um tipo à sua escolha. Esta arma segue a mesma progressão de melhorias e encantos de sua primeira arma ancestral, mas você pode escolher benefícios diferentes para ela.",
+          "preRequisito": null
+        },
+        {
+          "id": "arma-reverberante",
+          "nome": "Arma Reverberante",
+          "pagina": null,
+          "texto": "Quando usa Grito de Kiai para atacar com sua arma ancestral, você pode gastar +1 PM para aumentar o bônus de dano em +1 dado do mesmo tipo concedido por seu grito.",
+          "preRequisito": "5º nível de samurai"
+        },
+        {
+          "id": "arma-veloz",
+          "nome": "Arma Veloz",
+          "pagina": null,
+          "texto": "Uma vez por rodada, quando usa a ação agredir com sua arma ancestral, você pode gastar 2 PM para realizar um ataque adicional com essa mesma arma.",
+          "preRequisito": "6º nível de samurai"
+        },
+        {
+          "id": "ataque-disciplinado",
+          "nome": "Ataque Disciplinado",
+          "pagina": null,
+          "texto": "Quando ataca com sua arma ancestral, você soma sua Sabedoria nas rolagens de dano (limitado pelo seu nível).",
+          "preRequisito": "Sab 1"
+        },
+        {
+          "id": "aumento-de-atributo",
+          "nome": "Aumento de Atributo",
+          "pagina": null,
+          "texto": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
+          "preRequisito": null
+        },
+        {
+          "id": "avalanche-das-tres-maos",
+          "nome": "Avalanche das Três Mãos",
+          "pagina": null,
+          "texto": "Se estiver usando sua arma ancestral com as duas mãos, você soma sua Constituição nas rolagens de dano (limitado pelo seu nível).",
+          "preRequisito": "Con 1"
+        },
+        {
+          "id": "corte-da-correnteza",
+          "nome": "Corte da Correnteza",
+          "pagina": null,
+          "texto": "Se estiver usando sua arma ancestral em corpo a corpo em uma das mãos e nada na outra, você recebe +2 na margem de ameaça e causa +1d6 pontos de dano com acertos críticos.",
+          "preRequisito": null
+        },
+        {
+          "id": "daisho",
+          "nome": "Daisho",
+          "pagina": null,
+          "texto": "Você recebe proficiência com wakizashi e recebe uma dessas armas como uma arma ancestral adicional. Esta arma segue a mesma progressão de melhorias e encantos de sua primeira arma ancestral, mas você pode escolher benefícios diferentes para ela.",
+          "preRequisito": null
+        },
+        {
+          "id": "dois-ceus",
+          "nome": "Dois Céus",
+          "pagina": null,
+          "texto": "Se estiver empunhando sua arma ancestral e uma segunda arma (e pelo menos uma delas for leve) e fizer a ação agredir, você pode fazer dois ataques, um com cada arma. Se fizer isso, sofre -2 em todos os testes de ataque até o seu próximo turno. Se possuir Estilo de Duas Armas, quando usa Grito de Kiai você pode gastar +1 PM para aplicar seu efeito a ambas as armas.",
+          "preRequisito": "Des 2"
+        },
+        {
+          "id": "emblema-do-imperio-de-jade",
+          "nome": "Emblema do Império de Jade",
+          "pagina": null,
+          "texto": "Você soma sua Sabedoria em Diplomacia, Guerra e Nobreza.",
+          "preRequisito": "Sab 1"
+        },
+        {
+          "id": "equilibrio-interior",
+          "nome": "Equilíbrio Interior",
+          "pagina": null,
+          "texto": "Quando rola um 1 natural em um teste, você pode rolar novamente o dado. Você só pode usar este poder uma vez por teste.",
+          "preRequisito": "treinado em Vontade"
+        },
+        {
+          "id": "espirito-incisivo",
+          "nome": "Espírito Incisivo",
+          "pagina": null,
+          "texto": "Você recebe +1 no multiplicador de crítico em ataques com sua arma ancestral.",
+          "preRequisito": null
+        },
+        {
+          "id": "honra-dos-ancestrais",
+          "nome": "Honra dos Ancestrais",
+          "pagina": null,
+          "texto": "O nome de sua família invoca a honra e tradição de seus antepassados. Uma vez por cena, você pode gastar uma ação de movimento para fazer um teste de Diplomacia, Intimidação ou Nobreza (CD 10) e impressionar os presentes. Se passar, você recebe +1 em todos os seus testes de perícias baseadas em Carisma até o fim da cena. Esse bônus aumenta em +1 para cada 5 pontos pelos quais o resultado do teste exceder à CD (+2 para um resultado 15, +3 para 20 e assim por diante). Como alternativa, você pode aplicar esse bônus em seu próximo teste de ataque nesta cena.",
+          "preRequisito": "12º nível de samurai"
+        },
+        {
+          "id": "honra-inabalavel",
+          "nome": "Honra Inabalável",
+          "pagina": null,
+          "texto": "Você soma sua Sabedoria em seu total de pontos de vida e se torna imune a efeitos de medo. Este poder não elimina fobias raciais (como o medo de altura dos minotauros).",
+          "preRequisito": "Sab 1"
+        },
+        {
+          "id": "iaijutsu",
+          "nome": "Iaijutsu",
+          "pagina": null,
+          "texto": "Você soma sua Sabedoria em Iniciativa e pode sacar ou guardar armas como uma ação livre (em vez de ação de movimento). Além disso, quando faz um teste de Iniciativa para agir, para cada 10 pontos no resultado de seu teste, você recebe +1 em testes de ataque e rolagens de dano com arma na primeira rodada de combate.",
+          "preRequisito": "treinado em Iniciativa"
+        },
+        {
+          "id": "ira-gentil",
+          "nome": "Ira Gentil",
+          "pagina": null,
+          "texto": "Enquanto tiver pontos de vida temporários fornecidos por Serenidade dos Kami, você soma seu bônus de Olhar Assustador em testes de ataque e rolagens de dano com sua arma ancestral.",
+          "preRequisito": "Serenidade dos Kami"
+        },
+        {
+          "id": "kiai-assustador",
+          "nome": "Kiai Assustador",
+          "pagina": null,
+          "texto": "Quando usa Grito de Kiai, você pode pagar 1 PM. Se acertar o ataque, todos os oponentes em alcance curto ficam abalados por 1 rodada.",
+          "preRequisito": "treinado em Intimidação"
+        },
+        {
+          "id": "kiai-estremecedor",
+          "nome": "Kiai Estremecedor",
+          "pagina": null,
+          "texto": "Quando usa Grito de Kiai, você pode pagar 1 PM. Se acertar o ataque, todos os oponentes em alcance curto do alvo do ataque ficam caídos (Fortitude CD Sab evita).",
+          "preRequisito": null
+        },
+        {
+          "id": "limiar-da-tempestade",
+          "nome": "Limiar da Tempestade",
+          "pagina": null,
+          "texto": "Quando faz um ataque, você pode gastar todos os PV temporários fornecidos por Serenidade dos Kami. Se fizer isso, você recebe um bônus na rolagem de dano deste ataque igual à metade dos PV gastos.",
+          "preRequisito": "Serenidade dos Kami"
+        },
+        {
+          "id": "kyudo",
+          "nome": "Kyudo",
+          "pagina": null,
+          "texto": "Você pode usar Grito de Kiai com ataques à distância. Quando usa uma arma de ataque à distância, pode usar sua Sabedoria em vez de Destreza nos testes de ataque (e, caso possua o poder Estilo de Disparo, nas rolagens de dano).",
+          "preRequisito": "treinado em Pontaria"
+        },
+        {
+          "id": "meditacao-artistica",
+          "nome": "Meditação Artística",
+          "pagina": null,
+          "texto": "Você pode gastar 1 hora e 5 PM escrevendo um pequeno poema enquanto medita sobre os desafios por vir. Você recebe 5d6 dados de concentração. Pelas próximas 24 horas, sempre que for realizar um teste de perícia, você pode gastar um desses d6 e adicionar o resultado rolado como um bônus no teste.",
+          "preRequisito": "8º nível de samurai, treinado em Ofício (calígrafo)"
+        },
+        {
+          "id": "montanha-serena",
+          "nome": "Montanha Serena",
+          "pagina": null,
+          "texto": "Enquanto tiver pontos de vida temporários fornecidos por Serenidade dos Kami, você soma sua Constituição em testes de manobra e na CD para resistir às suas habilidades de samurai.",
+          "preRequisito": "Avalanche das Três Mãos, Serenidade dos Kami"
+        },
+        {
+          "id": "nuvem-serena",
+          "nome": "Nuvem Serena",
+          "pagina": null,
+          "texto": "Enquanto tiver pontos de vida temporários fornecidos por Serenidade dos Kami, o dano de sua arma ancestral aumenta em um passo.",
+          "preRequisito": "Dois Céus, Serenidade dos Kami"
+        },
+        {
+          "id": "rio-sereno",
+          "nome": "Rio Sereno",
+          "pagina": null,
+          "texto": "Enquanto tiver pontos de vida temporários fornecidos por Serenidade dos Kami, seu deslocamento aumenta em +3m e não é reduzido por terreno difícil natural.",
+          "preRequisito": "Corte da Correnteza, Serenidade dos Kami"
+        },
+        {
+          "id": "ronin",
+          "nome": "Ronin",
+          "pagina": null,
+          "texto": "Você não precisa mais seguir seu Código do Samurai. Além disso, você pode trocar sua katana por outro tipo de arma, e não está limitado a katanas como sua arma ancestral.",
+          "preRequisito": null
+        },
+        {
+          "id": "serenidade-dos-kami",
+          "nome": "Serenidade dos Kami",
+          "pagina": null,
+          "texto": "Você pode gastar uma ação de movimento e 3 PM para receber uma quantidade de PV temporários igual ao seu nível + sua sabedoria. Se usar este poder na primeira rodada de um combate, você não precisa gastar PM.",
+          "preRequisito": null
+        },
+        {
+          "id": "despertar-acima-do-bem-e-do-mal",
+          "nome": "Despertar: Acima do Bem e do Mal",
+          "pagina": null,
+          "texto": "Quando faz um ataque com sua arma ancestral, você pode gastar 2 PM para aplicar o dano adicional do seu encanto profano ou sagrado contra qualquer criatura.",
+          "preRequisito": "10º nível de samurai, arma ancestral profana ou sagrada",
+          "magico": true
+        },
+        {
+          "id": "despertar-ancestral-dancarino",
+          "nome": "Despertar: Ancestral Dançarino",
+          "pagina": null,
+          "texto": "Quando usa o efeito de dançarina de sua arma ancestral, você pode gastar 2 PM para invocar um espírito ancestral para empunhar a arma. O espírito permanece enquanto dançarina for sustentada, não conta para seu limite de parceiros e é de um parceiro veterano fortão e guardião.",
+          "preRequisito": "10º nível de samurai, arma ancestral dançarina",
+          "magico": true
+        },
+        {
+          "id": "despertar-aspecto-assustador",
+          "nome": "Despertar: Aspecto Assustador",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo com sua arma ancestral, você pode gastar 1 PM para assumir um aspecto assustador. Se acertar o ataque, o alvo fica abalado (Vont CD Sab evita).",
+          "preRequisito": "arma ancestral macabra",
+          "magico": true
+        },
+        {
+          "id": "despertar-aspecto-dourado",
+          "nome": "Despertar: Aspecto Dourado",
+          "pagina": null,
+          "texto": "Você pode gastar 1 PM para substituir um teste de resistência por um teste de Diplomacia.",
+          "preRequisito": "arma ancestral banhada em ouro",
+          "magico": true
+        },
+        {
+          "id": "despertar-aspecto-opulento",
+          "nome": "Despertar: Aspecto Opulento",
+          "pagina": null,
+          "texto": "Uma vez por rodada, você pode gastar 1 PM para fintar como uma ação de movimento (ou livre, se tiver Finta Aprimorada).",
+          "preRequisito": "arma ancestral cravejada de gemas",
+          "magico": true
+        },
+        {
+          "id": "despertar-avalanche-subita",
+          "nome": "Despertar: Avalanche Súbita",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo com sua arma ancestral, você pode gastar 1 PM para desferir um golpe atordoante. Se acertar o ataque, o alvo fica atordoado por uma rodada (Fort CD Sab evita; uma criatura só pode ser atordoada por esta habilidade uma vez por cena). Se sua arma ancestral for atroz, a CD para resistir a este poder aumenta em +2.",
+          "preRequisito": "arma ancestral cruel",
+          "magico": true
+        },
+        {
+          "id": "despertar-cortar-magia",
+          "nome": "Despertar: Cortar Magia",
+          "pagina": null,
+          "texto": "Enquanto empunha sua arma ancestral, você pode usar Dissipar Magia com o modificador de contramágica, mas apenas em magias que tenham você como alvo.",
+          "preRequisito": "10º nível de samurai, arma ancestral energética",
+          "magico": true
+        },
+        {
+          "id": "despertar-corte-do-vacuo",
+          "nome": "Despertar: Corte do Vácuo",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo com sua arma ancestral, você pode gastar 1 PM para projetar uma onda de energia. O alcance desse ataque se torna curto e todo o dano causado se torna de essência.",
+          "preRequisito": "arma ancestral precisa",
+          "magico": true
+        },
+        {
+          "id": "despertar-cortador-de-cavalos",
+          "nome": "Despertar: Cortador de Cavalos",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo com sua arma ancestral, você pode gastar 1 PM para causar um dado de dano extra do mesmo tipo da arma.",
+          "preRequisito": "arma ancestral maciça",
+          "magico": true
+        },
+        {
+          "id": "despertar-danca-dos-elementos",
+          "nome": "Despertar: Dança dos Elementos",
+          "pagina": null,
+          "texto": "Quando usa sua arma ancestral para causar dano por frio, ácido, eletricidade, fogo ou trevas, você pode gastar 1 PM para aumentar cada dado de dano em um passo.",
+          "preRequisito": "10º nível de samurai, arma ancestral congelante, corrosiva, elétrica, flamejante ou tumular",
+          "magico": true
+        },
+        {
+          "id": "despertar-dor-infinita",
+          "nome": "Despertar: Dor Infinita",
+          "pagina": null,
+          "texto": "Quando acerta um construto ou morto-vivo, você pode gastar 2 PM para aplicar nele o efeito de seu encanto excruciante.",
+          "preRequisito": "10º nível de samurai, arma ancestral excruciante",
+          "magico": true
+        },
+        {
+          "id": "despertar-engenhosidade-alquimica",
+          "nome": "Despertar: Engenhosidade Alquímica",
+          "pagina": null,
+          "texto": "Quando usa injeção alquímica, você pode gastar 1 PM para aumentar o dano do preparado em um dado do mesmo tipo.",
+          "preRequisito": "arma ancestral injeção alquímica",
+          "magico": true
+        },
+        {
+          "id": "despertar-escudo-ancestral",
+          "nome": "Despertar: Escudo Ancestral",
+          "pagina": null,
+          "texto": "Quando faz um ataque com sua arma ancestral, você pode gastar 2 PM para escolher um aliado adjacente. Esse aliado recebe +5 na Defesa por uma rodada.",
+          "preRequisito": "arma ancestral defensora",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-fluida",
+          "nome": "Despertar: Essência Fluida",
+          "pagina": null,
+          "texto": "Quando obtém um acerto crítico com sua arma ancestral, você pode gastar 1 PM para se mover até o seu deslocamento.",
+          "preRequisito": "arma ancestral de mitral",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-gelida",
+          "nome": "Despertar: Essência Gélida",
+          "pagina": null,
+          "texto": "Quando faz um teste de Iniciativa, você pode gastar 1 PM para receber redução contra frio igual ao seu nível + sua Sabedoria até o fim da cena.",
+          "preRequisito": "arma ancestral de gelo eterno",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-invencivel",
+          "nome": "Despertar: Essência Invencível",
+          "pagina": null,
+          "texto": "Quando faz um ataque com sua arma ancestral, você pode gastar 1 PM para aumentar o dano desse ataque em um passo.",
+          "preRequisito": "arma ancestral de adamante",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-lefeu",
+          "nome": "Despertar: Essência Lefeu",
+          "pagina": null,
+          "texto": "Se estiver empunhando sua arma ancestral, você pode gastar 3 PM para somar sua Sabedoria nos testes de ataque e Reflexos e na Defesa por 1 rodada.",
+          "preRequisito": "arma ancestral de matéria vermelha, Ronin",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-marinha",
+          "nome": "Despertar: Essência Marinha",
+          "pagina": null,
+          "texto": "Você soma sua Sabedoria em Atletismo e, quando faz um teste de Atletismo para nadar, pode gastar 1 PM para rolar dois dados e usar o melhor resultado.",
+          "preRequisito": "arma ancestral de lanajuste",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-prateada",
+          "nome": "Despertar: Essência Prateada",
+          "pagina": null,
+          "texto": "Quando acerta um ataque com sua arma ancestral, você pode gastar 1 PM. Se fizer isso, o alvo perde cura acelerada por 1 rodada.",
+          "preRequisito": "arma ancestral de prata",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-monstruosa",
+          "nome": "Despertar: Essência Monstruosa",
+          "pagina": null,
+          "texto": "Quando faz um acerto crítico com sua arma ancestral, você pode gastar 1 PM para receber uma quantidade de PV temporários igual à metade do seu nível + Sabedoria.",
+          "preRequisito": "arma ancestral de casco de monstro",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-rubi",
+          "nome": "Despertar: Essência Rubi",
+          "pagina": null,
+          "texto": "Quando faz um ataque com sua arma ancestral, você pode gastar 1 PM para ignorar toda a redução de dano do alvo.",
+          "preRequisito": "arma ancestral de aço-rubi",
+          "magico": true
+        },
+        {
+          "id": "despertar-essencia-virente",
+          "nome": "Despertar: Essência Virente",
+          "pagina": null,
+          "texto": "Se estiver empunhando sua arma ancestral, você pode gastar 1 PM para receber resistência a magia igual a sua Sabedoria por 1 rodada.",
+          "preRequisito": "arma ancestral de madeira tollon",
+          "magico": true
+        },
+        {
+          "id": "despertar-fulgor-purpura",
+          "nome": "Despertar: Fulgor Púrpura",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo com sua arma ancestral, você pode gastar uma quantidade de PV temporários limitada pela sua Sabedoria. Para cada 2 PV gastos, seu ataque causa +1d8 pontos de dano de essência.",
+          "preRequisito": "10º nível de samurai, arma ancestral drenante",
+          "magico": true
+        },
+        {
+          "id": "despertar-golpe-fantasma",
+          "nome": "Despertar: Golpe Fantasma",
+          "pagina": null,
+          "texto": "Quando faz um ataque com sua arma ancestral, você pode gastar 1 PM para ignorar as imunidades do alvo.",
+          "preRequisito": "arma ancestral penetrante",
+          "magico": true
+        },
+        {
+          "id": "despertar-instinto-destruidor",
+          "nome": "Despertar: Instinto Destruidor",
+          "pagina": null,
+          "texto": "Você recebe +2 em testes de manobra para quebrar. Sempre que reduz um item a 0 PV com essa manobra, você recupera 1 PM.",
+          "preRequisito": "10º nível de samurai, arma ancestral destruidora",
+          "magico": true
+        },
+        {
+          "id": "despertar-lamina-invertida",
+          "nome": "Despertar: Lâmina Invertida",
+          "pagina": null,
+          "texto": "Você pode ativar ou desativar o encantamento piedosa sem gastar PM.",
+          "preRequisito": "10º nível de samurai, arma ancestral piedosa",
+          "magico": true
+        },
+        {
+          "id": "despertar-lamina-sedenta",
+          "nome": "Despertar: Lâmina Sedenta",
+          "pagina": null,
+          "texto": "Quando faz um ataque contra um alvo sangrando, você pode gastar 2 PM para receber +5 no teste de ataque e na rolagem de dano.",
+          "preRequisito": "10º nível de samurai, arma ancestral sanguinária",
+          "magico": true
+        },
+        {
+          "id": "despertar-misterio-nebuloso",
+          "nome": "Despertar: Mistério Nebuloso",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo com sua arma ancestral, você pode gastar 1 PM para obter camuflagem leve por um turno.",
+          "preRequisito": "arma ancestral harmonizada",
+          "magico": true
+        },
+        {
+          "id": "despertar-nada-alem-de-um-assassino",
+          "nome": "Despertar: Nada Além de Um Assassino",
+          "pagina": null,
+          "texto": "Você recebe a habilidade Ataque Furtivo +1d6. Você pode escolher este poder várias vezes (mas apenas uma vez por patamar) e seus efeitos se acumulam.",
+          "preRequisito": "10º nível de samurai, arma ancestral assassina, Ronin",
+          "magico": true
+        },
+        {
+          "id": "despertar-paradoxo-absoluto",
+          "nome": "Despertar: Paradoxo Absoluto",
+          "pagina": null,
+          "texto": "Quando faz um acerto crítico, você pode gastar 2 PM. Se fizer isso, soma sua Sabedoria na rolagem de dano (cumulativo com outros efeitos que somam este atributo). Se sua arma for lancinante, em vez disso você soma o dobro da Sabedoria.",
+          "preRequisito": "10º nível de samurai, arma ancestral dilacerante ou lancinante",
+          "magico": true
+        },
+        {
+          "id": "despertar-paradoxo-da-celeridade",
+          "nome": "Despertar: Paradoxo da Celeridade",
+          "pagina": null,
+          "texto": "Uma vez por rodada, quando faz um acerto crítico com sua arma ancestral, você pode gastar 2 PM para fazer um ataque adicional contra o mesmo inimigo.",
+          "preRequisito": "10º nível de samurai, arma ancestral veloz",
+          "magico": true
+        },
+        {
+          "id": "despertar-paradoxo-da-extincao",
+          "nome": "Despertar: Paradoxo da Extinção",
+          "pagina": null,
+          "texto": "Quando faz um acerto crítico com sua arma ancestral, você pode gastar 2 PM para multiplicar o dano adicional causado pelo encanto anticriatura.",
+          "preRequisito": "10º nível de samurai, arma ancestral anticriatura",
+          "magico": true
+        },
+        {
+          "id": "despertar-paradoxo-da-extremidade",
+          "nome": "Despertar: Paradoxo da Extremidade",
+          "pagina": null,
+          "texto": "Uma vez por rodada, quando faz um acerto crítico com sua arma ancestral, você pode gastar 2 PM para fazer outro ataque contra uma criatura adjacente.",
+          "preRequisito": "10º nível de samurai, arma ancestral caçadora",
+          "magico": true
+        },
+        {
+          "id": "despertar-paradoxo-do-gume",
+          "nome": "Despertar: Paradoxo do Gume",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo com sua arma ancestral, você pode gastar 2 PM para somar sua Sabedoria na margem de ameaça.",
+          "preRequisito": "10º nível de samurai, arma ancestral ameaçadora",
+          "magico": true
+        },
+        {
+          "id": "despertar-paradoxo-da-magia",
+          "nome": "Despertar: Paradoxo da Magia",
+          "pagina": null,
+          "texto": "Quando faz um acerto crítico com sua arma ancestral em um ataque em que tenha descarregado uma magia armazenada na arma, você pode gastar uma quantidade de PM igual ao círculo da magia para recuperá-la (ela volta a ser guardada na arma).",
+          "preRequisito": "10º nível de samurai, arma ancestral conjuradora",
+          "magico": true
+        },
+        {
+          "id": "despertar-paradoxo-viperino",
+          "nome": "Despertar: Paradoxo Viperino",
+          "pagina": null,
+          "texto": "Quando faz um acerto crítico com sua arma ancestral, você pode gastar 1 PM para ignorar imunidade ou resistência a veneno da criatura atingida.",
+          "preRequisito": "10º nível de samurai, arma ancestral venenosa",
+          "magico": true
+        },
+        {
+          "id": "despertar-perfeicao-marcial",
+          "nome": "Despertar: Perfeição Marcial",
+          "pagina": null,
+          "texto": "Você pode usar uma ação de movimento e 2 PM para somar seu bônus de Olhar Assustador no próximo teste de ataque e, caso acerte, na rolagem de dano com sua arma ancestral. Caso a arma seja magnífica, esse bônus é dobrado.",
+          "preRequisito": "10º nível de samurai, arma ancestral formidável ou magnífica",
+          "magico": true
+        },
+        {
+          "id": "despertar-tiro-perfeito",
+          "nome": "Despertar: Tiro Perfeito",
+          "pagina": null,
+          "texto": "Quando faz um ataque a distância com sua arma ancestral, você pode gastar 1 PM para ignorar camuflagem e cobertura.",
+          "preRequisito": "arma ancestral mira telescópica",
+          "magico": true
+        },
+        {
+          "id": "despertar-trovao-incessante",
+          "nome": "Despertar: Trovão Incessante",
+          "pagina": null,
+          "texto": "Quando faz um acerto crítico, você pode gastar 2 PM para ativar o encanto trovejante, mesmo que já o tenha usado nessa cena.",
+          "preRequisito": "10º nível de samurai, arma ancestral trovejante",
+          "magico": true
+        },
+        {
+          "id": "despertar-roda-fluvial",
+          "nome": "Despertar: Roda Fluvial",
+          "pagina": null,
+          "texto": "Quando faz um ataque com sua arma ancestral, você pode gastar 2 PM para fazer uma manobra de combate como uma ação livre.",
+          "preRequisito": "arma ancestral equilibrada",
+          "magico": true
+        },
+        {
+          "id": "despertar-venha-ca",
+          "nome": "Despertar: Venha Cá",
+          "pagina": null,
+          "texto": "Quando faz um ataque corpo a corpo com uma arma ancestral de arremesso, você pode gastar 2 PM para arrastar o inimigo até o espaço vazio mais próximo a 1,5m de você (Ref CD Sab).",
+          "preRequisito": "10º nível de samurai, arma ancestral de arremesso",
+          "magico": true
+        },
+        {
+          "id": "despertar-voo-da-andorinha",
+          "nome": "Despertar: Voo da Andorinha",
+          "pagina": null,
+          "texto": "Uma vez por rodada, quando um inimigo erra um ataque corpo a corpo contra você, você pode gastar 1 PM para fazer um ataque contra ele usando sua arma ancestral. Se a arma for pungente, você recebe +2 nesse teste de ataque.",
+          "preRequisito": "arma ancestral certeira",
+          "magico": true
+        }
+      ],
+      "quadros": [
+        {
+          "id": "despertar-ancestral",
+          "nome": "Despertar Ancestral",
+          "pagina": null,
+          "texto": "No 2º nível, e a cada nível seguinte, você escolhe um dos poderes a seguir.\n\n**Despertar Ancestral.** A sintonia entre um samurai e sua arma ancestral cresce conforme ela é utilizada, concedendo-lhe a habilidade de invocar poderes mágicos a partir de suas melhorias ou encantamentos. Escolha uma das opções a seguir; você pode escolher Despertar Ancestral novamente, escolhendo uma nova opção como um novo poder, mas não mais de uma vez por patamar.\n\nCada poder de Despertar Ancestral requer uma melhoria ou encantamento da arma ancestral. O poder não pode ser usado com uma arma normal contendo essa melhoria ou encantamento com outra arma ancestral sem essa melhoria. Todos os poderes de Despertar Ancestral são habilidades mágicas."
+        }
+      ]
+    }
+  ]
+}

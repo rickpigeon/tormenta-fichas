@@ -120,5 +120,24 @@ s.fontes = { ...s.fontes, skyfall: true };
   } catch (e) { erros.push('material especial derruba o PDF: ' + e.message); }
 }
 
+// 7. samurai (DB, sem página): arma ancestral no ataque e o anexo com as referências "DB"
+{
+  const k = R.estadoNovo();
+  k.atributos.base = { for: 3, des: 1, con: 2, int: 0, sab: 3, car: -1 };
+  k.raca = 'humano'; k.classe = 'samurai'; k.origem = 'soldado'; k.nivel = 5;
+  k.escolhas['raca:atributos'] = ['for', 'con', 'sab'];
+  k.escolhas['raca.versatil:versatil'] = { pericias: ['atletismo', 'intimidacao'] };
+  k.escolhas['classe:pericias'] = ['iniciativa', 'intuicao'];
+  k.escolhas['origem:beneficios'] = [{ tipo: 'pericia', id: 'guerra' }, { tipo: 'poder', id: 'influencia-militar' }];
+  k.escolhas[R.chaveVaga(2)] = { id: 'espirito-incisivo', fonte: 'classe', classe: 'samurai' };
+  k.equipamento = { ...k.equipamento, armaSimples: 'lanca', armaMarcial: 'espada-longa', armadura: 'couro-batido', origem: { 0: 'machado-de-batalha' }, possuidos: [{ ref: 'katana', ancestral: 'principal', melhorias: ['precisa', 'certeira'] }] };
+  try {
+    const { doc, form } = await gerar('samurai', k, { anexo: true });
+    if (doc.getPageCount() < 3) erros.push('samurai: anexo não foi gerado');
+    const campos = form.getFields().filter((x) => x.getText).map((x) => x.getText() || '');
+    if (!campos.some((t) => /Katana ancestral/.test(t))) erros.push('samurai: a katana ancestral não aparece na ficha');
+  } catch (e) { erros.push('samurai derruba o PDF: ' + e.message); }
+}
+
 if (erros.length) { console.log('FALHOU:\n - ' + erros.join('\n - ')); process.exit(1); }
 console.log('PDF ok.');
